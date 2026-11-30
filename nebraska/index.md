@@ -10,7 +10,7 @@ description: Nebraska plumbing license exam prep: 1 license and 5 packages from 
 
 # Nebraska plumbing license exam prep
 
-Nebraska plumbing licenses come from the city where you work. We carry prep for 1 license in Nebraska, Journeyman Plumber, with 5 packages from $59.99 to $344.99. Pick your license below to compare books, courses and complete packages. Each license page explains how that exam works and answers the questions people ask most.
+Nebraska plumbing licenses come from the city where you work. We carry prep for 1 license in Nebraska, Journeyman Plumber, with 5 packages from $59.99 to $354.99. Pick your license below to compare books, courses and complete packages. Each license page explains how that exam works and answers the questions people ask most.
 See the Nebraska licenses
 LicensesCompareHow licensing worksFAQSources
 
@@ -41,7 +41,7 @@ Not sure which license? Call [(877) 775-9400](tel:+18777759400)
 ## Key takeaways
 
 - Nebraska has no statewide plumber license; cities such as Omaha and Lincoln license plumbers.
-- 5 packages covering 1 license in Nebraska, from $59.99 to $344.99.
+- 5 packages covering 1 license in Nebraska, from $59.99 to $354.99.
 - The 2026 Nebraska journeyman packages are built on the 2024 International Plumbing Code.
 - Buy now goes straight to secure checkout; books ship free from 1 Exam Prep.
 
@@ -83,7 +83,7 @@ It depends on the exam. Many plumbing trade exams allow the code book, but some 
 
 ### How much does Nebraska plumbing exam prep cost?
 
-Prep for the Nebraska licenses here runs from $59.99 to $344.99 across 5 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
+Prep for the Nebraska licenses here runs from $59.99 to $354.99 across 5 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
 
 ### Which Nebraska license should I study for?
 

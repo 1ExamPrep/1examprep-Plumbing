@@ -84,7 +84,7 @@ Highlighted and Tabbed Books
 
 The reference books already highlighted and tabbed.
 
-$264.99 (was $325) Save 18%  to $459.99
+$264.99 (was $325) Save 18%  to $469.99
 [Buy now](https://1examprep.com/cart/50935143006265:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/louisiana-master-plumber-and-natural-gas/highlighted-tabbed/)
 
 ## How do the Master Plumber and Natural Gas options compare?

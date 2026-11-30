@@ -10,7 +10,7 @@ description: Arkansas plumbing license exam prep: 1 license and 3 packages from 
 
 # Arkansas plumbing license exam prep
 
-Arkansas plumbing licenses come from the Arkansas Department of Health, Plumbing and Natural Gas Section. We carry prep for 1 license in Arkansas, Journeyman Plumber, with 3 packages from $59.99 to $344.99. Pick your license below to compare books, courses and complete packages.
+Arkansas plumbing licenses come from the Arkansas Department of Health, Plumbing and Natural Gas Section. We carry prep for 1 license in Arkansas, Journeyman Plumber, with 3 packages from $59.99 to $354.99. Pick your license below to compare books, courses and complete packages.
 See the Arkansas licenses
 LicensesCompareHow licensing worksFAQSources
 
@@ -43,7 +43,7 @@ Not sure which license? Call [(877) 775-9400](tel:+18777759400)
 ## Key takeaways
 
 - Arkansas licenses plumbers through the Department of Health, Plumbing and Natural Gas Section.
-- 3 packages covering 1 license in Arkansas, from $59.99 to $344.99.
+- 3 packages covering 1 license in Arkansas, from $59.99 to $354.99.
 - The 2026 Arkansas journeyman packages are built on the 2024 International Plumbing Code.
 - Buy now goes straight to secure checkout; books ship free from 1 Exam Prep.
 
@@ -60,7 +60,7 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
-[Journeyman Plumber](https://passyourplumbingexam.com/arkansas-journeyman-plumber/) | 3 | $59.99 | Complete Books, Tabs and Course, $344.99
+[Journeyman Plumber](https://passyourplumbingexam.com/arkansas-journeyman-plumber/) | 3 | $59.99 | Complete Books, Tabs and Course, $354.99
 
 ## How does plumber licensing work in Arkansas?
 
@@ -85,7 +85,7 @@ It depends on the exam. Many plumbing trade exams allow the code book, but some 
 
 ### How much does Arkansas plumbing exam prep cost?
 
-Prep for the Arkansas licenses here runs from $59.99 to $344.99 across 3 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
+Prep for the Arkansas licenses here runs from $59.99 to $354.99 across 3 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
 
 ### Which Arkansas license should I study for?
 

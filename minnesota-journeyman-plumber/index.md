@@ -3,14 +3,14 @@ title: Minnesota Journeyman Plumber Exam Prep
 url: https://passyourplumbingexam.com/minnesota-journeyman-plumber/
 updated: 2026-11-30
 site: Pass Your Plumbing Exam
-description: Journeyman Plumber exam prep for Minnesota: 4 options from $59.99 to $344.99, including complete book package, complete books, tabs and course, exam prep.
+description: Journeyman Plumber exam prep for Minnesota: 4 options from $59.99 to $354.99, including complete book package, complete books, tabs and course, exam prep.
 ---
 
 [All states](https://passyourplumbingexam.com/) /[Minnesota](https://passyourplumbingexam.com/minnesota/) /Journeyman Plumber
 
 # Minnesota Journeyman Plumber exam prep
 
-The Minnesota Journeyman Plumber license comes from the Minnesota Department of Labor and Industry (DLI). Here are 4 packages, from $59.99 to $344.99, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
+The Minnesota Journeyman Plumber license comes from the Minnesota Department of Labor and Industry (DLI). Here are 4 packages, from $59.99 to $354.99, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
 See the packages
 PackagesCompareHow the exam worksFAQSources
 
@@ -18,7 +18,7 @@ Quick facts
 
 Price range
 
-$59.99 to $344.99
+$59.99 to $354.99
 
 Options
 
@@ -36,7 +36,7 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 4 options for the Journeyman Plumber exam, from $59.99 to $344.99.
+- 4 options for the Journeyman Plumber exam, from $59.99 to $354.99.
 - The Minnesota Department of Labor and Industry licenses journeyworker and master plumbers.
 - Minneapolis and St. Paul have their own licenses for gas work and plumbing contractors.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
@@ -52,16 +52,16 @@ Exam Prep Study Guide
 
 The 2026 state study guide on your exam's code.
 
-$59.99 (was $79) Save 24%
-[Buy now](https://1examprep.com/cart/45745044684857:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/minnesota-journeyman-plumber/study-guide/)
+$59.99 (was $79) Save 24%  to $119.99
+[Buy now](https://1examprep.com/cart/51291087994937:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/minnesota-journeyman-plumber/study-guide/)
 
 Study Guide and Online Course
 [2026 Minnesota Journeyman Plumber Exam Prep Study Guide & Online Course (Based on 2024 IPC)](https://passyourplumbingexam.com/minnesota-journeyman-plumber/study-guide-course/)
 
 The 2026 study guide plus the online course.
 
-$119.99 (was $150) Save 20%
-[Buy now](https://1examprep.com/cart/45745043013689:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/minnesota-journeyman-plumber/study-guide-course/)
+$119.99 (was $150) Save 20%  to $179.99
+[Buy now](https://1examprep.com/cart/51291332968505:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/minnesota-journeyman-plumber/study-guide-course/)
 
 Complete Book Package
 [Minnesota Journeyworker Plumber Book Package](https://passyourplumbingexam.com/minnesota-journeyman-plumber/book-package/)
@@ -76,7 +76,7 @@ Complete Books, Tabs and Course
 
 Code books with tabs placed, study guide and course.
 
-$344.99 (was $400) Save 14%
+$354.99 (was $450) Save 21%
 [Buy now](https://1examprep.com/cart/45745039114297:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/minnesota-journeyman-plumber/complete-books-tabs-course/)
 
 ## How do the Journeyman Plumber options compare?
@@ -87,7 +87,7 @@ Option | What you get | Price
 [Exam Prep Study Guide](https://passyourplumbingexam.com/minnesota-journeyman-plumber/study-guide/) | the 2026 state study guide on your exam's code | $59.99
 [Study Guide and Online Course](https://passyourplumbingexam.com/minnesota-journeyman-plumber/study-guide-course/) | the 2026 study guide plus the online course | $119.99
 [Complete Book Package](https://passyourplumbingexam.com/minnesota-journeyman-plumber/book-package/) | every reference book the exam is written to, new and unmarked | $195
-[Complete Books, Tabs and Course](https://passyourplumbingexam.com/minnesota-journeyman-plumber/complete-books-tabs-course/) | code books with tabs placed, study guide and course | $344.99
+[Complete Books, Tabs and Course](https://passyourplumbingexam.com/minnesota-journeyman-plumber/complete-books-tabs-course/) | code books with tabs placed, study guide and course | $354.99
 
 ## How does the Journeyman Plumber exam work?
 
@@ -98,13 +98,13 @@ The Journeyman Plumber license comes from the Minnesota Department of Labor and 
 
 ### Which Journeyman Plumber option should I choose?
 
-The Exam Prep Study Guide at $59.99 is the lightest way into the Journeyman Plumber exam: the 2026 state study guide on your exam's code. The Complete Books, Tabs and Course at $344.99 is the most complete option: code books with tabs placed, study guide and course. Candidates who fail usually run out of time rather than knowledge, so pick the option that gets you fastest through the references, and call (877) 775-9400 if you are unsure.
+The Exam Prep Study Guide at $59.99 is the lightest way into the Journeyman Plumber exam: the 2026 state study guide on your exam's code. The Complete Books, Tabs and Course at $354.99 is the most complete option: code books with tabs placed, study guide and course. Candidates who fail usually run out of time rather than knowledge, so pick the option that gets you fastest through the references, and call (877) 775-9400 if you are unsure.
 
 ## Journeyman Plumber exam questions
 
 ### How much does Journeyman Plumber exam prep cost?
 
-Journeyman Plumber exam prep runs from $59.99 to $344.99 across 4 options: Exam Prep Study Guide $59.99; Study Guide and Online Course $119.99; Complete Book Package $195; Complete Books, Tabs and Course $344.99.
+Journeyman Plumber exam prep runs from $59.99 to $354.99 across 4 options: Exam Prep Study Guide $59.99; Study Guide and Online Course $119.99; Complete Book Package $195; Complete Books, Tabs and Course $354.99.
 
 ### Is the Journeyman Plumber exam open book?
 

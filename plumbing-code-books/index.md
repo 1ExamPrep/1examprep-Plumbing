@@ -3,14 +3,14 @@ title: Plumbing Code Books and References Exam Prep
 url: https://passyourplumbingexam.com/plumbing-code-books/
 updated: 2026-11-30
 site: Pass Your Plumbing Exam
-description: Plumbing Code Books and References exam prep for Plumbing code books and references: 23 options from $19.95 to $390, including flash cards, pre-printed tabs.
+description: Plumbing Code Books and References exam prep for Plumbing code books and references: 25 options from $19.95 to $390, including flash cards, pre-printed tabs.
 ---
 
 [All states](https://passyourplumbingexam.com/) /[Plumbing code books and references](https://passyourplumbingexam.com/plumbing-code-books/) /Plumbing Code Books and References
 
 # Plumbing Code Books and References exam prep
 
-Plumbing code books and references that appear on many state exam reference lists. Here are 23 packages, from $19.95 to $390, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
+Plumbing code books and references that appear on many state exam reference lists. Here are 25 packages, from $19.95 to $390, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
 See the packages
 PackagesCompareHow the exam worksFAQSources
 
@@ -22,7 +22,7 @@ $19.95 to $390
 
 Options
 
-23
+25
 
 Licensed by
 
@@ -36,7 +36,7 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 23 options for the Plumbing Code Books and References exam, from $19.95 to $390.
+- 25 options for the Plumbing Code Books and References exam, from $19.95 to $390.
 - These code books and references show up on many plumbing exam reference lists.
 - Check the candidate bulletin for your exam to see which editions it allows.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
@@ -81,7 +81,7 @@ $29.99 (was $33.50) Save 10%
 
 ## Plumbing Code Books and References options: other options, part 1
 
-10 products of the 23 Plumbing Code Books and References options, from $45.
+10 products of the 25 Plumbing Code Books and References options, from $45.
 
 Flash Cards
 [Journeyman Plumber Exam Digital Flash Cards Based on International Plumbing Code (IPC)](https://passyourplumbingexam.com/plumbing-code-books/journeyman-plumber-exam-digital-flash-cards-based-on-interna/)
@@ -98,6 +98,22 @@ Study flash cards for quick review.
 
 $45 (was $55) Save 18%
 [Buy now](https://1examprep.com/cart/44392641658937:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/plumbing-code-books/journeyman-plumber-exam-digital-flash-cards-based-on-uniform/)
+
+Flash Cards
+[Journeyman Plumber Based on the IPC Exam Study Flash Cards + Cram Sheet Combo](https://passyourplumbingexam.com/plumbing-code-books/journeyman-plumber-based-on-the-ipc-exam-study-flash-cards-c/)
+
+Study flash cards for quick review.
+
+$95  to $195
+[Buy now](https://1examprep.com/cart/51346489409593:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/plumbing-code-books/journeyman-plumber-based-on-the-ipc-exam-study-flash-cards-c/)
+
+Flash Cards
+[Journeyman Plumber Based on the UPC Exam Study Flash Cards + Cram Sheet Combo](https://passyourplumbingexam.com/plumbing-code-books/journeyman-plumber-based-on-the-upc-exam-study-flash-cards-c/)
+
+Study flash cards for quick review.
+
+$95  to $195
+[Buy now](https://1examprep.com/cart/51346514509881:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/plumbing-code-books/journeyman-plumber-based-on-the-upc-exam-study-flash-cards-c/)
 
 Reference Book
 [Plumber's Handbook Revised, 2018, 5th Ed.](https://passyourplumbingexam.com/plumbing-code-books/plumber-s-handbook-revised-2018-5th-ed/)
@@ -147,6 +163,10 @@ A code book or reference used on plumbing licensing exams.
 $126 (was $140) Save 10%
 [Buy now](https://1examprep.com/cart/39261966467129:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/plumbing-code-books/international-plumbing-code-2018-edition/)
 
+## Plumbing Code Books and References options: other options, part 1
+
+10 products of the 25 Plumbing Code Books and References options, from $126.
+
 Reference Book
 [International Plumbing Code, 2021](https://passyourplumbingexam.com/plumbing-code-books/international-plumbing-code-2021/)
 
@@ -162,10 +182,6 @@ A code book or reference used on plumbing licensing exams.
 
 $140
 [Buy now](https://1examprep.com/cart/42565725290553:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/plumbing-code-books/2023-florida-building-code-plumbing-8th-edition/)
-
-## Plumbing Code Books and References options: other options, part 1
-
-9 products of the 23 Plumbing Code Books and References options, from $149.99.
 
 Reference Book
 [Plumbing Design and Installation Fourth Edition; by L. V. Ripka](https://passyourplumbingexam.com/plumbing-code-books/plumbing-design-and-installation-fourth-edition-by-l-v-ripka/)
@@ -231,6 +247,10 @@ A code book or reference used on plumbing licensing exams.
 $325 (was $362) Save 10%
 [Buy now](https://1examprep.com/cart/40078470873145:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/plumbing-code-books/journeyman-plumber-ultimate-exam-prep-package-2021-ipc/)
 
+## Plumbing Code Books and References option: other options, part 2
+
+1 product of the 25 Plumbing Code Books and References options, from $390.
+
 Private Tutoring
 [2 Hours Private Plumbing Exam Tutoring](https://passyourplumbingexam.com/plumbing-code-books/2-hours-private-plumbing-exam-tutoring/)
 
@@ -250,6 +270,8 @@ Option | Price
 [Pre-Printed Tabs](https://passyourplumbingexam.com/plumbing-code-books/plumbing-basics-for-contractors-3rd-edition-pre-printed-tabs/) | $29.99
 [Flash Cards](https://passyourplumbingexam.com/plumbing-code-books/journeyman-plumber-exam-digital-flash-cards-based-on-interna/) | $45
 [Flash Cards](https://passyourplumbingexam.com/plumbing-code-books/journeyman-plumber-exam-digital-flash-cards-based-on-uniform/) | $45
+[Flash Cards](https://passyourplumbingexam.com/plumbing-code-books/journeyman-plumber-based-on-the-ipc-exam-study-flash-cards-c/) | $95
+[Flash Cards](https://passyourplumbingexam.com/plumbing-code-books/journeyman-plumber-based-on-the-upc-exam-study-flash-cards-c/) | $95
 [Reference Book](https://passyourplumbingexam.com/plumbing-code-books/plumber-s-handbook-revised-2018-5th-ed/) | $59.99
 [Reference Book](https://passyourplumbingexam.com/plumbing-code-books/online-course-review-to-the-international-plumbing-code-ipc/) | $79.99
 [Reference Book](https://passyourplumbingexam.com/plumbing-code-books/2012-international-plumbing-code/) | $84.99
@@ -283,7 +305,7 @@ The Pre-Printed Tabs at $19.95 is the lightest way into the Plumbing Code Books 
 
 ### How much does Plumbing Code Books and References exam prep cost?
 
-Plumbing Code Books and References exam prep runs from $19.95 to $390 across 23 options: Pre-Printed Tabs $19.95; Pre-Printed Tabs $19.95; Pre-Printed Tabs $29.95; Pre-Printed Tabs $29.99; Flash Cards $45; Flash Cards $45; and 17 more.
+Plumbing Code Books and References exam prep runs from $19.95 to $390 across 25 options: Pre-Printed Tabs $19.95; Pre-Printed Tabs $19.95; Pre-Printed Tabs $29.95; Pre-Printed Tabs $29.99; Flash Cards $45; Flash Cards $45; and 19 more.
 
 ### Is the Plumbing Code Books and References exam open book?
 

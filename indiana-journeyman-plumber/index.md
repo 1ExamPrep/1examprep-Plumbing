@@ -3,14 +3,14 @@ title: Indiana Journeyman Plumber Exam Prep
 url: https://passyourplumbingexam.com/indiana-journeyman-plumber/
 updated: 2026-11-30
 site: Pass Your Plumbing Exam
-description: Journeyman Plumber exam prep for Indiana: 6 options from $59.99 to $344.99, including complete book package, complete books, tabs and course, exam prep.
+description: Journeyman Plumber exam prep for Indiana: 6 options from $59.99 to $354.99, including complete book package, complete books, tabs and course, exam prep.
 ---
 
 [All states](https://passyourplumbingexam.com/) /[Indiana](https://passyourplumbingexam.com/indiana/) /Journeyman Plumber
 
 # Indiana Journeyman Plumber exam prep
 
-The Indiana Journeyman Plumber license comes from the Indiana Plumbing Commission (Professional Licensing Agency). Here are 6 packages, from $59.99 to $344.99, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
+The Indiana Journeyman Plumber license comes from the Indiana Plumbing Commission (Professional Licensing Agency). Here are 6 packages, from $59.99 to $354.99, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
 See the packages
 PackagesCompareHow the exam worksFAQSources
 
@@ -18,7 +18,7 @@ Quick facts
 
 Price range
 
-$59.99 to $344.99
+$59.99 to $354.99
 
 Options
 
@@ -36,7 +36,7 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 6 options for the Journeyman Plumber exam, from $59.99 to $344.99.
+- 6 options for the Journeyman Plumber exam, from $59.99 to $354.99.
 - The Indiana Plumbing Commission licenses journeyman plumbers and plumbing contractors.
 - The 2026 Indiana journeyman packages are built on the 2024 International Plumbing Code.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
@@ -52,16 +52,16 @@ Exam Prep Study Guide
 
 The 2026 state study guide on your exam's code.
 
-$59.99 (was $79) Save 24%
-[Buy now](https://1examprep.com/cart/45744979181625:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/indiana-journeyman-plumber/study-guide/)
+$59.99 (was $79) Save 24%  to $119.99
+[Buy now](https://1examprep.com/cart/51291104346169:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/indiana-journeyman-plumber/study-guide/)
 
 Study Guide and Online Course
 [2026 Indiana Journeyman Plumber Exam Prep Study Guide & Online Course (Based on 2024 IPC)](https://passyourplumbingexam.com/indiana-journeyman-plumber/study-guide-course/)
 
 The 2026 study guide plus the online course.
 
-$119.99 (was $150) Save 20%
-[Buy now](https://1examprep.com/cart/45744977543225:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/indiana-journeyman-plumber/study-guide-course/)
+$119.99 (was $150) Save 20%  to $179.99
+[Buy now](https://1examprep.com/cart/51291324153913:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/indiana-journeyman-plumber/study-guide-course/)
 
 Complete Book Package
 [Indiana Journeyman Plumber Exam Book Package](https://passyourplumbingexam.com/indiana-journeyman-plumber/book-package/)
@@ -84,7 +84,7 @@ Complete Books, Tabs and Course
 
 Code books with tabs placed, study guide and course.
 
-$344.99 (was $400) Save 14%
+$354.99 (was $450) Save 21%
 [Buy now](https://1examprep.com/cart/45744975904825:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/indiana-journeyman-plumber/complete-books-tabs-course/)
 
 Ultimate Exam Prep Package (2021 IPC)
@@ -104,7 +104,7 @@ Option | What you get | Price
 [Study Guide and Online Course](https://passyourplumbingexam.com/indiana-journeyman-plumber/study-guide-course/) | the 2026 study guide plus the online course | $119.99
 [Complete Book Package](https://passyourplumbingexam.com/indiana-journeyman-plumber/book-package/) | every reference book the exam is written to, new and unmarked | $195
 [Exam Prep Package (2021 IPC)](https://passyourplumbingexam.com/indiana-journeyman-plumber/exam-prep-2021/) | the exam prep package written to the 2021 IPC | $175
-[Complete Books, Tabs and Course](https://passyourplumbingexam.com/indiana-journeyman-plumber/complete-books-tabs-course/) | code books with tabs placed, study guide and course | $344.99
+[Complete Books, Tabs and Course](https://passyourplumbingexam.com/indiana-journeyman-plumber/complete-books-tabs-course/) | code books with tabs placed, study guide and course | $354.99
 [Ultimate Exam Prep Package (2021 IPC)](https://passyourplumbingexam.com/indiana-journeyman-plumber/ultimate-2021/) | the Ultimate package written to the 2021 IPC | $325
 
 ## How does the Journeyman Plumber exam work?
@@ -116,13 +116,13 @@ The Journeyman Plumber license comes from the Indiana Plumbing Commission (Profe
 
 ### Which Journeyman Plumber option should I choose?
 
-The Exam Prep Study Guide at $59.99 is the lightest way into the Journeyman Plumber exam: the 2026 state study guide on your exam's code. The Complete Books, Tabs and Course at $344.99 is the most complete option: code books with tabs placed, study guide and course. Candidates who fail usually run out of time rather than knowledge, so pick the option that gets you fastest through the references, and call (877) 775-9400 if you are unsure.
+The Exam Prep Study Guide at $59.99 is the lightest way into the Journeyman Plumber exam: the 2026 state study guide on your exam's code. The Complete Books, Tabs and Course at $354.99 is the most complete option: code books with tabs placed, study guide and course. Candidates who fail usually run out of time rather than knowledge, so pick the option that gets you fastest through the references, and call (877) 775-9400 if you are unsure.
 
 ## Journeyman Plumber exam questions
 
 ### How much does Journeyman Plumber exam prep cost?
 
-Journeyman Plumber exam prep runs from $59.99 to $344.99 across 6 options: Exam Prep Study Guide $59.99; Study Guide and Online Course $119.99; Complete Book Package $195; Exam Prep Package (2021 IPC) $175; Complete Books, Tabs and Course $344.99; Ultimate Exam Prep Package (2021 IPC) $325.
+Journeyman Plumber exam prep runs from $59.99 to $354.99 across 6 options: Exam Prep Study Guide $59.99; Study Guide and Online Course $119.99; Complete Book Package $195; Exam Prep Package (2021 IPC) $175; Complete Books, Tabs and Course $354.99; Ultimate Exam Prep Package (2021 IPC) $325.
 
 ### Is the Journeyman Plumber exam open book?
 

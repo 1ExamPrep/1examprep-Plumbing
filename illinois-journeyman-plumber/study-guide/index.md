@@ -110,7 +110,7 @@ The Journeyman Plumber license comes from the Illinois Department of Public Heal
 
 ## Other Journeyman Plumber options
 
-[**Study Guide and Online Course** 2026 Illinois Journeyman Plumber Exam Prep Study Guide & Onl… $119.99](https://passyourplumbingexam.com/illinois-journeyman-plumber/study-guide-course/) · [**Complete Books, Tabs and Course** 2026 Illinois Journeyman Plumber Exam Complete Books, Tabs &… $344.99](https://passyourplumbingexam.com/illinois-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/illinois-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
+[**Study Guide and Online Course** 2026 Illinois Journeyman Plumber Exam Prep Study Guide & Onl… $119.99](https://passyourplumbingexam.com/illinois-journeyman-plumber/study-guide-course/) · [**Complete Books, Tabs and Course** 2026 Illinois Journeyman Plumber Exam Complete Books, Tabs &… $354.99](https://passyourplumbingexam.com/illinois-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/illinois-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
 
 ### More Illinois licenses
 [All Illinois licenses](https://passyourplumbingexam.com/illinois/) · [Chicago Journeyman Plumber](https://passyourplumbingexam.com/illinois-chicago-journeyman-plumber/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)

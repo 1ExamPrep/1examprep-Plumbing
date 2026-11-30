@@ -70,7 +70,7 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
-[Journeyman Plumber](https://passyourplumbingexam.com/florida-journeyman-plumber/) | 3 | $59.99 | Complete Books, Tabs and Course, $344.99
+[Journeyman Plumber](https://passyourplumbingexam.com/florida-journeyman-plumber/) | 3 | $59.99 | Complete Books, Tabs and Course, $354.99
 [Journeyman Plumber (County, GITS PBE1B)](https://passyourplumbingexam.com/florida-journeyman-plumber-county-gits-pbe1b/) | 1 | $295 | Online Exam Prep Course, $295
 [Journeyman Plumber (County, Prov)](https://passyourplumbingexam.com/florida-journeyman-plumber-county-prov/) | 1 | $295 | Reference Book, $295
 [Master Plumber (County, GITS PAE1B)](https://passyourplumbingexam.com/florida-master-plumber-county-gits-pae1b/) | 2 | $44.99 | Online Exam Prep Course, $295

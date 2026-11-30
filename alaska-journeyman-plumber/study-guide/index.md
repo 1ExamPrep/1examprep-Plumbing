@@ -14,7 +14,7 @@ Journeyman Plumber · Exam Prep Study Guide
 
 The 2026 Alaska Journeyman Plumber Exam Prep Study Guide (Based on 2024 UPC) is the 2026 state study guide on your exam's code for the Journeyman Plumber exam (Alaska), at $59.99, 24% off the $79 list price. Books ship from our fulfillment center, 1 Exam Prep. Call (877) 775-9400 with questions first.
 
-$59.99 (was $79) Save 24% [Buy now, go to checkout](https://1examprep.com/cart/45746357174329:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com)
+$59.99 (was $79) Save 24% [Buy now, go to checkout](https://1examprep.com/cart/51291069218873:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center, 1 Exam Prep
@@ -35,8 +35,11 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 - Written for the Journeyman Plumber exam
 - Books ship from our fulfillment center, 1 Exam Prep
 - Written to the 2024 code cycle. Check the code edition in your candidate bulletin: many exams now use the 2024 editions, which the 2026 packages cover.
+- Options from $59.99 to $119.99, chosen above before checkout
 
-The Exam Prep Study Guide costs $59.99 and is written for the Journeyman Plumber exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Exam Prep Study Guide costs $59.99 to $119.99 with the options above and is written for the Journeyman Plumber exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+
+**Options at checkout:** Study Guide; Study Guide + Flash Cards / Cram Sheet Combo [$60]. Pick one above and the price updates.
 
 ## About this Journeyman Plumber package
 
@@ -109,7 +112,7 @@ The Journeyman Plumber license comes from the Alaska Department of Labor and Wor
 
 ## Other Journeyman Plumber options
 
-[**Study Guide and Online Course** 2026 Alaska Journeyman Plumber Exam Prep Study Guide & Onlin… $119.99](https://passyourplumbingexam.com/alaska-journeyman-plumber/study-guide-course/) · [**Complete Books, Tabs and Course** 2026 Alaska Journeyman Plumber Exam Complete Books, Tabs & C… $344.99](https://passyourplumbingexam.com/alaska-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/alaska-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
+[**Study Guide and Online Course** 2026 Alaska Journeyman Plumber Exam Prep Study Guide & Onlin… $119.99](https://passyourplumbingexam.com/alaska-journeyman-plumber/study-guide-course/) · [**Complete Books, Tabs and Course** 2026 Alaska Journeyman Plumber Exam Complete Books, Tabs & C… $354.99](https://passyourplumbingexam.com/alaska-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/alaska-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
 
 ### More Alaska licenses
 [All Alaska licenses](https://passyourplumbingexam.com/alaska/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)
@@ -118,7 +121,7 @@ The Journeyman Plumber license comes from the Alaska Department of Labor and Wor
 
 ### How much is the 2026 Alaska Journeyman Plumber Exam Prep Study Guide (Based on 2024 UPC)?
 
-$59.99. The price at checkout is the one that applies, and it is shown before you pay.
+$59.99 to $119.99 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 

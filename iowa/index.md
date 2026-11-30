@@ -10,7 +10,7 @@ description: Iowa plumbing license exam prep: 3 licenses and 5 packages from $59
 
 # Iowa plumbing license exam prep
 
-Iowa plumbing licenses come from the Iowa Plumbing and Mechanical Systems Board. We carry prep for 3 licenses in Iowa, Journeyman Plumber, Journeyman Plumber with Gas and more, with 5 packages from $59.99 to $344.99. Pick your license below to compare books, courses and complete packages.
+Iowa plumbing licenses come from the Iowa Plumbing and Mechanical Systems Board. We carry prep for 3 licenses in Iowa, Journeyman Plumber, Journeyman Plumber with Gas and more, with 5 packages from $59.99 to $354.99. Pick your license below to compare books, courses and complete packages.
 See the Iowa licenses
 LicensesCompareHow licensing worksFAQSources
 
@@ -43,7 +43,7 @@ Not sure which license? Call [(877) 775-9400](tel:+18777759400)
 ## Key takeaways
 
 - The Iowa Plumbing and Mechanical Systems Board licenses journeyman and master plumbers, including licenses that add gas.
-- 5 packages covering 3 licenses in Iowa, from $59.99 to $344.99.
+- 5 packages covering 3 licenses in Iowa, from $59.99 to $354.99.
 - The 2026 Iowa journeyman packages are built on the 2024 Uniform Plumbing Code.
 - Buy now goes straight to secure checkout; books ship free from 1 Exam Prep.
 
@@ -62,7 +62,7 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
-[Journeyman Plumber](https://passyourplumbingexam.com/iowa-journeyman-plumber/) | 3 | $59.99 | Complete Books, Tabs and Course, $344.99
+[Journeyman Plumber](https://passyourplumbingexam.com/iowa-journeyman-plumber/) | 3 | $59.99 | Complete Books, Tabs and Course, $354.99
 [Journeyman Plumber with Gas](https://passyourplumbingexam.com/iowa-journeyman-plumber-with-gas/) | 1 | $295 | Complete Book Package, $295
 [Master Plumber with Gas](https://passyourplumbingexam.com/iowa-master-plumber-with-gas/) | 1 | $295 | Complete Book Package, $295
 
@@ -89,7 +89,7 @@ It depends on the exam. Many plumbing trade exams allow the code book, but some 
 
 ### How much does Iowa plumbing exam prep cost?
 
-Prep for the Iowa licenses here runs from $59.99 to $344.99 across 5 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
+Prep for the Iowa licenses here runs from $59.99 to $354.99 across 5 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
 
 ### Which Iowa license should I study for?
 

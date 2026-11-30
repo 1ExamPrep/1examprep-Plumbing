@@ -63,7 +63,7 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
-[Journeyman Plumber](https://passyourplumbingexam.com/california-journeyman-plumber/) | 3 | $59.99 | Complete Books, Tabs and Course, $344.99
+[Journeyman Plumber](https://passyourplumbingexam.com/california-journeyman-plumber/) | 3 | $59.99 | Complete Books, Tabs and Course, $354.99
 [Plumbing (C-36) Contractor](https://passyourplumbingexam.com/california-plumbing-c-36-contractor/) | 6 | $79.99 | Reference Book, $3,095
 [Commercial Plumbing Inspector (ICC I3)](https://passyourplumbingexam.com/california-commercial-plumbing-inspector-icc-i3/) | 1 | $345 | Complete Book Package, $345
 [Residential Plumbing Inspector (ICC J3)](https://passyourplumbingexam.com/california-residential-plumbing-inspector-icc-j3/) | 1 | $245 | Complete Book Package, $245

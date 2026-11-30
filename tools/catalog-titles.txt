@@ -120,6 +120,9 @@
 2026 Wisconsin Journeyman Plumber Exam Complete Books, Tabs & Course Package (Based on 2024 IPC)
 2026 Wisconsin Journeyman Plumber Exam Prep Study Guide & Online Course (Based on 2024 IPC)
 2026 Wisconsin Journeyman Plumber Exam Prep Study Guide (Based on 2024 IPC)
+2026 Wyoming Journeyman Plumber Exam Complete Books, Tabs & Course Package (Based on 2024 IPC)
+2026 Wyoming Journeyman Plumber Exam Prep Study Guide & Online Course (Based on 2024 IPC)
+2026 Wyoming Journeyman Plumber Exam Prep Study Guide (Based on 2024 IPC)
 Alabama Journeyman Plumber Contractor Books & Application Accelerator
 Alabama Journeyman Plumber Exam Prep Package [2021 IPC]
 Alabama Journeyman Plumber Ultimate Exam Prep Package [2021 IPC]
@@ -402,6 +405,8 @@ International Plumbing Code, 2021
 Introduction to Becoming a Florida Plumbing Contractor
 Iowa Journeyman Plumber with Gas Book Package
 Iowa Master Plumber with Gas Book Package
+Journeyman Plumber Based on the IPC Exam Study Flash Cards + Cram Sheet Combo
+Journeyman Plumber Based on the UPC Exam Study Flash Cards + Cram Sheet Combo
 Journeyman Plumber Exam Digital Flash Cards Based on International Plumbing Code (IPC)
 Journeyman Plumber Exam Digital Flash Cards Based on Uniform Plumbing Code (UPC)
 Journeyman Plumber Exam Prep - Test Success Online Course [Based on 2021 International Plumbing Code]
@@ -410,13 +415,6 @@ Journeyman Plumber Exam Prep Package [2021 IPC]
 Journeyman Plumber Exam Study Guide [Based on 2021 International Plumbing Code]
 Journeyman Plumber Exam Study Guide [Based on the 2021 Uniform Plumbing Code]
 Journeyman Plumber Ultimate Exam Prep Package [2021 IPC]
-Kansas Journeyman Plumber with Gas (ICC - 560 - KS) - Books & Courses Rental Package
-Kansas Journeyman Plumber with Gas (ICC - 560 - KS) - Online Practice Questions
-Kansas Journeyman Plumber with Gas (ICC - 560 - KS) Exam - Online Exam Prep
-Kansas Journeyman Plumber with Gas (ICC - 560 - KS) Exam Book Package
-Kansas Journeyman Plumber with Gas (ICC - 560 - KS) Exam Prep - Live Virtual + Self Study Training
-Kansas Journeyman Plumber with Gas (ICC - 560 - KS) Highlighted & Tabbed Book Package
-Kansas Journeyman Plumber with Gas (ICC - 560 - KS) Ultimate Exam Prep Rental
 Kansas Journeyman Plumber with Gas (ICC - KGR) - Books & Courses Rental Package
 Kansas Journeyman Plumber with Gas (ICC - KGR) - Online Practice Questions
 Kansas Journeyman Plumber with Gas (ICC - KGR) Exam - Online Exam Prep
@@ -424,14 +422,7 @@ Kansas Journeyman Plumber with Gas (ICC - KGR) Exam Book Package
 Kansas Journeyman Plumber with Gas (ICC - KGR) Exam Prep - Live Virtual + Self Study Training
 Kansas Journeyman Plumber with Gas (ICC - KGR) Highlighted & Tabbed Book Package
 Kansas Journeyman Plumber with Gas (ICC - KGR) Ultimate Exam Prep Rental
-Kansas Master Plumber with Gas (ICC - 557 - KS) Exam Prep - Live Virtual + Self Study Training
 Kansas Master Plumber with Gas (ICC - KGF) Exam Prep - Live Virtual + Self Study Training
-Kansas Master Plumber with Gas Contractor (ICC - 557 - KS) - Books & Courses Rental Package
-Kansas Master Plumber with Gas Contractor (ICC - 557 - KS) - Online Practice Questions
-Kansas Master Plumber with Gas Contractor (ICC - 557 - KS) Exam - Online Exam Prep
-Kansas Master Plumber with Gas Contractor (ICC - 557 - KS) Exam Book Package
-Kansas Master Plumber with Gas Contractor (ICC - 557 - KS) Highlighted & Tabbed Book Package
-Kansas Master Plumber with Gas Contractor (ICC - 557 - KS) Ultimate Exam Prep Rental
 Kansas Master Plumber with Gas Contractor (ICC - KGF) - Books & Courses Rental Package
 Kansas Master Plumber with Gas Contractor (ICC - KGF) - Online Practice Questions
 Kansas Master Plumber with Gas Contractor (ICC - KGF) Exam - Online Exam Prep
@@ -645,6 +636,7 @@ Tennessee CMC-A Mechanical Plumbing Book Package (Prov)
 Tennessee CMC-A Mechanical Plumbing Contractor - Online Exam Prep Course (Prov)
 Tennessee CMC-A Mechanical Plumbing Contractor Exam Complete Highlighted & Tabbed Book Package (Prov)
 Tennessee CMC-A Mechanical Plumbing Contractor Exam Prep - Live Virtual + Self Study Training
+Tennessee CMC-A Mechanical Plumbing Contractor Exam Prep Free Demo Personal AI Tutor
 Tennessee Journeyman Plumber Exam Prep Package [2021 IPC]
 Tennessee Journeyman Plumber Ultimate Exam Prep Package [2021 IPC]
 Tennessee LLP - Limited Licensed Plumber (ProV) Exam - Online Practice Questions
@@ -653,6 +645,7 @@ Tennessee Limited Licensed Plumber Contractor - Online Exam Prep Course (Prov)
 Tennessee Limited Licensed Plumber Contractor Exam Book Package (Prov)
 Tennessee Limited Licensed Plumber Contractor Exam Highlighted & Tabbed Book Package (Prov)
 Tennessee Limited Licensed Plumber Contractor Exam Prep - Live Virtual + Self Study Training
+Tennessee Limited Licensed Plumber Contractor Exam Prep Free Demo Personal AI Tutor
 Tennessee Limited Licensed Plumber Contractor Ultimate Exam Prep Rental Package (Prov)
 Texas Journeyman Plumber Book Package
 Texas Journeyman Plumber Exam Prep Package [2021 IPC]
@@ -676,7 +669,6 @@ The 1 Package: All-Inclusive Florida Residential Plumbing Inspector (ICC 1P) Exa
 The 1 Package: All-Inclusive Georgia Master Plumber I (Restricted) Contractor Exam, Licensing & Business Setup Solution
 The 1 Package: All-Inclusive Georgia Master Plumber II (Unrestricted) Contractor Exam, Licensing & Business Setup Solution
 The 1 Package: All-Inclusive Idaho Plumbing Specialty Contractor Exam, Licensing & Business Setup Solution
-The 1 Package: All-Inclusive Kansas Master Plumber with Gas Contractor (ICC - 557 - KS), Licensing & Business Setup Solution
 The 1 Package: All-Inclusive Kansas Master Plumber with Gas Contractor (ICC - KGF), Licensing & Business Setup Solution
 The 1 Package: All-Inclusive Maryland Master Plumber /  Master Gasfitter Contractor Exam, Licensing & Business Setup Solution
 The 1 Package: All-Inclusive Mississippi Plumbing Contractor Exam, Licensing & Business Setup Solution

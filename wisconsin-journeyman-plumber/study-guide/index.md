@@ -112,7 +112,7 @@ The Journeyman Plumber license comes from the Wisconsin Department of Safety and
 
 ## Other Journeyman Plumber options
 
-[**Study Guide and Online Course** 2026 Wisconsin Journeyman Plumber Exam Prep Study Guide & On… $119.99](https://passyourplumbingexam.com/wisconsin-journeyman-plumber/study-guide-course/) · [**Complete Books, Tabs and Course** 2026 Wisconsin Journeyman Plumber Exam Complete Books, Tabs … $344.99](https://passyourplumbingexam.com/wisconsin-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/wisconsin-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
+[**Study Guide and Online Course** 2026 Wisconsin Journeyman Plumber Exam Prep Study Guide & On… $119.99](https://passyourplumbingexam.com/wisconsin-journeyman-plumber/study-guide-course/) · [**Complete Books, Tabs and Course** 2026 Wisconsin Journeyman Plumber Exam Complete Books, Tabs … $354.99](https://passyourplumbingexam.com/wisconsin-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/wisconsin-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
 
 ### More Wisconsin licenses
 [All Wisconsin licenses](https://passyourplumbingexam.com/wisconsin/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)

@@ -34,11 +34,11 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 - Highlighted and Tabbed Books: the reference books already highlighted and tabbed
 - Written for the Master Plumber and Natural Gas exam
 - Books ship from our fulfillment center, 1 Exam Prep
-- Options from $264.99 to $459.99, chosen above before checkout
+- Options from $264.99 to $469.99, chosen above before checkout
 
-The Highlighted and Tabbed Books costs $264.99 to $459.99 with the options above and is written for the Master Plumber and Natural Gas exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Highlighted and Tabbed Books costs $264.99 to $469.99 with the options above and is written for the Master Plumber and Natural Gas exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
-**Options at checkout:** Louisiana NASCLA Highlighted & Tabbed Book; Louisiana NASCLA Highlighted & Tabbed Book + Flash Cards [+$45]; Louisiana NASCLA Highlighted & Tabbed Book + Flash Cards + Online Course [+$195]. Pick one above and the price updates.
+**Options at checkout:** Louisiana NASCLA Highlighted & Tabbed Book; Louisiana NASCLA Highlighted & Tabbed Book + Flash Cards / Cram Sheet Combo [+$55]; Louisiana NASCLA Highlighted & Tabbed Book + Flash Cards / Cram Sheet + Online Course [+$205]. Pick one above and the price updates.
 
 ## About this Master Plumber and Natural Gas package
 
@@ -296,7 +296,7 @@ The Master Plumber and Natural Gas license comes from the State Plumbing Board o
 
 ### How much is the Louisiana Master Plumber & Natural Gas NASCLA Highlighted & Tabbed Contractor's ?
 
-$264.99 to $459.99 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$264.99 to $469.99 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 

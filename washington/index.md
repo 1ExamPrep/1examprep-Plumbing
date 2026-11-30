@@ -10,7 +10,7 @@ description: Washington plumbing license exam prep: 2 licenses and 4 packages fr
 
 # Washington plumbing license exam prep
 
-Washington plumbing licenses come from the Washington Department of Labor and Industries (L&I). We carry prep for 2 licenses in Washington, Journeyman Plumber, Domestic Pump or Irrigation Specialty Plumber, with 4 packages from $59.99 to $344.99. Pick your license below to compare books, courses and complete packages.
+Washington plumbing licenses come from the Washington Department of Labor and Industries (L&I). We carry prep for 2 licenses in Washington, Journeyman Plumber, Domestic Pump or Irrigation Specialty Plumber, with 4 packages from $59.99 to $354.99. Pick your license below to compare books, courses and complete packages.
 See the Washington licenses
 LicensesCompareHow licensing worksFAQSources
 
@@ -43,7 +43,7 @@ Not sure which license? Call [(877) 775-9400](tel:+18777759400)
 ## Key takeaways
 
 - Washington L&I certifies journeyman and specialty plumbers, such as domestic pump and irrigation plumbers.
-- 4 packages covering 2 licenses in Washington, from $59.99 to $344.99.
+- 4 packages covering 2 licenses in Washington, from $59.99 to $354.99.
 - The 2026 Washington journeyman packages are built on the 2024 Uniform Plumbing Code.
 - Buy now goes straight to secure checkout; books ship free from 1 Exam Prep.
 
@@ -61,7 +61,7 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
-[Journeyman Plumber](https://passyourplumbingexam.com/washington-journeyman-plumber/) | 3 | $59.99 | Complete Books, Tabs and Course, $344.99
+[Journeyman Plumber](https://passyourplumbingexam.com/washington-journeyman-plumber/) | 3 | $59.99 | Complete Books, Tabs and Course, $354.99
 [Domestic Pump or Irrigation Specialty Plumber](https://passyourplumbingexam.com/washington-domestic-pump-or-irrigation-specialty-plumber/) | 1 | $145 | Complete Book Package, $145
 
 ## How does plumber licensing work in Washington?
@@ -87,7 +87,7 @@ It depends on the exam. Many plumbing trade exams allow the code book, but some 
 
 ### How much does Washington plumbing exam prep cost?
 
-Prep for the Washington licenses here runs from $59.99 to $344.99 across 4 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
+Prep for the Washington licenses here runs from $59.99 to $354.99 across 4 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
 
 ### Which Washington license should I study for?
 

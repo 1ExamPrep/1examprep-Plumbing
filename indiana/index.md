@@ -10,7 +10,7 @@ description: Indiana plumbing license exam prep: 2 licenses and 8 packages from 
 
 # Indiana plumbing license exam prep
 
-Indiana plumbing licenses come from the Indiana Plumbing Commission (Professional Licensing Agency). We carry prep for 2 licenses in Indiana, Journeyman Plumber, Plumbing Contractor, with 8 packages from $59.99 to $344.99. Pick your license below to compare books, courses and complete packages.
+Indiana plumbing licenses come from the Indiana Plumbing Commission (Professional Licensing Agency). We carry prep for 2 licenses in Indiana, Journeyman Plumber, Plumbing Contractor, with 8 packages from $59.99 to $354.99. Pick your license below to compare books, courses and complete packages.
 See the Indiana licenses
 LicensesCompareHow licensing worksFAQSources
 
@@ -43,7 +43,7 @@ Not sure which license? Call [(877) 775-9400](tel:+18777759400)
 ## Key takeaways
 
 - The Indiana Plumbing Commission licenses journeyman plumbers and plumbing contractors.
-- 8 packages covering 2 licenses in Indiana, from $59.99 to $344.99.
+- 8 packages covering 2 licenses in Indiana, from $59.99 to $354.99.
 - The 2026 Indiana journeyman packages are built on the 2024 International Plumbing Code.
 - Buy now goes straight to secure checkout; books ship free from 1 Exam Prep.
 
@@ -87,7 +87,7 @@ It depends on the exam. Many plumbing trade exams allow the code book, but some 
 
 ### How much does Indiana plumbing exam prep cost?
 
-Prep for the Indiana licenses here runs from $59.99 to $344.99 across 8 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
+Prep for the Indiana licenses here runs from $59.99 to $354.99 across 8 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
 
 ### Which Indiana license should I study for?
 

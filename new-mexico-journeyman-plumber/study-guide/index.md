@@ -110,7 +110,7 @@ The Journeyman Plumber license comes from the New Mexico Construction Industries
 
 ## Other Journeyman Plumber options
 
-[**Study Guide and Online Course** 2026 New Mexico Journeyman Plumber Exam Prep Study Guide & O… $119.99](https://passyourplumbingexam.com/new-mexico-journeyman-plumber/study-guide-course/) · [**Complete Books, Tabs and Course** 2026 New Mexico Journeyman Plumber Exam Complete Books, Tabs… $344.99](https://passyourplumbingexam.com/new-mexico-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/new-mexico-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
+[**Study Guide and Online Course** 2026 New Mexico Journeyman Plumber Exam Prep Study Guide & O… $119.99](https://passyourplumbingexam.com/new-mexico-journeyman-plumber/study-guide-course/) · [**Complete Books, Tabs and Course** 2026 New Mexico Journeyman Plumber Exam Complete Books, Tabs… $354.99](https://passyourplumbingexam.com/new-mexico-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/new-mexico-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
 
 ### More New Mexico licenses
 [All New Mexico licenses](https://passyourplumbingexam.com/new-mexico/) · [Plumbing Contractor MM-1](https://passyourplumbingexam.com/new-mexico-plumbing-contractor-mm-1/) · [Plumbing Inspector](https://passyourplumbingexam.com/new-mexico-plumbing-inspector/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)

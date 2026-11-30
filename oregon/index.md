@@ -10,7 +10,7 @@ description: Oregon plumbing license exam prep: 1 license and 3 packages from $5
 
 # Oregon plumbing license exam prep
 
-Oregon plumbing licenses come from the Oregon Building Codes Division (BCD). We carry prep for 1 license in Oregon, Journeyman Plumber, with 3 packages from $59.99 to $344.99. Pick your license below to compare books, courses and complete packages. Each license page explains how that exam works and answers the questions people ask most.
+Oregon plumbing licenses come from the Oregon Building Codes Division (BCD). We carry prep for 1 license in Oregon, Journeyman Plumber, with 3 packages from $59.99 to $354.99. Pick your license below to compare books, courses and complete packages. Each license page explains how that exam works and answers the questions people ask most.
 See the Oregon licenses
 LicensesCompareHow licensing worksFAQSources
 
@@ -43,7 +43,7 @@ Not sure which license? Call [(877) 775-9400](tel:+18777759400)
 ## Key takeaways
 
 - The Oregon Building Codes Division licenses journeyman plumbers.
-- 3 packages covering 1 license in Oregon, from $59.99 to $344.99.
+- 3 packages covering 1 license in Oregon, from $59.99 to $354.99.
 - The 2026 Oregon journeyman packages are built on the 2024 Uniform Plumbing Code.
 - Buy now goes straight to secure checkout; books ship free from 1 Exam Prep.
 
@@ -60,7 +60,7 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
-[Journeyman Plumber](https://passyourplumbingexam.com/oregon-journeyman-plumber/) | 3 | $59.99 | Complete Books, Tabs and Course, $344.99
+[Journeyman Plumber](https://passyourplumbingexam.com/oregon-journeyman-plumber/) | 3 | $59.99 | Complete Books, Tabs and Course, $354.99
 
 ## How does plumber licensing work in Oregon?
 
@@ -85,7 +85,7 @@ It depends on the exam. Many plumbing trade exams allow the code book, but some 
 
 ### How much does Oregon plumbing exam prep cost?
 
-Prep for the Oregon licenses here runs from $59.99 to $344.99 across 3 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
+Prep for the Oregon licenses here runs from $59.99 to $354.99 across 3 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
 
 ### Which Oregon license should I study for?
 

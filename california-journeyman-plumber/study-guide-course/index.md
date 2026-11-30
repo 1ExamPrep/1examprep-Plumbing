@@ -14,7 +14,7 @@ Journeyman Plumber · Study Guide and Online Course
 
 The 2026 California Journeyman Plumber Exam Prep Study Guide & Online Course (Based on 2024 UPC) is the 2026 study guide plus the online course for the Journeyman Plumber exam (California), at $119.99, 20% off the $150 list price. Books ship from our fulfillment center, 1 Exam Prep. Call (877) 775-9400 with questions first.
 
-$119.99 (was $150) Save 20% [Buy now, go to checkout](https://1examprep.com/cart/45746376474681:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com)
+$119.99 (was $150) Save 20% [Buy now, go to checkout](https://1examprep.com/cart/51291318845497:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center, 1 Exam Prep
@@ -35,8 +35,11 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 - Written for the Journeyman Plumber exam
 - Books ship from our fulfillment center, 1 Exam Prep
 - Written to the 2024 code cycle. Check the code edition in your candidate bulletin: many exams now use the 2024 editions, which the 2026 packages cover.
+- Options from $119.99 to $179.99, chosen above before checkout
 
-The Study Guide and Online Course costs $119.99 and is written for the Journeyman Plumber exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Study Guide and Online Course costs $119.99 to $179.99 with the options above and is written for the Journeyman Plumber exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+
+**Options at checkout:** Study Guide + Online Course; Study Guide + Online Course + Flash Cards / Cram Sheet Combo [+$60]. Pick one above and the price updates.
 
 ## About this Journeyman Plumber package
 
@@ -126,7 +129,7 @@ The Journeyman Plumber license comes from the Contractors State License Board (C
 
 ## Other Journeyman Plumber options
 
-[**Exam Prep Study Guide** 2026 California Journeyman Plumber Exam Prep Study Guide (Ba… $59.99](https://passyourplumbingexam.com/california-journeyman-plumber/study-guide/) · [**Complete Books, Tabs and Course** 2026 California Journeyman Plumber Exam Complete Books, Tabs… $344.99](https://passyourplumbingexam.com/california-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/california-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
+[**Exam Prep Study Guide** 2026 California Journeyman Plumber Exam Prep Study Guide (Ba… $59.99](https://passyourplumbingexam.com/california-journeyman-plumber/study-guide/) · [**Complete Books, Tabs and Course** 2026 California Journeyman Plumber Exam Complete Books, Tabs… $354.99](https://passyourplumbingexam.com/california-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/california-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
 
 ### More California licenses
 [All California licenses](https://passyourplumbingexam.com/california/) · [Plumbing (C-36) Contractor](https://passyourplumbingexam.com/california-plumbing-c-36-contractor/) · [Commercial Plumbing Inspector (ICC I3)](https://passyourplumbingexam.com/california-commercial-plumbing-inspector-icc-i3/) · [Residential Plumbing Inspector (ICC J3)](https://passyourplumbingexam.com/california-residential-plumbing-inspector-icc-j3/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)
@@ -135,7 +138,7 @@ The Journeyman Plumber license comes from the Contractors State License Board (C
 
 ### How much is the 2026 California Journeyman Plumber Exam Prep Study Guide & Online Course (Based ?
 
-$119.99. The price at checkout is the one that applies, and it is shown before you pay.
+$119.99 to $179.99 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 

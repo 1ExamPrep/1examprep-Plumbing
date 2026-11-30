@@ -3,14 +3,14 @@ title: Kansas Plumbing License Exam Prep
 url: https://passyourplumbingexam.com/kansas/
 updated: 2026-11-30
 site: Pass Your Plumbing Exam
-description: Kansas plumbing license exam prep: 5 licenses and 33 packages from $59.99, with books, highlighted and tabbed sets, online courses and one-click checkout.
+description: Kansas plumbing license exam prep: 3 licenses and 18 packages from $59.99, with books, highlighted and tabbed sets, online courses and one-click checkout.
 ---
 
 [All states](https://passyourplumbingexam.com/) /Kansas
 
 # Kansas plumbing license exam prep
 
-Kansas plumbing licenses come from the city or county where you work. We carry prep for 5 licenses in Kansas, Journeyman Plumber with Gas (ICC 560), Journeyman Plumber with Gas (ICC KGR) and more, with 33 packages from $59.99 to $2,265. Pick your license below to compare books, courses and complete packages.
+Kansas plumbing licenses come from the city or county where you work. We carry prep for 3 licenses in Kansas, Journeyman Plumber with Gas (ICC KGR), Journeyman Plumber and more, with 18 packages from $59.99 to $2,265. Pick your license below to compare books, courses and complete packages.
 See the Kansas licenses
 LicensesCompareHow licensing worksFAQSources
 
@@ -30,18 +30,18 @@ See the candidate bulletin
 
 Licenses here
 
-5
+3
 
 Packages
 
-33, from $59.99
+18, from $59.99
 See the licenses
 Not sure which license? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
 - Kansas has no statewide plumber license; cities and counties license plumbers and many use ICC exams.
-- 33 packages covering 5 licenses in Kansas, from $59.99 to $2,265.
+- 18 packages covering 3 licenses in Kansas, from $59.99 to $2,265.
 - Kansas prep comes in two exam versions, ICC 557/560 and KGF/KGR, so check which one your city uses before you order.
 - Buy now goes straight to secure checkout; books ship free from 1 Exam Prep.
 
@@ -49,12 +49,10 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 
 ## Which Kansas plumbing licenses do we cover?
 
-5 licenses and 33 packages. Pick one to compare every package for that exam.
+3 licenses and 18 packages. Pick one to compare every package for that exam.
 
-- [**Journeyman Plumber with Gas (ICC 560)** 7 options from $79.99](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-560/)
 - [**Journeyman Plumber with Gas (ICC KGR)** 7 options from $79.99](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/)
 - [**Journeyman Plumber** 3 options from $59.99](https://passyourplumbingexam.com/kansas-journeyman-plumber/)
-- [**Master Plumber with Gas Contractor (ICC 557)** 8 options from $79.99](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-557/)
 - [**Master Plumber with Gas Contractor (ICC KGF)** 8 options from $79.99](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/)
 
 ## How do the Kansas licenses compare?
@@ -62,10 +60,8 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
-[Journeyman Plumber with Gas (ICC 560)](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-560/) | 7 | $79.99 | Ultimate Exam Prep Package, $1,265
 [Journeyman Plumber with Gas (ICC KGR)](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/) | 7 | $79.99 | Ultimate Exam Prep Package, $1,265
-[Journeyman Plumber](https://passyourplumbingexam.com/kansas-journeyman-plumber/) | 3 | $59.99 | Complete Books, Tabs and Course, $344.99
-[Master Plumber with Gas Contractor (ICC 557)](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-557/) | 8 | $79.99 | The 1 Package, $2,265
+[Journeyman Plumber](https://passyourplumbingexam.com/kansas-journeyman-plumber/) | 3 | $59.99 | Complete Books, Tabs and Course, $354.99
 [Master Plumber with Gas Contractor (ICC KGF)](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/) | 8 | $79.99 | The 1 Package, $2,265
 
 ## How does plumber licensing work in Kansas?
@@ -91,11 +87,11 @@ It depends on the exam. Many plumbing trade exams allow the code book, but some 
 
 ### How much does Kansas plumbing exam prep cost?
 
-Prep for the Kansas licenses here runs from $59.99 to $2,265 across 33 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
+Prep for the Kansas licenses here runs from $59.99 to $2,265 across 18 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
 
 ### Which Kansas license should I study for?
 
-The one your approval or application names. 5 licenses are listed here: Journeyman Plumber with Gas (ICC 560); Journeyman Plumber with Gas (ICC KGR); Journeyman Plumber; Master Plumber with Gas Contractor (ICC 557); Master Plumber with Gas Contractor (ICC KGF).
+The one your approval or application names. 3 licenses are listed here: Journeyman Plumber with Gas (ICC KGR); Journeyman Plumber; Master Plumber with Gas Contractor (ICC KGF).
 
 ### Does the Kansas exam use the IPC or the UPC?
 
@@ -113,9 +109,7 @@ Books ship free from our fulfillment center, 1 Exam Prep, by USPS Media Mail. On
 
 ### Popular Kansas licenses
 
-- [Master Plumber with Gas Contractor (ICC 557)](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-557/)
 - [Master Plumber with Gas Contractor (ICC KGF)](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/)
-- [Journeyman Plumber with Gas (ICC 560)](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-560/)
 - [Journeyman Plumber with Gas (ICC KGR)](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/)
 - [Journeyman Plumber](https://passyourplumbingexam.com/kansas-journeyman-plumber/)
 

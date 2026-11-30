@@ -3,14 +3,14 @@ title: Plumbing Exam Prep by State | Pass Your Plumbing Exam
 url: https://passyourplumbingexam.com/
 updated: 2026-11-30
 site: Pass Your Plumbing Exam
-description: Plumbing exam prep for 163 licenses in 46 states and DC: 2026 study guides on the 2024 IPC or UPC, tabbed code books, courses and ICC exam prep.
+description: Plumbing exam prep for 161 licenses in 46 states and DC: 2026 study guides on the 2024 IPC or UPC, tabbed code books, courses and ICC exam prep.
 ---
 
 2026 plumber exam prep, state by state
 
 # Know the code *cold.* Pass your plumbing exam the first time.
 
-Pass Your Plumbing Exam has prep for 163 plumber, plumbing contractor and inspector licenses. Pick your state to see who licenses plumbers and which code the exam uses, then compare study guides, tabbed code books and courses, from $19.95 to The 1 Package, with one-click checkout.
+Pass Your Plumbing Exam has prep for 161 plumber, plumbing contractor and inspector licenses. Pick your state to see who licenses plumbers and which code the exam uses, then compare study guides, tabbed code books and courses, from $19.95 to The 1 Package, with one-click checkout.
 
 Find your exam package
 
@@ -25,7 +25,7 @@ Tap your state. Each state page names the board that licenses plumbers, explains
 
 ## Key takeaways
 
-- 759 products across 163 licenses in 46 states and DC, from $19.95 to $4,465.
+- 749 products across 161 licenses in 46 states and DC, from $19.95 to $4,465.
 - Every state exam is written on one plumbing code, the International Plumbing Code (IPC) or the Uniform Plumbing Code (UPC); each package names its code.
 - The 2026 journeyman study guide is $59.99, the guide plus online course $119.99 and the complete books, tabs and course package $344.99 in each state.
 - Some states, such as Kansas, Missouri, Pennsylvania and Wyoming, leave plumber licensing to cities, which often use ICC exams.
@@ -42,7 +42,7 @@ Complete Books, Tabs and Course
 
 Code books with tabs placed, study guide and course.
 
-$344.99 (was $400) Save 14%
+$354.99 (was $450) Save 21%
 [Buy now](https://1examprep.com/cart/45745368694841:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/texas-journeyman-plumber/complete-books-tabs-course/)
 
 Highlighted and Tabbed Books
@@ -121,7 +121,7 @@ $2,145 (was $2,545) Save 16%
 - [**Illinois** 2 licenses · 4 packages from $59.99](https://passyourplumbingexam.com/illinois/)
 - [**Indiana** 2 licenses · 8 packages from $59.99](https://passyourplumbingexam.com/indiana/)
 - [**Iowa** 3 licenses · 5 packages from $59.99](https://passyourplumbingexam.com/iowa/)
-- [**Kansas** 5 licenses · 33 packages from $59.99](https://passyourplumbingexam.com/kansas/)
+- [**Kansas** 3 licenses · 18 packages from $59.99](https://passyourplumbingexam.com/kansas/)
 - [**Louisiana** 1 license · 5 packages from $124.99](https://passyourplumbingexam.com/louisiana/)
 - [**Maryland** 3 licenses · 20 packages from $59.99](https://passyourplumbingexam.com/maryland/)
 - [**Massachusetts** 2 licenses · 2 packages from $645](https://passyourplumbingexam.com/massachusetts/)
@@ -151,7 +151,7 @@ $2,145 (was $2,545) Save 16%
 - [**Washington** 2 licenses · 4 packages from $59.99](https://passyourplumbingexam.com/washington/)
 - [**West Virginia** 5 licenses · 24 packages from $28.99](https://passyourplumbingexam.com/west-virginia/)
 - [**Wisconsin** 1 license · 3 packages from $59.99](https://passyourplumbingexam.com/wisconsin/)
-- [**Wyoming** 2 licenses · 6 packages from $175](https://passyourplumbingexam.com/wyoming/)
+- [**Wyoming** 2 licenses · 9 packages from $59.99](https://passyourplumbingexam.com/wyoming/)
 
 ## What about ICC exams and code books?
 
@@ -169,7 +169,7 @@ Many cities and counties license plumbers with ICC national exams, and inspector
 - [**Commercial Plumbing Inspector (ICC P2)** 6 options from $79.99](https://passyourplumbingexam.com/icc-commercial-plumbing-inspector-icc-p2/)
 - [**Plumbing Plans Examiner (ICC P3)** 6 options from $79.99](https://passyourplumbingexam.com/icc-plumbing-plans-examiner-icc-p3/)
 - [**Residential Plumbing Inspector (ICC P1)** 6 options from $79.99](https://passyourplumbingexam.com/icc-residential-plumbing-inspector-icc-p1/)
-- [**Plumbing Code Books and References** 23 options from $19.95](https://passyourplumbingexam.com/plumbing-code-books/)
+- [**Plumbing Code Books and References** 25 options from $19.95](https://passyourplumbingexam.com/plumbing-code-books/)
 
 ## Who licenses plumbers in each state?
 
@@ -192,7 +192,7 @@ State | Licensing body | Exams by | Licenses | Prep from
 [Illinois](https://passyourplumbingexam.com/illinois/) | Illinois IDPH | See bulletin | 2 | $59.99
 [Indiana](https://passyourplumbingexam.com/indiana/) | Indiana Plumbing Commission | See bulletin | 2 | $59.99
 [Iowa](https://passyourplumbingexam.com/iowa/) | Iowa PMSB | See bulletin | 3 | $59.99
-[Kansas](https://passyourplumbingexam.com/kansas/) | Local license | ICC | 5 | $59.99
+[Kansas](https://passyourplumbingexam.com/kansas/) | Local license | ICC | 3 | $59.99
 [Louisiana](https://passyourplumbingexam.com/louisiana/) | LA State Plumbing Board | See bulletin | 1 | $124.99
 [Maryland](https://passyourplumbingexam.com/maryland/) | MD Board of Plumbing | PSI | 3 | $59.99
 [Massachusetts](https://passyourplumbingexam.com/massachusetts/) | MA Plumbing Board | See bulletin | 2 | $645
@@ -222,7 +222,7 @@ State | Licensing body | Exams by | Licenses | Prep from
 [Washington](https://passyourplumbingexam.com/washington/) | Washington L&I | See bulletin | 2 | $59.99
 [West Virginia](https://passyourplumbingexam.com/west-virginia/) | WV State Fire Marshal | See bulletin | 5 | $28.99
 [Wisconsin](https://passyourplumbingexam.com/wisconsin/) | Wisconsin DSPS | See bulletin | 1 | $59.99
-[Wyoming](https://passyourplumbingexam.com/wyoming/) | Local license | ICC | 2 | $175
+[Wyoming](https://passyourplumbingexam.com/wyoming/) | Local license | ICC | 2 | $59.99
 
 Boards and providers checked November 19, 2026. Confirm with the board before you apply.
 
@@ -233,28 +233,28 @@ Most licenses offer the same building blocks. Prices vary by license because the
 Package | What you get | Price range | Products
 Pre-Printed Tabs | pre-printed tabs for the reference books | $19.95 to $69.99 | 11
 Pre-Printed Tabs and Highlights | pre-printed tabs plus highlighting guides for the reference books | $119.99 | 1
-Flash Cards | study flash cards for quick review | $45 to $309.99 | 5
+Flash Cards | study flash cards for quick review | $45 to $309.99 | 7
 Flash Card Combo | flash cards for the trade exam and the business and finance exam | $99 | 1
-Online Practice Questions | online practice questions with explanations | $79.99 | 42
-Exam Prep Study Guide | the 2026 state study guide on your exam's code | $59.95 to $59.99 | 43
+Online Practice Questions | online practice questions with explanations | $79.99 | 40
+Exam Prep Study Guide | the 2026 state study guide on your exam's code | $59.95 to $59.99 | 44
 Introduction Course | an introduction to becoming a plumbing contractor | $79.99 | 1
-Online Exam Prep Course | a self-study online course built around the exam | $79.99 to $2,290 | 89
-Study Guide and Online Course | the 2026 study guide plus the online course | $119.99 | 39
-Live Virtual Training | live virtual classes with an instructor plus the self-study course | $395 to $695 | 41
+Online Exam Prep Course | a self-study online course built around the exam | $79.99 to $2,290 | 87
+Study Guide and Online Course | the 2026 study guide plus the online course | $119.99 | 40
+Live Virtual Training | live virtual classes with an instructor plus the self-study course | $395 to $695 | 39
 Books Refresher Class | a two-day class on using the books in the exam | $395 | 1
 Books Allowed into the Exam | only the books the testing center lets you bring in | $199 to $1,345 | 11
 Highlighted and Tabbed Exam-Room Books | the exam-room books, already highlighted and tabbed | $399 to $1,895 | 9
-Complete Book Package | every reference book the exam is written to, new and unmarked | $95 to $2,595 | 114
-Highlighted and Tabbed Books | the reference books already highlighted and tabbed | $195 to $2,745 | 78
+Complete Book Package | every reference book the exam is written to, new and unmarked | $95 to $2,595 | 112
+Highlighted and Tabbed Books | the reference books already highlighted and tabbed | $195 to $2,745 | 76
 Exam Prep Package (2021 IPC) | the exam prep package written to the 2021 IPC | $175 | 23
-Complete Books, Tabs and Course | code books with tabs placed, study guide and course | $344.99 | 39
+Complete Books, Tabs and Course | code books with tabs placed, study guide and course | $354.99 | 40
 Exam-Room Books and Course Rental | the exam-room books on rental plus the online course | $694 to $2,190 | 9
-Books and Courses Rental | rental books plus the online course | $325 to $3,040 | 65
+Books and Courses Rental | rental books plus the online course | $325 to $3,040 | 63
 Private Tutoring | private one-on-one tutoring with a plumbing exam instructor | $390 | 1
 Ultimate Exam Prep Package (2021 IPC) | the Ultimate package written to the 2021 IPC | $325 | 22
 Ultimate Exam-Room Package | exam-room books, the course and application help | $1,119 to $2,615 | 9
-Ultimate Exam Prep Package | tabbed rental books, a year of the course and application help | $895 to $3,499 | 41
-The 1 Package (all-inclusive) | the Ultimate package plus LLC setup, EIN filing and compliance help | $1,915 to $4,465 | 33
+Ultimate Exam Prep Package | tabbed rental books, a year of the course and application help | $895 to $3,499 | 39
+The 1 Package (all-inclusive) | the Ultimate package plus LLC setup, EIN filing and compliance help | $1,915 to $4,465 | 32
 
 ## How does buying work?
 

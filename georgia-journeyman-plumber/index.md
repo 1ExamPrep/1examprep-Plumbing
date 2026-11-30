@@ -108,7 +108,7 @@ Complete Books, Tabs and Course
 
 Code books with tabs placed, study guide and course.
 
-$344.99 (was $400) Save 14%
+$354.99 (was $450) Save 21%
 [Buy now](https://1examprep.com/cart/45744648224825:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/georgia-journeyman-plumber/complete-books-tabs-course/)
 
 Books and Courses Rental
@@ -139,7 +139,7 @@ Option | What you get | Price
 [Complete Book Package](https://passyourplumbingexam.com/georgia-journeyman-plumber/book-package/) | every reference book the exam is written to, new and unmarked | $1,445
 [Highlighted and Tabbed Books](https://passyourplumbingexam.com/georgia-journeyman-plumber/highlighted-tabbed/) | the reference books already highlighted and tabbed | $1,995
 [Exam Prep Package (2021 IPC)](https://passyourplumbingexam.com/georgia-journeyman-plumber/exam-prep-2021/) | the exam prep package written to the 2021 IPC | $175
-[Complete Books, Tabs and Course](https://passyourplumbingexam.com/georgia-journeyman-plumber/complete-books-tabs-course/) | code books with tabs placed, study guide and course | $344.99
+[Complete Books, Tabs and Course](https://passyourplumbingexam.com/georgia-journeyman-plumber/complete-books-tabs-course/) | code books with tabs placed, study guide and course | $354.99
 [Books and Courses Rental](https://passyourplumbingexam.com/georgia-journeyman-plumber/rental-package/) | rental books plus the online course | $2,290
 [Ultimate Exam Prep Package (2021 IPC)](https://passyourplumbingexam.com/georgia-journeyman-plumber/ultimate-2021/) | the Ultimate package written to the 2021 IPC | $325
 

@@ -10,11 +10,11 @@ description: Here are 20 answers about plumbing license exams: who licenses plum
 
 # Plumbing license exam FAQ
 
-Here are 20 answers about plumbing license exams: who licenses plumbers, the IPC and the UPC, open-book rules, ICC exams, package types, rentals, shipping and ordering. Each of the 163 license pages and every state page adds questions of its own, so check yours too.
+Here are 20 answers about plumbing license exams: who licenses plumbers, the IPC and the UPC, open-book rules, ICC exams, package types, rentals, shipping and ordering. Each of the 161 license pages and every state page adds questions of its own, so check yours too.
 
 ## Key takeaways
 
-- 20 questions answered here, plus 7 more on each of the 163 license pages.
+- 20 questions answered here, plus 7 more on each of the 161 license pages.
 - Each state, and in some places each city, sets its own plumbing exam; the state page tells you who issues your license.
 - Every package names the plumbing code it is built on, the IPC or the UPC.
 - Rental, Ultimate and 1 Package prices include a refundable book deposit.
@@ -166,7 +166,7 @@ Every state page and license page ends with its own questions: the price range, 
 Ready to study?
 Find your license, then choose a package.
 
-Exam prep for 163 plumbing licenses, from $19.95. Buy buttons go straight to checkout.
+Exam prep for 161 plumbing licenses, from $19.95. Buy buttons go straight to checkout.
 [Find my license](https://passyourplumbingexam.com/#states)
 
 ## Sources

@@ -3,14 +3,14 @@ title: Michigan Journeyman Plumber Exam Prep
 url: https://passyourplumbingexam.com/michigan-journeyman-plumber/
 updated: 2026-11-30
 site: Pass Your Plumbing Exam
-description: Journeyman Plumber exam prep for Michigan: 4 options from $59.99 to $344.99, including complete books, tabs and course, exam prep study guide, online exam.
+description: Journeyman Plumber exam prep for Michigan: 4 options from $59.99 to $354.99, including complete books, tabs and course, exam prep study guide, online exam.
 ---
 
 [All states](https://passyourplumbingexam.com/) /[Michigan](https://passyourplumbingexam.com/michigan/) /Journeyman Plumber
 
 # Michigan Journeyman Plumber exam prep
 
-The Michigan Journeyman Plumber license comes from the Michigan State Plumbing Board (LARA, Bureau of Construction Codes). Here are 4 packages, from $59.99 to $344.99, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
+The Michigan Journeyman Plumber license comes from the Michigan State Plumbing Board (LARA, Bureau of Construction Codes). Here are 4 packages, from $59.99 to $354.99, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
 See the packages
 PackagesCompareHow the exam worksFAQSources
 
@@ -18,7 +18,7 @@ Quick facts
 
 Price range
 
-$59.99 to $344.99
+$59.99 to $354.99
 
 Options
 
@@ -36,7 +36,7 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 4 options for the Journeyman Plumber exam, from $59.99 to $344.99.
+- 4 options for the Journeyman Plumber exam, from $59.99 to $354.99.
 - Michigan licenses plumbers through the State Plumbing Board in the Bureau of Construction Codes.
 - The 2026 Michigan journeyman packages are built on the 2024 International Plumbing Code.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
@@ -68,15 +68,15 @@ Study Guide and Online Course
 
 The 2026 study guide plus the online course.
 
-$119.99 (was $150) Save 20%
-[Buy now](https://1examprep.com/cart/45745032036409:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/michigan-journeyman-plumber/study-guide-course/)
+$119.99 (was $150) Save 20%  to $179.99
+[Buy now](https://1examprep.com/cart/51291330084921:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/michigan-journeyman-plumber/study-guide-course/)
 
 Complete Books, Tabs and Course
 [2026 Michigan Journeyman Plumber Exam Complete Books, Tabs & Course Package (Based on 2024 IPC)](https://passyourplumbingexam.com/michigan-journeyman-plumber/complete-books-tabs-course/)
 
 Code books with tabs placed, study guide and course.
 
-$344.99 (was $400) Save 14%
+$354.99 (was $450) Save 21%
 [Buy now](https://1examprep.com/cart/45745025548345:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/michigan-journeyman-plumber/complete-books-tabs-course/)
 
 ## How do the Journeyman Plumber options compare?
@@ -87,7 +87,7 @@ Option | What you get | Price
 [Exam Prep Study Guide](https://passyourplumbingexam.com/michigan-journeyman-plumber/study-guide/) | the 2026 state study guide on your exam's code | $59.99
 [Online Exam Prep Course](https://passyourplumbingexam.com/michigan-journeyman-plumber/online-course/) | a self-study online course built around the exam | $250
 [Study Guide and Online Course](https://passyourplumbingexam.com/michigan-journeyman-plumber/study-guide-course/) | the 2026 study guide plus the online course | $119.99
-[Complete Books, Tabs and Course](https://passyourplumbingexam.com/michigan-journeyman-plumber/complete-books-tabs-course/) | code books with tabs placed, study guide and course | $344.99
+[Complete Books, Tabs and Course](https://passyourplumbingexam.com/michigan-journeyman-plumber/complete-books-tabs-course/) | code books with tabs placed, study guide and course | $354.99
 
 ## How does the Journeyman Plumber exam work?
 
@@ -98,13 +98,13 @@ The Journeyman Plumber license comes from the Michigan State Plumbing Board (LAR
 
 ### Which Journeyman Plumber option should I choose?
 
-The Exam Prep Study Guide at $59.99 is the lightest way into the Journeyman Plumber exam: the 2026 state study guide on your exam's code. The Online Exam Prep Course at $250 adds timed practice you can run on a phone between jobs. The Complete Books, Tabs and Course at $344.99 is the most complete option: code books with tabs placed, study guide and course.
+The Exam Prep Study Guide at $59.99 is the lightest way into the Journeyman Plumber exam: the 2026 state study guide on your exam's code. The Online Exam Prep Course at $250 adds timed practice you can run on a phone between jobs. The Complete Books, Tabs and Course at $354.99 is the most complete option: code books with tabs placed, study guide and course.
 
 ## Journeyman Plumber exam questions
 
 ### How much does Journeyman Plumber exam prep cost?
 
-Journeyman Plumber exam prep runs from $59.99 to $344.99 across 4 options: Exam Prep Study Guide $59.99; Online Exam Prep Course $250; Study Guide and Online Course $119.99; Complete Books, Tabs and Course $344.99.
+Journeyman Plumber exam prep runs from $59.99 to $354.99 across 4 options: Exam Prep Study Guide $59.99; Online Exam Prep Course $250; Study Guide and Online Course $119.99; Complete Books, Tabs and Course $354.99.
 
 ### Is the Journeyman Plumber exam open book?
 

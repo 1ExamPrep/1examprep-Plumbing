@@ -62,7 +62,7 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
-[Journeyman Plumber](https://passyourplumbingexam.com/new-mexico-journeyman-plumber/) | 3 | $59.99 | Complete Books, Tabs and Course, $344.99
+[Journeyman Plumber](https://passyourplumbingexam.com/new-mexico-journeyman-plumber/) | 3 | $59.99 | Complete Books, Tabs and Course, $354.99
 [Plumbing Contractor MM-1](https://passyourplumbingexam.com/new-mexico-plumbing-contractor-mm-1/) | 8 | $79.99 | The 1 Package, $3,385
 [Plumbing Inspector](https://passyourplumbingexam.com/new-mexico-plumbing-inspector/) | 7 | $79.99 | Ultimate Exam Prep Package, $2,035
 

@@ -61,7 +61,7 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
-[Journeyman Plumber](https://passyourplumbingexam.com/hawaii-journeyman-plumber/) | 3 | $59.99 | Complete Books, Tabs and Course, $344.99
+[Journeyman Plumber](https://passyourplumbingexam.com/hawaii-journeyman-plumber/) | 3 | $59.99 | Complete Books, Tabs and Course, $354.99
 [Plumbing Contractor (C-37)](https://passyourplumbingexam.com/hawaii-plumbing-contractor-c-37/) | 1 | $595 | Complete Book Package, $595
 
 ## How does plumber licensing work in Hawaii?

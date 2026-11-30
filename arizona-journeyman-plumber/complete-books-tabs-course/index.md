@@ -3,7 +3,7 @@ title: Arizona Journeyman Plumber Complete Books, Tabs and Course
 url: https://passyourplumbingexam.com/arizona-journeyman-plumber/complete-books-tabs-course/
 updated: 2026-11-30
 site: Pass Your Plumbing Exam
-description: Complete Books, Tabs and Course for the Arizona Journeyman Plumber exam: code books with tabs placed, study guide and course. $344.99. One-click checkout.
+description: Complete Books, Tabs and Course for the Arizona Journeyman Plumber exam: code books with tabs placed, study guide and course. $354.99. One-click checkout.
 ---
 
 [All licenses](https://passyourplumbingexam.com/) /[Arizona](https://passyourplumbingexam.com/#az) /[Journeyman Plumber](https://passyourplumbingexam.com/arizona-journeyman-plumber/) /Complete Books, Tabs and Course
@@ -12,9 +12,9 @@ Journeyman Plumber · Complete Books, Tabs and Course
 
 # 2026 Arizona Journeyman Plumber Exam Complete Books, Tabs & Course Package (Based on 2024 UPC)
 
-The 2026 Arizona Journeyman Plumber Exam Complete Books, Tabs & Course Package (Based on 2024 UPC) is code books with tabs placed, study guide and course for the Journeyman Plumber exam (Arizona), at $344.99, 14% off the $400 list price. Books ship from our fulfillment center, 1 Exam Prep. Call (877) 775-9400 with questions first.
+The 2026 Arizona Journeyman Plumber Exam Complete Books, Tabs & Course Package (Based on 2024 UPC) is code books with tabs placed, study guide and course for the Journeyman Plumber exam (Arizona), at $354.99, 21% off the $450 list price. Books ship from our fulfillment center, 1 Exam Prep. Call (877) 775-9400 with questions first.
 
-$344.99 (was $400) Save 14% [Buy now, go to checkout](https://1examprep.com/cart/45746359566393:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com)
+$354.99 (was $450) Save 21% [Buy now, go to checkout](https://1examprep.com/cart/45746359566393:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center, 1 Exam Prep
@@ -22,7 +22,7 @@ $344.99 (was $400) Save 14% [Buy now, go to checkout](https://1examprep.com/cart
 
 ## Key takeaways
 
-- Complete Books, Tabs and Course: $344.99, down from $400.
+- Complete Books, Tabs and Course: $354.99, down from $450.
 - For the Journeyman Plumber exam; code books with tabs placed, study guide and course.
 - Check the code edition in your candidate bulletin: many exams now use the 2024 editions, which the 2026 packages cover.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
@@ -36,7 +36,7 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 - Books ship from our fulfillment center, 1 Exam Prep
 - Written to the 2024 code cycle. Check the code edition in your candidate bulletin: many exams now use the 2024 editions, which the 2026 packages cover.
 
-The Complete Books, Tabs and Course costs $344.99 and is written for the Journeyman Plumber exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Complete Books, Tabs and Course costs $354.99 and is written for the Journeyman Plumber exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
 ## About this Journeyman Plumber package
 
@@ -96,11 +96,12 @@ Take your preparation to the next level with guided instruction and real exam si
 - Mobile-Friendly Access (iOS & Android)
 - Study anytime, anywhere
 
-### 🧠 200 Flash Cards for Fast Recall
+## 🧠 150 Flash Cards + Cram Sheet for Fast Recall
 
 Reinforce key concepts and improve retention with targeted review tools.
 
 - Based on real and simulated exam questions
+- Double Sided Cram Sheet to help prepare you for the exam
 - Ideal for quick study sessions
 - Perfect for memorizing formulas, definitions, and code references
 
@@ -154,7 +155,7 @@ The Journeyman Plumber license comes from the Arizona Registrar of Contractors (
 
 ### How much is the 2026 Arizona Journeyman Plumber Exam Complete Books, Tabs & Course Package (Base?
 
-$344.99. The price at checkout is the one that applies, and it is shown before you pay.
+$354.99. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 

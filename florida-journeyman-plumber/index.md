@@ -3,14 +3,14 @@ title: Florida Journeyman Plumber Exam Prep
 url: https://passyourplumbingexam.com/florida-journeyman-plumber/
 updated: 2026-11-30
 site: Pass Your Plumbing Exam
-description: Journeyman Plumber exam prep for Florida: 3 options from $59.99 to $344.99, including complete books, tabs and course, exam prep study guide, study guide and.
+description: Journeyman Plumber exam prep for Florida: 3 options from $59.99 to $354.99, including complete books, tabs and course, exam prep study guide, study guide and.
 ---
 
 [All states](https://passyourplumbingexam.com/) /[Florida](https://passyourplumbingexam.com/florida/) /Journeyman Plumber
 
 # Florida Journeyman Plumber exam prep
 
-The Florida Journeyman Plumber license comes from the Florida Construction Industry Licensing Board (CILB). Here are 3 packages, from $59.99 to $344.99, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
+The Florida Journeyman Plumber license comes from the Florida Construction Industry Licensing Board (CILB). Here are 3 packages, from $59.99 to $354.99, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
 See the packages
 PackagesCompareHow the exam worksFAQSources
 
@@ -18,7 +18,7 @@ Quick facts
 
 Price range
 
-$59.99 to $344.99
+$59.99 to $354.99
 
 Options
 
@@ -36,7 +36,7 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 3 options for the Journeyman Plumber exam, from $59.99 to $344.99.
+- 3 options for the Journeyman Plumber exam, from $59.99 to $354.99.
 - The Florida Construction Industry Licensing Board certifies plumbing contractors statewide; Pearson VUE gives the state trade exam.
 - Florida journeyman and master plumber cards are issued by counties, which use Prov or GITS exams.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
@@ -60,15 +60,15 @@ Study Guide and Online Course
 
 The 2026 study guide plus the online course.
 
-$119.99 (was $150) Save 20%
-[Buy now](https://1examprep.com/cart/45744567222329:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/florida-journeyman-plumber/study-guide-course/)
+$119.99 (was $150) Save 20%  to $179.99
+[Buy now](https://1examprep.com/cart/51291321532473:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/florida-journeyman-plumber/study-guide-course/)
 
 Complete Books, Tabs and Course
 [2026 Florida Journeyman Plumber Exam Complete Books, Tabs & Course Package (Based on 2024 IPC)](https://passyourplumbingexam.com/florida-journeyman-plumber/complete-books-tabs-course/)
 
 Code books with tabs placed, study guide and course.
 
-$344.99 (was $400) Save 14%
+$354.99 (was $450) Save 21%
 [Buy now](https://1examprep.com/cart/45744485630009:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/florida-journeyman-plumber/complete-books-tabs-course/)
 
 ## How do the Journeyman Plumber options compare?
@@ -78,7 +78,7 @@ Prices are the starting price for each option; some offer add-ons at checkout.
 Option | What you get | Price
 [Exam Prep Study Guide](https://passyourplumbingexam.com/florida-journeyman-plumber/study-guide/) | the 2026 state study guide on your exam's code | $59.99
 [Study Guide and Online Course](https://passyourplumbingexam.com/florida-journeyman-plumber/study-guide-course/) | the 2026 study guide plus the online course | $119.99
-[Complete Books, Tabs and Course](https://passyourplumbingexam.com/florida-journeyman-plumber/complete-books-tabs-course/) | code books with tabs placed, study guide and course | $344.99
+[Complete Books, Tabs and Course](https://passyourplumbingexam.com/florida-journeyman-plumber/complete-books-tabs-course/) | code books with tabs placed, study guide and course | $354.99
 
 ## How does the Journeyman Plumber exam work?
 
@@ -90,13 +90,13 @@ The Journeyman Plumber license comes from the Florida Construction Industry Lice
 
 ### Which Journeyman Plumber option should I choose?
 
-The Exam Prep Study Guide at $59.99 is the lightest way into the Journeyman Plumber exam: the 2026 state study guide on your exam's code. The Complete Books, Tabs and Course at $344.99 is the most complete option: code books with tabs placed, study guide and course. Candidates who fail usually run out of time rather than knowledge, so pick the option that gets you fastest through the references, and call (877) 775-9400 if you are unsure.
+The Exam Prep Study Guide at $59.99 is the lightest way into the Journeyman Plumber exam: the 2026 state study guide on your exam's code. The Complete Books, Tabs and Course at $354.99 is the most complete option: code books with tabs placed, study guide and course. Candidates who fail usually run out of time rather than knowledge, so pick the option that gets you fastest through the references, and call (877) 775-9400 if you are unsure.
 
 ## Journeyman Plumber exam questions
 
 ### How much does Journeyman Plumber exam prep cost?
 
-Journeyman Plumber exam prep runs from $59.99 to $344.99 across 3 options: Exam Prep Study Guide $59.99; Study Guide and Online Course $119.99; Complete Books, Tabs and Course $344.99.
+Journeyman Plumber exam prep runs from $59.99 to $354.99 across 3 options: Exam Prep Study Guide $59.99; Study Guide and Online Course $119.99; Complete Books, Tabs and Course $354.99.
 
 ### Is the Journeyman Plumber exam open book?
 

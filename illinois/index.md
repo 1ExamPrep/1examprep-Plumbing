@@ -61,7 +61,7 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
-[Journeyman Plumber](https://passyourplumbingexam.com/illinois-journeyman-plumber/) | 3 | $59.99 | Complete Books, Tabs and Course, $344.99
+[Journeyman Plumber](https://passyourplumbingexam.com/illinois-journeyman-plumber/) | 3 | $59.99 | Complete Books, Tabs and Course, $354.99
 [Chicago Journeyman Plumber](https://passyourplumbingexam.com/illinois-chicago-journeyman-plumber/) | 1 | $1,595 | Complete Book Package, $1,595
 
 ## How does plumber licensing work in Illinois?

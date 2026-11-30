@@ -64,7 +64,7 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
-[Journeyman Plumber](https://passyourplumbingexam.com/minnesota-journeyman-plumber/) | 4 | $59.99 | Complete Books, Tabs and Course, $344.99
+[Journeyman Plumber](https://passyourplumbingexam.com/minnesota-journeyman-plumber/) | 4 | $59.99 | Complete Books, Tabs and Course, $354.99
 [Master Plumber](https://passyourplumbingexam.com/minnesota-master-plumber/) | 1 | $195 | Complete Book Package, $195
 [Minneapolis Journeyman Plumber with Gas (ICC 498)](https://passyourplumbingexam.com/minnesota-minneapolis-journeyman-plumber-with-gas-icc-498/) | 1 | $445 | Complete Book Package, $445
 [Minneapolis Master Plumber with Gas (ICC 497)](https://passyourplumbingexam.com/minnesota-minneapolis-master-plumber-with-gas-icc-497/) | 1 | $345 | Complete Book Package, $345

@@ -161,9 +161,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 
 ### More in Kansas
 
-- [Journeyman Plumber with Gas (ICC 560)](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-560/)
 - [Journeyman Plumber](https://passyourplumbingexam.com/kansas-journeyman-plumber/)
-- [Master Plumber with Gas Contractor (ICC 557)](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-557/)
 - [Master Plumber with Gas Contractor (ICC KGF)](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/)
 
 ### Other states

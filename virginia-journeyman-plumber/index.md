@@ -100,8 +100,8 @@ Study Guide and Online Course
 
 The 2026 study guide plus the online course.
 
-$119.99 (was $150) Save 20%
-[Buy now](https://1examprep.com/cart/45745394122809:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/virginia-journeyman-plumber/study-guide-course/)
+$119.99 (was $150) Save 20%  to $179.99
+[Buy now](https://1examprep.com/cart/51291366162489:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/virginia-journeyman-plumber/study-guide-course/)
 
 Exam Prep Package (2021 IPC)
 [Virginia Journeyman Plumber Exam Prep Package [2021 IPC]](https://passyourplumbingexam.com/virginia-journeyman-plumber/exam-prep-2021/)
@@ -116,7 +116,7 @@ Complete Books, Tabs and Course
 
 Code books with tabs placed, study guide and course.
 
-$344.99 (was $400) Save 14%
+$354.99 (was $450) Save 21%
 [Buy now](https://1examprep.com/cart/45745392615481:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/virginia-journeyman-plumber/complete-books-tabs-course/)
 
 Ultimate Exam Prep Package (2021 IPC)
@@ -168,7 +168,7 @@ Option | What you get | Price
 [Complete Book Package](https://passyourplumbingexam.com/virginia-journeyman-plumber/book-package/) | every reference book the exam is written to, new and unmarked | $149
 [Highlighted and Tabbed Books](https://passyourplumbingexam.com/virginia-journeyman-plumber/highlighted-tabbed/) | the reference books already highlighted and tabbed | $225
 [Exam Prep Package (2021 IPC)](https://passyourplumbingexam.com/virginia-journeyman-plumber/exam-prep-2021/) | the exam prep package written to the 2021 IPC | $175
-[Complete Books, Tabs and Course](https://passyourplumbingexam.com/virginia-journeyman-plumber/complete-books-tabs-course/) | code books with tabs placed, study guide and course | $344.99
+[Complete Books, Tabs and Course](https://passyourplumbingexam.com/virginia-journeyman-plumber/complete-books-tabs-course/) | code books with tabs placed, study guide and course | $354.99
 [Books and Courses Rental](https://passyourplumbingexam.com/virginia-journeyman-plumber/rental-package/) | rental books plus the online course | $325
 [Ultimate Exam Prep Package (2021 IPC)](https://passyourplumbingexam.com/virginia-journeyman-plumber/ultimate-2021/) | the Ultimate package written to the 2021 IPC | $325
 [Ultimate Exam Prep Package](https://passyourplumbingexam.com/virginia-journeyman-plumber/ultimate-rental/) | tabbed rental books, a year of the course and application help | $895

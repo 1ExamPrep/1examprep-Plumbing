@@ -14,7 +14,7 @@ Journeyman Plumber · Study Guide and Online Course
 
 The 2026 Pennsylvania Journeyman Plumber Exam Prep Study Guide & Online Course (Based on 2024 IPC) is the 2026 study guide plus the online course for the Journeyman Plumber exam (Pennsylvania), at $119.99, 20% off the $150 list price. Books ship from our fulfillment center, 1 Exam Prep. Call (877) 775-9400 with questions first.
 
-$119.99 (was $150) Save 20% [Buy now, go to checkout](https://1examprep.com/cart/45745302274105:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com)
+$119.99 (was $150) Save 20% [Buy now, go to checkout](https://1examprep.com/cart/51291346665529:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center, 1 Exam Prep
@@ -35,8 +35,11 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 - Written for the Journeyman Plumber exam
 - Books ship from our fulfillment center, 1 Exam Prep
 - Written to the 2024 code cycle. Check the code edition in your candidate bulletin: many exams now use the 2024 editions, which the 2026 packages cover.
+- Options from $119.99 to $179.99, chosen above before checkout
 
-The Study Guide and Online Course costs $119.99 and is written for the Journeyman Plumber exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Study Guide and Online Course costs $119.99 to $179.99 with the options above and is written for the Journeyman Plumber exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+
+**Options at checkout:** Study Guide + Online Course; Study Guide + Online Course + Flash Cards / Cram Sheet Combo [+$60]. Pick one above and the price updates.
 
 ## About this Journeyman Plumber package
 
@@ -122,7 +125,7 @@ The Journeyman Plumber license comes from the city where you work. ICC gives the
 
 ## Other Journeyman Plumber options
 
-[**Exam Prep Study Guide** 2026 Pennsylvania Journeyman Plumber Exam Prep Study Guide (… $59.99](https://passyourplumbingexam.com/pennsylvania-journeyman-plumber/study-guide/) · [**Exam Prep Package (2021 IPC)** Pennsylvania Journeyman Plumber Exam Prep Package [2021 IPC] $175](https://passyourplumbingexam.com/pennsylvania-journeyman-plumber/exam-prep-2021/) · [**Complete Books, Tabs and Course** 2026 Pennsylvania Journeyman Plumber Exam Complete Books, Ta… $344.99](https://passyourplumbingexam.com/pennsylvania-journeyman-plumber/complete-books-tabs-course/) · [**Ultimate Exam Prep Package (2021 IPC)** Pennsylvania Journeyman Plumber Ultimate Exam Prep Package [… $325](https://passyourplumbingexam.com/pennsylvania-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/pennsylvania-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
+[**Exam Prep Study Guide** 2026 Pennsylvania Journeyman Plumber Exam Prep Study Guide (… $59.99](https://passyourplumbingexam.com/pennsylvania-journeyman-plumber/study-guide/) · [**Exam Prep Package (2021 IPC)** Pennsylvania Journeyman Plumber Exam Prep Package [2021 IPC] $175](https://passyourplumbingexam.com/pennsylvania-journeyman-plumber/exam-prep-2021/) · [**Complete Books, Tabs and Course** 2026 Pennsylvania Journeyman Plumber Exam Complete Books, Ta… $354.99](https://passyourplumbingexam.com/pennsylvania-journeyman-plumber/complete-books-tabs-course/) · [**Ultimate Exam Prep Package (2021 IPC)** Pennsylvania Journeyman Plumber Ultimate Exam Prep Package [… $325](https://passyourplumbingexam.com/pennsylvania-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/pennsylvania-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
 
 ### More Pennsylvania licenses
 [All Pennsylvania licenses](https://passyourplumbingexam.com/pennsylvania/) · [Reading Journeyman Plumber (ICC G25-N)](https://passyourplumbingexam.com/pennsylvania-reading-journeyman-plumber-icc-g25-n/) · [Reading Master Plumber (ICC G24-N)](https://passyourplumbingexam.com/pennsylvania-reading-master-plumber-icc-g24-n/) · [Reading National Standard Master Plumber (ICC F24-N)](https://passyourplumbingexam.com/pennsylvania-reading-national-standard-master-plumber-icc-f24-n/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)
@@ -131,7 +134,7 @@ The Journeyman Plumber license comes from the city where you work. ICC gives the
 
 ### How much is the 2026 Pennsylvania Journeyman Plumber Exam Prep Study Guide & Online Course (Base?
 
-$119.99. The price at checkout is the one that applies, and it is shown before you pay.
+$119.99 to $179.99 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 

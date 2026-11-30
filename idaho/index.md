@@ -64,7 +64,7 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
-[Journeyman Plumber](https://passyourplumbingexam.com/idaho-journeyman-plumber/) | 4 | $59.99 | Complete Books, Tabs and Course, $344.99
+[Journeyman Plumber](https://passyourplumbingexam.com/idaho-journeyman-plumber/) | 4 | $59.99 | Complete Books, Tabs and Course, $354.99
 [Plumbing Specialty Appliance Journeyman](https://passyourplumbingexam.com/idaho-plumbing-specialty-appliance-journeyman/) | 1 | $145 | Complete Book Package, $145
 [Plumbing Specialty Water Pump Journeyman](https://passyourplumbingexam.com/idaho-plumbing-specialty-water-pump-journeyman/) | 1 | $145 | Complete Book Package, $145
 [Plumbing Specialty Contractor](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/) | 6 | $95 | The 1 Package, $1,915

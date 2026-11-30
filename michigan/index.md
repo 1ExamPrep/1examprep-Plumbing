@@ -10,7 +10,7 @@ description: Michigan plumbing license exam prep: 1 license and 4 packages from 
 
 # Michigan plumbing license exam prep
 
-Michigan plumbing licenses come from the Michigan State Plumbing Board (LARA, Bureau of Construction Codes). We carry prep for 1 license in Michigan, Journeyman Plumber, with 4 packages from $59.99 to $344.99. Pick your license below to compare books, courses and complete packages.
+Michigan plumbing licenses come from the Michigan State Plumbing Board (LARA, Bureau of Construction Codes). We carry prep for 1 license in Michigan, Journeyman Plumber, with 4 packages from $59.99 to $354.99. Pick your license below to compare books, courses and complete packages.
 See the Michigan licenses
 LicensesCompareHow licensing worksFAQSources
 
@@ -43,7 +43,7 @@ Not sure which license? Call [(877) 775-9400](tel:+18777759400)
 ## Key takeaways
 
 - Michigan licenses plumbers through the State Plumbing Board in the Bureau of Construction Codes.
-- 4 packages covering 1 license in Michigan, from $59.99 to $344.99.
+- 4 packages covering 1 license in Michigan, from $59.99 to $354.99.
 - The 2026 Michigan journeyman packages are built on the 2024 International Plumbing Code.
 - Buy now goes straight to secure checkout; books ship free from 1 Exam Prep.
 
@@ -60,7 +60,7 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
-[Journeyman Plumber](https://passyourplumbingexam.com/michigan-journeyman-plumber/) | 4 | $59.99 | Complete Books, Tabs and Course, $344.99
+[Journeyman Plumber](https://passyourplumbingexam.com/michigan-journeyman-plumber/) | 4 | $59.99 | Complete Books, Tabs and Course, $354.99
 
 ## How does plumber licensing work in Michigan?
 
@@ -85,7 +85,7 @@ It depends on the exam. Many plumbing trade exams allow the code book, but some 
 
 ### How much does Michigan plumbing exam prep cost?
 
-Prep for the Michigan licenses here runs from $59.99 to $344.99 across 4 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
+Prep for the Michigan licenses here runs from $59.99 to $354.99 across 4 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
 
 ### Which Michigan license should I study for?
 

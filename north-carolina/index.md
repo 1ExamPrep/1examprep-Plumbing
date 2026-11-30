@@ -65,7 +65,7 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
-[Journeyman Plumber](https://passyourplumbingexam.com/north-carolina-journeyman-plumber/) | 3 | $59.99 | Complete Books, Tabs and Course, $344.99
+[Journeyman Plumber](https://passyourplumbingexam.com/north-carolina-journeyman-plumber/) | 3 | $59.99 | Complete Books, Tabs and Course, $354.99
 [Special Restricted Plumbing and Heating Contractor (SP-PH)](https://passyourplumbingexam.com/north-carolina-special-restricted-plumbing-and-heating-contractor-sp-ph/) | 10 | $199 | The 1 Package, $2,055
 [Plumbing Class I Contractor](https://passyourplumbingexam.com/north-carolina-plumbing-class-i-contractor/) | 8 | $79.99 | The 1 Package, $2,455
 [Plumbing Class II Contractor](https://passyourplumbingexam.com/north-carolina-plumbing-class-ii-contractor/) | 8 | $79.99 | The 1 Package, $2,155

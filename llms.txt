@@ -1,6 +1,6 @@
 # Pass Your Plumbing Exam
 
-> Exam prep for 163 plumber, plumbing contractor and plumbing inspector licenses in 46 states and Washington DC, plus ICC national plumbing exams and plumbing code books. 759 products: online courses, reference book packages, highlighted books, rentals, combos and The 1 Package. Buy buttons go straight to checkout; orders are fulfilled by 1 Exam Prep. Phone (877) 775-9400, email sales@1examprep.com.
+> Exam prep for 161 plumber, plumbing contractor and plumbing inspector licenses in 46 states and Washington DC, plus ICC national plumbing exams and plumbing code books. 749 products: online courses, reference book packages, highlighted books, rentals, combos and The 1 Package. Buy buttons go straight to checkout; orders are fulfilled by 1 Exam Prep. Phone (877) 775-9400, email sales@1examprep.com.
 
 ## How the site is organised
 
@@ -135,10 +135,8 @@
 ## Kansas
 
 - [Kansas state page](https://passyourplumbingexam.com/kansas/index.md): the city or county where you work
-- [Journeyman Plumber with Gas (ICC 560)](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-560/index.md): 7 options from $79.99
 - [Journeyman Plumber with Gas (ICC KGR)](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/index.md): 7 options from $79.99
 - [Journeyman Plumber](https://passyourplumbingexam.com/kansas-journeyman-plumber/index.md): 3 options from $59.99
-- [Master Plumber with Gas Contractor (ICC 557)](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-557/index.md): 8 options from $79.99
 - [Master Plumber with Gas Contractor (ICC KGF)](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/index.md): 8 options from $79.99
 
 ## Louisiana
@@ -344,7 +342,7 @@
 ## Wyoming
 
 - [Wyoming state page](https://passyourplumbingexam.com/wyoming/index.md): the city where you work
-- [Journeyman Plumber](https://passyourplumbingexam.com/wyoming-journeyman-plumber/index.md): 2 options from $175
+- [Journeyman Plumber](https://passyourplumbingexam.com/wyoming-journeyman-plumber/index.md): 5 options from $59.99
 - [Casper Journeyman Plumber with Gas (ICC G28-N)](https://passyourplumbingexam.com/wyoming-casper-journeyman-plumber-with-gas-icc-g28-n/index.md): 4 options from $295
 
 ## ICC national plumbing exams
@@ -364,7 +362,7 @@
 
 ## Plumbing code books and references
 
-- [Plumbing Code Books and References](https://passyourplumbingexam.com/plumbing-code-books/index.md): 23 options from $19.95
+- [Plumbing Code Books and References](https://passyourplumbingexam.com/plumbing-code-books/index.md): 25 options from $19.95
 
 ## Blog
 

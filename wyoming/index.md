@@ -3,14 +3,14 @@ title: Wyoming Plumbing License Exam Prep
 url: https://passyourplumbingexam.com/wyoming/
 updated: 2026-11-30
 site: Pass Your Plumbing Exam
-description: Wyoming plumbing license exam prep: 2 licenses and 6 packages from $175, with books, highlighted and tabbed sets, online courses and one-click checkout.
+description: Wyoming plumbing license exam prep: 2 licenses and 9 packages from $59.99, with books, highlighted and tabbed sets, online courses and one-click checkout.
 ---
 
 [All states](https://passyourplumbingexam.com/) /Wyoming
 
 # Wyoming plumbing license exam prep
 
-Wyoming plumbing licenses come from the city where you work. We carry prep for 2 licenses in Wyoming, Journeyman Plumber, Casper Journeyman Plumber with Gas (ICC G28-N), with 6 packages from $175 to $540. Pick your license below to compare books, courses and complete packages.
+Wyoming plumbing licenses come from the city where you work. We carry prep for 2 licenses in Wyoming, Journeyman Plumber, Casper Journeyman Plumber with Gas (ICC G28-N), with 9 packages from $59.99 to $540. Pick your license below to compare books, courses and complete packages.
 See the Wyoming licenses
 LicensesCompareHow licensing worksFAQSources
 
@@ -34,14 +34,14 @@ Licenses here
 
 Packages
 
-6, from $175
+9, from $59.99
 See the licenses
 Not sure which license? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
 - Wyoming has no statewide plumber license; cities such as Casper license plumbers with ICC exams.
-- 6 packages covering 2 licenses in Wyoming, from $175 to $540.
+- 9 packages covering 2 licenses in Wyoming, from $59.99 to $540.
 - Check with your city for the exam it uses before you order.
 - Buy now goes straight to secure checkout; books ship free from 1 Exam Prep.
 
@@ -49,9 +49,9 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 
 ## Which Wyoming plumbing licenses do we cover?
 
-2 licenses and 6 packages. Pick one to compare every package for that exam.
+2 licenses and 9 packages. Pick one to compare every package for that exam.
 
-- [**Journeyman Plumber** 2 options from $175](https://passyourplumbingexam.com/wyoming-journeyman-plumber/)
+- [**Journeyman Plumber** 5 options from $59.99](https://passyourplumbingexam.com/wyoming-journeyman-plumber/)
 - [**Casper Journeyman Plumber with Gas (ICC G28-N)** 4 options from $295](https://passyourplumbingexam.com/wyoming-casper-journeyman-plumber-with-gas-icc-g28-n/)
 
 ## How do the Wyoming licenses compare?
@@ -59,7 +59,7 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
-[Journeyman Plumber](https://passyourplumbingexam.com/wyoming-journeyman-plumber/) | 2 | $175 | Ultimate Exam Prep Package (2021 IPC), $325
+[Journeyman Plumber](https://passyourplumbingexam.com/wyoming-journeyman-plumber/) | 5 | $59.99 | Ultimate Exam Prep Package (2021 IPC), $325
 [Casper Journeyman Plumber with Gas (ICC G28-N)](https://passyourplumbingexam.com/wyoming-casper-journeyman-plumber-with-gas-icc-g28-n/) | 4 | $295 | Books and Courses Rental, $540
 
 ## How does plumber licensing work in Wyoming?
@@ -85,7 +85,7 @@ It depends on the exam. Many plumbing trade exams allow the code book, but some 
 
 ### How much does Wyoming plumbing exam prep cost?
 
-Prep for the Wyoming licenses here runs from $175 to $540 across 6 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
+Prep for the Wyoming licenses here runs from $59.99 to $540 across 9 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
 
 ### Which Wyoming license should I study for?
 
@@ -107,8 +107,8 @@ Books ship free from our fulfillment center, 1 Exam Prep, by USPS Media Mail. On
 
 ### Popular Wyoming licenses
 
-- [Casper Journeyman Plumber with Gas (ICC G28-N)](https://passyourplumbingexam.com/wyoming-casper-journeyman-plumber-with-gas-icc-g28-n/)
 - [Journeyman Plumber](https://passyourplumbingexam.com/wyoming-journeyman-plumber/)
+- [Casper Journeyman Plumber with Gas (ICC G28-N)](https://passyourplumbingexam.com/wyoming-casper-journeyman-plumber-with-gas-icc-g28-n/)
 
 ### Other states
 

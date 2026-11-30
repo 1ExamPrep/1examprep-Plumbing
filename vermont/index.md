@@ -10,7 +10,7 @@ description: Vermont plumbing license exam prep: 1 license and 5 packages from $
 
 # Vermont plumbing license exam prep
 
-Vermont plumbing licenses come from the Vermont Division of Fire Safety. We carry prep for 1 license in Vermont, Journeyman Plumber, with 5 packages from $59.99 to $344.99. Pick your license below to compare books, courses and complete packages. Each license page explains how that exam works and answers the questions people ask most.
+Vermont plumbing licenses come from the Vermont Division of Fire Safety. We carry prep for 1 license in Vermont, Journeyman Plumber, with 5 packages from $59.99 to $354.99. Pick your license below to compare books, courses and complete packages. Each license page explains how that exam works and answers the questions people ask most.
 See the Vermont licenses
 LicensesCompareHow licensing worksFAQSources
 
@@ -43,7 +43,7 @@ Not sure which license? Call [(877) 775-9400](tel:+18777759400)
 ## Key takeaways
 
 - Vermont licenses journeyman and master plumbers through the Division of Fire Safety.
-- 5 packages covering 1 license in Vermont, from $59.99 to $344.99.
+- 5 packages covering 1 license in Vermont, from $59.99 to $354.99.
 - The 2026 Vermont journeyman packages are built on the 2024 International Plumbing Code.
 - Buy now goes straight to secure checkout; books ship free from 1 Exam Prep.
 
@@ -85,7 +85,7 @@ It depends on the exam. Many plumbing trade exams allow the code book, but some 
 
 ### How much does Vermont plumbing exam prep cost?
 
-Prep for the Vermont licenses here runs from $59.99 to $344.99 across 5 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
+Prep for the Vermont licenses here runs from $59.99 to $354.99 across 5 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
 
 ### Which Vermont license should I study for?
 

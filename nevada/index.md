@@ -62,7 +62,7 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
-[Journeyman Plumber](https://passyourplumbingexam.com/nevada-journeyman-plumber/) | 3 | $59.99 | Complete Books, Tabs and Course, $344.99
+[Journeyman Plumber](https://passyourplumbingexam.com/nevada-journeyman-plumber/) | 3 | $59.99 | Complete Books, Tabs and Course, $354.99
 [Plumbing Contractor (C-1D)](https://passyourplumbingexam.com/nevada-plumbing-contractor-c-1d/) | 2 | $945 | Complete Book Package, $1,545
 [Plumbing and Heating Contractor (C-1)](https://passyourplumbingexam.com/nevada-plumbing-and-heating-contractor-c-1/) | 2 | $1,195 | Complete Book Package, $2,595
 

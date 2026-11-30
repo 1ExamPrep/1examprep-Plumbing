@@ -10,7 +10,7 @@ description: New Hampshire plumbing license exam prep: 2 licenses and 7 packages
 
 # New Hampshire plumbing license exam prep
 
-New Hampshire plumbing licenses come from the New Hampshire Mechanical Licensing Board (OPLC). We carry prep for 2 licenses in New Hampshire, Journeyman Plumber, Master Plumber, with 7 packages from $59.99 to $344.99. Pick your license below to compare books, courses and complete packages.
+New Hampshire plumbing licenses come from the New Hampshire Mechanical Licensing Board (OPLC). We carry prep for 2 licenses in New Hampshire, Journeyman Plumber, Master Plumber, with 7 packages from $59.99 to $354.99. Pick your license below to compare books, courses and complete packages.
 See the New Hampshire licenses
 LicensesCompareHow licensing worksFAQSources
 
@@ -43,7 +43,7 @@ Not sure which license? Call [(877) 775-9400](tel:+18777759400)
 ## Key takeaways
 
 - New Hampshire licenses journeyman and master plumbers through the Mechanical Licensing Board.
-- 7 packages covering 2 licenses in New Hampshire, from $59.99 to $344.99.
+- 7 packages covering 2 licenses in New Hampshire, from $59.99 to $354.99.
 - The 2026 New Hampshire journeyman packages are built on the 2024 International Plumbing Code.
 - Buy now goes straight to secure checkout; books ship free from 1 Exam Prep.
 
@@ -87,7 +87,7 @@ It depends on the exam. Many plumbing trade exams allow the code book, but some 
 
 ### How much does New Hampshire plumbing exam prep cost?
 
-Prep for the New Hampshire licenses here runs from $59.99 to $344.99 across 7 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
+Prep for the New Hampshire licenses here runs from $59.99 to $354.99 across 7 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
 
 ### Which New Hampshire license should I study for?
 

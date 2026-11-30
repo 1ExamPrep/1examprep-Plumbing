@@ -94,7 +94,7 @@ The Journeyman Plumber license comes from the city where you work. ICC gives the
 
 ## Other Journeyman Plumber options
 
-[**Ultimate Exam Prep Package (2021 IPC)** Wyoming Journeyman Plumber Ultimate Exam Prep Package [2021 … $325](https://passyourplumbingexam.com/wyoming-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/wyoming-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
+[**Exam Prep Study Guide** 2026 Wyoming Journeyman Plumber Exam Prep Study Guide (Based… $59.99](https://passyourplumbingexam.com/wyoming-journeyman-plumber/study-guide/) · [**Study Guide and Online Course** 2026 Wyoming Journeyman Plumber Exam Prep Study Guide & Onli… $119.99](https://passyourplumbingexam.com/wyoming-journeyman-plumber/study-guide-course/) · [**Complete Books, Tabs and Course** 2026 Wyoming Journeyman Plumber Exam Complete Books, Tabs & … $354.99](https://passyourplumbingexam.com/wyoming-journeyman-plumber/complete-books-tabs-course/) · [**Ultimate Exam Prep Package (2021 IPC)** Wyoming Journeyman Plumber Ultimate Exam Prep Package [2021 … $325](https://passyourplumbingexam.com/wyoming-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/wyoming-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
 
 ### More Wyoming licenses
 [All Wyoming licenses](https://passyourplumbingexam.com/wyoming/) · [Casper Journeyman Plumber with Gas (ICC G28-N)](https://passyourplumbingexam.com/wyoming-casper-journeyman-plumber-with-gas-icc-g28-n/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)
