@@ -1,7 +1,7 @@
 ---
 title: Iowa Journeyman Plumber Complete Books, Tabs and Course
 url: https://passyourplumbingexam.com/iowa-journeyman-plumber/complete-books-tabs-course/
-updated: 2026-11-30
+updated: 2026-12-02
 site: Pass Your Plumbing Exam
 description: Complete Books, Tabs and Course for the Iowa Journeyman Plumber exam: code books with tabs placed, study guide and course. $354.99. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $354.99 (was $450) Save 21% [Buy now, go to checkout](https://1examprep.com/cart
 - Check the code edition in your candidate bulletin: many exams now use the 2024 editions, which the 2026 packages cover.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated November 30, 2026 · prices checked against the 1 Exam Prep store
+Updated December 2, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Complete Books, Tabs and Course include?
 
@@ -188,7 +188,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [Iowa PMSB (official site)](https://dial.iowa.gov/)
 - [IAPMO: Uniform Plumbing Code](https://www.iapmo.org/)
 
-Licensing facts checked against these pages; last updated November 30, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 2, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

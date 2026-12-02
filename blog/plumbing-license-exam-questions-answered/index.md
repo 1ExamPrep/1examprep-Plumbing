@@ -1,7 +1,7 @@
 ---
 title: Plumbing License Exam: 15 Common Questions Answered
 url: https://passyourplumbingexam.com/blog/plumbing-license-exam-questions-answered/
-updated: 2026-11-30
+updated: 2026-12-02
 site: Pass Your Plumbing Exam
 description: Plumbing license answers: how hard the journeyman and master exams are, costs, hours, requirements, online options, the IPC and UPC, and how to pass.
 ---
@@ -22,7 +22,7 @@ How hard is the plumbing license exam, what does a plumbing license cost and how
 - Expect about four to five years of supervised work for a journeyman license and more for a master.
 - Some plumbing exams are open book and some are closed book, so check your bulletin before you study.
 
-Updated November 30, 2026 · prices checked against the 1 Exam Prep store
+Updated December 2, 2026 · prices checked against the 1 Exam Prep store
 
 A plumbing license takes years of supervised work and a written exam, usually on the International Plumbing Code (IPC) or the Uniform Plumbing Code (UPC). Most states license journeyman and master plumbers through a state board, while a few leave it to cities. Here are straight answers to the 15 questions plumbers search most.
 
@@ -159,6 +159,14 @@ Exam prep for 161 plumbing licenses in 46 states and DC.
 ## Keep reading
 
 [
+What Topics Do Plumbing Inspector Exam Study Gui
+
+December 2, 2026 9 min read
+
+## What Topics Do Plumbing Inspector Exam Study Guides Usually Cover?
+
+If you're gearing up to take a plumbing inspector licensing exam, understanding what your study guide should cover is a key first step. Typically, these guides focus on essential plumbing codes such as the Uniform Plumbing Code (UPC) or International Plumbing Code (IPC), as well as inspection proced
+](https://passyourplumbingexam.com/blog/plumbing-inspector-exam-study-guide-topics/) · [
 
 November 28, 2026 10 min read
 
@@ -172,14 +180,7 @@ November 26, 2026 10 min read
 ## Affordable Plumbing Exam Study Guides with Current UPC Codes: Pass Your Plumbing Exam vs Alternatives
 
 Preparing for your plumbing licensing exam using the current Uniform Plumbing Code (UPC) requires materials that are both affordable and up-to-date. Many candidates face tough choices between downloading free but outdated code books, investing in expensive official publications, or paying for traini
-](https://passyourplumbingexam.com/blog/affordable-plumbing-exam-study-guides-current-upc-codes/) · [
-
-November 24, 2026 10 min read
-
-## How to Choose the Best Plumbing Code Study Guide for IPC Exams
-
-Preparing for your IPC plumbing exam means picking the right study guide, and there are several paths you can take. Some candidates prefer official code books only, like those from ICCSafe.org. These are great if you’re comfortable learning directly from the legal language of the codes without extra
-](https://passyourplumbingexam.com/blog/choose-plumbing-code-study-guide-ipc-exams/)
+](https://passyourplumbingexam.com/blog/affordable-plumbing-exam-study-guides-current-upc-codes/)
 
 ---
 
