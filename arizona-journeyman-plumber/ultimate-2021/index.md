@@ -1,7 +1,7 @@
 ---
 title: AZ Journeyman Plumber Ultimate Exam Prep Package (2021 IPC)
 url: https://passyourplumbingexam.com/arizona-journeyman-plumber/ultimate-2021/
-updated: 2026-12-02
+updated: 2026-12-04
 site: Pass Your Plumbing Exam
 description: Ultimate Exam Prep Package (2021 IPC) for the Arizona Journeyman Plumber exam: the Ultimate package written to the 2021 IPC. $325. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $325 (was $362) Save 10% [Buy now, go to checkout](https://1examprep.com/cart/40
 - Check the code edition in your candidate bulletin: many exams now use the 2024 editions, which the 2026 packages cover.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 2, 2026 · prices checked against the 1 Exam Prep store
+Updated December 4, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Ultimate Exam Prep Package (2021 IPC) include?
 
@@ -143,7 +143,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [Arizona ROC (official site)](https://roc.az.gov/)
 - [IAPMO: Uniform Plumbing Code](https://www.iapmo.org/)
 
-Licensing facts checked against these pages; last updated December 2, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 4, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

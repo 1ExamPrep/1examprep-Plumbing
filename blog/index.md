@@ -1,7 +1,7 @@
 ---
 title: Plumbing License Exam Blog: Study Tips and State Rules
 url: https://passyourplumbingexam.com/blog/
-updated: 2026-12-02
+updated: 2026-12-04
 site: Pass Your Plumbing Exam
 description: Study plans, state plumbing licensing rules and exam strategy for plumber and plumbing contractor exams, from Pass Your Plumbing Exam.
 ---
@@ -15,24 +15,32 @@ This blog has study plans, state licensing rules and exam strategy for plumbing 
 
 ## Key takeaways
 
-- 6 posts so far, written for plumber, plumbing contractor and inspector candidates.
+- 7 posts so far, written for plumber, plumbing contractor and inspector candidates.
 - Topics: alabama plumbing exam, ipc, ipc and upc, journeyman plumber, licensing exam prep, master plumber, plumbing candidates, plumbing codes.
 - Exam prep for 161 plumbing licenses in 46 states and DC, with every rule linked to the board that sets it.
 - New posts appear in the RSS feed at /blog/feed.xml the moment they are published.
 
-Updated December 2, 2026 · prices checked against the 1 Exam Prep store
+Updated December 4, 2026 · prices checked against the 1 Exam Prep store
 
 Most people who fail a licensing exam do not fail on knowledge. They run out of time in the references, misread an exception, or bring the wrong edition. New posts land here first and in the [RSS feed](https://passyourplumbingexam.com/blog/feed.xml). When a post is about one license, it links straight to that license page so you can act on it.
 [
 Latest
 
+## How to Buy Plumbing Exam Study Materials and Courses from Pass Your Plumbing Exam
+
+Planning to buy study materials and courses for your plumbing exam? Knowing what to expect can make a big difference in your prep journey. Costs typically range from $70 to over $600, based on what you buy and which plumbing license you’re preparing for. Entry-level plumber licenses usually cost les
+
+December 4, 2026 8 min read
+](https://passyourplumbingexam.com/blog/how-to-buy-plumbing-exam-materials-courses/)
+[
+What Topics Do Plumbing Inspector Exam Study Gui
+
+December 2, 2026 9 min read
+
 ## What Topics Do Plumbing Inspector Exam Study Guides Usually Cover?
 
 If you're gearing up to take a plumbing inspector licensing exam, understanding what your study guide should cover is a key first step. Typically, these guides focus on essential plumbing codes such as the Uniform Plumbing Code (UPC) or International Plumbing Code (IPC), as well as inspection proced
-
-December 2, 2026 9 min read
-](https://passyourplumbingexam.com/blog/plumbing-inspector-exam-study-guide-topics/)
-[
+](https://passyourplumbingexam.com/blog/plumbing-inspector-exam-study-guide-topics/) · [
 
 November 28, 2026 10 min read
 
@@ -139,7 +147,7 @@ Exam prep for plumber, plumbing contractor and inspector licenses across the US.
 - [IAPMO: Uniform Plumbing Code](https://www.iapmo.org/)
 - [International Code Council: certification exams](https://www.iccsafe.org/professional-development/certification/)
 
-Licensing facts checked against these pages; last updated December 2, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 4, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

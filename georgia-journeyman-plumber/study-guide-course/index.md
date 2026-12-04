@@ -1,7 +1,7 @@
 ---
 title: Georgia Journeyman Plumber Study Guide and Online Course
 url: https://passyourplumbingexam.com/georgia-journeyman-plumber/study-guide-course/
-updated: 2026-12-02
+updated: 2026-12-04
 site: Pass Your Plumbing Exam
 description: Study Guide and Online Course for the Georgia Journeyman Plumber exam: the 2026 study guide plus the online course. $119.99. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $119.99 (was $150) Save 20% [Buy now, go to checkout](https://1examprep.com/cart
 - Check the code edition in your candidate bulletin: many exams now use the 2024 editions, which the 2026 packages cover.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 2, 2026 · prices checked against the 1 Exam Prep store
+Updated December 4, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Study Guide and Online Course include?
 
@@ -153,7 +153,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 
   - [GA Plumbers Division (official site)](https://sos.ga.gov/state-construction-industry-licensing-board)
   - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
-Licensing facts checked against these pages; last updated December 2, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 4, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

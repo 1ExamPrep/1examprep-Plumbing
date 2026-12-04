@@ -1,7 +1,7 @@
 ---
 title: Plumbing License Exam: 15 Common Questions Answered
 url: https://passyourplumbingexam.com/blog/plumbing-license-exam-questions-answered/
-updated: 2026-12-02
+updated: 2026-12-04
 site: Pass Your Plumbing Exam
 description: Plumbing license answers: how hard the journeyman and master exams are, costs, hours, requirements, online options, the IPC and UPC, and how to pass.
 ---
@@ -22,7 +22,7 @@ How hard is the plumbing license exam, what does a plumbing license cost and how
 - Expect about four to five years of supervised work for a journeyman license and more for a master.
 - Some plumbing exams are open book and some are closed book, so check your bulletin before you study.
 
-Updated December 2, 2026 · prices checked against the 1 Exam Prep store
+Updated December 4, 2026 · prices checked against the 1 Exam Prep store
 
 A plumbing license takes years of supervised work and a written exam, usually on the International Plumbing Code (IPC) or the Uniform Plumbing Code (UPC). Most states license journeyman and master plumbers through a state board, while a few leave it to cities. Here are straight answers to the 15 questions plumbers search most.
 
@@ -159,6 +159,14 @@ Exam prep for 161 plumbing licenses in 46 states and DC.
 ## Keep reading
 
 [
+How to Buy Plumbing Exam Study Materials and Cou
+
+December 4, 2026 8 min read
+
+## How to Buy Plumbing Exam Study Materials and Courses from Pass Your Plumbing Exam
+
+Planning to buy study materials and courses for your plumbing exam? Knowing what to expect can make a big difference in your prep journey. Costs typically range from $70 to over $600, based on what you buy and which plumbing license you’re preparing for. Entry-level plumber licenses usually cost les
+](https://passyourplumbingexam.com/blog/how-to-buy-plumbing-exam-materials-courses/) · [
 What Topics Do Plumbing Inspector Exam Study Gui
 
 December 2, 2026 9 min read
@@ -173,14 +181,7 @@ November 28, 2026 10 min read
 ## Can I Find Plumbing Contractor Exam Study Guides for California Online?
 
 If you’re on the hunt for California plumbing contractor exam study guides, you’ll find quite a few online, each with its own strengths and weaknesses. Pass Your Plumbing Exam is a standout choice because it offers materials tailored specifically to the needs of California’s C-36 license exam. Their
-](https://passyourplumbingexam.com/blog/california-plumbing-contractor-exam-study-guides-online/) · [
-
-November 26, 2026 10 min read
-
-## Affordable Plumbing Exam Study Guides with Current UPC Codes: Pass Your Plumbing Exam vs Alternatives
-
-Preparing for your plumbing licensing exam using the current Uniform Plumbing Code (UPC) requires materials that are both affordable and up-to-date. Many candidates face tough choices between downloading free but outdated code books, investing in expensive official publications, or paying for traini
-](https://passyourplumbingexam.com/blog/affordable-plumbing-exam-study-guides-current-upc-codes/)
+](https://passyourplumbingexam.com/blog/california-plumbing-contractor-exam-study-guides-online/)
 
 ---
 
