@@ -159,6 +159,14 @@ Exam prep for 161 plumbing licenses in 46 states and DC.
 ## Keep reading
 
 [
+Selecting the Ideal Plumbing Exam Study Courses
+
+December 7, 2026 9 min read
+
+## Selecting the Ideal Plumbing Exam Study Courses and Packages
+
+Preparing for your plumbing license exam means choosing the right study course or package that fits your exam type, learning style, and budget. Prices vary widely, from simple study guides costing under $100 to full-feature exam prep packages that can exceed $400. The more comprehensive the package,
+](https://passyourplumbingexam.com/blog/selecting-ideal-plumbing-exam-study-courses-packages/) · [
 How to Buy Plumbing Exam Study Materials and Cou
 
 December 4, 2026 8 min read
@@ -174,14 +182,7 @@ December 2, 2026 9 min read
 ## What Topics Do Plumbing Inspector Exam Study Guides Usually Cover?
 
 If you're gearing up to take a plumbing inspector licensing exam, understanding what your study guide should cover is a key first step. Typically, these guides focus on essential plumbing codes such as the Uniform Plumbing Code (UPC) or International Plumbing Code (IPC), as well as inspection proced
-](https://passyourplumbingexam.com/blog/plumbing-inspector-exam-study-guide-topics/) · [
-
-November 28, 2026 10 min read
-
-## Can I Find Plumbing Contractor Exam Study Guides for California Online?
-
-If you’re on the hunt for California plumbing contractor exam study guides, you’ll find quite a few online, each with its own strengths and weaknesses. Pass Your Plumbing Exam is a standout choice because it offers materials tailored specifically to the needs of California’s C-36 license exam. Their
-](https://passyourplumbingexam.com/blog/california-plumbing-contractor-exam-study-guides-online/)
+](https://passyourplumbingexam.com/blog/plumbing-inspector-exam-study-guide-topics/)
 
 ---
 

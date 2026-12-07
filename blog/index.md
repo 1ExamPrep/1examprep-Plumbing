@@ -15,7 +15,7 @@ This blog has study plans, state licensing rules and exam strategy for plumbing 
 
 ## Key takeaways
 
-- 7 posts so far, written for plumber, plumbing contractor and inspector candidates.
+- 8 posts so far, written for plumber, plumbing contractor and inspector candidates.
 - Topics: alabama plumbing exam, ipc, ipc and upc, journeyman plumber, licensing exam prep, master plumber, plumbing candidates, plumbing codes.
 - Exam prep for 161 plumbing licenses in 46 states and DC, with every rule linked to the board that sets it.
 - New posts appear in the RSS feed at /blog/feed.xml the moment they are published.
@@ -26,13 +26,21 @@ Most people who fail a licensing exam do not fail on knowledge. They run out of 
 [
 Latest
 
+## Selecting the Ideal Plumbing Exam Study Courses and Packages
+
+Preparing for your plumbing license exam means choosing the right study course or package that fits your exam type, learning style, and budget. Prices vary widely, from simple study guides costing under $100 to full-feature exam prep packages that can exceed $400. The more comprehensive the package,
+
+December 7, 2026 9 min read
+](https://passyourplumbingexam.com/blog/selecting-ideal-plumbing-exam-study-courses-packages/)
+[
+How to Buy Plumbing Exam Study Materials and Cou
+
+December 4, 2026 8 min read
+
 ## How to Buy Plumbing Exam Study Materials and Courses from Pass Your Plumbing Exam
 
 Planning to buy study materials and courses for your plumbing exam? Knowing what to expect can make a big difference in your prep journey. Costs typically range from $70 to over $600, based on what you buy and which plumbing license you’re preparing for. Entry-level plumber licenses usually cost les
-
-December 4, 2026 8 min read
-](https://passyourplumbingexam.com/blog/how-to-buy-plumbing-exam-materials-courses/)
-[
+](https://passyourplumbingexam.com/blog/how-to-buy-plumbing-exam-materials-courses/) · [
 What Topics Do Plumbing Inspector Exam Study Gui
 
 December 2, 2026 9 min read
