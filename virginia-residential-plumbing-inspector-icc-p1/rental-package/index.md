@@ -1,7 +1,7 @@
 ---
 title: VA Residential Plumbing Inspector Books and Courses Rental
 url: https://passyourplumbingexam.com/virginia-residential-plumbing-inspector-icc-p1/rental-package/
-updated: 2026-12-04
+updated: 2026-12-07
 site: Pass Your Plumbing Exam
 description: Books and Courses Rental for the Virginia Residential Plumbing Inspector (ICC P1) exam: rental books plus the online course. $640. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $640 (was $1,590) Save 60% [Buy now, go to checkout](https://1examprep.com/cart/
 - Virginia licenses journeyman, master and residential plumbing tradesmen through DPOR; PSI gives the exams.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 4, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Books and Courses Rental include?
 
@@ -250,7 +250,7 @@ Yes. Rental books are returned after your exam, using the return instructions th
 - [Virginia DPOR (official site)](https://www.dpor.virginia.gov/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 4, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 7, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 
