@@ -3,14 +3,14 @@ title: Pennsylvania Plumbing License Exam Prep
 url: https://passyourplumbingexam.com/pennsylvania/
 updated: 2026-12-07
 site: Pass Your Plumbing Exam
-description: Pennsylvania plumbing license exam prep: 4 licenses and 17 packages from $59.99, with books, highlighted and tabbed sets, online courses and one-click.
+description: Pennsylvania plumbing license exam prep: 3 licenses and 13 packages from $59.99, with books, highlighted and tabbed sets, online courses and one-click.
 ---
 
 [All states](https://passyourplumbingexam.com/) /Pennsylvania
 
 # Pennsylvania plumbing license exam prep
 
-Pennsylvania plumbing licenses come from the city where you work. We carry prep for 4 licenses in Pennsylvania, Journeyman Plumber, Reading Journeyman Plumber (ICC G25-N) and more, with 17 packages from $59.99 to $540. Pick your license below to compare books, courses and complete packages.
+Pennsylvania plumbing licenses come from the city where you work. We carry prep for 3 licenses in Pennsylvania, Journeyman Plumber, Reading Journeyman Plumber (ICC G25-N) and more, with 13 packages from $59.99 to $540. Pick your license below to compare books, courses and complete packages.
 See the Pennsylvania licenses
 LicensesCompareHow licensing worksFAQSources
 
@@ -30,18 +30,18 @@ See the candidate bulletin
 
 Licenses here
 
-4
+3
 
 Packages
 
-17, from $59.99
+13, from $59.99
 See the licenses
 Not sure which license? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
 - Pennsylvania has no statewide plumber license; cities such as Reading license plumbers with ICC exams.
-- 17 packages covering 4 licenses in Pennsylvania, from $59.99 to $540.
+- 13 packages covering 3 licenses in Pennsylvania, from $59.99 to $540.
 - The 2026 Pennsylvania journeyman packages are built on the 2024 International Plumbing Code.
 - Buy now goes straight to secure checkout; books ship free from 1 Exam Prep.
 
@@ -49,12 +49,11 @@ Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 ## Which Pennsylvania plumbing licenses do we cover?
 
-4 licenses and 17 packages. Pick one to compare every package for that exam.
+3 licenses and 13 packages. Pick one to compare every package for that exam.
 
 - [**Journeyman Plumber** 5 options from $59.99](https://passyourplumbingexam.com/pennsylvania-journeyman-plumber/)
 - [**Reading Journeyman Plumber (ICC G25-N)** 4 options from $129](https://passyourplumbingexam.com/pennsylvania-reading-journeyman-plumber-icc-g25-n/)
 - [**Reading Master Plumber (ICC G24-N)** 4 options from $129](https://passyourplumbingexam.com/pennsylvania-reading-master-plumber-icc-g24-n/)
-- [**Reading National Standard Master Plumber (ICC F24-N)** 4 options from $129](https://passyourplumbingexam.com/pennsylvania-reading-national-standard-master-plumber-icc-f24-n/)
 
 ## How do the Pennsylvania licenses compare?
 
@@ -64,7 +63,6 @@ License | Options | From | Most complete
 [Journeyman Plumber](https://passyourplumbingexam.com/pennsylvania-journeyman-plumber/) | 5 | $59.99 | Ultimate Exam Prep Package (2021 IPC), $325
 [Reading Journeyman Plumber (ICC G25-N)](https://passyourplumbingexam.com/pennsylvania-reading-journeyman-plumber-icc-g25-n/) | 4 | $129 | Books and Courses Rental, $540
 [Reading Master Plumber (ICC G24-N)](https://passyourplumbingexam.com/pennsylvania-reading-master-plumber-icc-g24-n/) | 4 | $129 | Books and Courses Rental, $540
-[Reading National Standard Master Plumber (ICC F24-N)](https://passyourplumbingexam.com/pennsylvania-reading-national-standard-master-plumber-icc-f24-n/) | 4 | $129 | Books and Courses Rental, $540
 
 ## How does plumber licensing work in Pennsylvania?
 
@@ -89,11 +87,11 @@ It depends on the exam. Many plumbing trade exams allow the code book, but some 
 
 ### How much does Pennsylvania plumbing exam prep cost?
 
-Prep for the Pennsylvania licenses here runs from $59.99 to $540 across 17 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
+Prep for the Pennsylvania licenses here runs from $59.99 to $540 across 13 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
 
 ### Which Pennsylvania license should I study for?
 
-The one your approval or application names. 4 licenses are listed here: Journeyman Plumber; Reading Journeyman Plumber (ICC G25-N); Reading Master Plumber (ICC G24-N); Reading National Standard Master Plumber (ICC F24-N).
+The one your approval or application names. 3 licenses are listed here: Journeyman Plumber; Reading Journeyman Plumber (ICC G25-N); Reading Master Plumber (ICC G24-N).
 
 ### Does the Pennsylvania exam use the IPC or the UPC?
 
@@ -114,7 +112,6 @@ Books ship free from our fulfillment center, 1 Exam Prep, by USPS Media Mail. On
 - [Journeyman Plumber](https://passyourplumbingexam.com/pennsylvania-journeyman-plumber/)
 - [Reading Journeyman Plumber (ICC G25-N)](https://passyourplumbingexam.com/pennsylvania-reading-journeyman-plumber-icc-g25-n/)
 - [Reading Master Plumber (ICC G24-N)](https://passyourplumbingexam.com/pennsylvania-reading-master-plumber-icc-g24-n/)
-- [Reading National Standard Master Plumber (ICC F24-N)](https://passyourplumbingexam.com/pennsylvania-reading-national-standard-master-plumber-icc-f24-n/)
 
 ### Other states
 

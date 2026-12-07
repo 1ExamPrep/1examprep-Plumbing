@@ -39,171 +39,327 @@ The Online Exam Prep Course costs $295 and is written for the Solar Plumbing, Li
 
 ## About this Solar Plumbing, Liquid System Only Commercial Contractor (C-78) package
 
-The Arizona Solar Plumbing, Liquid System Only Commercial Contractor (C-78) Exam - Online Exam Prep course is designed for candidates preparing for the Arizona commercial solar plumbing contractor trade exam for liquid-based systems. This online course helps students study the major knowledge areas connected to solar water heating systems, solar pool heating systems, liquid-based solar thermal systems, plumbing code requirements, mechanical code requirements, pipe trade calculations, pumps, valves, collectors, piping layouts, system controls, heat transfer, equipment installation, and OSHA construction safety.
+Arizona Solar Plumbing, Liquid System Only Commercial Contractor (C-78) Exam - Online Exam Prep
+Prepare for the **Arizona Solar Plumbing, Liquid System Only Commercial Contractor (C-78) Exam** with online exam preparation from 1 Exam Prep. Designed for commercial solar plumbing contractors, qualifying parties, solar water heating installers, solar pool heating professionals, plumbers, pipefitters, and mechanical piping specialists, this course provides structured preparation for Arizona's C-78 contractor trade examination.
 
-The Arizona C-78 Solar Plumbing, Liquid System Only classification focuses on commercial solar plumbing systems that use liquid circulation for heat collection, transfer, storage, or delivery. Candidates preparing for this exam should understand how solar thermal systems collect heat, move fluid, protect equipment, connect to plumbing or mechanical systems, and operate safely in commercial construction settings. Solar plumbing work may involve collectors, pumps, valves, piping, controls, storage tanks, heat exchangers, solar pool heating equipment, water heating equipment, mechanical system coordination, plumbing code compliance, and safe installation practices.
+The **Arizona C-78 Solar Plumbing, Liquid System Only classification** focuses on commercial solar plumbing systems that use liquid circulation to collect, transfer, store, and deliver heat. These systems can include solar water heaters, solar pool heating equipment, collectors, pumps, valves, storage tanks, heat exchangers, piping, and controls.
 
-This online exam prep course gives candidates a structured way to prepare for the Arizona C-78 Solar Plumbing, Liquid System Only exam without trying to organize the entire study process alone. The exam is open book, which means students should prepare in two important ways: by learning the solar plumbing and pipe trade material, and by becoming familiar with the approved references used during testing. Strong preparation includes reviewing solar water and pool heating concepts, studying key plumbing and mechanical code sections, learning book organization, and practicing how to locate information efficiently during a timed exam.
+Commercial solar plumbing requires knowledge of both plumbing systems and solar thermal technology. Contractors must understand how fluids circulate through collectors, how heat moves between components, how equipment is connected, and how installation practices affect performance and safety.
 
-## About this Solar Plumbing, Liquid System Only Commercial Contractor (C-78) package (continued)
+The **Arizona C-78 Online Exam Prep Course** helps candidates organize their studies around solar water heating, pool heating, plumbing codes, mechanical requirements, pipe trade mathematics, system components, installation methods, and OSHA construction safety.
 
-The Arizona Solar Plumbing, Liquid System Only Commercial Contractor (C-78) Exam - Online Exam Prep course is a strong fit for qualifying parties, commercial solar plumbing contractors, solar water heating installers, solar pool heating professionals, plumbing contractors, pipefitters, hydronic system installers, mechanical piping professionals, project managers, supervisors, business owners, and experienced tradespeople preparing for Arizona contractor licensing. The course helps students review the exam subjects, connect those subjects to the listed references, and approach the test with a more organized preparation routine.
+The examination is an **open book test**. Candidates should develop practical trade knowledge while becoming familiar with the three approved examination-room references. Effective preparation includes understanding technical concepts, reviewing applicable codes, and practicing how to locate information efficiently.
 
-Commercial solar plumbing exam preparation requires attention to both technical understanding and reference navigation. Candidates may need to understand solar collector operation, fluid circulation, system layout, pipe sizing concepts, pumps, valves, storage tanks, heat exchangers, freeze protection, pool heating, water heating, mechanical equipment, plumbing code requirements, and safety practices. This course helps candidates study those areas in a focused, exam-oriented format that supports open book test readiness.
+Whether your experience involves commercial solar thermal installations, plumbing, hydronic heating, mechanical piping, or pool heating systems, Pass Your Plumbing Exam helps establish a focused preparation routine for the Arizona C-78 examination.
+
+Important: Online Exam Prep Course Only
+
+**THIS PACKAGE DOES NOT INCLUDE PHYSICAL COPIES OF THE REFERENCE BOOKS.**
+
+This product provides **online examination preparation only**. The six publications listed below are reference materials for studying the Arizona C-78 examination. Physical books are not included with this purchase.
+
+Candidates must obtain the three approved examination-room references separately and bring compliant copies to the testing center.
 
 ## Exam Details
 
-The Arizona C-78 Solar Plumbing, Liquid System Only commercial contractor exam is administered through PSI for the Arizona Registrar of Contractors. The exam focuses on solar plumbing systems that use liquid-based circulation and related plumbing or mechanical components. Candidates should prepare for trade knowledge, code navigation, system design awareness, installation practices, pipe trade calculations, and OSHA safety.
+The **Arizona C-78 Solar Plumbing, Liquid System Only Commercial Contractor examination** is administered through **PSI** for the **Arizona Registrar of Contractors**.
 
-The Arizona C-78 Solar Plumbing, Liquid System Only exam uses the same trade examination content as the residential R-78 Solar Plumbing, Liquid System Only and residential / commercial CR-78 Solar Plumbing, Liquid System Only classifications. Candidates should select the license classification that matches the work they plan to perform and follow the Arizona Registrar of Contractors licensing process for that classification.
+The examination evaluates trade knowledge related to commercial liquid-based solar plumbing systems, plumbing and mechanical code requirements, piping components, equipment installation, calculations, and construction safety.
 
-The exam content is connected to the approved code references and the solar plumbing study materials used for preparation. Key study areas include solar water heating systems, solar pool heating systems, plumbing systems, mechanical systems, pipe materials, pumps, valves, collectors, storage tanks, heat exchangers, controls, water circulation, piping layouts, equipment access, pressure and temperature concepts, construction safety, and basic pipe trade mathematics.
+- **Examination:** Arizona C-78 Solar Plumbing, Liquid System Only
+- **License Classification:** C-78 Commercial Contractor
+- **Licensing Authority:** Arizona Registrar of Contractors
+- **Testing Provider:** PSI
+- **Examination Format:** Open book
+- **Primary Trade Focus:** Commercial liquid-based solar plumbing systems
 
-Solar water heating questions may involve the purpose of collectors, circulation methods, storage tanks, heat transfer, temperature control, system layout, maintenance awareness, and installation practices. Candidates should understand how liquid-based solar systems use the sun’s energy to heat water or transfer heat through a piping system. System performance depends on proper design, correct component selection, reliable piping, safe equipment installation, and careful attention to operating conditions.
+The C-78 examination uses the same trade examination content as the R-78 Residential and CR-78 Residential / Commercial Solar Plumbing, Liquid System Only classifications.
 
-Solar pool heating questions may involve collector placement, pool circulation, pumps, valves, controls, system bypasses, flow requirements, freeze protection awareness, and maintenance considerations. Solar pool heating systems often connect to existing pool circulation equipment, so candidates should understand how solar heating components are integrated into liquid piping systems.
+**Major Arizona C-78 examination preparation subjects include:**
 
-## Exam Details (continued)
+- Solar water heating systems
+- Solar pool heating systems
+- Liquid-based solar thermal technology
+- Solar collectors and system circulation
+- Storage tanks and heat exchangers
+- Pumps, valves, fittings, and piping
+- Controls and temperature regulation
+- Plumbing code requirements
+- Mechanical equipment and piping
+- Pressure and temperature concepts
+- Pipe trade mathematics
+- Commercial equipment installation
+- OSHA construction safety
 
-Commercial solar plumbing questions may also involve equipment access, rooftop or exterior installations, pipe support, system protection, system controls, piping materials, heat transfer, pressure and temperature awareness, and coordination with other building systems. Plumbing and mechanical code questions may involve pipe installation, water supply concepts, equipment connections, pressure limitations, system materials, clearances, safety, hydronic-style piping, and code organization.
+**Solar Water Heating:** Candidates should understand solar collectors, water heating applications, circulation methods, storage, controls, heat transfer, and installation practices.
 
-OSHA safety questions may involve ladders, scaffolds, fall protection, personal protective equipment, tools, material handling, roof work awareness, hazard communication, and general construction jobsite safety. Solar plumbing work can involve elevated work, roof-mounted collectors, hot surfaces, pressurized systems, heavy materials, and pipe fabrication, so safety preparation is an important part of this exam.
+**Solar Pool Heating:** Preparation includes collector placement, pool circulation, pumps, bypass piping, valves, system controls, and operating considerations.
+
+**Plumbing and Mechanical Codes:** Candidates should study piping materials, equipment connections, valves, access, clearances, and applicable installation requirements.
+
+**Construction Safety:** Study rooftop work, ladders, scaffolds, fall protection, material handling, tools, and workplace hazards.
+
+Successful preparation requires both technical knowledge and familiarity with the reference publications associated with the examination.
 
 ## Open Book Test
 
-The Arizona C-78 Solar Plumbing, Liquid System Only exam is an open book test. Candidates are responsible for bringing their own approved references to the examination center. Approved reference materials may be highlighted, underlined, annotated, and indexed before the exam session begins. Candidates may not write, highlight, underline, or index inside the references during the examination session.
+The **Arizona C-78 Solar Plumbing, Liquid System Only examination is an open book test** using specifically approved references.
 
-Reference books may be tabbed or indexed with permanent tabs only. Permanent tabs are tabs that would tear the page if removed. Temporary tabs, removable sticky notes, and other removable tabs are not allowed and must be removed before the exam begins. Candidates may not bring loose papers or attached papers with the approved references.
+Candidates are responsible for bringing authorized publications to the PSI examination center and complying with applicable rules governing tabs, highlighting, annotations, indexing, binding, and permitted materials.
 
-If a candidate uses a permitted reference downloaded from the internet, the material must be bound before being brought into the testing center. A bound reference may be spiral bound or hole-punched and placed in a binder when allowed by the exam instructions. Candidates may use a silent, nonprinting, non-programmable calculator in the examination center.
+**Important examination reference rules include:**
 
-The exam-room-approved references include Code of Federal Regulations – 29 CFR Part 1926 (OSHA), International Plumbing Code (IPC), 2018, and International Mechanical Code (IMC), 2018. Mathematics for Plumbers and Pipefitters, IPT’s Pipe Trades Handbook, and Solar Water and Pool Heating Design and Installation Manual are important study references, but they are not allowed in the examination center for this exam.
+- Approved books may be highlighted, underlined, annotated, and indexed before testing.
+- Candidates may not write, highlight, underline, or add indexing during the examination.
+- Permanent tabs may be used when they comply with testing requirements.
+- Temporary removable tabs and sticky notes are prohibited.
+- Loose papers and attached supplemental sheets are not permitted.
+- Permitted downloaded references must be properly bound before entering the examination center.
+- Qualifying printed publications may use spiral binding or hole-punched pages placed in a binder.
+- A silent, nonprinting, non-programmable calculator may be used.
 
-Open book testing rewards candidates who study with the references before test day. Simply bringing the books into the testing center is not enough. Candidates should know where plumbing code provisions are located, where mechanical system requirements appear, where OSHA construction safety rules are found, and how the solar plumbing study material connects to exam topics. The study-only references help candidates build technical knowledge before the exam, even though they are not brought into the testing room.
+The three examination-room-approved references are:
+
+- **Code of Federal Regulations – 29 CFR Part 1926 (OSHA)**
+- **International Plumbing Code (IPC), 2018**
+- **International Mechanical Code (IMC), 2018**
+
+Three additional publications support technical study but are **not allowed in the examination room**: Mathematics for Plumbers and Pipefitters, IPT's Pipe Trades Handbook, and Solar Water and Pool Heating Design and Installation Manual.
+
+Open-book preparation should involve practicing with the approved references before test day. Students should understand where plumbing requirements, mechanical provisions, and OSHA safety standards are located.
+
+The International Plumbing Code supports questions involving piping, valves, fittings, equipment connections, and water supply concepts. The International Mechanical Code supports study of mechanical piping, equipment access, clearances, and heating-related systems.
+
+OSHA Part 1926 provides construction safety requirements relevant to commercial solar plumbing installations, including elevated work, roof access, material handling, and personal protective equipment.
+
+Learning how to select the appropriate publication before searching for information is an important open-book examination skill.
 
 ## Licensing Steps
 
-Arizona contractor licensing is handled by the Arizona Registrar of Contractors. A candidate pursuing the Arizona Solar Plumbing, Liquid System Only Commercial Contractor (C-78) license should begin by confirming that the C-78 commercial classification matches the type of solar plumbing and liquid system work the business intends to perform. The qualifying party must complete the examination requirements connected to the license classification.
+The **Arizona Registrar of Contractors** administers contractor licensing in Arizona. Applicants pursuing the C-78 commercial solar plumbing classification must complete the applicable examination, qualification, business, documentation, bonding, and licensing requirements.
 
-Many Arizona contractor license applicants must complete the applicable trade exam and the Arizona Statutes and Rules Training Course and Exam. The trade exam measures solar plumbing, liquid system, plumbing code, mechanical code, pipe trade, and construction safety knowledge for the license classification, while the statutes and rules requirement covers Arizona contractor law and regulatory responsibilities. Candidates should follow the Arizona Registrar of Contractors application process for the business structure, qualifying party, experience, bonding, and supporting documents that apply to the license being pursued.
+1. **Confirm the Classification:** Determine whether C-78 matches the commercial liquid-based solar plumbing services your business intends to provide.
+2. **Identify the Qualifying Party:** Establish the individual responsible for meeting applicable trade qualification and examination requirements.
+3. **Review Examination Subjects:** Study solar water heating, pool heating, piping, mechanical systems, plumbing codes, mathematics, and safety.
+4. **Begin Online Exam Preparation:** Organize preparation around the major technical subjects and applicable references.
+5. **Obtain Reference Publications:** Acquire the approved examination-room books separately from this online course.
+6. **Practice Reference Navigation:** Become familiar with the IPC, IMC, and OSHA regulations.
+7. **Schedule the Trade Examination:** Follow applicable PSI examination registration and scheduling procedures.
+8. **Complete Required Examinations:** Satisfy the trade examination and Arizona Statutes and Rules Training Course and Exam requirements when applicable.
+9. **Prepare Application Documents:** Gather qualifying-party records, business information, identification, and supporting materials.
+10. **Meet Bonding Requirements:** Complete the contractor bond obligations associated with the classification.
+11. **Submit the License Application:** Follow the Arizona Registrar of Contractors licensing procedures.
+12. **Complete State Review:** Address requests for additional documentation or corrections.
 
-A practical preparation path begins with identifying the correct classification, reviewing the exam subject areas, gathering the approved references, and setting a realistic study schedule. After preparation, the candidate schedules the trade exam through PSI and follows testing center rules for identification, reference materials, calculators, personal items, and exam-room conduct.
-
-After the required examination steps are completed, the applicant continues through the Arizona Registrar of Contractors licensing process. This may include submitting the license application, identifying the qualifying party, providing required business information, meeting bonding requirements, and satisfying other state requirements connected to the applicant and classification.
+Completing the C-78 trade examination is one component of Arizona contractor licensing. Applicants must satisfy the remaining applicable requirements before receiving a contractor license.
 
 ## State Requirements
 
-The Arizona C-78 Solar Plumbing, Liquid System Only classification is a commercial contractor classification. It is intended for contractors who perform commercial solar plumbing work involving liquid-based systems within the allowed license scope.
+The **Arizona C-78 Solar Plumbing, Liquid System Only classification** is a commercial contractor classification focused on authorized solar plumbing work involving liquid-based systems.
 
-This classification is focused on solar plumbing systems that use liquids for heat collection, transfer, circulation, storage, or delivery. Work may involve solar water heating systems, solar pool heating systems, liquid solar thermal piping, pumps, valves, collectors, controls, heat exchangers, storage tanks, and related plumbing or mechanical connections. Candidates should understand the practical tasks connected to installation, repair, maintenance awareness, layout, testing, and safe operation of these systems.
+These systems use liquid circulation for heat collection, transfer, storage, or delivery. Applications may involve commercial solar water heating, solar pool heating, and associated plumbing or mechanical equipment.
 
-Arizona issues separate contractor license classifications for commercial work, residential work, and dual residential/commercial work. The C-78 classification is the commercial solar plumbing, liquid system only contractor classification. Applicants should make sure the classification fits the type of contracting work they plan to offer before moving forward with exam preparation and licensing paperwork.
+**Important C-78 trade knowledge areas include:**
 
-Solar plumbing systems can affect water heating performance, energy use, pool heating efficiency, piping reliability, equipment protection, and customer satisfaction. Poor layout, incorrect pipe installation, improper pump selection, weak control setup, inadequate freeze protection awareness, unsafe roof work, or poor code navigation can create serious problems. Exam preparation should reflect this responsibility by reviewing solar thermal system concepts, plumbing code requirements, mechanical code requirements, pipe trade math, pipefitting knowledge, and OSHA safety.
+- Solar water heating installations
+- Solar pool heating applications
+- Liquid solar thermal piping
+- Solar collectors and equipment connections
+- Pumps, valves, and circulation
+- Storage tanks and heat exchangers
+- System controls and temperature regulation
+- Pressure and temperature awareness
+- Plumbing and mechanical system coordination
+- Commercial installation practices
+- Construction safety and roof work
+
+The **Liquid System Only** designation distinguishes the classification's focus on solar thermal plumbing systems using liquid circulation rather than photovoltaic electrical installations.
+
+Proper system installation depends on suitable equipment connections, reliable piping, component compatibility, safe working conditions, and attention to operating temperatures and pressures.
+
+Incorrect piping layouts, unsuitable pump selection, poor control arrangements, or inadequate system protection can affect solar heating performance and equipment reliability.
+
+Arizona maintains separate commercial, residential, and dual contractor classifications. C-78 applies to commercial solar plumbing, R-78 applies to residential solar plumbing, and CR-78 combines the authorized scopes of both.
+
+Applicants should select the classification that matches their planned contracting services and understand the limitations of the authorized scope.
 
 ## Reference Books
 
+The following six publications support preparation for the **Arizona C-78 Solar Plumbing, Liquid System Only Commercial Contractor Exam**. They address solar thermal installations, plumbing, mechanical systems, pipe trade mathematics, pipefitting, and construction safety.
+
+**These are reference materials only. No physical copies of books are included with this online exam prep package.**
+
 - **Code of Federal Regulations – 29 CFR Part 1926 (OSHA)**
-The construction safety reference supports study of OSHA standards used on commercial solar plumbing jobsites, including safety rules related to ladders, scaffolds, fall protection, roof work awareness, personal protective equipment, tools, equipment, material handling, and general construction hazard recognition.
+Federal construction-safety regulations addressing ladders, scaffolds, fall protection, roof work awareness, protective equipment, tools, material handling, and general jobsite hazards.
 - **International Plumbing Code (IPC), 2018**
-This plumbing code reference supports study of plumbing system requirements, water supply concepts, piping installation, pipe materials, valves, fittings, equipment connections, drainage awareness, backflow prevention concepts, and code organization.
+Plumbing code covering piping installation, water supply concepts, materials, valves, fittings, equipment connections, backflow prevention, and related requirements.
 - **International Mechanical Code (IMC), 2018**
-This mechanical code reference supports study of mechanical system requirements connected to solar liquid systems, including hydronic-style piping concepts, equipment installation, access, clearances, heating equipment, mechanical piping, and system safety provisions.
+Mechanical code covering equipment installation, access, clearances, mechanical piping, heating equipment, hydronic-style piping concepts, and system safety.
 - **Mathematics for Plumbers and Pipefitters, 8th Edition**
-This study reference supports review of plumbing and pipefitting calculations, measurements, conversions, fractions, decimals, percentages, area, volume, slopes, offsets, and practical field math used in piping work.
-- **IPT’s Pipe Trades Handbook, Robert A. Lee, 2016**
-This study reference supports review of pipe trade formulas, pipe data, fittings, layout, measurements, conversions, materials, valves, flanges, and practical pipefitting information.
+Study reference covering fractions, decimals, measurements, conversions, percentages, areas, volumes, slopes, offsets, and practical piping calculations.
+- **IPT's Pipe Trades Handbook, Robert A. Lee, 2016**
+Practical pipe-trades reference covering formulas, pipe data, fittings, layout, measurements, materials, valves, flanges, and technical information.
 - **Solar Water and Pool Heating Design and Installation Manual**
-This study reference supports review of solar water heating, solar pool heating, liquid-based solar thermal systems, collectors, pumps, valves, controls, storage tanks, heat exchangers, circulation systems, system layout, installation practices, maintenance awareness, and solar thermal design concepts.
+Solar thermal reference covering water heating, pool heating, collectors, pumps, valves, controls, storage tanks, heat exchangers, circulation systems, installation practices, and maintenance concepts.
+
+The first three references are approved for examination-room use. The remaining three support technical preparation before testing but are not permitted in the examination center.
+
+**All physical books must be obtained separately. This package is an online exam prep course only.**
 
 ## Exam Room Approved Books
 
+Only the following three publications are approved for use during the **Arizona C-78 Solar Plumbing, Liquid System Only examination**:
+
 - **Code of Federal Regulations – 29 CFR Part 1926 (OSHA)**
-Approved for use in the exam room as the construction safety reference for OSHA-related exam topics.
+Approved construction-safety reference for OSHA requirements involving commercial solar plumbing installation and jobsite safety.
 - **International Plumbing Code (IPC), 2018**
-Approved for use in the exam room as the plumbing code reference for plumbing system requirements, pipe installation, water supply concepts, valves, fittings, and related code topics.
+Approved plumbing code reference for piping, water supply, valves, fittings, equipment connections, and installation requirements.
 - **International Mechanical Code (IMC), 2018**
-Approved for use in the exam room as the mechanical code reference for mechanical piping, hydronic-style system concepts, equipment installation, and mechanical system requirements.
+Approved mechanical code reference for mechanical piping, equipment installation, hydronic-style systems, and related requirements.
+
+**Mathematics for Plumbers and Pipefitters, IPT's Pipe Trades Handbook, and Solar Water and Pool Heating Design and Installation Manual are study-only references and are not allowed in the examination room.**
+
+Candidates must bring compliant copies of approved publications according to the testing center's reference requirements. Physical books are not included with this online course.
 
 ## Test Information and Study Materials
 
-The Arizona C-78 Solar Plumbing, Liquid System Only exam is focused on commercial solar plumbing systems, code awareness, pipe trade knowledge, and safety. A strong study routine includes reviewing the approved references, reading the solar water and pool heating study material, practicing pipe trade math, learning book organization, building approved permanent tabs for exam-room references, and answering exam-style questions under timed conditions.
+The **Arizona C-78 Online Exam Prep Course** supports preparation across commercial solar plumbing, liquid-based thermal systems, plumbing codes, mechanical requirements, piping calculations, and workplace safety.
 
-Solar water heating preparation should include collector types, system circulation, storage tanks, pumps, heat exchangers, valves, controls, sensors, piping layout, system startup, maintenance awareness, and heat transfer. Candidates should understand how liquid solar systems move heat from collectors to water or other system components.
+**Solar Water Heating:** Study collector types, circulation, storage tanks, pumps, heat exchangers, controls, sensors, heat transfer, and installation practices.
 
-Solar pool heating preparation should include pool circulation systems, collector placement, flow control, valves, bypass piping, pumps, system controls, seasonal operation, maintenance, and performance considerations. Pool heating systems often require coordination with existing pool equipment, so candidates should understand how solar components are added to liquid circulation systems.
+**Solar Pool Heating:** Review collectors, pool circulation systems, pumps, valves, bypass piping, controls, flow concepts, and seasonal operating considerations.
 
-Commercial system preparation should include equipment access, roof-mounted system awareness, pipe supports, penetrations, controls, valves, storage equipment, pumps, system protection, maintenance access, and coordination with other trades. Commercial work may require additional attention to code organization, safety planning, and coordination with building mechanical systems.
+**Liquid Solar Thermal Systems:** Study the movement of heat through liquid circulation, piping arrangements, system components, and thermal storage.
 
-Plumbing code preparation should include pipe materials, fittings, valves, water supply concepts, equipment connections, protection from contamination, pressure considerations, installation requirements, and code navigation. Candidates should become comfortable using the IPC index, chapter structure, definitions, and tables.
+**Solar Collectors:** Review collector operation, placement, equipment connections, heat collection, and installation considerations.
 
-Mechanical code preparation should include mechanical equipment installation, access, clearances, hydronic-style piping concepts, heating equipment awareness, mechanical system coordination, and safety requirements. The IMC supports questions related to mechanical aspects of liquid solar thermal systems and connected equipment.
+**Circulation Systems:** Study pumps, flow paths, piping layouts, valves, circulation methods, and component coordination.
 
-Pipe trade math preparation should include fractions, decimals, measurements, conversions, offsets, area, volume, pipe length calculations, slope, pressure concepts, and layout math. Solar plumbing installers often work with piping layouts, equipment locations, fittings, and measurements, so math practice supports both exam preparation and field work.
+**Storage Tanks:** Review storage equipment, system connections, temperature considerations, and integration with solar heating components.
+
+**Heat Exchangers:** Study heat-transfer concepts and the role of heat exchangers in liquid-based solar systems.
+
+**Solar Controls:** Review sensors, control systems, temperature regulation, pump operation, and system management concepts.
+
+**Freeze Protection:** Study system protection concepts associated with temperature changes and operating conditions.
+
+**Commercial Equipment Installation:** Review equipment access, supports, roof-mounted systems, penetrations, connections, and coordination with building systems.
+
+**Plumbing Code:** Study the International Plumbing Code, 2018, including materials, fittings, valves, piping, equipment connections, and water supply requirements.
+
+**Mechanical Code:** Review the International Mechanical Code, 2018, including equipment installation, access, clearances, mechanical piping, and heating-related system concepts.
+
+**Pipe Materials:** Study piping materials, joining methods, fittings, connections, supports, and installation considerations.
+
+**Pipefitting:** Review valves, flanges, fittings, measurements, layout methods, and practical field information.
+
+**Trade Mathematics:** Practice fractions, decimals, conversions, measurements, slopes, offsets, areas, volumes, and pipe-length calculations.
+
+**Pressure and Temperature:** Review basic operating concepts and their importance to liquid solar heating performance and equipment protection.
+
+**System Layout:** Study how collectors, pumps, storage tanks, piping, controls, and connected equipment fit together.
+
+**System Startup:** Review general startup awareness, component operation, and system coordination.
+
+**Maintenance Awareness:** Study the importance of system accessibility, component condition, piping reliability, and operating performance.
+
+**Roof Work Safety:** Review elevated work, fall protection, ladders, scaffolds, equipment handling, and rooftop installation hazards.
 
 ## Test Information and Study Materials (continued)
 
-Pipefitting preparation should include pipe materials, joining methods, fittings, valves, flanges, supports, layout, measurements, and field reference data. Candidates should understand the practical pipe trade information that supports solar liquid system installation and repair.
+**OSHA Safety:** Study 29 CFR Part 1926 requirements involving protective equipment, tools, material handling, housekeeping, and jobsite hazards.
 
-OSHA Safety should be studied throughout the preparation process. Candidates should review ladder safety, scaffold safety, fall protection, roof work awareness, personal protective equipment, tool safety, material handling, hazard communication, housekeeping, and jobsite hazard recognition. Solar plumbing work may involve roof-mounted collectors, elevated work, hot surfaces, pressurized systems, pipe cutting, heavy equipment, and active construction sites, so safety knowledge is essential for both the exam and field performance.
+**Reference Navigation:** Practice selecting the appropriate approved publication and locating information through indexes, definitions, tables, and code sections.
+
+**Practice-Oriented Preparation:** Work through technical questions involving solar systems, plumbing requirements, mechanical equipment, calculations, and safety.
+
+**Balanced Study Planning:** Divide preparation into solar water heating, pool heating, plumbing, mechanical systems, pipe trade calculations, and construction safety.
+
+Consistent review helps candidates connect practical solar plumbing experience with technical codes, system operation, and examination-reference skills.
 
 ## How Pass Your Plumbing Exam Helps You Reach Your Goal
 
-Pass Your Plumbing Exam helps students prepare for the Arizona Solar Plumbing, Liquid System Only Commercial Contractor (C-78) Exam with organized study guidance, trade-focused review, code navigation support, and practice-oriented preparation. The course is designed to help candidates move through solar plumbing, plumbing code, mechanical code, pipe trade, and safety topics with structure, so preparation feels more manageable and targeted.
+Pass Your Plumbing Exam helps Arizona C-78 candidates organize commercial solar plumbing examination preparation through structured online study guidance, trade-focused review, code familiarity, and practice-oriented learning.
 
-For this exam, students need to understand solar water heating, solar pool heating, liquid solar thermal systems, piping layouts, collectors, pumps, valves, controls, heat exchangers, IPC requirements, IMC requirements, pipe trade math, pipefitting concepts, and OSHA safety. Pass Your Plumbing Exam helps organize these areas into a clear preparation path that supports exam readiness.
+**Online Exam Preparation:** Provides organized study support for the C-78 examination without including physical reference books.
 
-Open book contractor exams require more than owning the correct references. Students need to know how the approved books are arranged, how the exam topics connect to the references, and how to locate important information under time pressure. Since several trade references are study-only for this exam, candidates should use them before test day to build technical solar plumbing, pipe math, and pipefitting knowledge.
+**Solar Water Heating Review:** Reinforces collector operation, storage, pumps, controls, heat exchangers, and liquid circulation.
 
-The course also helps students build confidence through repeated review and a more practical study routine. It does not replace hands-on solar plumbing experience, and it does not guarantee a passing score, license approval, or any specific outcome. It is built to help students prepare with better organization, stronger topic awareness, and more confidence as they approach the Arizona C-78 trade exam.
+**Solar Pool Heating Preparation:** Supports review of collectors, pool circulation, bypass piping, valves, controls, and heating-system connections.
+
+**Plumbing Code Familiarity:** Encourages study of the International Plumbing Code and its relationship to solar plumbing installations.
+
+**Mechanical Code Preparation:** Supports familiarity with mechanical piping, heating equipment, system access, and installation requirements.
+
+**Pipe Trade Knowledge:** Reinforces fittings, materials, layout, measurements, and practical piping concepts.
+
+**Trade Mathematics:** Encourages review of conversions, measurements, slopes, offsets, areas, volumes, and calculations.
+
+**Safety Awareness:** Supports study of OSHA construction requirements, roof work, fall protection, and equipment handling.
+
+**Reference Navigation:** Helps students become familiar with the three approved examination-room references while using the remaining publications for technical study.
+
+**Confidence-Building Structure:** Encourages consistent preparation, repeated review, and greater familiarity with examination subjects.
+
+The online format supports commercial solar plumbing contractors, qualifying parties, solar water heating installers, solar pool heating professionals, plumbers, pipefitters, mechanical piping specialists, supervisors, and business owners preparing around existing work responsibilities.
+
+Pass Your Plumbing Exam provides structured preparation without guaranteeing a passing score, contractor licensing approval, or any specific examination result.
+
+### Is this an online exam prep course or a physical book package?
+
+**This is an online exam prep course only. No physical copies of reference books are included.** Candidates must obtain the required examination references separately.
 
 ### What is the Arizona C-78 Solar Plumbing, Liquid System Only exam?
 
-The Arizona C-78 exam is the trade exam for candidates pursuing the Arizona commercial solar plumbing, liquid system only contractor classification. It covers solar water heating, solar pool heating, plumbing code, mechanical code, pipe trade knowledge, and OSHA safety.
+It is the trade examination associated with Arizona's commercial solar plumbing classification for liquid-based systems. Preparation covers solar water heating, pool heating, plumbing, mechanical systems, piping, calculations, and safety.
 
-## Is the Arizona C-78 exam open book?
+### Is the Arizona C-78 examination open book?
 
-Yes. The Arizona C-78 Solar Plumbing, Liquid System Only exam is an open book test. Candidates may bring approved references into the testing center, but the books must follow exam-room rules for highlighting, annotations, indexing, permanent tabs, and permitted materials.
+Yes. Candidates may use approved references during the examination according to the testing provider's rules.
 
-### Which books are approved for the C-78 exam room?
+## Which books are approved for the C-78 examination room?
 
-The exam-room-approved references include Code of Federal Regulations – 29 CFR Part 1926 (OSHA), International Plumbing Code (IPC), 2018, and International Mechanical Code (IMC), 2018.
+The approved references are OSHA 29 CFR Part 1926, International Plumbing Code 2018, and International Mechanical Code 2018.
 
-### Are all listed references allowed in the exam room?
+### Are all six listed publications permitted in the exam room?
 
-No. Mathematics for Plumbers and Pipefitters, IPT’s Pipe Trades Handbook, and Solar Water and Pool Heating Design and Installation Manual are study references and are not allowed in the examination center.
+No. Mathematics for Plumbers and Pipefitters, IPT's Pipe Trades Handbook, and Solar Water and Pool Heating Design and Installation Manual are study-only references.
 
-### What subjects should I study for the C-78 exam?
+### What does Liquid System Only mean?
 
-Candidates should study solar water heating, solar pool heating, liquid solar thermal systems, plumbing code requirements, mechanical code requirements, pumps, valves, piping, collectors, heat exchangers, pipe trade math, pipefitting concepts, and OSHA safety.
+It refers to solar systems using liquid circulation for heat collection, transfer, storage, or delivery, including solar water heating and solar pool heating rather than photovoltaic electrical systems.
 
-### What work is included in the C-78 classification?
+### Does the course cover solar water and pool heating?
 
-The C-78 classification is for commercial solar plumbing work involving liquid-based systems. It is focused on solar water heating, solar pool heating, liquid circulation systems, and related plumbing or mechanical components within the allowed license scope.
-
-### What does “Liquid System Only” mean?
-
-“Liquid System Only” means the classification is focused on solar systems that use liquid circulation for heat collection, transfer, storage, or delivery. This includes solar water heating and solar pool heating systems rather than photovoltaic electrical systems.
+Yes. Preparation includes collectors, piping, pumps, valves, circulation, storage, heat exchangers, controls, and installation concepts.
 
 ### What is the difference between C-78, R-78, and CR-78?
 
-C-78 is the commercial solar plumbing, liquid system only classification, R-78 is the residential classification, and CR-78 is the dual residential / commercial classification that combines the allowed scopes of both.
+C-78 applies to commercial solar plumbing, R-78 applies to residential work, and CR-78 combines the authorized scopes of both classifications.
 
-### Can I use temporary tabs in my books during the exam?
+### Does the course cover plumbing mathematics?
 
-No. Temporary tabs are not allowed. Approved references may be tabbed or indexed with permanent tabs only, and removable notes or tabs must be removed before the exam begins.
+Yes. Preparation includes measurements, conversions, offsets, slopes, areas, volumes, and practical pipe trade calculations.
 
-## Who should take this online exam prep course?
+### Are physical reference books included?
 
-The course is intended for candidates preparing for the Arizona Solar Plumbing, Liquid System Only Commercial Contractor (C-78) Exam, including qualifying parties, commercial solar plumbing contractors, solar water heating installers, solar pool heating professionals, plumbers, pipefitters, supervisors, project managers, and business owners.
+**No. This online exam prep package does not include physical copies of any listed reference books.**
 
-### Does this course guarantee that I will pass the exam?
+### Can temporary tabs be used during the examination?
 
-No. This course does not guarantee a passing score, license approval, or any specific exam outcome. It is designed to help students prepare through organized review, trade-focused study, code navigation, and open book practice.
+No. Temporary removable tabs are prohibited. Permanent tabs may be used when they comply with examination requirements.
 
-### Why is online exam prep helpful for this solar plumbing exam?
+### Who should take this online exam prep course?
 
-Online exam prep helps students study with structure. It supports review of solar water heating, solar pool heating, IPC, IMC, OSHA safety, pipe trade math, and exam-style preparation so candidates can approach the open book test with better organization.
+The course is intended for qualifying parties, commercial solar plumbing contractors, solar water heating installers, solar pool heating professionals, plumbers, pipefitters, supervisors, project managers, and business owners pursuing Arizona C-78 licensing.
+
+### Does completing the course automatically provide a contractor license?
+
+No. Applicants must complete the applicable Arizona Registrar of Contractors examination, qualification, application, bonding, and licensing requirements.
+
+### Does Pass Your Plumbing Exam guarantee a passing score?
+
+No. The course supports organized trade study, code familiarity, reference navigation, and examination preparation. Results depend on individual knowledge, experience, and preparation.
 
 ## How does the Solar Plumbing, Liquid System Only Commercial Contractor (C-78) exam work?
 

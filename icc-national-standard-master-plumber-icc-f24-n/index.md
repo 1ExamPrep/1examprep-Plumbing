@@ -3,26 +3,26 @@ title: ICC National Standard Master Plumber (ICC F24-N) Exam Prep
 url: https://passyourplumbingexam.com/icc-national-standard-master-plumber-icc-f24-n/
 updated: 2026-12-07
 site: Pass Your Plumbing Exam
-description: National Standard Master Plumber (ICC F24-N) exam prep for ICC national plumbing exams: 7 options from $79.99 to $540, including books and courses rental.
+description: National Standard Master Plumber (ICC F24-N) exam prep for ICC national plumbing exams: 1 option at $290, including online exam prep course. One-click.
 ---
 
 [All states](https://passyourplumbingexam.com/) /[ICC national plumbing exams](https://passyourplumbingexam.com/icc-journeyman-plumber-with-gas-icc-g28-n/) /National Standard Master Plumber (ICC F24-N)
 
 # ICC national plumbing exams National Standard Master Plumber (ICC F24-N) exam prep
 
-The ICC national plumbing exams National Standard Master Plumber (ICC F24-N) license comes from the International Code Council (ICC), for the city or state that accepts the exam. Here are 7 packages, from $79.99 to $540, each with one-click checkout.
-See the packages
+The ICC national plumbing exams National Standard Master Plumber (ICC F24-N) license comes from the International Code Council (ICC), for the city or state that accepts the exam. We carry one package for it, at $290, with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
+See the package
 PackagesCompareHow the exam worksFAQSources
 
 Quick facts
 
 Price range
 
-$79.99 to $540
+$290
 
 Options
 
-7
+1
 
 Licensed by
 
@@ -31,29 +31,21 @@ ICC, exams by Pearson VUE
 Book rule
 
 Open book
-See the packages
+See the package
 Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 7 options for the National Standard Master Plumber (ICC F24-N) exam, from $79.99 to $540.
+- 1 option for the National Standard Master Plumber (ICC F24-N) exam, at $290.
 - ICC national standard plumber exams (G24, G25, G27, G28 and the F series) are used by many cities and counties that license plumbers.
 - ICC inspector and plans examiner certifications (P1, P2, P3) are open book on the code editions listed in the exam bulletin.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
 Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
-## 7 National Standard Master Plumber (ICC F24-N) packages
+## 1 National Standard Master Plumber (ICC F24-N) package
 
 Buy now adds the item to your cart and opens secure checkout at 1 Exam Prep. Details shows the full description first.
-
-Online Practice Questions
-[ICC F24 National Standard Master Plumber Prep Exam - Online Practice Questions](https://passyourplumbingexam.com/icc-national-standard-master-plumber-icc-f24-n/online-practice-exams/)
-
-Online practice questions with explanations.
-
-$79.99 (was $120) Save 33%
-[Buy now](https://1examprep.com/cart/46468062642233:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/icc-national-standard-master-plumber-icc-f24-n/online-practice-exams/)
 
 Online Exam Prep Course
 [ICC F24 National Standard Master Plumber Exam Prep Package](https://passyourplumbingexam.com/icc-national-standard-master-plumber-icc-f24-n/online-course/)
@@ -63,58 +55,12 @@ A self-study online course built around the exam.
 $290 (was $325) Save 11%
 [Buy now](https://1examprep.com/cart/31670020997177:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/icc-national-standard-master-plumber-icc-f24-n/online-course/)
 
-Online Exam Prep Course
-[ICC National Standard Master Plumber - F24-N - Online Exam Prep](https://passyourplumbingexam.com/icc-national-standard-master-plumber-icc-f24-n/online-course-2/)
-
-A self-study online course built around the exam.
-
-$295 (was $395) Save 25%  to $395
-[Buy now](https://1examprep.com/cart/46268690858041:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/icc-national-standard-master-plumber-icc-f24-n/online-course-2/)
-
-Live Virtual Training
-[ICC National Standard Master Plumber F24-N Exam Prep - Live Virtual + Self Study Training](https://passyourplumbingexam.com/icc-national-standard-master-plumber-icc-f24-n/live-training/)
-
-Live virtual classes with an instructor plus the self-study course.
-
-$395 (was $595) Save 34%
-[Buy now](https://1examprep.com/cart/46265486311481:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/icc-national-standard-master-plumber-icc-f24-n/live-training/)
-
-Complete Book Package
-[ICC National Standard Master Plumber - F24-N Exam Book Package](https://passyourplumbingexam.com/icc-national-standard-master-plumber-icc-f24-n/book-package/)
-
-Every reference book the exam is written to, new and unmarked.
-
-$129 (was $229) Save 44%
-[Buy now](https://1examprep.com/cart/46178745581625:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/icc-national-standard-master-plumber-icc-f24-n/book-package/)
-
-Highlighted and Tabbed Books
-[ICC National Standard Master Plumber - F24-N Highlighted & Tabbed Book Package](https://passyourplumbingexam.com/icc-national-standard-master-plumber-icc-f24-n/highlighted-tabbed/)
-
-The reference books already highlighted and tabbed.
-
-$245 (was $445) Save 45%
-[Buy now](https://1examprep.com/cart/46179753525305:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/icc-national-standard-master-plumber-icc-f24-n/highlighted-tabbed/)
-
-Books and Courses Rental
-[ICC National Standard Master Plumber - F24-N - Books & Courses Rental Package](https://passyourplumbingexam.com/icc-national-standard-master-plumber-icc-f24-n/rental-package/)
-
-Rental books plus the online course.
-
-$540 (was $840) Save 36%  to $640
-[Buy now](https://1examprep.com/cart/46268691087417:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/icc-national-standard-master-plumber-icc-f24-n/rental-package/)
-
 ## How do the National Standard Master Plumber (ICC F24-N) options compare?
 
 Prices are the starting price for each option; some offer add-ons at checkout.
 
 Option | What you get | Price
-[Online Practice Questions](https://passyourplumbingexam.com/icc-national-standard-master-plumber-icc-f24-n/online-practice-exams/) | online practice questions with explanations | $79.99
 [Online Exam Prep Course](https://passyourplumbingexam.com/icc-national-standard-master-plumber-icc-f24-n/online-course/) | a self-study online course built around the exam | $290
-[Online Exam Prep Course](https://passyourplumbingexam.com/icc-national-standard-master-plumber-icc-f24-n/online-course-2/) | a self-study online course built around the exam | $295
-[Live Virtual Training](https://passyourplumbingexam.com/icc-national-standard-master-plumber-icc-f24-n/live-training/) | live virtual classes with an instructor plus the self-study course | $395
-[Complete Book Package](https://passyourplumbingexam.com/icc-national-standard-master-plumber-icc-f24-n/book-package/) | every reference book the exam is written to, new and unmarked | $129
-[Highlighted and Tabbed Books](https://passyourplumbingexam.com/icc-national-standard-master-plumber-icc-f24-n/highlighted-tabbed/) | the reference books already highlighted and tabbed | $245
-[Books and Courses Rental](https://passyourplumbingexam.com/icc-national-standard-master-plumber-icc-f24-n/rental-package/) | rental books plus the online course | $540
 
 ## How does the National Standard Master Plumber (ICC F24-N) exam work?
 
@@ -125,13 +71,13 @@ The National Standard Master Plumber (ICC F24-N) license comes from the Internat
 
 ### Which National Standard Master Plumber (ICC F24-N) option should I choose?
 
-The Online Practice Questions at $79.99 is the lightest way into the National Standard Master Plumber (ICC F24-N) exam: online practice questions with explanations. Highlighted and Tabbed Books at $245 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $295 adds timed practice you can run on a phone between jobs. Live Virtual Training at $395 suits people who learn better with an instructor and a fixed schedule. The Books and Courses Rental at $540 is the most complete option: rental books plus the online course.
+The Online Exam Prep Course at $290 is the lightest way into the National Standard Master Plumber (ICC F24-N) exam: a self-study online course built around the exam. The Online Exam Prep Course at $290 adds timed practice you can run on a phone between jobs. Candidates who fail usually run out of time rather than knowledge, so pick the option that gets you fastest through the references, and call (877) 775-9400 if you are unsure.
 
 ## National Standard Master Plumber (ICC F24-N) exam questions
 
 ### How much does National Standard Master Plumber (ICC F24-N) exam prep cost?
 
-National Standard Master Plumber (ICC F24-N) exam prep runs from $79.99 to $540 across 7 options: Online Practice Questions $79.99; Online Exam Prep Course $290; Online Exam Prep Course $295; Live Virtual Training $395; Complete Book Package $129; Highlighted and Tabbed Books $245; and 1 more.
+National Standard Master Plumber (ICC F24-N) exam prep runs at $290 across 1 option: Online Exam Prep Course $290.
 
 ### Is the National Standard Master Plumber (ICC F24-N) exam open book?
 

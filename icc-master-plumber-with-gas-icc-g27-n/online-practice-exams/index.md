@@ -241,8 +241,6 @@ Study by official content area, devote substantial time to Administration Genera
 
 Online practice questions help reinforce plumbing and fuel-gas code knowledge, identify weaker subjects, improve plan-reading skills, and develop faster navigation between the 2018 IPC and 2018 IFGC.
 
-**Are you ready for the SEO metadata?**
-
 ## ICC G27 National Standard Master Plumber with Gas Exam - Online Practice Questions
 
 Prepare for the **ICC G27 National Standard Master Plumber with Gas exam** with online practice questions designed to strengthen plumbing and fuel-gas code knowledge, improve plan-reading skills, and build faster reference-navigation habits. This preparation product includes **3 months of access**, giving you time to study the major plumbing and gas subjects covered on the examination while working with the **2018 International Plumbing Code** and **2018 International Fuel Gas Code**.

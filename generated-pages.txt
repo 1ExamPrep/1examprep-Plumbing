@@ -667,11 +667,6 @@ pennsylvania-reading-master-plumber-icc-g24-n/online-course
 pennsylvania-reading-master-plumber-icc-g24-n/book-package
 pennsylvania-reading-master-plumber-icc-g24-n/highlighted-tabbed
 pennsylvania-reading-master-plumber-icc-g24-n/rental-package
-pennsylvania-reading-national-standard-master-plumber-icc-f24-n
-pennsylvania-reading-national-standard-master-plumber-icc-f24-n/online-course
-pennsylvania-reading-national-standard-master-plumber-icc-f24-n/book-package
-pennsylvania-reading-national-standard-master-plumber-icc-f24-n/highlighted-tabbed
-pennsylvania-reading-national-standard-master-plumber-icc-f24-n/rental-package
 rhode-island-journeyman-plumber
 rhode-island-journeyman-plumber/study-guide
 rhode-island-journeyman-plumber/study-guide-course
@@ -899,13 +894,7 @@ icc-master-plumber-with-gas-icc-g27-n/book-package
 icc-master-plumber-with-gas-icc-g27-n/highlighted-tabbed
 icc-master-plumber-with-gas-icc-g27-n/rental-package
 icc-national-standard-master-plumber-icc-f24-n
-icc-national-standard-master-plumber-icc-f24-n/online-practice-exams
 icc-national-standard-master-plumber-icc-f24-n/online-course
-icc-national-standard-master-plumber-icc-f24-n/online-course-2
-icc-national-standard-master-plumber-icc-f24-n/live-training
-icc-national-standard-master-plumber-icc-f24-n/book-package
-icc-national-standard-master-plumber-icc-f24-n/highlighted-tabbed
-icc-national-standard-master-plumber-icc-f24-n/rental-package
 icc-national-standard-master-plumber-with-gas-icc-f27-n
 icc-national-standard-master-plumber-with-gas-icc-f27-n/online-course
 icc-commercial-plumbing-inspector-icc-p2

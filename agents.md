@@ -6,7 +6,7 @@ Last updated: 2026-12-07
 
 ## What this site is
 
-Pass Your Plumbing Exam sells exam preparation for 161 plumber, plumbing contractor and plumbing inspector licenses, grouped by state, plus ICC national plumbing exams and code books. Orders are processed, shipped and supported by 1 Exam Prep (https://1examprep.com).
+Pass Your Plumbing Exam sells exam preparation for 160 plumber, plumbing contractor and plumbing inspector licenses, grouped by state, plus ICC national plumbing exams and code books. Orders are processed, shipped and supported by 1 Exam Prep (https://1examprep.com).
 
 ## How it is organised
 

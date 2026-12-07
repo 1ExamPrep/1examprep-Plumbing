@@ -126,8 +126,6 @@ Georgia reference lists for several divisions include a candidate notice stating
 
 The NASCLA store listing for the Georgia Construction Industry Licensing Board 5th Edition shows ISBN **978-1-934234-44-0**.
 
-**Are you ready for the SEO metadata?**
-
 ## How does the Business and Law (NASCLA) exam work?
 
 The Business and Law (NASCLA) license comes from the Georgia State Construction Industry Licensing Board, Division of Master Plumbers and Journeyman Plumbers. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.

@@ -135,7 +135,7 @@ Ultimately, choosing the right IPC plumbing exam study guide boils down to what 
 Ready to study?
 Find your state and license, then choose a package.
 
-Exam prep for 161 plumbing licenses in 46 states and DC.
+Exam prep for 160 plumbing licenses in 46 states and DC.
 [Find my license](https://passyourplumbingexam.com/#states)
 
 ## Keep reading

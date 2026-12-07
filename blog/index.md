@@ -17,7 +17,7 @@ This blog has study plans, state licensing rules and exam strategy for plumbing 
 
 - 8 posts so far, written for plumber, plumbing contractor and inspector candidates.
 - Topics: alabama plumbing exam, ipc, ipc and upc, journeyman plumber, licensing exam prep, master plumber, plumbing candidates, plumbing codes.
-- Exam prep for 161 plumbing licenses in 46 states and DC, with every rule linked to the board that sets it.
+- Exam prep for 160 plumbing licenses in 46 states and DC, with every rule linked to the board that sets it.
 - New posts appear in the RSS feed at /blog/feed.xml the moment they are published.
 
 Updated December 7, 2026 · prices checked against the 1 Exam Prep store

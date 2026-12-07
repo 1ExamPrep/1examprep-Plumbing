@@ -1,6 +1,6 @@
 # Pass Your Plumbing Exam
 
-> Exam prep for 161 plumber, plumbing contractor and plumbing inspector licenses in 46 states and Washington DC, plus ICC national plumbing exams and plumbing code books. 749 products: online courses, reference book packages, highlighted books, rentals, combos and The 1 Package. Buy buttons go straight to checkout; orders are fulfilled by 1 Exam Prep. Phone (877) 775-9400, email sales@1examprep.com.
+> Exam prep for 160 plumber, plumbing contractor and plumbing inspector licenses in 46 states and Washington DC, plus ICC national plumbing exams and plumbing code books. 739 products: online courses, reference book packages, highlighted books, rentals, combos and The 1 Package. Buy buttons go straight to checkout; orders are fulfilled by 1 Exam Prep. Phone (877) 775-9400, email sales@1examprep.com.
 
 ## How the site is organised
 
@@ -258,7 +258,6 @@
 - [Journeyman Plumber](https://passyourplumbingexam.com/pennsylvania-journeyman-plumber/index.md): 5 options from $59.99
 - [Reading Journeyman Plumber (ICC G25-N)](https://passyourplumbingexam.com/pennsylvania-reading-journeyman-plumber-icc-g25-n/index.md): 4 options from $129
 - [Reading Master Plumber (ICC G24-N)](https://passyourplumbingexam.com/pennsylvania-reading-master-plumber-icc-g24-n/index.md): 4 options from $129
-- [Reading National Standard Master Plumber (ICC F24-N)](https://passyourplumbingexam.com/pennsylvania-reading-national-standard-master-plumber-icc-f24-n/index.md): 4 options from $129
 
 ## Rhode Island
 
@@ -354,7 +353,7 @@
 - [National Standard Journeyman Plumber (ICC F25-N)](https://passyourplumbingexam.com/icc-national-standard-journeyman-plumber-icc-f25-n/index.md): 1 option from $290
 - [Master Plumber (ICC G24-N)](https://passyourplumbingexam.com/icc-master-plumber-icc-g24-n/index.md): 7 options from $79.99
 - [Master Plumber with Gas (ICC G27-N)](https://passyourplumbingexam.com/icc-master-plumber-with-gas-icc-g27-n/index.md): 7 options from $79.99
-- [National Standard Master Plumber (ICC F24-N)](https://passyourplumbingexam.com/icc-national-standard-master-plumber-icc-f24-n/index.md): 7 options from $79.99
+- [National Standard Master Plumber (ICC F24-N)](https://passyourplumbingexam.com/icc-national-standard-master-plumber-icc-f24-n/index.md): 1 option from $290
 - [National Standard Master Plumber with Gas (ICC F27-N)](https://passyourplumbingexam.com/icc-national-standard-master-plumber-with-gas-icc-f27-n/index.md): 1 option from $409
 - [Commercial Plumbing Inspector (ICC P2)](https://passyourplumbingexam.com/icc-commercial-plumbing-inspector-icc-p2/index.md): 6 options from $79.99
 - [Plumbing Plans Examiner (ICC P3)](https://passyourplumbingexam.com/icc-plumbing-plans-examiner-icc-p3/index.md): 6 options from $79.99

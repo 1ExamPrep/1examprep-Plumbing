@@ -145,7 +145,6 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 
 - [Reading Journeyman Plumber (ICC G25-N)](https://passyourplumbingexam.com/pennsylvania-reading-journeyman-plumber-icc-g25-n/)
 - [Reading Master Plumber (ICC G24-N)](https://passyourplumbingexam.com/pennsylvania-reading-master-plumber-icc-g24-n/)
-- [Reading National Standard Master Plumber (ICC F24-N)](https://passyourplumbingexam.com/pennsylvania-reading-national-standard-master-plumber-icc-f24-n/)
 
 ### Other states
 
