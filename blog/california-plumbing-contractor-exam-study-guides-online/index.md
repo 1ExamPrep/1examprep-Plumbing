@@ -1,7 +1,7 @@
 ---
 title: California Plumbing Contractor Exam Study Guides Online
 url: https://passyourplumbingexam.com/blog/california-plumbing-contractor-exam-study-guides-online/
-updated: 2026-12-07
+updated: 2026-12-09
 site: Pass Your Plumbing Exam
 description: Find the best California plumbing contractor exam study guides online including Pass Your Plumbing Exam's comprehensive materials for exam success.
 ---
@@ -21,7 +21,7 @@ If you’re on the hunt for California plumbing contractor exam study guides, yo
 - Price and convenience differ, Pass Your Plumbing Exam strikes a balance between professional quality and self-paced learning for about $300-$450.
 - Alternative resources like ICC Safe and Plumbers Training Institute cater to specific needs such as access to official codes or broader trade knowledge.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 
 <style>.bh{max-width:1400px;margin:0 auto;padding:0 16px;color:#0f1c46;line-height:1.7;font-size:17px}.bh *{box-sizing:border-box}.bh-card{background:#fff;border:1px solid #e3e6ec;border-radius:12px;padding:24px;margin:0 0 18px}.bh-card--accent{border-left:5px solid #f5b800;background:#fffdf5}.bh-card--navy{background:#0f1c46;color:#fff;border-color:#0f1c46}.bh-card--navy a{color:#f5b800}.bh h1{font-size:clamp(26px,4vw,38px);line-height:1.2;margin:0 0 14px}.bh h2{font-size:clamp(21px,3vw,27px);line-height:1.25;margin:0 0 12px}.bh h3{font-size:19px;margin:18px 0 8px}.bh p{margin:0 0 14px}.bh ul,.bh ol{padding-left:22px;margin:0 0 14px}.bh li{margin-bottom:7px}.bh a{color:#1f7a99;font-weight:600}.bh table{width:100%;border-collapse:collapse;margin:0 0 16px;font-size:16px}.bh th{background:#0f1c46;color:#fff;text-align:left;padding:11px;border:1px solid #e3e6ec}.bh td{padding:11px;border:1px solid #e3e6ec}.bh tbody tr:nth-child(even){background:#f6f7f9} @media(max-width:600px){.bh-card{padding:18px}.bh{font-size:16px}}.bh-faq{margin:0 0 22px}.bh-faq h1,.bh-faq h2{color:#0f1c46;margin:0 0 16px}.bh-faq__item{background:#fff;border:1px solid #e3e6ec;border-radius:12px;margin:0 0 10px;overflow:hidden}.bh-faq__q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;background:none;border:0;padding:16px 18px;text-align:left;font:inherit;font-weight:700;color:#0f1c46;cursor:pointer}.bh-faq__q::after{content:"+";font-size:24px;line-height:1;color:#f5b800;transition:transform.25s;flex:0 0 auto}.bh-faq__item.is-open.bh-faq__q::after{transform:rotate(45deg)}.bh-faq__a{display:grid;grid-template-rows:0fr;transition:grid-template-rows.3s ease}.bh-faq__a>div{overflow:hidden;padding:0 18px;color:#0f1c46}.bh-faq__a p{margin:0 0 12px}.bh-faq__item.is-open.bh-faq__a{grid-template-rows:1fr}.bh-faq__item.is-open.bh-faq__a>div{padding:0 18px 16px}.bh-faq--static.bh-faq__q{cursor:default}.bh-faq--static.bh-faq__q::after{display:none}.bh-takeaways li{margin-bottom:10px}.bh-takeaways li::marker{color:#f5b800;font-weight:700}.bh-video__frame{position:relative;width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#000;margin:0 0 18px}.bh-video__frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 
@@ -144,6 +144,14 @@ Exam prep for 160 plumbing licenses in 46 states and DC.
 ## Keep reading
 
 [
+Starting Your Plumbing Exam Preparation: Costs a
+
+December 9, 2026 10 min read
+
+## Starting Your Plumbing Exam Preparation: Costs and Tips
+
+Getting started with plumbing exam prep is both exciting and essential for those looking to earn their plumbing license. Preparation costs vary widely due to the different kinds of study materials and licenses available. Basic study guides may only cost around $100, while full prep packages includin
+](https://passyourplumbingexam.com/blog/starting-your-plumbing-exam-preparation/) · [
 Selecting the Ideal Plumbing Exam Study Courses
 
 December 7, 2026 9 min read
@@ -159,15 +167,7 @@ December 4, 2026 8 min read
 ## How to Buy Plumbing Exam Study Materials and Courses from Pass Your Plumbing Exam
 
 Planning to buy study materials and courses for your plumbing exam? Knowing what to expect can make a big difference in your prep journey. Costs typically range from $70 to over $600, based on what you buy and which plumbing license you’re preparing for. Entry-level plumber licenses usually cost les
-](https://passyourplumbingexam.com/blog/how-to-buy-plumbing-exam-materials-courses/) · [
-What Topics Do Plumbing Inspector Exam Study Gui
-
-December 2, 2026 9 min read
-
-## What Topics Do Plumbing Inspector Exam Study Guides Usually Cover?
-
-If you're gearing up to take a plumbing inspector licensing exam, understanding what your study guide should cover is a key first step. Typically, these guides focus on essential plumbing codes such as the Uniform Plumbing Code (UPC) or International Plumbing Code (IPC), as well as inspection proced
-](https://passyourplumbingexam.com/blog/plumbing-inspector-exam-study-guide-topics/)
+](https://passyourplumbingexam.com/blog/how-to-buy-plumbing-exam-materials-courses/)
 
 ---
 

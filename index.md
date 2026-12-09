@@ -1,7 +1,7 @@
 ---
 title: Plumbing Exam Prep by State | Pass Your Plumbing Exam
 url: https://passyourplumbingexam.com/
-updated: 2026-12-07
+updated: 2026-12-09
 site: Pass Your Plumbing Exam
 description: Plumbing exam prep for 160 licenses in 46 states and DC: 2026 study guides on the 2024 IPC or UPC, tabbed code books, courses and ICC exam prep.
 ---
@@ -31,7 +31,7 @@ Tap your state. Each state page names the board that licenses plumbers, explains
 - Some states, such as Kansas, Missouri, Pennsylvania and Wyoming, leave plumber licensing to cities, which often use ICC exams.
 - Every Buy now button goes straight to secure checkout at our fulfillment center, 1 Exam Prep.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 
 ## What do plumbers buy most?
 
@@ -280,7 +280,7 @@ Buy now opens secure checkout at 1 Exam Prep. Books ship free and online courses
 
 Study plans and plumbing licensing news, each post checked against the board that sets the rule.
 
-[December 7, 2026**Selecting the Ideal Plumbing Exam Study Courses and Packages** Preparing for your plumbing license exam means choosing the right study course or package that fits your exam type, learning style, and budget.](https://passyourplumbingexam.com/blog/selecting-ideal-plumbing-exam-study-courses-packages/) · [December 4, 2026**How to Buy Plumbing Exam Study Materials and Courses from Pass Your Plumbing Exam** Planning to buy study materials and courses for your plumbing exam? Knowing what to expect can make a big difference in your prep journey. Costs.](https://passyourplumbingexam.com/blog/how-to-buy-plumbing-exam-materials-courses/) · [December 2, 2026**What Topics Do Plumbing Inspector Exam Study Guides Usually Cover?** If you're gearing up to take a plumbing inspector licensing exam, understanding what your study guide should cover is a key first step. Typically.](https://passyourplumbingexam.com/blog/plumbing-inspector-exam-study-guide-topics/)
+[December 9, 2026**Starting Your Plumbing Exam Preparation: Costs and Tips** Getting started with plumbing exam prep is both exciting and essential for those looking to earn their plumbing license. Preparation costs vary.](https://passyourplumbingexam.com/blog/starting-your-plumbing-exam-preparation/) · [December 7, 2026**Selecting the Ideal Plumbing Exam Study Courses and Packages** Preparing for your plumbing license exam means choosing the right study course or package that fits your exam type, learning style, and budget.](https://passyourplumbingexam.com/blog/selecting-ideal-plumbing-exam-study-courses-packages/) · [December 4, 2026**How to Buy Plumbing Exam Study Materials and Courses from Pass Your Plumbing Exam** Planning to buy study materials and courses for your plumbing exam? Knowing what to expect can make a big difference in your prep journey. Costs.](https://passyourplumbingexam.com/blog/how-to-buy-plumbing-exam-materials-courses/)
 [See every post](https://passyourplumbingexam.com/blog/)
 
 ## What do people ask before buying?
@@ -323,7 +323,7 @@ Books ship free from our fulfillment center, 1 Exam Prep, by USPS Media Mail. On
 - [IAPMO: Uniform Plumbing Code](https://www.iapmo.org/)
 - [International Code Council: certification exams](https://www.iccsafe.org/professional-development/certification/)
 
-Licensing facts checked against these pages; last updated December 7, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
 
 ## Your exam date is not moving. *Start today.*
 

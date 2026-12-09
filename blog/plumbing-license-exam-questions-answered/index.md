@@ -1,7 +1,7 @@
 ---
 title: Plumbing License Exam: 15 Common Questions Answered
 url: https://passyourplumbingexam.com/blog/plumbing-license-exam-questions-answered/
-updated: 2026-12-07
+updated: 2026-12-09
 site: Pass Your Plumbing Exam
 description: Plumbing license answers: how hard the journeyman and master exams are, costs, hours, requirements, online options, the IPC and UPC, and how to pass.
 ---
@@ -22,7 +22,7 @@ How hard is the plumbing license exam, what does a plumbing license cost and how
 - Expect about four to five years of supervised work for a journeyman license and more for a master.
 - Some plumbing exams are open book and some are closed book, so check your bulletin before you study.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 
 A plumbing license takes years of supervised work and a written exam, usually on the International Plumbing Code (IPC) or the Uniform Plumbing Code (UPC). Most states license journeyman and master plumbers through a state board, while a few leave it to cities. Here are straight answers to the 15 questions plumbers search most.
 
@@ -159,6 +159,14 @@ Exam prep for 160 plumbing licenses in 46 states and DC.
 ## Keep reading
 
 [
+Starting Your Plumbing Exam Preparation: Costs a
+
+December 9, 2026 10 min read
+
+## Starting Your Plumbing Exam Preparation: Costs and Tips
+
+Getting started with plumbing exam prep is both exciting and essential for those looking to earn their plumbing license. Preparation costs vary widely due to the different kinds of study materials and licenses available. Basic study guides may only cost around $100, while full prep packages includin
+](https://passyourplumbingexam.com/blog/starting-your-plumbing-exam-preparation/) · [
 Selecting the Ideal Plumbing Exam Study Courses
 
 December 7, 2026 9 min read
@@ -174,15 +182,7 @@ December 4, 2026 8 min read
 ## How to Buy Plumbing Exam Study Materials and Courses from Pass Your Plumbing Exam
 
 Planning to buy study materials and courses for your plumbing exam? Knowing what to expect can make a big difference in your prep journey. Costs typically range from $70 to over $600, based on what you buy and which plumbing license you’re preparing for. Entry-level plumber licenses usually cost les
-](https://passyourplumbingexam.com/blog/how-to-buy-plumbing-exam-materials-courses/) · [
-What Topics Do Plumbing Inspector Exam Study Gui
-
-December 2, 2026 9 min read
-
-## What Topics Do Plumbing Inspector Exam Study Guides Usually Cover?
-
-If you're gearing up to take a plumbing inspector licensing exam, understanding what your study guide should cover is a key first step. Typically, these guides focus on essential plumbing codes such as the Uniform Plumbing Code (UPC) or International Plumbing Code (IPC), as well as inspection proced
-](https://passyourplumbingexam.com/blog/plumbing-inspector-exam-study-guide-topics/)
+](https://passyourplumbingexam.com/blog/how-to-buy-plumbing-exam-materials-courses/)
 
 ---
 
