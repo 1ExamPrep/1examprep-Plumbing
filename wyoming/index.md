@@ -1,7 +1,7 @@
 ---
 title: Wyoming Plumbing License Exam Prep
 url: https://passyourplumbingexam.com/wyoming/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Plumbing Exam
 description: Wyoming plumbing license exam prep: 2 licenses and 9 packages from $59.99, with books, highlighted and tabbed sets, online courses and one-click checkout.
 ---
@@ -45,7 +45,7 @@ Not sure which license? Call [(877) 775-9400](tel:+18777759400)
 - Check with your city for the exam it uses before you order.
 - Buy now goes straight to secure checkout; books ship free from 1 Exam Prep.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## Which Wyoming plumbing licenses do we cover?
 
@@ -137,7 +137,7 @@ Books ship free from our fulfillment center, 1 Exam Prep, by USPS Media Mail. On
 - [International Code Council: certification exams](https://www.iccsafe.org/professional-development/certification/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

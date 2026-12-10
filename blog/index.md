@@ -1,7 +1,7 @@
 ---
 title: Plumbing License Exam Blog: Study Tips and State Rules
 url: https://passyourplumbingexam.com/blog/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Plumbing Exam
 description: Study plans, state plumbing licensing rules and exam strategy for plumber and plumbing contractor exams, from Pass Your Plumbing Exam.
 ---
@@ -15,24 +15,32 @@ This blog has study plans, state licensing rules and exam strategy for plumbing 
 
 ## Key takeaways
 
-- 9 posts so far, written for plumber, plumbing contractor and inspector candidates.
+- 10 posts so far, written for plumber, plumbing contractor and inspector candidates.
 - Topics: alabama plumbing exam, ipc, ipc and upc, journeyman plumber, licensing exam prep, master plumber, plumbing candidates, plumbing codes.
 - Exam prep for 160 plumbing licenses in 46 states and DC, with every rule linked to the board that sets it.
 - New posts appear in the RSS feed at /blog/feed.xml the moment they are published.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 Most people who fail a licensing exam do not fail on knowledge. They run out of time in the references, misread an exception, or bring the wrong edition. New posts land here first and in the [RSS feed](https://passyourplumbingexam.com/blog/feed.xml). When a post is about one license, it links straight to that license page so you can act on it.
 [
 Latest
 
+## How Much Do Plumbing Exam Study Guides and Code Books Cost?
+
+If you're getting ready to tackle your plumbing licensing exam, knowing how much study guides and code books cost, and what exactly you’re getting for your money, can save you time, money, and stress. Prices usually range from less than fifty dollars for simple PDFs or older code editions, up to aro
+
+December 10, 2026 10 min read
+](https://passyourplumbingexam.com/blog/plumbing-exam-study-guides-code-books-cost/)
+[
+Starting Your Plumbing Exam Preparation: Costs a
+
+December 9, 2026 10 min read
+
 ## Starting Your Plumbing Exam Preparation: Costs and Tips
 
 Getting started with plumbing exam prep is both exciting and essential for those looking to earn their plumbing license. Preparation costs vary widely due to the different kinds of study materials and licenses available. Basic study guides may only cost around $100, while full prep packages includin
-
-December 9, 2026 10 min read
-](https://passyourplumbingexam.com/blog/starting-your-plumbing-exam-preparation/)
-[
+](https://passyourplumbingexam.com/blog/starting-your-plumbing-exam-preparation/) · [
 Selecting the Ideal Plumbing Exam Study Courses
 
 December 7, 2026 9 min read
@@ -163,7 +171,7 @@ Exam prep for plumber, plumbing contractor and inspector licenses across the US.
 - [IAPMO: Uniform Plumbing Code](https://www.iapmo.org/)
 - [International Code Council: certification exams](https://www.iccsafe.org/professional-development/certification/)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

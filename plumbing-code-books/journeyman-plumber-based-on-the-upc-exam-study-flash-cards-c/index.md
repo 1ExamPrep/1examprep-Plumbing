@@ -1,7 +1,7 @@
 ---
 title: Journeyman Plumber Based on the UPC Exam Study Flash Cards +
 url: https://passyourplumbingexam.com/plumbing-code-books/journeyman-plumber-based-on-the-upc-exam-study-flash-cards-c/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Plumbing Exam
 description: Flash Cards for the plumbing Plumbing Code Books and References exam: study flash cards for quick review. $95. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $95 [Buy now, go to checkout](https://1examprep.com/cart/51346514509881:1?attrib
 - These code books and references show up on many plumbing exam reference lists.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Flash Cards include?
 
@@ -329,7 +329,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

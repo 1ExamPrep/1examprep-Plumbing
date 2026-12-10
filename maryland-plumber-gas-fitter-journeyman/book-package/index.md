@@ -1,7 +1,7 @@
 ---
 title: Maryland Plumber Gas Fitter Journeyman Complete Book Package
 url: https://passyourplumbingexam.com/maryland-plumber-gas-fitter-journeyman/book-package/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Plumbing Exam
 description: Complete Book Package for the Maryland Plumber Gas Fitter Journeyman exam: every reference book the exam is written to, new and unmarked. $495. One-click.
 ---
@@ -27,7 +27,7 @@ $495 (was $595) Save 17% [Buy now, go to checkout](https://1examprep.com/cart/50
 - The Maryland State Board of Plumbing licenses journeyman and master plumbers and gas fitters.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Complete Book Package include?
 
@@ -253,7 +253,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [MD Board of Plumbing (official site)](https://www.labor.maryland.gov/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 
