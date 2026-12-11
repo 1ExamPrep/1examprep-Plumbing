@@ -1,7 +1,7 @@
 ---
 title: 2012 International Plumbing Code
 url: https://passyourplumbingexam.com/plumbing-code-books/2012-international-plumbing-code/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Plumbing Exam
 description: Reference Book for the plumbing Plumbing Code Books and References exam: a code book or reference used on plumbing licensing exams. $84.99. One-click.
 ---
@@ -27,7 +27,7 @@ $84.99 (was $94.47) Save 10% [Buy now, go to checkout](https://1examprep.com/car
 - These code books and references show up on many plumbing exam reference lists.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Reference Book include?
 
@@ -79,7 +79,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

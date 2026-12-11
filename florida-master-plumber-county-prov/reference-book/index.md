@@ -1,7 +1,7 @@
 ---
 title: Florida Master Plumber (County, Prov) Reference Book
 url: https://passyourplumbingexam.com/florida-master-plumber-county-prov/reference-book/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Plumbing Exam
 description: Reference Book for the Florida Master Plumber (County, Prov) exam: a code book or reference used on plumbing licensing exams. $295. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $295 (was $330) Save 11% [Buy now, go to checkout](https://1examprep.com/cart/35
 - The Florida Construction Industry Licensing Board certifies plumbing contractors statewide; Pearson VUE gives the state trade exam.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Reference Book include?
 
@@ -90,7 +90,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [Florida CILB (official site)](https://www2.myfloridalicense.com/construction-industry/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

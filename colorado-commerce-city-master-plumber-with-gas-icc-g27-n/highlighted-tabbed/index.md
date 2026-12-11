@@ -1,7 +1,7 @@
 ---
 title: Colorado ICC G27-N Highlighted and Tabbed Books
 url: https://passyourplumbingexam.com/colorado-commerce-city-master-plumber-with-gas-icc-g27-n/highlighted-tabbed/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Plumbing Exam
 description: Highlighted and Tabbed Books for the Colorado Commerce City Master Plumber with Gas (ICC G27-N) exam: the reference books already highlighted and tabbed.
 ---
@@ -27,7 +27,7 @@ $495 (was $695) Save 29% [Buy now, go to checkout](https://1examprep.com/cart/50
 - The Colorado State Plumbing Board licenses residential, journeyman and master plumbers statewide.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Highlighted and Tabbed Books include?
 
@@ -127,7 +127,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [CO State Plumbing Board (official site)](https://dpo.colorado.gov/Plumbing)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

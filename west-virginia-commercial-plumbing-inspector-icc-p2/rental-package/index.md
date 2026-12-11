@@ -1,7 +1,7 @@
 ---
 title: WV Commercial Plumbing Inspector Books and Courses Rental
 url: https://passyourplumbingexam.com/west-virginia-commercial-plumbing-inspector-icc-p2/rental-package/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Plumbing Exam
 description: Books and Courses Rental for the West Virginia Commercial Plumbing Inspector (ICC P2) exam: rental books plus the online course. $940. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $940 (was $1,240) Save 24% [Buy now, go to checkout](https://1examprep.com/cart/
 - The West Virginia State Fire Marshal licenses plumbers; plumbing contractors also hold a West Virginia contractor license.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Books and Courses Rental include?
 
@@ -159,7 +159,7 @@ Yes. Rental books are returned after your exam, using the return instructions th
 - [WV State Fire Marshal (official site)](https://firemarshal.wv.gov/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

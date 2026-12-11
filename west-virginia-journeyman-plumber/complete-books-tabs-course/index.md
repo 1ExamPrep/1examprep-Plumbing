@@ -1,7 +1,7 @@
 ---
 title: WV Journeyman Plumber Complete Books, Tabs and Course (2024)
 url: https://passyourplumbingexam.com/west-virginia-journeyman-plumber/complete-books-tabs-course/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Plumbing Exam
 description: Complete Books, Tabs and Course for the West Virginia Journeyman Plumber exam: code books with tabs placed, study guide and course. $354.99. One-click.
 ---
@@ -27,7 +27,7 @@ $354.99 (was $450) Save 21% [Buy now, go to checkout](https://1examprep.com/cart
 - Check the code edition in your candidate bulletin: many exams now use the 2024 editions, which the 2026 packages cover.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Complete Books, Tabs and Course include?
 
@@ -176,7 +176,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [WV State Fire Marshal (official site)](https://firemarshal.wv.gov/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: PA Reading Journeyman Plumber Highlighted and Tabbed Books
 url: https://passyourplumbingexam.com/pennsylvania-reading-journeyman-plumber-icc-g25-n/highlighted-tabbed/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Plumbing Exam
 description: Highlighted and Tabbed Books for the Pennsylvania Reading Journeyman Plumber (ICC G25-N) exam: the reference books already highlighted and tabbed. $245.
 ---
@@ -27,7 +27,7 @@ $245 (was $445) Save 45% [Buy now, go to checkout](https://1examprep.com/cart/45
 - Pennsylvania has no statewide plumber license; cities such as Reading license plumbers with ICC exams.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Highlighted and Tabbed Books include?
 
@@ -143,7 +143,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [International Code Council: certification exams](https://www.iccsafe.org/professional-development/certification/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

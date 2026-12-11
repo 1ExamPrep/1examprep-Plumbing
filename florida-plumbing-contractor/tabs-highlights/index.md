@@ -1,7 +1,7 @@
 ---
 title: Florida Plumbing Contractor Pre-Printed Tabs and Highlights
 url: https://passyourplumbingexam.com/florida-plumbing-contractor/tabs-highlights/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Plumbing Exam
 description: Pre-Printed Tabs and Highlights for the Florida Plumbing Contractor exam: pre-printed tabs plus highlighting guides for the reference books. $119.99.
 ---
@@ -27,7 +27,7 @@ $119.99 (was $133.50) Save 10% [Buy now, go to checkout](https://1examprep.com/c
 - The Florida Construction Industry Licensing Board certifies plumbing contractors statewide; Pearson VUE gives the state trade exam.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Pre-Printed Tabs and Highlights include?
 
@@ -101,7 +101,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [Florida CILB (official site)](https://www2.myfloridalicense.com/construction-industry/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

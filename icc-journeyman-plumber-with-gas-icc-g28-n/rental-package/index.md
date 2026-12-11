@@ -1,7 +1,7 @@
 ---
 title: ICC Journeyman Plumber with Gas Books and Courses Rental
 url: https://passyourplumbingexam.com/icc-journeyman-plumber-with-gas-icc-g28-n/rental-package/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Plumbing Exam
 description: Books and Courses Rental for the plumbing Journeyman Plumber with Gas (ICC G28-N) exam: rental books plus the online course. $790. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $790 (was $1,090) Save 28% [Buy now, go to checkout](https://1examprep.com/cart/
 - ICC national standard plumber exams (G24, G25, G27, G28 and the F series) are used by many cities and counties that license plumbers.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Books and Courses Rental include?
 
@@ -143,7 +143,7 @@ Yes. Rental books are returned after your exam, using the return instructions th
 - [International Code Council: certification exams](https://www.iccsafe.org/professional-development/certification/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

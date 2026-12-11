@@ -1,7 +1,7 @@
 ---
 title: NC Plumbing Class I Contractor Complete Book Package
 url: https://passyourplumbingexam.com/north-carolina-plumbing-class-i-contractor/book-package/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Plumbing Exam
 description: Complete Book Package for the North Carolina Plumbing Class I Contractor exam: every reference book the exam is written to, new and unmarked. $695. One-click.
 ---
@@ -27,7 +27,7 @@ $695 (was $795) Save 13% [Buy now, go to checkout](https://1examprep.com/cart/46
 - North Carolina licenses plumbing contractors in Class I and Class II, plus plumbing technicians and restricted limited and special restricted classes.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Complete Book Package include?
 
@@ -147,7 +147,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [NC Plumbing Board (official site)](https://nclicensing.org/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

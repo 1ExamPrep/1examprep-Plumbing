@@ -1,7 +1,7 @@
 ---
 title: Washington DC Journeyman Plumber Complete Book Package
 url: https://passyourplumbingexam.com/washington-dc-journeyman-plumber/book-package/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Plumbing Exam
 description: Complete Book Package for the Washington DC Journeyman Plumber exam: every reference book the exam is written to, new and unmarked. $105. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $105 (was $205) Save 49% [Buy now, go to checkout](https://1examprep.com/cart/46
 - Washington DC licenses journeyman and master plumbers, with separate licenses that add gas fitting.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Complete Book Package include?
 
@@ -143,7 +143,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [DC DLCP (official site)](https://dlcp.dc.gov/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 
