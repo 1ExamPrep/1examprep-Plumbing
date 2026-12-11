@@ -118,12 +118,6 @@ With the right tools, passing isn’t about luck—it’s about preparation.
 This complete package gives you the knowledge, strategy, and confidence to walk into your exam ready to win.
 👉 Get started today and take the next step toward becoming a licensed Alabama Journeyman Plumber.
 
-## How does the Journeyman Plumber exam work?
-The Journeyman Plumber license comes from the Alabama Plumbers and Gas Fitters Examining Board. Prov gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-      - The Alabama Plumbers and Gas Fitters Examining Board certifies journeyman and master plumbers statewide.
-      - Prov gives several of the Alabama plumber exams, and Alabama also has a plumbing business and law exam.
-
 ## Other Journeyman Plumber options
 [**Exam Prep Study Guide** 2026 Alabama Journeyman Plumber Exam Prep Study Guide (Based… $59.99](https://passyourplumbingexam.com/alabama-journeyman-plumber/study-guide/) · [**Study Guide and Online Course** 2026 Alabama Journeyman Plumber Exam Prep Study Guide & Onli… $119.99](https://passyourplumbingexam.com/alabama-journeyman-plumber/study-guide-course/) · [**Complete Book Package** Alabama Prov Journeyman Plumber Book Package $745](https://passyourplumbingexam.com/alabama-journeyman-plumber/book-package/) · [**Reference Book** Alabama Journeyman Plumber Contractor Books & Application Ac… $1,145](https://passyourplumbingexam.com/alabama-journeyman-plumber/reference-book/) · [**Exam Prep Package (2021 IPC)** Alabama Journeyman Plumber Exam Prep Package [2021 IPC] $175](https://passyourplumbingexam.com/alabama-journeyman-plumber/exam-prep-2021/) · [**Ultimate Exam Prep Package (2021 IPC)** Alabama Journeyman Plumber Ultimate Exam Prep Package [2021 … $325](https://passyourplumbingexam.com/alabama-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/alabama-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
 

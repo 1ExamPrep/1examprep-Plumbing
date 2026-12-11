@@ -57,34 +57,6 @@ For plumbing professionals balancing employment, projects, and personal commitme
 
 Whether you are advancing from Journeyman Plumber status, expanding your technical knowledge, or preparing for unrestricted plumbing contracting responsibilities, Pass Your Plumbing Exam offers structured educational resources to support your Georgia licensing goals.
 
-## Exam Details
-
-The Georgia Master Plumber Class II (Unrestricted) examination evaluates advanced plumbing knowledge, code interpretation, installation practices, technical calculations, construction safety, and professional responsibilities associated with master-level plumbing work.
-
-Georgia plumbing licensing is administered by the **State Construction Industry Licensing Board, Division of Master and Journeyman Plumbers**. The examination is delivered through PSI.
-
-**Georgia Master Plumber Class II Examination Overview:**
-
-- **License Classification:** Master Plumber Class II (Unrestricted)
-- **Licensing State:** Georgia
-- **Licensing Authority:** Georgia State Construction Industry Licensing Board, Division of Master and Journeyman Plumbers
-- **Examination Provider:** PSI
-- **Examination Format:** Computer-based, multiple-choice examination
-- **Testing Method:** Closed book
-- **Scored Questions:** 140
-- **Unscored Pretest Questions:** 28
-- **Total Questions Presented:** 168
-- **Examination Time:** 7 hours, divided into two parts of 3.5 hours each
-- **Passing Standard:** Minimum final scaled score of 70
-
-The examination includes 100 scored questions addressing general laws, plumbing regulations, work planning, materials, installation, testing, maintenance, repair, and safety.
-
-An additional 40 scored questions address administrative, business, and plumbing design responsibilities. These subjects include business laws, contracts, project management, financing, estimating, insurance, and specialized plumbing system design.
-
-Questions may require candidates to recognize appropriate installation methods, apply practical plumbing calculations, identify system requirements, or understand professional business obligations.
-
-The examination includes subjects associated with larger commercial and industrial plumbing systems, making advanced technical preparation particularly valuable for Class II applicants.
-
 ## Closed Book Test
 
 The Georgia Master Plumber Class II (Unrestricted) examination is a **closed-book test**. Plumbing codes, technical manuals, reference books, and personal study notes are not permitted for consultation during the examination.
@@ -108,46 +80,6 @@ Fuel gas questions can involve appliance installation, piping materials, combust
 Students can begin by reviewing technical publications and identifying important principles. After studying a topic, answering practice questions without using references helps reinforce understanding.
 
 Repeated review allows candidates to identify unfamiliar subjects, strengthen knowledge retention, and build confidence with technical problem-solving.
-
-## Licensing Steps
-
-Obtaining a Georgia Master Plumber Class II license involves meeting professional experience requirements, documenting qualifications, completing the licensing application, and passing the required examination.
-
-1. **Review the License Classification:** Understand Georgia's unrestricted Master Plumber Class II classification and its professional responsibilities.
-2. **Complete Qualifying Plumbing Experience:** Accumulate the plumbing work experience required by Georgia law, including the applicable period while licensed as a Journeyman Plumber.
-3. **Document Unrestricted-Scope Experience:** Prepare records showing qualifying experience with plumbing systems within the Class II scope.
-4. **Gather Supervisory Verification:** Obtain required documentation from licensed Master Plumbers who supervised qualifying work.
-5. **Collect Professional References:** Prepare references from licensed plumbing professionals who can attest to your experience and qualifications.
-6. **Prepare Application Materials:** Organize identification, experience information, background documentation, and other supporting records.
-7. **Submit Your Application:** Complete the Georgia Master Plumber Class II licensing application through the state's professional licensing process.
-8. **Receive Examination Approval:** Obtain authorization from the licensing authority before scheduling testing.
-9. **Prepare for the Examination:** Study plumbing codes, technical calculations, installation methods, safety, and business subjects using organized online preparation.
-10. **Complete the Examination:** Schedule your examination through PSI and achieve the required passing standard.
-11. **Finalize Licensure:** Complete the remaining requirements established by Georgia's plumbing licensing authority.
-
-The Georgia Master Plumber Class II Online Exam Prep Course supports the examination preparation portion of this process through structured technical review and study organization.
-
-## State Requirements
-
-Georgia Master Plumber Class II licensing is regulated by the State Construction Industry Licensing Board, Division of Master and Journeyman Plumbers.
-
-**Qualifying Experience:** Under Georgia's licensing requirements effective July 1, 2026, applicants must complete at least five years of qualifying full-time plumbing experience.
-
-**Licensed Journeyman Experience:** At least four of those five years must be completed while licensed as a Journeyman Plumber. Applicants who obtained their Journeyman Plumber license before March 1, 2025, are subject to a transitional provision requiring at least two years of licensed journeyman experience.
-
-**Unrestricted-Scope Experience:** At least two years of the required plumbing experience must involve work within the unrestricted Class II scope.
-
-**Professional Supervision:** Qualifying experience must be obtained under the supervision of a licensed Master Plumber.
-
-**Experience Documentation:** Applicants must provide the required signed supervisory affidavits and supporting work experience information.
-
-**Examination Requirement:** Applicants must pass the Board-approved Master Plumber Class II examination with a minimum score of 70.
-
-**Unrestricted Classification:** Georgia Master Plumber Class II is the unrestricted master plumbing classification. It does not carry the building-size limitations associated with Class I.
-
-**Professional Responsibilities:** Licensed Master Plumbers must comply with applicable plumbing codes, construction safety standards, and professional licensing requirements.
-
-These qualifications reflect the advanced technical experience associated with unrestricted plumbing work, including commercial, industrial, and specialized installations.
 
 ## Reference Books
 
@@ -182,78 +114,6 @@ Contains Georgia-specific modifications affecting fuel gas code requirements and
 - **Georgia State Amendments to the International Plumbing Code, 2024 Edition**
 Provides Georgia-specific plumbing code modifications affecting applicable systems, materials, installation practices, and regulatory requirements.
 
-## Test Information and Study Materials
-
-Effective Georgia Master Plumber Class II examination preparation involves understanding technical plumbing subjects and developing familiarity with professional contracting responsibilities.
-
-**Water Supply and Distribution:** Study potable water systems, service connections, piping materials, distribution layouts, pressure considerations, valves, and backflow protection.
-
-**Sanitary Drainage:** Review drainage layouts, pipe sizing, slopes, fittings, traps, cleanouts, and waste piping installation methods.
-
-**Storm Drainage:** Study roof drainage, stormwater piping, system components, and applicable plumbing code principles.
-
-**Venting Systems:** Review vent arrangements, fixture connections, pipe sizing, and drainage system protection.
-
-**Fuel Gas Systems:** Study gas piping materials, appliance connections, combustion air, equipment installation, venting, and safety requirements.
-
-**Plumbing Mathematics:** Practice fractions, decimals, measurements, conversions, geometry, slopes, and pipe-related calculations.
-
-**Materials and Installation:** Review pipe cutting, joining methods, fittings, material selection, installation procedures, testing, and maintenance.
-
-**Commercial and Industrial Plumbing:** Develop familiarity with complex piping arrangements, larger plumbing systems, specialized equipment, and unrestricted plumbing applications.
-
-**Accessibility:** Review accessible restroom layouts, plumbing fixture clearances, lavatories, water closets, and related design standards.
-
-**Construction Safety:** Study OSHA requirements involving excavation, trenching, scaffolding, fall protection, ladders, and workplace protection.
-
-**Business and Administrative Responsibilities:** Review contracts, estimating, project management, financing, insurance, employer obligations, and contractor administration.
-
-**Georgia Code Amendments:** Study state modifications to the International Plumbing Code and International Fuel Gas Code.
-
-A productive study schedule combines technical reading, calculations, practical examples, and review of unfamiliar topics. For closed-book preparation, candidates benefit from practicing how to explain important concepts without consulting references.
-
-Students can also strengthen their preparation by reviewing one technical subject at a time before combining multiple topics in practice-oriented study sessions.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-At Pass Your Plumbing Exam, we understand that preparing for an unrestricted Master Plumber licensing examination requires advanced technical knowledge, consistent studying, and familiarity with plumbing regulations and professional responsibilities.
-
-The Georgia Master Plumber Class II Online Exam Prep Course supports students through organized study guidance, trade-focused review, practical preparation, and confidence-building study structure.
-
-Students can concentrate on important subjects such as plumbing codes, water distribution, drainage, venting, fuel gas systems, technical mathematics, construction safety, and contractor administration.
-
-Our approach emphasizes understanding plumbing principles and applying them to realistic technical situations. This is especially important for a closed-book examination, where candidates must demonstrate their knowledge independently.
-
-Online preparation allows working plumbing professionals to organize study sessions around employment, projects, and personal responsibilities while strengthening technical understanding.
-
-The course also encourages familiarity with associated reference publications and the development of productive review habits.
-
-Whether you are advancing from Journeyman Plumber licensing or preparing for unrestricted master-level responsibilities, Pass Your Plumbing Exam provides structured preparation to support your professional development and licensing goals.
-
-### What is the Georgia Master Plumber Class II Online Exam Prep Course?
-
-It is an online examination preparation course from Pass Your Plumbing Exam designed for qualified plumbing professionals studying for Georgia's unrestricted Master Plumber Class II examination.
-
-### Is the Georgia Master Plumber Class II examination open book?
-
-No. The Georgia Master Plumber Class II examination is closed book. Candidates cannot consult plumbing codes, technical manuals, or personal notes during testing.
-
-### How many questions are on the Georgia Master Plumber Class II exam?
-
-The examination includes 140 scored questions and 28 unscored pretest questions, for a total of 168 questions.
-
-### How much time is allowed for the examination?
-
-The examination allows seven hours, administered in two parts of three and one-half hours each.
-
-### What passing score is required?
-
-Candidates must achieve a minimum final scaled score of 70.
-
-### What does Master Plumber Class II Unrestricted mean?
-
-Class II is Georgia's unrestricted Master Plumber classification, authorizing plumbing contracting within the full scope established by state law.
-
 ## Does the course cover plumbing codes and fuel gas systems?
 
 Yes. Preparation addresses plumbing and fuel gas code concepts, including subjects associated with the 2024 International Plumbing Code, 2024 International Fuel Gas Code, and Georgia amendments.
@@ -287,13 +147,6 @@ The course is designed for experienced Journeyman Plumbers and qualified plumbin
 No. Applicants must satisfy Georgia's licensing qualifications, complete the required application, pass the approved examination, and meet all applicable licensure requirements.
 
 **Prepare for your Georgia Master Plumber Class II (Unrestricted) License Exam with 1 Exam Prep.** Strengthen your understanding of advanced plumbing systems, fuel gas installations, technical calculations, construction safety, business responsibilities, and Georgia regulations through organized online examination preparation designed to support unrestricted master-level licensing goals.
-
-## How does the Master Plumber Class II (Unrestricted) exam work?
-
-The Master Plumber Class II (Unrestricted) license comes from the Georgia State Construction Industry Licensing Board, Division of Master Plumbers and Journeyman Plumbers. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Georgia licenses master plumbers in Class I (Restricted) and Class II (Unrestricted), plus journeyman plumbers.
-- Georgia candidates also study the NASCLA business and law guide written for the Georgia board.
 
 ## Other Master Plumber Class II (Unrestricted) options
 

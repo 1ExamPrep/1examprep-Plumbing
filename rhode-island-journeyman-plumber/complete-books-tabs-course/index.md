@@ -137,13 +137,6 @@ This complete package gives you the knowledge, strategy, and confidence to walk 
 
 👉 **Get started today and take the next step toward earning your Rhode Island Journeyman Plumber License.**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the Rhode Island Department of Labor and Training, Professional Regulation. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Rhode Island licenses journeyman and master plumbers through the Department of Labor and Training.
-- The 2026 Rhode Island journeyman packages are built on the 2024 International Plumbing Code.
-
 ## Other Journeyman Plumber options
 
 [**Exam Prep Study Guide** 2026 Rhode Island Journeyman Plumber Exam Prep Study Guide (… $59.99](https://passyourplumbingexam.com/rhode-island-journeyman-plumber/study-guide/) · [**Study Guide and Online Course** 2026 Rhode Island Journeyman Plumber Exam Prep Study Guide &… $119.99](https://passyourplumbingexam.com/rhode-island-journeyman-plumber/study-guide-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/rhode-island-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

@@ -54,73 +54,6 @@ Designed for experienced plumbers, pipefitters, plumbing technicians, constructi
 
 **Product Type:** Plumbing Contractor Exam Prep Study Flash Cards. This is a standalone study product, not a complete online exam preparation course or physical reference book set. The 12 listed reference publications are not included.
 
-## Exam Details
-
-The **Florida Plumbing Contractor General Trade Knowledge Examination** evaluates technical knowledge associated with plumbing construction, system installation, piping materials, calculations, and specialized plumbing applications.
-
-Florida's contractor certification program is overseen by the Department of Business and Professional Regulation and the Construction Industry Licensing Board.
-
-- **Examination:** Florida Plumbing Contractor General Trade Knowledge
-- **Licensing Authority:** Florida Department of Business and Professional Regulation
-- **Licensing Board:** Construction Industry Licensing Board
-- **Testing Format:** Paper-and-pencil
-- **Reference Format:** Open book
-- **Examination Components:** Multiple-choice questions and plumbing isometric drawings
-- **Additional Certification Examination:** Business and Finance
-
-The Plumbing General Trade Knowledge Examination includes **110 multiple-choice questions and five isometric drawings**, with 160 possible points. Each drawing is worth up to ten points.
-
-The published examination content outline covers drainage, water distribution, natural gas piping, medical gas piping, industrial piping, swimming pools, wells, irrigation, solar applications, and fire protection.
-
-Flash cards support preparation for technical terminology and knowledge-based questions. Candidates must also develop their plumbing isometric drawing skills separately.
-
-## Open Book Test
-
-The Florida Plumbing Contractor General Trade Knowledge Examination is an **open-book test**. Candidates may consult the reference publications authorized for their examination and scheduled testing period.
-
-Open-book testing requires a combination of knowledge and effective reference navigation. Candidates need to recognize the topic, determine which publication applies, locate technical information, and use it correctly.
-
-Flash cards help build the foundational knowledge that makes this process more efficient. Recognizing terms such as sanitary drainage, venting, water distribution, combustion air, and medical gas piping helps candidates identify the correct area for further research.
-
-For example, questions about plumbing fixtures and drainage may involve the Florida Plumbing Code. Fuel gas questions may involve the Fuel Gas Code, while specialized healthcare systems may involve NFPA 99.
-
-Students can combine flash-card review with reference-book study by answering a question from memory and then locating the related information in the appropriate publication.
-
-Florida maintains official approved-reference lists for contractor examinations. Only authorized publications may be brought into the examination room.
-
-**These study flash cards are preparation materials, not examination-room reference books.**
-
-## Licensing Steps
-
-Becoming a Florida Certified Plumbing Contractor involves technical examinations and professional licensing qualifications.
-
-1. **Understand the Plumbing Classification:** Review the plumbing contracting work authorized under Florida law.
-2. **Evaluate Qualifications:** Review the applicable experience, education, and professional requirements.
-3. **Organize Trade Experience:** Document relevant plumbing construction, installation, repair, or supervisory experience.
-4. **Study Technical Subjects:** Review plumbing codes, piping systems, calculations, and specialized installations.
-5. **Use Study Flash Cards:** Reinforce technical vocabulary, important concepts, and examination knowledge areas.
-6. **Practice Reference Navigation:** Become familiar with code chapters, tables, diagrams, and technical definitions.
-7. **Prepare Isometric Drawings:** Practice the drawing skills assessed in the Plumbing General Trade Knowledge Examination.
-8. **Prepare for Business and Finance:** Address the separate contractor business examination.
-9. **Complete Examination Registration:** Follow the applicable Florida testing procedures.
-10. **Complete Licensing Requirements:** Pass the required examinations and satisfy the applicable certification qualifications.
-
-Flash-card study works alongside technical reference review and practical preparation as part of a broader contractor examination study plan.
-
-## State Requirements
-
-Florida regulates Plumbing Contractors under **Chapter 489 of the Florida Statutes**.
-
-The Plumbing Contractor classification includes installing, maintaining, repairing, altering, extending, and, where legally permitted, designing plumbing systems.
-
-Authorized activities include sanitary and storm drainage, venting systems, water supply, septic tanks, irrigation, swimming pool piping, solar water heating, and related installations.
-
-The classification also covers specified work involving natural gas, liquefied petroleum gas, medical gas, pressure piping, and specialized piping systems.
-
-Contractors must work within their authorized scope and comply with applicable construction codes, safety requirements, and professional regulations.
-
-State certification also requires satisfying applicable experience, examination, financial responsibility, insurance, and administrative qualifications.
-
 ## Reference Books
 
 The Florida Plumbing Contractor Exam Prep Study Flash Cards focus on technical subjects associated with the following **12 study references**:
@@ -151,28 +84,6 @@ Provides residential construction requirements involving plumbing installations,
 Covers fuel gas piping, appliances, combustion air, venting, installation requirements, and safety provisions.
 
 **The listed reference books are not included with this flash-card product.** They identify the technical publications relevant to the study subjects.
-
-## Test Information and Study Materials
-
-The Florida Plumbing Contractor examination covers several important trade disciplines. Flash-card review can help candidates reinforce terminology and recognize relationships between system components.
-
-**Drainage:** Review sanitary drainage, system components, fixtures, waste piping, and related plumbing concepts.
-
-**Water Distribution:** Study water supply, piping materials, fittings, system pressure, and distribution terminology.
-
-**Natural Gas Piping:** Review fuel gas systems, appliances, combustion air, and installation safety concepts.
-
-**Medical Gas:** Study healthcare facility piping, medical gas terminology, and specialized system requirements.
-
-**Industrial Piping:** Review piping materials, fittings, technical calculations, and industrial installation principles.
-
-**Swimming Pools, Wells, and Irrigation:** Study specialized water systems and their basic components.
-
-**Solar:** Review solar water heating principles and solar thermal equipment.
-
-**Fire Protection:** Study standpipe and hose systems and related technical terminology.
-
-**Construction Safety:** Reinforce awareness of OSHA requirements and workplace hazards.
 
 ## Why Use Plumbing Contractor Study Flash Cards?
 
@@ -240,68 +151,11 @@ Reviewing previously studied material regularly helps reinforce knowledge and su
 
 Flash cards are most effective as one part of a broader preparation plan that also includes technical reading, calculation practice, reference navigation, and isometric drawing study.
 
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-**Pass Your Plumbing Exam** supports Florida Plumbing Contractor candidates through focused study materials designed to reinforce technical knowledge and encourage consistent examination preparation.
-
-- **Organized Study Guidance:** Review centered on the principal plumbing trade subjects.
-- **Trade-Focused Learning:** Reinforcement of drainage, water supply, natural gas, medical gas, and specialized plumbing concepts.
-- **Practice-Oriented Preparation:** Active recall of terminology and technical information.
-- **Reference Navigation:** Opportunities to connect flash-card topics with plumbing codes and technical publications.
-- **Flexible Study Structure:** Focused review sessions that complement professional responsibilities.
-- **Confidence-Building Preparation:** Consistent knowledge review supporting familiarity with examination subjects.
-
-These flash cards provide an additional resource for candidates strengthening their plumbing knowledge while preparing for Florida contractor certification.
-
-### What Are the Florida Plumbing Contractor Exam Prep Study Flash Cards?
-
-They are study flash cards designed to reinforce technical plumbing concepts, terminology, and knowledge associated with the Florida Plumbing Contractor General Trade Knowledge Examination.
-
-### Are Reference Books Included With the Flash Cards?
-
-No. The 12 listed publications identify study references associated with the flash-card topics. Physical reference books are not included.
-
-### Is This the Complete Online Exam Prep Course?
-
-No. This is a standalone study flash-card product, separate from the complete online examination preparation course.
-
-### Is the Florida Plumbing Contractor Examination Open Book?
-
-Yes. The General Trade Knowledge Examination is open book, subject to Florida's approved-reference requirements.
-
-### Does the Official Plumbing Examination Include Isometric Drawings?
-
-Yes. The examination includes five plumbing isometric drawings in addition to multiple-choice questions. Candidates should practice drawing skills separately.
-
-### Are Drainage and Water Distribution Important Examination Topics?
-
-Yes. Both are principal subjects in the published Florida Plumbing Contractor examination content outline.
-
-### Do the Study Topics Include Fuel Gas and Medical Gas?
-
-Yes. Natural gas piping and medical gas piping are important technical preparation areas associated with the listed references.
-
-### Can Flash Cards Replace Code Study?
-
-No. Flash cards reinforce technical knowledge, while reference-book study develops the skills needed to interpret codes and locate detailed requirements.
-
-### Are Business and Finance Flash Cards Included?
-
-This product focuses on Plumbing Contractor Trade Knowledge. Business and Finance is a separate contractor examination subject.
-
 ## Do These Flash Cards Guarantee Passing the Examination?
 
 No. Flash cards are preparation materials. Candidates must complete the required examinations and satisfy Florida's licensing requirements.
 
 **Strengthen your Florida Plumbing Contractor Exam preparation with focused study flash cards from 1 Exam Prep.** Reinforce plumbing terminology, review technical concepts, and build consistent study habits across drainage, water distribution, fuel gas, medical gas, piping calculations, and specialized plumbing systems.
-
-## How does the Plumbing Contractor exam work?
-
-The Plumbing Contractor license comes from the Florida Construction Industry Licensing Board (CILB). Pearson VUE gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Florida Construction Industry Licensing Board certifies plumbing contractors statewide; Pearson VUE gives the state trade exam.
-- Florida journeyman and master plumber cards are issued by counties, which use Prov or GITS exams.
-- Florida also certifies plumbing inspectors and plans examiners using ICC exams (1P, 2P and 3P).
 
 ## Other Plumbing Contractor options
 

@@ -66,12 +66,6 @@ Use the online course structure to tailor your prep to your individual learning 
 **Wyoming: **Casper, Cheyenne
 **Examination Outline **- This examination is OPEN BOOK
 
-## How does the Master Plumber with Gas (ICC G27-N) exam work?
-The Master Plumber with Gas (ICC G27-N) license comes from the International Code Council (ICC), for the city or state that accepts the exam. Pearson VUE gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-    - ICC national standard plumber exams (G24, G25, G27, G28 and the F series) are used by many cities and counties that license plumbers.
-    - ICC inspector and plans examiner certifications (P1, P2, P3) are open book on the code editions listed in the exam bulletin.
-
 ## Other Master Plumber with Gas (ICC G27-N) options
 [**Online Practice Questions** ICC G27 National Standard Master Plumber with Gas Exam - Onl… $79.99](https://passyourplumbingexam.com/icc-master-plumber-with-gas-icc-g27-n/online-practice-exams/) · [**Online Exam Prep Course** ICC Master Plumber w/Gas - G27-N - Online Exam Prep $295](https://passyourplumbingexam.com/icc-master-plumber-with-gas-icc-g27-n/online-course-2/) · [**Live Virtual Training** ICC Master Plumber with Gas Contractor G27-N Exam Prep - Liv… $395](https://passyourplumbingexam.com/icc-master-plumber-with-gas-icc-g27-n/live-training/) · [**Complete Book Package** ICC Master Plumber w/Gas - G27-N Exam Book Package $345](https://passyourplumbingexam.com/icc-master-plumber-with-gas-icc-g27-n/book-package/) · [**Highlighted and Tabbed Books** ICC Master Plumber w/Gas - G27-N Highlighted & Tabbed Book P… $495](https://passyourplumbingexam.com/icc-master-plumber-with-gas-icc-g27-n/highlighted-tabbed/) · [**Books and Courses Rental** ICC Master Plumber w/Gas - G27-N - Books & Courses Rental Pa… $790](https://passyourplumbingexam.com/icc-master-plumber-with-gas-icc-g27-n/rental-package/) [Compare every Master Plumber with Gas (ICC G27-N) package →](https://passyourplumbingexam.com/icc-master-plumber-with-gas-icc-g27-n/) [Choose a different license →](https://passyourplumbingexam.com/)
 

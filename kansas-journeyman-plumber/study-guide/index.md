@@ -101,13 +101,6 @@ With the right preparation, passing your exam isn’t a guessing game—it’s a
 
 👉 **Start studying today and take the next step toward earning your Kansas Journeyman Plumber License.**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the city or county where you work. ICC gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Kansas has no statewide plumber license; cities and counties license plumbers and many use ICC exams.
-- Kansas prep comes in two exam versions, ICC 557/560 and KGF/KGR, so check which one your city uses before you order.
-
 ## Other Journeyman Plumber options
 
 [**Study Guide and Online Course** 2026 Kansas Journeyman Plumber Exam Prep Study Guide & Onlin… $119.99](https://passyourplumbingexam.com/kansas-journeyman-plumber/study-guide-course/) · [**Complete Books, Tabs and Course** 2026 Kansas Journeyman Plumber Exam Complete Books, Tabs & C… $354.99](https://passyourplumbingexam.com/kansas-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/kansas-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

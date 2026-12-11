@@ -78,71 +78,6 @@ The package price is **$2,745**, plus a **$300 refundable book deposit**, for a 
 
 **Order Processing:** Please allow up to **15 business days** for The 1 Package book orders.
 
-## Exam Details
-
-The Oklahoma Plumbing Contractor and Natural Gas examination evaluates knowledge involving plumbing systems, fuel gas installations, construction mathematics, and workplace safety. The Oklahoma Construction Industries Board oversees plumbing contractor licensing, and PSI administers the applicable examinations.
-
-- **Exam Name:** Oklahoma Plumbing Contractor and Natural Gas
-- **Licensing Authority:** Oklahoma Construction Industries Board
-- **Testing Provider:** PSI
-- **Scored Questions:** 85
-- **Time Allowed:** 180 minutes
-- **Passing Score:** 75%
-- **Exam Format:** Open book
-
-Technical preparation covers important subjects such as general plumbing knowledge, piping and valves, plumbing fixtures, water supply, drains and sewers, venting, traps, isometric drawings, fuel gas systems, and construction safety.
-
-Venting, water distribution, drainage, and fuel gas piping are important areas of study. Candidates should understand how to interpret code requirements, locate technical tables, and apply installation principles to practical plumbing situations.
-
-Oklahoma plumbing contractor licensing also requires a separate **Plumbing Business and Law examination**. The additional regulatory and business references included in The 1 Package support preparation involving contractor responsibilities beyond technical plumbing work.
-
-## Open Book Test
-
-The Oklahoma Plumbing Contractor and Natural Gas technical examination is an **open-book test**. Candidates may consult approved examination references according to PSI testing requirements.
-
-Open-book examinations require more than locating an answer in a textbook. Candidates must recognize the technical subject, identify the relevant reference, understand the applicable provision, and manage their available examination time.
-
-The highlighted and tabbed rental books support regular practice locating plumbing code sections, fuel gas sizing tables, mathematical formulas, and safety requirements.
-
-Oklahoma adopted the 2024 International Plumbing Code and International Fuel Gas Code, with applicable state amendments effective September 14, 2026.
-
-For the Oklahoma Plumbing Contractor and Natural Gas examination, the code transition period runs from **October 8, 2026, through January 8, 2027**. During this period, candidates may test using either the previously adopted or newly adopted codes.
-
-Beginning **January 9, 2027**, the affected examination will use the newly adopted codes exclusively.
-
-Only examination-provider-approved references and markings are permitted during testing. The nine-book package also includes Oklahoma licensing and business references intended for broader contractor preparation; inclusion in the package does not establish approval for use in the technical examination room.
-
-## Licensing Steps
-
-The Oklahoma Construction Industries Board administers the plumbing contractor licensing process. The 1 Package combines technical study resources with licensing application and business setup assistance.
-
-1. **Review the Contractor Classification:** Understand the plumbing and natural gas work associated with the Oklahoma Plumbing Contractor credential.
-2. **Meet Licensing Qualifications:** Complete the applicable experience, education, and professional eligibility requirements.
-3. **Prepare for Technical Testing:** Study plumbing codes, fuel gas systems, trade mathematics, and construction safety using the included rental books and course.
-4. **Prepare for Business and Law:** Review contractor regulations, project administration, contracts, and business responsibilities.
-5. **Complete the Licensing Application:** Use the included Application Service for assistance with the application process.
-6. **Obtain Examination Authorization:** Complete the applicable application review procedures.
-7. **Take the Required Examinations:** Schedule and complete the technical and business examinations.
-8. **Complete License Activation Requirements:** Satisfy applicable bond, insurance, and licensing obligations.
-9. **Establish the Business:** Use the included Business Formation and EIN Filing services.
-10. **Understand Ongoing Compliance:** Review applicable professional responsibilities through Contractor Compliance Guidance.
-
-Combining examination preparation with administrative support helps candidates organize the activities involved in pursuing a plumbing contractor license and establishing a business.
-
-## State Requirements
-
-Plumbing and natural gas contracting in Oklahoma operates within the state's regulated plumbing industry. The Oklahoma Construction Industries Board administers applicable licensing laws and industry regulations.
-
-Plumbing contractor applicants generally must meet journeyman qualifications plus an additional year of qualifying plumbing trade experience. Oklahoma also recognizes specified educational substitutions and other eligibility pathways under applicable rules.
-
-Contractor licensing differs from journeyman licensing. A plumbing professional pursuing independent contracting responsibilities must satisfy the requirements associated with the contractor credential.
-
-To maintain active contractor status, Oklahoma generally requires a **$5,000 surety bond** or an authorized alternative and proof of at least **$50,000 in commercial general liability insurance**.
-
-Plumbing contractors must also understand applicable installation codes, licensing regulations, and professional responsibilities. Natural gas contracting involves additional attention to fuel gas piping, regulator installation, testing, and system safety.
-
-The 1 Package supports these goals through examination preparation materials, Application Service, and business formation assistance tailored to establishing an Oklahoma plumbing and natural gas contracting operation.
-
 ## Reference Books
 
 The 1 Package includes nine highlighted and tabbed rental references covering technical examinations, licensing requirements, and contractor business law.
@@ -173,73 +108,6 @@ The 1 Package extends beyond examination preparation by providing services that 
 
 Together, these services support the transition from examination preparation toward professional business operations.
 
-## Test Information and Study Materials
-
-Effective Oklahoma Plumbing and Natural Gas Contractor preparation combines technical understanding, practical calculations, code navigation, and consistent study.
-
-**Water Supply Systems:** Review water distribution, pipe sizing, valves, pressure, materials, and relevant installation requirements.
-
-**Sanitary Drainage:** Study drainage piping, slopes, cleanouts, fixture units, building drains, and sewer connections.
-
-**Venting:** Review vent sizing, connections, installation methods, and the purpose of plumbing vent systems.
-
-**Fuel Gas Piping:** Study gas pipe sizing, materials, regulators, appliance connections, valves, testing, and installation safety.
-
-**Plumbing Mathematics:** Practice measurements, fractions, conversions, pipe offsets, area, volume, and related trade calculations.
-
-**Isometric Drawings:** Review piping diagrams, elevations, branches, and connections to strengthen drawing interpretation.
-
-**Construction Safety:** Study OSHA regulations concerning excavation, protective equipment, ladders, tools, and fall protection.
-
-**Business and Law:** Review licensing regulations, contract administration, construction liens, project management, and professional responsibilities.
-
-**Reference Navigation:** Practice using highlighted sections, tabs, indexes, diagrams, and code tables to locate important information.
-
-**Course-Based Preparation:** Use the included 1 year of course access to organize study sessions and reinforce technical subjects.
-
-Consistent review helps candidates connect technical principles with practical plumbing and natural gas installation requirements.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-At **Pass Your Plumbing Exam**, we understand that pursuing contractor licensing and starting a business requires technical knowledge, organized study resources, and administrative support.
-
-The 1 Package combines highlighted and tabbed books, 1 year of course access, Application Service, Business Formation, EIN Filing, and Contractor Compliance Guidance.
-
-- **Organized Study Materials:** Nine highlighted and tabbed rental references.
-- **Trade-Focused Preparation:** Review of plumbing systems, natural gas piping, and trade mathematics.
-- **Code Familiarity:** Study using the 2024 International Plumbing Code and International Fuel Gas Code.
-- **Construction Safety Knowledge:** Preparation involving OSHA construction regulations.
-- **Course Access:** 1 year of course access for continued examination study.
-- **Licensing Assistance:** Included Application Service.
-- **Business Setup:** LLC or corporation formation and EIN Filing assistance.
-- **Compliance Guidance:** Support understanding Oklahoma contractor responsibilities.
-
-Pass Your Plumbing Exam helps candidates approach examination preparation and business setup with organized resources, practical guidance, and a clear focus on professional goals.
-
-### What Is Included in The 1 Package for Oklahoma Plumbing and Natural Gas Contractors?
-
-The package includes nine highlighted and tabbed rental books, 1 year of course access, Application Service, Business Formation, EIN Filing with the IRS, and Contractor Compliance Guidance.
-
-### How Much Does The 1 Package Cost?
-
-The package price is **$2,745**, plus a **$300 refundable book deposit**, for a total initial payment of **$3,045**. It is an all-in package with no hidden charges.
-
-### Is the $300 Book Deposit Refundable?
-
-Yes. The deposit is refundable when the rental books are returned in similar condition within **a year from the date they are received**.
-
-### Are All Rental Books Highlighted and Tabbed?
-
-Yes. All nine included rental books are highlighted and tabbed to support organized study and faster reference navigation.
-
-### Does The 1 Package Include Course Access?
-
-Yes. The package includes **1 year of course access** for Oklahoma Plumbing and Natural Gas Contractor examination preparation.
-
-### Does the Package Include Business Formation?
-
-Yes. Assistance establishing an LLC or corporation is included to support the legal organization of an Oklahoma plumbing and natural gas contracting business.
-
 ## Are EIN Filing and Application Service Included?
 
 Yes. EIN Filing assistance and licensing Application Service are included, along with Contractor Compliance Guidance.
@@ -263,13 +131,6 @@ No. The package provides examination preparation and business setup assistance. 
 **Book Return Period:** Within a year from the date the rental books are received, in similar condition.
 
 **Order Processing:** Please allow up to 15 business days for The 1 Package book orders.
-
-## How does the Plumbing and Natural Gas Contractor exam work?
-
-The Plumbing and Natural Gas Contractor license comes from the Oklahoma Construction Industries Board (CIB). PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Oklahoma Construction Industries Board licenses plumbing and natural gas contractors and journeymen, including residential classes.
-- PSI gives the Oklahoma plumbing exams, and contractors also take a plumbing business and law exam.
 
 ## Other Plumbing and Natural Gas Contractor options
 

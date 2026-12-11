@@ -101,13 +101,6 @@ With the right preparation, passing your exam isn’t a guessing game—it’s a
 
 👉 **Start studying today and take the next step toward earning your South Dakota Journeyman Plumber License.**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the South Dakota State Plumbing Commission. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The South Dakota State Plumbing Commission licenses journeyman and master plumbers.
-- The 2026 South Dakota journeyman packages are built on the 2024 Uniform Plumbing Code.
-
 ## Other Journeyman Plumber options
 
 [**Study Guide and Online Course** 2026 South Dakota Journeyman Plumber Exam Prep Study Guide &… $119.99](https://passyourplumbingexam.com/south-dakota-journeyman-plumber/study-guide-course/) · [**Complete Books, Tabs and Course** 2026 South Dakota Journeyman Plumber Exam Complete Books, Ta… $354.99](https://passyourplumbingexam.com/south-dakota-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/south-dakota-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

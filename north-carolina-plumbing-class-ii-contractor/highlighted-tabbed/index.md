@@ -62,52 +62,6 @@ North Carolina Plumbing Class II contractor preparation should include residenti
 - **Permanent Tabs and Highlighting:** Books are prepared to support faster reference navigation during study and exam preparation.
 - **Order Processing Note:** Please allow up to 15 business days for tabbed and highlighted book package orders.
 
-## Exam Details
-
-The North Carolina Plumbing Class II Contractor exam is connected to the licensing process for contractors performing plumbing work within the scope of the Plumbing Class II classification in North Carolina. Candidates should prepare for questions involving residential plumbing requirements, administrative code provisions, North Carolina laws and rules, business practices, project management, contractor responsibilities, safety awareness, and practical plumbing knowledge.
-
-The North Carolina Residential Code, 2018 Edition supports technical preparation for residential plumbing work. Candidates should study water supply systems, drainage systems, waste and vent systems, fixture requirements, traps, cleanouts, pipe materials, pipe sizing awareness, protection of piping, appliance connections, access, sanitary drainage, storm drainage awareness where applicable, and safety-related provisions for one- and two-family dwellings.
-
-The North Carolina Administration Code and Policies, 2018 Edition supports understanding of administrative requirements, code administration, permits, inspections, enforcement, definitions, procedures, approvals, and code compliance. Administrative knowledge helps candidates understand how technical requirements are applied and enforced on real projects.
-
-The NC Board's Laws & Rules - 2026 Edition supports state-specific preparation. Candidates should study Board authority, definitions, licensing responsibilities, qualifying requirements, contractor obligations, compliance expectations, regulatory requirements, and rules that apply to regulated contractors in North Carolina.
-
-The NASCLA Business, Law, and Project Management 7th Edition supports preparation for business and management topics. Contractors should understand contracts, bidding, estimating, scheduling, financial management, insurance concepts, employment responsibilities, safety, lien awareness, risk management, project documentation, customer communication, and professional construction business operations.
-
-A strong Plumbing Class II study plan should combine technical residential code review with Board rule review, administrative code review, and business-law preparation. Candidates should not rely only on field experience. Exams often use formal code language, defined terms, tables, rule wording, and reference structure. Candidates should practice locating information in the books and applying it to exam-style questions.
-
-## Open Book Test
-
-The North Carolina Plumbing Class II Contractor exam uses reference materials, and candidates should prepare by studying directly from the listed books for this package. This highlighted and tabbed package includes North Carolina Administration Code and Policies, 2018 Edition; North Carolina Residential Code, 2018 Edition; NC Board's Laws & Rules - 2026 Edition; and NASCLA Business, Law, and Project Management 7th Edition.
-
-Open-book testing still requires preparation. Candidates should know how to move through each reference before exam day. A question about residential plumbing fixtures, water supply, drainage, vents, cleanouts, traps, pipe materials, access, or residential construction requirements may point to the North Carolina Residential Code. A question about permits, inspections, enforcement, administrative procedures, approvals, or code administration may point to the North Carolina Administration Code and Policies.
-
-A question about Board authority, licensing responsibilities, definitions, contractor obligations, regulatory requirements, or compliance expectations may point to the NC Board's Laws & Rules. A question about contracts, scheduling, estimating, financial responsibility, safety administration, employee management, project documentation, business operations, or risk management may point to the NASCLA Business, Law, and Project Management book.
-
-Candidates should review the current examination rules for reference materials before test day. Books may be checked at the testing site, and candidates are responsible for following current rules for book condition, markings, tabs, notes, inserts, loose papers, and approved materials. The highlighted and tabbed format is most useful when candidates study with the books early and practice locating information under timed conditions.
-
-## Licensing Steps
-
-North Carolina plumbing contractor licensing is handled through the North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors. Candidates should begin by identifying the correct license type for the work they plan to perform. The Plumbing Class II contractor path applies to plumbing work within the scope established by the Board for that classification.
-
-After identifying the correct license path, candidates should review the Board’s application requirements, examination requirements, reference requirements, qualifying requirements, and documentation requirements. The licensing process may include submitting required information, meeting Board requirements, preparing for the required exam, and completing all steps required before the license is issued.
-
-Exam preparation and application preparation should be handled as related but separate tasks. Application preparation focuses on eligibility, forms, documentation, approval steps, and Board requirements. Exam preparation focuses on studying the correct references, reviewing North Carolina residential plumbing and administrative code topics, understanding laws and rules, reviewing business and project management material, and practicing reference navigation.
-
-This highlighted and tabbed book package supports the study portion of the process. Candidates can use the prepared books to review residential plumbing requirements, administrative provisions, Board rules, business responsibilities, project management topics, and North Carolina-specific contractor requirements.
-
-## State Requirements
-
-The North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors regulates plumbing contractors within its licensing authority in North Carolina. The Board establishes licensing requirements, examination expectations, reference material guidance, and rules for contractors working under its authority.
-
-Plumbing Class II contractor candidates should understand both technical code requirements and state regulatory responsibilities. Residential plumbing work can involve water distribution, drainage, venting, fixtures, traps, cleanouts, pipe materials, access, protection of piping, inspections, permits, and compliance with applicable residential code requirements.
-
-Plumbing work should be performed within the license scope authorized by the state. Work outside the allowed scope may require a different license or another properly licensed contractor. Projects may involve coordination with builders, inspectors, homeowners, plumbing suppliers, mechanical contractors, electrical contractors, and other construction professionals depending on the job.
-
-Contractors should also understand the business side of licensing. Skilled plumbing knowledge is important, but licensed contractors must also manage contracts, costs, employees, schedules, safety responsibilities, insurance concepts, documentation, change orders, and customer communication. The NASCLA Business, Law, and Project Management 7th Edition is included to support that part of preparation.
-
-Passing an exam is not the same as receiving a license. Candidates are responsible for completing the full process required by the Board. This package supports preparation by providing the listed highlighted and tabbed books for the North Carolina Plumbing Class II Contractor exam path.
-
 ## Reference Books
 
 - **North Carolina Administration Code and Policies, 2018 Edition**
@@ -129,66 +83,6 @@ Prepared for residential code navigation involving one- and two-family dwelling 
 Prepared for Board rule review, licensing requirements, contractor responsibilities, compliance topics, definitions, qualifying requirements, and state-specific regulatory preparation.
 - **NASCLA Business, Law, and Project Management 7th Edition**
 Prepared for business-law and project management review, including contracts, estimating, scheduling, financial management, safety administration, employment topics, risk management, and job documentation.
-
-## Test Information and Study Materials
-
-The highlighted and tabbed package should be used as part of a structured study plan for the North Carolina Plumbing Class II Contractor exam. Candidates should begin by reviewing the organization of each book, reading the table of contents, identifying key sections, and becoming familiar with the highlighted areas and tabs.
-
-Residential code preparation should include plumbing fixtures, water supply systems, drainage systems, waste and vent systems, traps, cleanouts, fixture clearances, fixture connections, piping materials, pipe support awareness, protection of piping, appliance connections, access, sanitary drainage, vent sizing awareness, water heater coordination, and safety-related requirements for one- and two-family dwellings.
-
-Administrative code preparation should include permits, inspections, code enforcement, definitions, scope, administrative procedures, approval requirements, appeals awareness, responsibilities, and construction code compliance. These topics help candidates understand how code requirements are administered on real projects.
-
-Board laws and rules preparation should include licensing responsibilities, Board authority, definitions, contractor obligations, qualifying responsibilities, compliance requirements, disciplinary topics, renewal awareness, and state-specific regulatory expectations. Candidates should read laws and rules carefully because formal wording matters.
-
-Business and project management preparation should include contracts, bidding, estimating, change orders, scheduling, financial management, employee responsibilities, safety planning, insurance concepts, lien awareness, risk management, customer communication, and job documentation. Contractors must be prepared to manage both the technical and business sides of their work.
-
-Plumbing candidates should practice distinguishing between similar topics. A technical residential plumbing question may belong in the North Carolina Residential Code. A permit or inspection question may belong in the North Carolina Administration Code and Policies. A Board or regulatory question may belong in the NC Board's Laws & Rules. A contract, estimating, scheduling, or business operations question may belong in NASCLA.
-
-Reference navigation should be practiced repeatedly. Candidates should choose a topic, locate it in the correct book, read the surrounding section, and understand how it applies to a real exam question. Reading only the highlighted language is not always enough. Surrounding sections may include definitions, limitations, exceptions, tables, cross-references, and related requirements.
-
-## Test Information and Study Materials (continued)
-
-Field experience can help candidates understand plumbing work, but exam preparation should still be based on the references. Jobsite habits may not always match the wording used in a licensing exam. Candidates should answer based on the code language, Board rules, administrative requirements, and business-law concepts presented in the books.
-
-Water supply preparation should include fixture supply, pipe materials, installation requirements, access, protection of piping, shutoff awareness, pressure considerations, and coordination with appliances and fixtures. Candidates should understand how water supply requirements support safe and functional residential plumbing systems.
-
-Drainage and vent preparation should include fixture drainage, waste piping, trap requirements, venting principles, cleanout access, slope awareness, pipe support awareness, and connection requirements. These topics are central to residential plumbing and should be reviewed carefully in the Residential Code.
-
-Fixture preparation should include fixture installation, clearances, trap connections, water supply connections, drainage connections, accessibility awareness where applicable, and code-based installation requirements. Plumbing Class II candidates should know how residential fixtures connect to the larger plumbing system.
-
-Inspection and administrative preparation should include permit awareness, required inspections, correction responsibility, approval processes, code official authority, and documentation. Plumbing contractors must understand how work is reviewed and how compliance is maintained throughout the project.
-
-A strong study plan should include repeated review, practice questions, timed reference drills, and consistent review of weak areas. Candidates should give themselves enough time to become familiar with all four books instead of relying on last-minute review. The highlighted and tabbed format can help support that process by giving candidates a more organized way to study.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps plumbing contractor candidates prepare with organized study guidance, trade-focused review, reference navigation support, and practice-oriented preparation. For the North Carolina Plumbing Class II Contractor exam, this highlighted and tabbed book package supports candidates by preparing the listed references in a format that can make study more organized.
-
-Many experienced plumbing professionals understand field installation but still need support with licensing exam preparation. Contractor exams require careful reading, time management, code navigation, Board rule awareness, business-law understanding, and the ability to connect each question to the correct reference. Highlighted and tabbed books can help candidates build a stronger study routine.
-
-Pass Your Plumbing Exam supports candidates by helping them focus on practical study habits, reference familiarity, and exam-ready organization. Candidates can use this package to review residential plumbing code requirements, administrative provisions, North Carolina laws and rules, and business and project management topics.
-
-This package does not guarantee a passing score, license approval, state approval, or any exam outcome. It provides the listed highlighted and tabbed books that support preparation for the North Carolina Plumbing Class II Contractor exam path.
-
-### Who is this highlighted and tabbed package for?
-
-This package is for candidates preparing for the North Carolina Plumbing Class II Contractor exam who need the listed highlighted and tabbed books for study and exam preparation.
-
-### What books are included?
-
-This package includes North Carolina Administration Code and Policies, 2018 Edition; North Carolina Residential Code, 2018 Edition; NC Board's Laws & Rules - 2026 Edition; and NASCLA Business, Law, and Project Management 7th Edition.
-
-### Are the books highlighted and tabbed?
-
-Yes. This product is a highlighted and tabbed book package for the listed North Carolina Plumbing Class II Contractor references.
-
-### How long should I allow for order processing?
-
-Please allow up to 15 business days for tabbed and highlighted book package orders.
-
-### Why is the North Carolina Residential Code included?
-
-The North Carolina Residential Code, 2018 Edition supports study of one- and two-family dwelling requirements, residential plumbing systems, water supply, drainage, venting, fixtures, traps, cleanouts, and residential construction requirements.
 
 ## Why is the North Carolina Administration Code and Policies book included?
 
@@ -217,13 +111,6 @@ No pricing is included in this product description.
 ### Does this package guarantee a passing score?
 
 No. This highlighted and tabbed book package supports preparation, but it does not guarantee a passing score, license approval, state approval, or any exam outcome.
-
-## How does the Plumbing Class II Contractor exam work?
-
-The Plumbing Class II Contractor license comes from the North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- North Carolina licenses plumbing contractors in Class I and Class II, plus plumbing technicians and restricted limited and special restricted classes.
-- Each North Carolina class has its own exam, and the SP-PH exam has exam-room book packages.
 
 ## Other Plumbing Class II Contractor options
 

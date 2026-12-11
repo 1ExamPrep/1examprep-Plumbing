@@ -69,92 +69,6 @@ Whether you are advancing from journeyman-level work or preparing to pursue resi
 
 **Designed For:** Candidates preparing for the Oklahoma Residential Contractor Plumbing and Natural Gas licensing examination.
 
-## Exam Details
-
-The **Oklahoma Residential Contractor Plumbing and Natural Gas examination** evaluates technical knowledge associated with residential plumbing systems, natural gas installations, piping, trade mathematics, and construction safety.
-
-The Oklahoma Construction Industries Board oversees the state's plumbing licensing program, and PSI administers the licensing examination.
-
-- **Exam Name:** Oklahoma Residential Contractor Plumbing and Natural Gas
-- **Licensing Authority:** Oklahoma Construction Industries Board
-- **Testing Provider:** PSI
-- **Number of Scored Questions:** 85
-- **Time Allowed:** 180 minutes
-- **Passing Score:** 75%
-- **Minimum Correct Answers:** 64
-- **Exam Format:** Open book
-
-The technical examination covers the following principal subject areas:
-
-- **General Plumbing Knowledge and Regulations:** Plumbing definitions, installation principles, measurements, testing, and code requirements.
-- **Piping, Valves, and Controls:** Piping materials, fittings, valves, supports, and related installation practices.
-- **Fixtures and Equipment:** Residential plumbing fixtures, equipment connections, and installation requirements.
-- **Water Supply:** Water distribution, pipe sizing, pressure, valves, and supply systems.
-- **Drains and Sewers:** Sanitary drainage, pipe slopes, cleanouts, and building drains.
-- **Venting:** Vent piping, sizing, connections, and system requirements.
-- **Traps and Special Waste:** Trap requirements, interceptors, and indirect waste provisions.
-- **Isometric Analysis:** Plumbing drawings, layouts, measurements, and calculations.
-- **Fuel Gas:** Natural gas piping, sizing, appliance connections, and testing.
-- **Safety:** Construction hazards and workplace protection.
-
-Preparing across these subjects helps candidates build a stronger understanding of residential plumbing installations and the application of technical code provisions.
-
-Residential contractor candidates should also develop familiarity with the separate business responsibilities associated with holding a contractor credential.
-
-## Open Book Test
-
-The Oklahoma Residential Contractor Plumbing and Natural Gas examination is an **open-book test**. Candidates may use approved examination references while following the testing provider's requirements.
-
-Open-book testing requires more than bringing reference materials into the examination room. Candidates must understand the questions, select appropriate code provisions, interpret technical requirements, and manage their examination time.
-
-The International Residential Code provides information concerning residential plumbing systems, fuel gas piping, drainage, venting, and installation requirements. Mathematics for Plumbers and Pipefitters supports calculation skills, while OSHA regulations address construction workplace safety.
-
-Oklahoma adopted the 2024 International Residential Code with applicable state amendments effective September 14, 2026.
-
-The Oklahoma Construction Industries Board established an examination transition period from **September 14 through December 14, 2026** for affected examinations, including Residential Contractor Plumbing and Natural Gas.
-
-During this period, candidates may test using either the previously adopted or newly adopted code. Beginning **December 15, 2026**, affected examinations will use the newly adopted codes exclusively.
-
-Approved examination references must comply with PSI requirements governing editions, highlighting, tabs, binding, and permitted materials.
-
-Learning how to locate code tables, diagrams, definitions, and plumbing requirements efficiently is a valuable part of examination preparation. Candidates benefit from practicing reference navigation rather than relying entirely on memorization.
-
-## Licensing Steps
-
-Oklahoma Residential Plumbing and Natural Gas Contractor licensing is administered by the Oklahoma Construction Industries Board. Contractor applicants must satisfy applicable qualifications and complete the required licensing procedures.
-
-1. **Review the Contractor Classification:** Understand the residential plumbing and natural gas work covered by the credential.
-2. **Meet Licensing Qualifications:** Complete the applicable plumbing trade experience and professional eligibility requirements.
-3. **Prepare for Technical Testing:** Review residential plumbing systems, natural gas installations, mathematics, and construction safety.
-4. **Develop Reference Familiarity:** Study the International Residential Code and practice locating important technical provisions.
-5. **Prepare for Business Responsibilities:** Review contractor administration, professional regulations, and applicable business requirements.
-6. **Submit the Licensing Application:** Follow the Oklahoma Construction Industries Board's application procedures.
-7. **Receive Examination Authorization:** Complete the applicable application and eligibility review.
-8. **Schedule Required Examinations:** Arrange testing through the authorized examination provider.
-9. **Complete License Issuance Requirements:** Meet the remaining examination and contractor licensing obligations.
-
-Contractor licensing is distinct from journeyman licensing and carries additional responsibilities associated with operating a contracting business.
-
-Organizing technical examination preparation alongside the licensing process helps candidates approach their professional goals with greater structure.
-
-## State Requirements
-
-Residential plumbing and natural gas contracting in Oklahoma falls within the state's regulated plumbing industry. The Oklahoma Construction Industries Board administers licensing under the applicable plumbing laws and regulations.
-
-Residential plumbing work includes activities involving water supply, drainage, venting, plumbing fixtures, piping systems, and related installations within the authorized residential classification.
-
-Natural gas contracting also requires knowledge of fuel gas piping, pressure regulation, shutoff valves, appliance connections, sizing requirements, and installation safety.
-
-The International Residential Code addresses requirements for qualifying residential buildings, including one- and two-family dwellings and townhouses within its scope.
-
-Oklahoma's adopted residential construction code includes applicable state amendments. Understanding the requirements helps contractors develop familiarity with regulated residential installation practices.
-
-Residential contractor licensing authorizes responsibilities beyond those associated with a journeyman credential. Contractors must understand professional licensing obligations and applicable business requirements.
-
-Workplace safety is also an important responsibility. Plumbing professionals may encounter excavation hazards, ladders, tools, heavy materials, and other construction conditions addressed by OSHA regulations.
-
-The references in this package support technical preparation involving the residential systems and construction safety subjects relevant to Oklahoma plumbing contracting.
-
 ## Reference Books
 
 The Oklahoma Residential Plumbing and Natural Gas Contractor Exam Book Package includes the following three reference books:
@@ -188,73 +102,6 @@ A focused three-book collection helps candidates organize their studies around i
 
 Candidates can strengthen preparation by combining technical reading with calculation exercises and practice locating applicable requirements.
 
-## Test Information and Study Materials
-
-Effective Oklahoma Residential Plumbing and Natural Gas Contractor examination preparation combines residential code knowledge, technical calculations, and familiarity with construction safety requirements.
-
-**General Plumbing Knowledge:** Review plumbing terminology, materials, installation principles, code definitions, and system testing procedures.
-
-**Water Distribution:** Study supply piping, pressure, valves, pipe sizing, fixtures, and residential water supply requirements.
-
-**Sanitary Drainage:** Review drainage piping, slopes, cleanouts, drainage fixture units, building drains, and sewer connections.
-
-**Venting Systems:** Study vent connections, vent sizing, permitted configurations, and the function of vents in plumbing systems.
-
-**Fixtures and Equipment:** Review toilets, sinks, showers, bathtubs, lavatories, water heaters, and related installation requirements.
-
-**Fuel Gas Systems:** Study gas piping, sizing tables, regulators, shutoff valves, materials, appliance connections, and testing procedures.
-
-**Trade Mathematics:** Practice fractions, decimals, measurements, conversions, geometry, pipe offsets, area, and volume calculations.
-
-**Isometric Analysis:** Develop familiarity with plumbing drawings, system layouts, elevations, branches, and pipe connections.
-
-**Construction Safety:** Review OSHA provisions relating to excavation, ladders, protective equipment, tools, and fall protection.
-
-**Reference Navigation:** Practice locating requirements through indexes, chapter headings, diagrams, and code tables.
-
-**Study Planning:** Divide preparation into manageable sessions and alternate technical review with calculations and reference-based practice.
-
-Regular study helps candidates strengthen technical knowledge while becoming more comfortable with the materials associated with residential plumbing examinations.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-At **Pass Your Plumbing Exam**, we understand that preparing for contractor licensing requires relevant study materials, technical knowledge, and an organized approach.
-
-The Oklahoma Residential Plumbing and Natural Gas Contractor Exam Book Package brings together three references addressing residential construction codes, plumbing mathematics, and workplace safety.
-
-Our preparation approach emphasizes:
-
-- **Organized Study Guidance:** Supporting a structured review of important residential plumbing subjects.
-- **Trade-Focused Preparation:** Study involving water supply, drainage, venting, fixtures, and natural gas piping.
-- **Residential Code Knowledge:** Familiarity with the International Residential Code, 2024.
-- **Mathematics Practice:** Strengthening calculation skills relevant to plumbing and pipefitting.
-- **Construction Safety:** Review of OSHA workplace safety requirements.
-- **Reference Navigation:** Practicing the location and interpretation of important technical provisions.
-- **Practice-Oriented Study:** Encouraging calculations, technical exercises, and code research.
-- **Confidence-Building Preparation:** Developing consistent study habits and familiarity with examination subjects.
-
-Pass Your Plumbing Exam supports plumbing professionals through trade-focused resources and preparation guidance designed to build technical understanding and more effective study habits.
-
-### What Books Are Included in the Oklahoma Residential Plumbing and Natural Gas Contractor Exam Book Package?
-
-The package includes the International Residential Code (IRC), 2024; Code of Federal Regulations - 29 CFR Part 1926 (OSHA); and Mathematics for Plumbers and Pipefitters, 8th Edition.
-
-### Is the Oklahoma Residential Plumbing and Natural Gas Contractor Examination Open Book?
-
-Yes. The Oklahoma Residential Contractor Plumbing and Natural Gas examination is open book. Candidates may use approved references according to PSI examination requirements.
-
-### How Many Questions Are on the Residential Contractor Examination?
-
-The examination includes 85 scored questions, allows 180 minutes, and requires a passing score of 75%, equivalent to at least 64 correct answers.
-
-### Does the Package Include the 2024 International Residential Code?
-
-Yes. The 2024 International Residential Code is included and provides technical requirements involving residential plumbing and natural gas installations.
-
-### Why Is Mathematics for Plumbers and Pipefitters Included?
-
-The mathematics book supports preparation involving measurements, conversions, geometry, piping offsets, area, volume, and practical plumbing calculations.
-
 ## What Does the OSHA Reference Cover?
 
 OSHA 29 CFR Part 1926 addresses construction safety subjects such as excavation, protective equipment, ladders, scaffolding, tools, fall protection, and workplace hazards.
@@ -276,13 +123,6 @@ The package consists of the three listed exam preparation books. Online course a
 No. This product provides examination study references. Applicants must satisfy the applicable Oklahoma Construction Industries Board licensing requirements.
 
 **Prepare for your Oklahoma Residential Plumbing and Natural Gas Contractor examination with 1 Exam Prep.** Strengthen your knowledge of residential plumbing codes, fuel gas requirements, construction mathematics, and workplace safety with three focused study references.
-
-## How does the Residential Plumbing and Natural Gas Contractor exam work?
-
-The Residential Plumbing and Natural Gas Contractor license comes from the Oklahoma Construction Industries Board (CIB). PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Oklahoma Construction Industries Board licenses plumbing and natural gas contractors and journeymen, including residential classes.
-- PSI gives the Oklahoma plumbing exams, and contractors also take a plumbing business and law exam.
 
 ## Other Residential Plumbing and Natural Gas Contractor options
 

@@ -88,32 +88,6 @@ The $800 deposit is refundable when the rental books are returned in similar con
 
 **Order Preparation:** Please allow up to 15 business days for highlighted and tabbed book preparation and shipping.
 
-## Exam Details
-
-The Georgia Master Plumber Class I (Restricted) examination evaluates advanced plumbing knowledge, including installation practices, code requirements, calculations, system design, professional responsibilities, and contractor business principles.
-
-Licensing is administered by the Georgia State Construction Industry Licensing Board, Division of Master and Journeyman Plumbers. The examination is delivered through PSI.
-
-**Georgia Master Plumber Class I Examination Information:**
-
-- **License Classification:** Master Plumber Class I (Restricted)
-- **Licensing State:** Georgia
-- **Licensing Authority:** Georgia State Construction Industry Licensing Board, Division of Master and Journeyman Plumbers
-- **Examination Provider:** PSI
-- **Examination Format:** Computer-based, multiple-choice examination
-- **Testing Method:** Closed book
-- **Scored Questions:** 120
-- **Unscored Pretest Questions:** 24
-- **Total Questions:** 144
-- **Examination Time:** Seven hours, divided into two parts
-- **Passing Standard:** Minimum final scaled score of 70
-
-The examination includes technical plumbing subjects and administrative, business, and design-related knowledge.
-
-Important preparation areas include plumbing regulations, water distribution, drainage, venting, fuel gas installations, pipe sizing, material selection, system maintenance, construction safety, and contractor responsibilities.
-
-The package provides resources to support preparation across these subjects through technical references and online learning.
-
 ## Closed Book Test
 
 The Georgia Master Plumber Class I (Restricted) examination is a **closed-book test**. Candidates cannot use plumbing codes, study guides, reference books, or personal notes during the examination.
@@ -136,43 +110,6 @@ Highlighted passages can help direct attention to important material, while tabs
 
 Students can begin by studying with their references open and gradually transition toward answering questions from memory. This approach supports practical understanding and preparation for the closed-book examination format.
 
-## Licensing Steps
-
-Obtaining a Georgia Master Plumber Class I license involves meeting professional qualifications, documenting plumbing experience, submitting the required application, and passing the approved examination.
-
-1. **Review the License Classification:** Understand the restricted Master Plumber Class I scope and the plumbing work authorized by the license.
-2. **Complete Qualifying Experience:** Gain the required plumbing experience, including the applicable period of licensed Journeyman Plumber experience.
-3. **Document Plumbing Responsibilities:** Gather work history involving installation, maintenance, repair, system planning, inspection, and testing.
-4. **Obtain Experience Verification:** Collect supporting documentation from appropriately licensed Master Plumbers who supervised qualifying work.
-5. **Prepare Application Materials:** Organize identification, professional references, experience records, and other required information.
-6. **Submit Your Licensing Application:** Complete the appropriate Georgia Master Plumber Class I application.
-7. **Receive Examination Approval:** Obtain authorization from the licensing authority before scheduling testing.
-8. **Prepare for the Examination:** Study using the highlighted and tabbed references and online exam preparation course.
-9. **Complete the Examination:** Register through PSI and achieve the required passing score.
-10. **Finalize Licensure:** Follow the Board's instructions for license issuance and applicable professional obligations.
-
-The Georgia Master Plumber Class I Books & Course Rental Package supports examination preparation through organized technical references and online study resources.
-
-## State Requirements
-
-Georgia Master Plumber Class I licensing is regulated by the State Construction Industry Licensing Board, Division of Master and Journeyman Plumbers.
-
-**Experience Requirement:** Under Georgia's licensing requirements effective July 1, 2026, applicants generally must complete at least four years of qualifying full-time plumbing experience.
-
-**Licensed Journeyman Experience:** At least three years must be completed while licensed as a Journeyman Plumber. A transitional provision allows applicants licensed as Journeymen before March 1, 2025, to qualify with at least one year of licensed Journeyman experience within the four-year total.
-
-**Licensed Supervision:** Qualifying experience must be obtained under a licensed Master Plumber and must relate to plumbing work within the Class I restricted scope.
-
-**Experience Verification:** Applicants must submit required documentation and signed supervisory affidavits supporting their qualifying plumbing experience.
-
-**Examination Requirement:** Applicants must pass the approved Master Plumber Class I examination with a minimum score of 70.
-
-**Restricted License Scope:** Master Plumber Class I licensing is limited to plumbing involving single-family dwellings, one-level dwellings designed for no more than two families, and commercial structures not exceeding 10,000 square feet in area.
-
-**Professional Responsibilities:** Licensed Master Plumbers must comply with applicable plumbing codes, safety standards, and professional requirements.
-
-Master Plumber Class II is the unrestricted classification. Applicants should select the license classification that corresponds to their qualifications and intended plumbing work.
-
 ## Reference Books
 
 The Georgia Master Plumber Class I (Restricted) Books & Course Rental Package includes the following 12 highlighted and tabbed rental reference items.
@@ -189,74 +126,6 @@ The Georgia Master Plumber Class I (Restricted) Books & Course Rental Package in
 - **Code of Federal Regulations - 29 CFR Part 1926 (OSHA)Included Rental Book:** Covers construction safety regulations involving excavation, trenching, fall protection, scaffolding, ladders, and workplace hazards.
 - **Georgia State Amendments to the International Fuel Gas Code, 2024 EditionIncluded Rental Reference:** Provides Georgia-specific provisions modifying fuel gas installation and safety requirements.
 - **Georgia State Amendments to the International Plumbing Code, 2024 EditionIncluded Rental Reference:** Contains Georgia-specific modifications affecting plumbing systems, materials, installation practices, and applicable code requirements.
-
-## Test Information and Study Materials
-
-Preparing for the Georgia Master Plumber Class I examination requires reviewing multiple technical subjects and developing the ability to apply plumbing principles without consulting reference materials during testing.
-
-**Water Supply and Distribution:** Study potable water systems, service connections, pipe materials, valves, pressure considerations, distribution layouts, and system protection.
-
-**Sanitary Drainage:** Review drainage pipe sizing, slopes, fittings, cleanouts, traps, and waste piping installation principles.
-
-**Venting Systems:** Study plumbing vent arrangements, fixture connections, system protection, and installation requirements.
-
-**Fuel Gas Systems:** Review gas piping materials, appliance connections, venting, combustion air, equipment installation, and safety requirements.
-
-**Plumbing Mathematics:** Practice measurements, conversions, fractions, decimals, geometry, slopes, and pipe-related calculations.
-
-**Pipe Installation:** Review pipe cutting, fitting selection, joining methods, materials, testing, inspection, and repair procedures.
-
-**Accessibility:** Study accessible plumbing fixtures, restroom configurations, installation clearances, and applicable ADA requirements.
-
-**Construction Safety:** Review OSHA requirements involving excavation, trenching, fall protection, scaffolding, ladders, and protective equipment.
-
-**Business Responsibilities:** Study contractor administration, construction contracts, project organization, employer obligations, and financial practices.
-
-**Georgia Code Amendments:** Become familiar with Georgia-specific modifications to plumbing and fuel gas code provisions.
-
-A productive study routine combines technical reading, repeated review, practical calculations, and applied examples.
-
-Students can use highlighted and tabbed references to review difficult material and then practice recalling the information independently. Repeated exercises support stronger understanding of plumbing concepts and greater familiarity with examination subjects.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-At Pass Your Plumbing Exam, we understand that preparing for a Master Plumber licensing examination requires advanced technical knowledge, organized studying, and familiarity with important plumbing references.
-
-The Georgia Master Plumber Class I Books & Course Rental Package combines professionally highlighted and tabbed rental books with online examination preparation to support a more structured learning experience.
-
-Highlighted reference materials help students focus on important technical information, while tabs make revisiting plumbing code chapters and related subjects more convenient.
-
-The online course supports trade-focused review, practical preparation, and confidence-building study habits. Candidates can strengthen their understanding of plumbing systems, fuel gas installations, mathematics, safety, and Georgia regulations.
-
-With **6 months of course access**, students can organize their preparation around employment, projects, and personal commitments while concentrating on areas requiring additional review.
-
-The rental format also provides access to comprehensive study references without requiring students to purchase every publication individually.
-
-By combining technical reference study with online preparation, Pass Your Plumbing Exam supports candidates working toward Georgia Master Plumber Class I licensing with greater organization and confidence.
-
-### What is included in the Georgia Master Plumber Class I Books &amp; Course Rental Package?
-
-The package includes 12 highlighted and tabbed rental reference items and an online exam preparation course with 6 months of course access.
-
-### How much does the package cost?
-
-The package costs $1,590, plus an $800 refundable book deposit, for a total initial payment of $2,390.
-
-### When is the $800 deposit refundable?
-
-The deposit is refundable when the rental books are returned in similar condition within six months.
-
-### How long can I keep the rental books?
-
-The book rental period is six months. Books must be returned in similar condition within that period to qualify for the deposit refund.
-
-### How long is online course access included?
-
-The package includes 6 months of course access for Georgia Master Plumber Class I examination preparation.
-
-### Are the rental books highlighted and tabbed?
-
-Yes. All books are professionally highlighted and tabbed for organized pre-exam review.
 
 ## Is the Georgia Master Plumber Class I examination open book?
 
@@ -295,13 +164,6 @@ Please allow up to 15 business days for highlighted and tabbed book preparation 
 No. Applicants must satisfy Georgia's licensing qualifications, complete the application process, pass the approved examination, and meet applicable licensing requirements.
 
 **Prepare for your Georgia Master Plumber Class I (Restricted) License Exam with 1 Exam Prep.** Combine professionally highlighted and tabbed plumbing references, online examination preparation, and six months of study access in one comprehensive rental package designed to support your master plumbing licensing goals.
-
-## How does the Master Plumber Class I (Restricted) exam work?
-
-The Master Plumber Class I (Restricted) license comes from the Georgia State Construction Industry Licensing Board, Division of Master Plumbers and Journeyman Plumbers. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Georgia licenses master plumbers in Class I (Restricted) and Class II (Unrestricted), plus journeyman plumbers.
-- Georgia candidates also study the NASCLA business and law guide written for the Georgia board.
 
 ## Other Master Plumber Class I (Restricted) options
 

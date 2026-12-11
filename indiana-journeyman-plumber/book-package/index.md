@@ -57,67 +57,6 @@ Use these books to develop two skills at the same time:
 - **Better open-book readiness** by letting you practice lookups, highlighting, and tabbing (within exam-day reference rules) while you study.
 - **A cleaner study workflow** by keeping your references consistent across practice sessions, review days, and final preparation.
 
-## Exam Details
-
-The Indiana Journeyman Plumber exam (English or Spanish) is administered through Indiana’s contracted testing program. The candidate information bulletin for Indiana plumbing examinations describes the journeyman plumber exam as follows:
-
-- **Number of questions:** 90
-- **Time allowed:** 3 hours
-
-The bulletin also provides a subject-area breakdown for the journeyman exam. While every exam is built from a secure question bank, the published blueprint shows the areas you should expect to prepare for most heavily:
-
-- **Vents:** 17 questions
-- **Sanitary Drainage:** 15 questions
-- **Water Supply and Distribution:** 14 questions
-- **Fixtures:** 10 questions
-- **Developed Length / Isometric Analysis:** 8 questions
-- **General Requirements:** 7 questions
-- **Water Heaters:** 7 questions
-- **Indiana Business:** 6 questions
-- **Storm Water Systems:** 6 questions
-
-This breakdown is helpful when you’re building a study plan. It shows where the exam places the most emphasis, and it’s a strong reason to practice your fastest lookups in venting, drainage, and water distribution.
-
-## Open Book Test
-
-Indiana’s plumbing examinations are designed to allow candidates to use authorized references while testing. For many candidates, that’s good news—but it also means the exam rewards organized preparation. The more familiar you are with your books, the less time you’ll spend searching for the right section and the more time you’ll spend answering questions.
-
-**How to prepare for an open-book journeyman exam effectively:**
-
-- **Practice “question mapping”:** train yourself to identify what the question is really asking (definition, installation rule, sizing logic, exception language, or a table lookup) before you open the book.
-- **Build consistent tabs:** create quick entry points for the chapters and tables you expect to use most (vents, drainage, water distribution, general requirements, and key definitions).
-- **Use controlled highlighting:** highlight only what helps you locate answers faster—over-highlighting can slow you down.
-- **Rehearse under time:** run timed drills (for example, 10 lookups in 15 minutes) so your hands and eyes learn where to go.
-
-**Important exam-day reminder:** reference materials are typically checked before candidates are permitted to use them in the testing room, and reference preparation methods are restricted. Preparing your books neatly and within the published reference-material rules helps prevent last-minute surprises.
-
-## Licensing Steps
-
-Indiana’s Professional Licensing Agency (PLA) explains that candidates must have their application reviewed and approved for eligibility by the Plumbing Commission before they may register for the examination. After approval, candidates register and schedule through the testing provider.
-
-While individual licensing paths can vary, many journeyman candidates follow a general sequence like this:
-
-1. **Apply for the Journeyman Plumber license** using the pathway that matches your situation (for example, completion of an approved apprenticeship school or qualifying through the plumbing trade with an out-of-state license).
-2. **Submit required documentation** for your pathway (such as proof of completion for an approved apprenticeship program, or verification of trade experience for out-of-state applicants).
-3. **Receive eligibility approval** from the Indiana Plumbing Commission.
-4. **Register and schedule the exam** through the state’s testing provider once your eligibility has been approved.
-5. **Take the Indiana Journeyman Plumber exam** under the published testing and reference-material rules.
-6. **Complete any remaining state steps** required to finalize licensure after exam completion.
-
-This book package supports the preparation step in that process—helping you build confident, repeatable habits for code navigation and correct application.
-
-## State Requirements
-
-Indiana publishes requirements for journeyman plumber applicants through the Indiana Professional Licensing Agency. The requirements depend on how you apply, but the state’s licensing information page for Journeyman Plumber includes items such as:
-
-- **Application fee:** $30 (listed for Journeyman Plumber application pathways shown on the state licensing page).
-- **Age requirement:** must be at least 18 years old (listed for Journeyman Plumber application pathways shown on the state licensing page).
-- **Approved apprenticeship completion pathway:** requires a Plumbing Apprenticeship Certificate of Completion with appropriate sponsor verification.
-- **Out-of-state plumbing trade pathway:** requires a current out-of-state plumbing license and documentation showing four (4) years of experience in the plumbing trade, along with required affidavits and verification.
-- **Exam eligibility approval:** candidates must be approved by the Plumbing Commission before registering for the exam.
-
-If you’re planning your timeline, a simple rule of thumb is: treat the application step and the exam-prep step as two separate projects. Your application should be complete and accurate, and your study plan should be structured enough that you can make real progress every week.
-
 ## Reference Books
 
 - **2006 International Plumbing Code, 2nd printing, Indiana**
@@ -126,82 +65,6 @@ The is the core plumbing code reference listed for the Indiana journeyman plumbe
 Indiana’s amendment language to the adopted plumbing code. Use this to align your answers with Indiana-specific adoption and modifications so you’re studying what Indiana tests, not just the base model code.
 - **Indiana Plumbing Supplement**
 A state-focused supplement listed as an accepted reference for Indiana plumbing examinations. It supports Indiana-specific understanding and helps connect the code’s technical requirements to the way Indiana expects them to be applied.
-
-## Test Information and Study Materials
-
-The most efficient study plans for the Indiana Journeyman Plumber exam do three things well:
-
-- **They match the published exam blueprint** so the heaviest-tested topics get the most practice.
-- **They develop open-book speed** with repeated lookups and consistent reference organization.
-- **They focus on accuracy under time** so your answers stay correct even when the clock is running.
-
-Here’s a practical way to use this book package to build both knowledge and speed.
-
-**1) Start with the biggest scoring areas**
-
-Based on the published question distribution, give extra attention to:
-
-- **Vents:** build familiarity with core venting rules and the way the code organizes venting provisions.
-- **Sanitary Drainage:** practice the sections you reach for most often, and learn how the code lays out drainage requirements so you can find what you need quickly.
-- **Water Supply and Distribution:** get comfortable locating rules for distribution systems and the related tables or requirements used for compliant installations.
-
-**2) Build a repeatable lookup system**
-
-Open-book exams reward a simple system that you practice over and over. A strong system usually includes:
-
-- **Front-of-book indexing:** quick pointers to definitions, key chapters, and your most-used tables.
-- **Chapter tabs:** permanent tabs that take you to vents, drainage, water distribution, fixtures, and general requirements without hunting.
-- **Table tabs:** separate tabs for the tables you use most—especially when questions ask for values, limits, or requirements that live in tabular form.
-
-**3) Use the amendments and supplement intentionally**
-
-A common mistake is treating the amendments like an afterthought. Instead:
-
-- **Read the question for “Indiana clues”**—when a question implies a state-specific rule or adoption detail, check the Indiana amendments and supplement for alignment.
-- **Build cross-references**—when you find a frequently tested rule in the code that is impacted by amendments, note it in your study plan so you always check both sources during practice.
-- **Practice the same way you’ll test**—use the code for base requirements and then confirm Indiana-specific changes in the amendment language and supplement, so your routine becomes automatic.
-
-**4) Train isometric and developed-length questions with a process**
-
-## Test Information and Study Materials (continued)
-
-Even when you know the trade well, analysis-style questions can slow you down. A simple approach is to:
-
-- Identify exactly what the question wants (developed length, vent sizing concept, drainage scenario, or system requirement).
-- Locate the governing section first, then confirm any exceptions or table notes.
-- Double-check units, definitions, and the wording of the question before finalizing your answer.
-
-**5) Run realistic practice sessions**
-
-To prepare for a 3-hour exam, include longer practice blocks as you get closer to your test date. For example:
-
-- **Early prep:** short daily drills focused on one topic area at a time.
-- **Mid prep:** mixed-topic drills that force you to switch between vents, drainage, and water distribution.
-- **Final prep:** timed sessions that simulate test conditions and require you to manage pace and accuracy.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Journeyman preparation is about more than reading code chapters—it’s about becoming fast and accurate with the references that matter. Pass Your Plumbing Exam supports that goal by helping candidates approach study time like a system: organized topics, repeatable practice routines, and a clear plan for building open-book speed.
-
-Instead of treating every page as equal, structured prep helps you prioritize what the exam emphasizes most and practice the tasks the exam rewards: locating the right section quickly, confirming details in the correct reference, and staying calm and consistent under time pressure. With the right study structure, your confidence grows because you can prove to yourself—during practice—that you can find and apply the correct information efficiently.
-
-This book package gives you the core tools. Pass Your Plumbing Exam’s approach is to help you use those tools well: build reliable navigation habits, strengthen your understanding of the most-tested trade areas, and develop a practice rhythm that turns preparation into progress.
-
-### FAQ: Which exam is this book package for?
-
-This package is built for candidates preparing for the Indiana Journeyman Plumber exam and is based on the references listed for Indiana’s journeyman plumber examination.
-
-### FAQ: Are these the exact books listed as references for the Indiana journeyman exam?
-
-Yes. The package includes the 2006 International Plumbing Code, 2nd printing, Indiana edition; the 2012 Indiana Amendments (675 IAC 16-1.4); and the Indiana Plumbing Supplement, which are listed as references for Indiana plumbing examinations.
-
-### FAQ: Is the Indiana Journeyman Plumber exam open book?
-
-Indiana’s plumbing examinations are designed to allow candidates to use authorized references while testing. That’s why learning how to navigate these books quickly is an important part of preparation.
-
-### FAQ: How many questions are on the journeyman exam, and how much time do I have?
-
-The published candidate information describes the Indiana Journeyman Plumber exam as 90 questions with 3 hours allowed.
 
 ## FAQ: What topics should I prioritize first?
 
@@ -218,13 +81,6 @@ Yes. Indiana’s licensing information explains that candidates must have their 
 ### FAQ: I’m licensed out of state—can I still apply?
 
 Indiana’s Journeyman Plumber application information includes a plumbing trade pathway for applicants who hold a current out-of-state plumbing license and can document the required trade experience and verification.
-
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the Indiana Plumbing Commission (Professional Licensing Agency). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Indiana Plumbing Commission licenses journeyman plumbers and plumbing contractors.
-- The 2026 Indiana journeyman packages are built on the 2024 International Plumbing Code.
 
 ## Other Journeyman Plumber options
 

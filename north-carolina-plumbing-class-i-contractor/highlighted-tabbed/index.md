@@ -68,40 +68,6 @@ Please allow up to 15 business days for tabbed and highlighted book package orde
 - **Tabbed organization** to help candidates locate important sections more efficiently during study.
 - **Highlighted content** to help draw attention to important areas within the references.
 
-## Exam Details
-
-The North Carolina Plumbing Class I Contractor exam is part of the contractor licensing process administered by the North Carolina State Board of Examiners of Plumbing, Heating & Fire Sprinkler Contractors. Candidates preparing for this exam should be ready to study both trade-related and business-related material. The technical side of preparation includes plumbing code provisions, fuel gas requirements, residential construction references, administrative code requirements, and practical trade knowledge. The business side includes contractor management, project administration, legal responsibilities, financial controls, safety, contracts, and related business law topics.
-
-The references in this package support the major areas a candidate should review when preparing for the Plumbing Class I Contractor exam. The North Carolina Plumbing Code is a central study tool for plumbing systems, materials, fixtures, drainage, venting, traps, water distribution, and code compliance. The North Carolina Fuel Gas Code supports review of fuel gas piping, appliances, venting, combustion air, and installation standards. The North Carolina Residential Code helps candidates review residential construction provisions that may affect plumbing work and related building systems.
-
-The North Carolina Administration Code and Policies reference supports understanding of code administration, inspections, enforcement, procedures, and policy-related requirements. The NC Board's Laws & Rules reference helps candidates study the licensing and regulatory responsibilities that apply to plumbing contractors in North Carolina. The NASCLA Business, Law, and Project Management reference supports preparation for the business and project management portion of contractor exam study, including topics such as contracts, estimating, scheduling, risk management, financial practices, employment concerns, safety, and professional contractor operations.
-
-Successful preparation usually requires repeated practice using the reference books. Candidates should spend time learning the layout of each book, reviewing chapter organization, using indexes, finding definitions, and becoming familiar with common tables and rule sections. A tabbed and highlighted package helps support this process by giving candidates a more organized way to work through the material.
-
-## Open Book Test
-
-The North Carolina Plumbing Class I Contractor exam uses approved reference materials. Candidates are responsible for bringing the allowed reference materials needed for their examination. Reference materials are reviewed for compliance with Board requirements, and only materials that meet the applicable rules are allowed in the exam room.
-
-Approved reference materials must remain within the rules established for exam use. Books may be organized with acceptable tabs and may include highlighting, but candidates should avoid adding handwritten notes, formulas, underlining, inserted pages, loose papers, homemade tabs, taped materials, copied materials, or other unauthorized additions. Books used for exam preparation should be kept clean, organized, and compliant with the rules for reference materials.
-
-This is one reason highlighted and tabbed book packages are valuable for contractor exam candidates. They help students practice with organized references while reducing the need to create their own marking system. Candidates can focus on learning the material, improving code navigation, and becoming more comfortable with the approved books used for preparation.
-
-## Licensing Steps
-
-The North Carolina Plumbing Class I Contractor license process is administered by the North Carolina State Board of Examiners of Plumbing, Heating & Fire Sprinkler Contractors. Candidates pursuing this license path must follow the Board’s application and examination process for the appropriate classification. The process generally includes reviewing the applicable licensing requirements, submitting the required application materials, receiving approval to test, preparing with the approved references, and completing the required examination process.
-
-Preparation should begin before the exam date is selected. Candidates should gather the required books, organize a study plan, review technical and business topics, and practice finding answers in the references. Because the exam preparation process includes both code knowledge and business law concepts, students should divide study time between trade references and business materials. A balanced study schedule can help prevent over-focusing on one area while leaving another underprepared.
-
-After completing the examination process, applicants must follow the remaining steps required by the Board for licensure. This may include completing administrative requirements, maintaining compliance with Board rules, and satisfying any licensing conditions connected to the classification. Candidates should treat the application process, study process, and exam process as connected parts of the same goal: becoming properly prepared for North Carolina plumbing contractor licensing.
-
-## State Requirements
-
-North Carolina plumbing contractor licensing is regulated by the North Carolina State Board of Examiners of Plumbing, Heating & Fire Sprinkler Contractors. The Board protects the public by establishing standards for applicants, administering examinations, enforcing laws and rules, and regulating licensed contractors within its authority. Candidates preparing for the Plumbing Class I Contractor license should understand that the exam is not only a technical code test. It also connects to the larger responsibility of operating as a licensed contractor in North Carolina.
-
-State requirements make it important for candidates to understand contractor responsibilities, code compliance, inspection procedures, licensing rules, lawful business practices, and jobsite obligations. The Board’s Laws & Rules reference is included because candidates need to be familiar with the regulatory framework that applies to plumbing contractors. Knowing how to perform plumbing work is important, but licensed contractors must also understand the rules that govern professional practice.
-
-North Carolina plumbing contractor candidates should also be prepared to study practical trade knowledge. Some exam preparation may involve locating information in books, while other preparation may require understanding how plumbing work is performed in the field. A strong study approach combines reference-book navigation, topic review, practice questions, and repeated exposure to the codes and rules.
-
 ## Reference Books
 
 - **North Carolina Administration Code and Policies, 2018 Edition**
@@ -131,28 +97,6 @@ Approved reference material for residential construction provisions and resident
 Approved reference material for North Carolina licensing rules, Board requirements, contractor responsibilities, and regulatory obligations.
 - **NASCLA Business, Law, and Project Management, 7th Edition**
 Approved reference material for contractor business law, project management, contracts, estimating, safety, risk, financial management, and business operations.
-
-## Test Information and Study Materials
-
-The highlighted and tabbed package supports a study method based on organization, repetition, and reference familiarity. Candidates should use the books regularly while preparing so they become comfortable with the structure of each reference. Instead of only reading sections once, students should practice finding definitions, reviewing tables, locating code provisions, and applying information to sample questions and trade scenarios.
-
-For plumbing trade preparation, candidates should review code sections related to fixtures, water heaters, drainage, venting, sanitary systems, storm drainage, water supply, backflow prevention, materials, joints, connections, traps, cleanouts, indirect waste, and installation requirements. Fuel gas review should include piping systems, sizing concepts, appliance connections, combustion air, venting, safety shutoff requirements, and installation standards. Residential code review may include plumbing-related residential provisions and construction requirements that affect trade work.
-
-For administrative and legal preparation, candidates should review code administration, inspection responsibilities, permit-related concepts, enforcement procedures, Board rules, licensing obligations, and contractor conduct. Business and project management study should include contract basics, project planning, scheduling, estimating, accounting principles, taxes, employment topics, insurance, risk control, safety, and professional business operations.
-
-Highlighted and tabbed books are most effective when they are used consistently. Candidates can build a weekly study routine by reviewing one reference at a time, practicing lookup questions, returning to difficult topics, and reinforcing important sections through repetition. Tabs help identify major areas quickly, while highlighting can guide attention to important code sections and rule language.
-
-Students should avoid adding unauthorized notes or markings to their books. Even during study, it is best to keep the books in an exam-compliant condition. Clean, organized books help candidates build good habits and prevent problems caused by extra writing, inserted pages, or unapproved materials.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps contractor candidates prepare with organized study support, trade-focused review, and practical reference navigation. For the North Carolina Plumbing Class I Contractor exam, preparation requires more than memorizing isolated facts. Candidates need to understand how to use their references, how to locate information efficiently, and how to connect code requirements with real contractor responsibilities.
-
-This highlighted and tabbed book package gives candidates a stronger study foundation by organizing the required references for repeated review. The tabs help students move through the books more efficiently, and the highlighting helps bring attention to important sections. This structure supports better study sessions, especially when candidates are practicing timed questions or reviewing unfamiliar topics.
-
-Pass Your Plumbing Exam focuses on realistic preparation that supports confidence without making unrealistic promises. The goal is to help students build familiarity with the material, understand trade and business topics, improve reference navigation, and approach the exam process with a clearer plan. For plumbing contractor candidates, that means spending meaningful time with the plumbing code, fuel gas code, residential code, administrative provisions, Board rules, and business law content.
-
-With organized books and a consistent study routine, candidates can reduce confusion and make better use of their preparation time. A strong book package does not replace studying, but it helps students study with more structure. When candidates know where information is located and how the references are arranged, they can focus more attention on understanding the material and less time searching through unorganized books.
 
 ## What is included in this North Carolina Plumbing Class I Contractor book package?
 
@@ -185,13 +129,6 @@ Plumbing contractor candidates need more than trade knowledge. Business, law, an
 ### Who should order this package?
 
 This package is a good fit for North Carolina Plumbing Class I Contractor candidates who want the listed reference books prepared with tabs and highlighting for a more organized study experience.
-
-## How does the Plumbing Class I Contractor exam work?
-
-The Plumbing Class I Contractor license comes from the North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- North Carolina licenses plumbing contractors in Class I and Class II, plus plumbing technicians and restricted limited and special restricted classes.
-- Each North Carolina class has its own exam, and the SP-PH exam has exam-room book packages.
 
 ## Other Plumbing Class I Contractor options
 

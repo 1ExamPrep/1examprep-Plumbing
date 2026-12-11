@@ -85,84 +85,6 @@ The $1,050 book deposit is refundable when the books are returned within one yea
 
 **All books are highlighted and Tabbed.Please allow up to 15 business days for The 1 Package book orders.**
 
-## Exam Details
-
-The Arizona Registrar of Contractors licenses residential, commercial, and dual contractors throughout the state. The CR-37 Plumbing classification provides dual authority for qualifying plumbing work performed in residential and commercial settings.
-
-The qualifying party is the individual whose experience, knowledge, and examination qualifications support the contractor license. This person must satisfy the applicable Arizona requirements and remain associated with the licensed business in the qualifying capacity recognized by the state.
-
-CR-37 exam preparation may include water supply, drainage, vents, fixtures, fuel-gas systems, mechanical equipment, boilers, hydronic heating, fire-sprinkler provisions, wastewater systems, safety, utility location, estimating, and plumbing calculations.
-
-Water-distribution preparation may involve water services, approved piping materials, fixture demand, pressure, elevation, friction loss, valves, backflow protection, water heaters, thermal expansion, insulation, supports, and testing.
-
-Sanitary drainage and venting preparation may include building drains, building sewers, fixture drains, traps, cleanouts, vent sizing, vent connections, slope, developed length, fittings, materials, and testing procedures.
-
-Fuel-gas preparation may involve approved materials, pipe sizing, appliance demand, shutoff valves, sediment traps, regulators, pressure testing, combustion air, equipment connections, and venting.
-
-Mechanical and hydronic preparation may include boilers, circulating pumps, expansion tanks, air separators, heat exchangers, valves, controls, heat emitters, piping arrangements, system filling, purging, and pressure or temperature protection.
-
-Fire-sprinkler preparation may address system types, water supplies, piping arrangements, sprinklers, valves, inspection, testing, and installation provisions. NFPA 13, NFPA 13D, and NFPA 13R apply to different building and residential occupancy conditions.
-
-On-site wastewater preparation may involve treatment-facility provisions, disposal systems, site conditions, installation concepts, setbacks, and Arizona requirements contained in the provided administrative-code material.
-
-Trade mathematics may include measurements, fractions, decimals, percentages, elevations, offsets, pipe length, area, volume, pressure, flow, slope, capacity, and unit conversions. Candidates should be comfortable selecting the appropriate formula or code table before completing a calculation.
-
-OSHA preparation may include excavations, trenching, ladders, tools, electrical hazards, personal protective equipment, material handling, fall protection, housekeeping, and safe working conditions around active construction sites.
-
-## Exam Details (continued)
-
-Passing the applicable examination does not automatically issue the CR-37 contractor license. The Arizona Registrar of Contractors must review and approve the complete application before the business may perform regulated work under the classification.
-
-## Open Book Test
-
-The Arizona CR-37 plumbing trade examination is an open-book test using approved reference materials. Candidates may consult permitted books during the examination under the testing provider’s current rules regarding editions, highlighting, annotations, indexing, permanent tabs, attachments, and book inspection.
-
-An open-book format does not eliminate the need for technical knowledge. Candidates must identify the subject of each question, choose the correct reference, locate the applicable provision, interpret the language, and apply it to the plumbing condition presented.
-
-All books are highlighted and Tabbed. Highlighting draws attention to important plumbing provisions, fuel-gas requirements, mechanical rules, sprinkler standards, safety information, calculations, hydronic concepts, and wastewater material. Permanent tabs help candidates move among major chapters and frequently researched topics efficiently.
-
-The references should be used throughout the course. Repeated navigation practice helps candidates become familiar with indexes, definitions, tables, diagrams, exceptions, and permanent tab locations before examination day.
-
-A question involving water distribution, drainage, venting, fixtures, traps, or piping materials may require the International Plumbing Code. Fuel-gas questions may require the International Fuel Gas Code, while boiler and hydronic-system questions may involve the International Mechanical Code.
-
-Sprinkler questions may require NFPA 13, NFPA 13D, or NFPA 13R depending on the type of building or system described. Excavation, ladders, tools, protective equipment, and construction-site safety may require OSHA.
-
-The mathematics, pipe-trades, boiler, utility-location, and hydronic-heating materials strengthen broader trade preparation. Candidates should bring only the references authorized for the examination they schedule and follow all current testing-center rules.
-
-## Licensing Steps
-
-1. **Confirm the CR-37 classification.** Review the residential and commercial plumbing scope to make sure it matches the services the business intends to provide.
-2. **Select the qualifying party.** Identify the individual who will satisfy the applicable plumbing experience and examination requirements.
-3. **Review the examination requirements.** Determine which trade and Arizona Statutes and Rules requirements apply to the proposed qualifying party.
-4. **Prepare for the CR-37 exam.** Use the included course, highlighted and tabbed references, calculations, code-navigation exercises, and practice-oriented preparation.
-5. **Complete the required examination process.** Pass the applicable trade examination and complete Arizona’s Statutes and Rules requirement unless an authorized waiver applies.
-6. **Form the business entity.** Use the included Business Formation service to establish an LLC or corporation for the plumbing business.
-7. **Obtain an EIN.** Complete the included EIN Filing with the IRS for business banking, taxation, payroll, hiring employees, and professional operations.
-8. **Complete applicable background requirements.** Follow Arizona’s process for the individuals required to appear on the contractor application.
-9. **Prepare the license application.** Organize qualifying-party information, experience records, examination documentation, business documents, and required disclosures.
-10. **Obtain the contractor license bond.** Arrange the bond required for the dual classification and anticipated annual gross volume of work.
-11. **Address residential financial protection.** Complete the applicable Residential Contractors’ Recovery Fund requirement or authorized alternative.
-12. **Submit the application.** Provide the completed application and supporting materials to the Arizona Registrar of Contractors.
-13. **Wait for license issuance.** Do not advertise, bid, contract for, or perform work requiring the CR-37 license until Arizona approves the application and issues an active contractor license.
-
-## State Requirements
-
-The CR-37 classification is an Arizona dual specialty contractor license covering qualifying plumbing work in residential and commercial settings. Contractors must remain within the scope authorized by the classification.
-
-The proposed qualifying party must demonstrate the experience, knowledge, and skills needed to supervise or perform the covered work. Experience documentation may need to describe water piping, sanitary drainage, vents, fixtures, gas piping, equipment, hydronic systems, service, repair, residential projects, commercial projects, and field supervision.
-
-The qualifying party must remain associated with the applicant business in the capacity recognized by the Arizona Registrar of Contractors. Experience records, examination information, and the person’s business role should remain consistent throughout the application process.
-
-The legal business entity applying for the license must be properly established and identified. The business name, ownership information, qualifying-party records, EIN documentation, contractor bond, and license application should remain consistent.
-
-Arizona contractor applicants must complete applicable background requirements and provide the identity, experience, examination, business, and disclosure information required for state review.
-
-A contractor license bond is required. Because CR-37 is a dual classification, the applicable bond requirement combines the residential and commercial components based on the anticipated gross volume of work.
-
-The residential portion of the CR-37 license is also subject to Arizona’s residential financial-protection requirements. The applicant must satisfy the applicable Residential Contractors’ Recovery Fund obligation or authorized alternative.
-
-After licensing, the contractor must remain within the CR-37 scope, maintain the required bond, renew the license, and keep qualifying-party and business information current. Changes involving ownership, entity structure, address, bond, or qualifying party may require additional filings.
-
 ## Reference Books
 
 - **Included Book: Code of Federal Regulations – 29 CFR Part 1926 (OSHA)**
@@ -200,46 +122,6 @@ The package includes a $1,050 refundable book deposit. The deposit is refundable
 
 **Please allow up to 15 business days for The 1 Package book orders.**
 
-## Test Information and Study Materials
-
-Effective CR-37 preparation should combine plumbing-code navigation, fuel-gas requirements, mechanical systems, sprinkler standards, hydronic heating, wastewater provisions, trade mathematics, and OSHA safety.
-
-Calculation practice may include fixture units, pipe sizing, drainage slope, developed length, pressure loss, gas demand, offsets, elevation, volume, area, flow, and system capacity. Candidates should identify the correct table or formula before performing the calculation.
-
-Water-distribution study may address service piping, fixtures, pressure, valves, backflow protection, thermal expansion, supports, insulation, and testing. Drainage and vent study may include traps, cleanouts, slope, fittings, fixture connections, vent arrangements, and sanitary system design.
-
-Hydronic study may include boilers, circulators, expansion control, air removal, heat exchangers, zoning, heat emitters, controls, and system piping. Sprinkler preparation may include system types, water supplies, piping, valves, sprinklers, testing, and residential applications.
-
-Safety preparation should address trench protection, utility location, ladders, lifting, hot work, electrical hazards, tools, personal protective equipment, material storage, and housekeeping.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam supports Arizona CR-37 candidates through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and confidence-building study structure.
-
-The course divides the extensive plumbing library into manageable subjects, including water distribution, drainage, vents, fuel gas, mechanical systems, sprinklers, hydronic heating, wastewater, mathematics, and safety.
-
-Reference-navigation exercises help candidates identify the correct book, locate useful index terms, find applicable tables, and interpret technical requirements. Practice-oriented preparation connects code provisions and calculations with realistic plumbing situations.
-
-The highlighted and tabbed books support efficient navigation, but repeated use remains essential. Working with the references throughout the course helps candidates become familiar with their organization and reduces unnecessary searching during the examination.
-
-Application Service supports the Arizona licensing stage by helping organize qualifying-party information, examination records, business documents, and required application materials. Business Formation establishes an LLC or corporation so the customer has a legally structured business entity.
-
-EIN Filing with the IRS provides the federal identification number used to open business bank accounts, manage taxes properly, hire employees, and operate professionally. Contractor Compliance Guidance supports a clearer understanding of responsibilities associated with maintaining the contractor license, bond, qualifying party, business records, and approved scope of work.
-
-No preparation program or business service can guarantee an examination result, licensing approval, earnings, or business success. The package provides the references, study structure, application support, and business setup services needed to pursue the CR-37 licensing path with stronger organization and confidence.
-
-### What is included in The 1 Package?
-
-The package includes thirteen plumbing, mechanical, sprinkler, wastewater, mathematics, hydronic, and safety references, 1 year of course access, Application Service, LLC or corporation formation, EIN Filing with the IRS, and Contractor Compliance Guidance.
-
-### What is the total cost?
-
-The package cost is $3,365. A $1,050 refundable book deposit brings the total due to $4,415. The package is all-inclusive with no hidden fees.
-
-### How does the refundable book deposit work?
-
-The $1,050 deposit is refundable when the books are returned within one year in similar condition.
-
 ## Are all books highlighted and tabbed?
 
 Yes. All books are highlighted and Tabbed to support organized study and faster reference navigation.
@@ -271,14 +153,6 @@ Yes. The package includes Application Service, LLC or corporation formation, EIN
 ### Does passing the examination automatically issue the license?
 
 No. The Arizona Registrar of Contractors must review and approve the complete application before issuing the CR-37 contractor license.
-
-## How does the Plumbing Residential / Commercial Contractor (CR-37) exam work?
-
-The Plumbing Residential / Commercial Contractor (CR-37) license comes from the Arizona Registrar of Contractors (ROC). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Arizona Registrar of Contractors licenses plumbing contractors in commercial (C-37), dual (CR-37) and residential (R-37R) classes, plus solar plumbing classes.
-- Arizona has no statewide journeyman plumber license; cities that license journeymen set their own exams.
-- Exam-room book packages hold only the references the testing center lets you bring in.
 
 ## Other Plumbing Residential / Commercial Contractor (CR-37) options
 

@@ -68,78 +68,6 @@ This package is useful for contractors, qualifying parties, plumbers, plumbing c
 
 This exam book package includes the listed mechanical code, New Mexico plumbing code, Uniform Plumbing Code, pipe trades, New Mexico mechanical code, liquid waste disposal, and NFPA 30A references only. It is intended to support self-directed study, technical reference review, open-book exam preparation, and exam readiness for candidates working toward the New Mexico Plumbing Contractor MM-1 exam path.
 
-## Exam Details
-
-The New Mexico Plumbing Contractor MM-1 exam focuses on trade knowledge connected to plumbing systems, state plumbing code provisions, Uniform Plumbing Code requirements, mechanical code awareness, pipe trades information, liquid waste disposal requirements, fuel dispensing facility code topics, and field installation practices. Preparation commonly includes fixtures, traps, cleanouts, sanitary drainage, venting, water supply, pipe materials, fittings, valves, supports, joints, testing, system layout, code definitions, tables, pipe trades calculations, mechanical system coordination, and regulatory reference navigation.
-
-**Common exam-prep focus areas include:**
-
-- New Mexico Plumbing Code organization, definitions, state-level plumbing provisions, adopted code language, amendments, and code navigation
-- Uniform Plumbing Code organization, fixtures, water distribution, sanitary drainage, venting, traps, cleanouts, fittings, valves, and piping systems
-- Uniform Mechanical Code and New Mexico Mechanical Code awareness for equipment installation, combustion air, vents, exhaust, and mechanical system coordination
-- Pipe trades reference use, including pipe sizes, measurements, conversions, formulas, fittings, valves, supports, symbols, and layout information
-- Liquid waste disposal regulation navigation and state regulatory language connected to liquid waste systems
-- NFPA 30A topics related to motor fuel dispensing facilities and repair garages
-- Field workmanship, installation sequence, testing awareness, inspection readiness, and safe plumbing practices
-- Reference selection, code lookup, technical reading, and timed open-book practice
-
-MM-1 exam questions may include practical details that affect the correct answer. A drainage question may require plumbing code navigation. A venting or fixture question may require careful table lookup. A piping question may require a pipe trades reference. A liquid waste topic may require state regulation review. A fuel dispensing facility or repair garage topic may require NFPA 30A. A mechanical coordination topic may require the UMC or New Mexico Mechanical Code. Candidates should practice connecting each question to the correct reference instead of relying only on memory.
-
-## Exam Details (continued)
-
-Preparation should include both code study and field-based thinking. Plumbing work depends on accurate installation, proper materials, correct pipe sizing awareness, fixture requirements, slope and drainage concepts, venting, accessibility, cleanouts, system testing, coordination with mechanical systems, and compliance with state requirements. Candidates should study the references as working documents and learn how code language, trade references, and regulations apply to real installation conditions.
-
-## Open Book Test
-
-The New Mexico MM-1 Plumbing Contractor exam is commonly prepared for as an **open book**, reference-based exam. Open-book testing allows candidates to use approved references during the exam, but it still requires preparation, organization, pacing, and familiarity with the books and codes. Candidates who have not practiced with the references may lose valuable time searching for plumbing provisions, pipe trades formulas, mechanical code sections, liquid waste requirements, or NFPA 30A topics.
-
-An open-book exam rewards candidates who can identify the subject quickly and use the correct reference efficiently. The goal is not to read large sections during the exam. The goal is to recognize whether a question involves the New Mexico Plumbing Code, Uniform Plumbing Code, IPT’s Pipe Trades Handbook, Uniform Mechanical Code, New Mexico Mechanical Code, New Mexico Liquid Waste Disposal Regulations, or NFPA 30A, then locate the correct information and apply it to the facts provided.
-
-**A practical open-book workflow includes:**
-
-- **Identify the topic:** Decide whether the question involves plumbing code, fixtures, drainage, venting, water supply, piping, mechanical coordination, pipe trades calculations, liquid waste, or fuel dispensing facility requirements.
-- **Choose the correct reference:** Use the plumbing codes for plumbing system topics, mechanical codes for mechanical coordination topics, IPT’s Pipe Trades Handbook for pipe trade information, New Mexico Liquid Waste Disposal Regulations for liquid waste topics, and NFPA 30A for motor fuel dispensing and repair garage topics.
-- **Use the reference structure:** Practice locating definitions, chapters, tables, formulas, diagrams, code sections, headings, figures, and index entries.
-- **Read carefully:** Plumbing questions may depend on fixture type, pipe material, piping arrangement, venting condition, drainage layout, regulatory context, or code-specific wording.
-- **Apply the reference:** Connect the code, regulation, handbook, or standard language to the specific field condition described instead of choosing an answer from memory alone.
-- **Review mistakes:** Determine whether missed questions came from wrong reference selection, poor navigation, misunderstood terminology, missed details, or incorrect application.
-
-## Open Book Test (continued)
-
-Students should use this book package to develop a repeatable lookup routine before exam day. Open-book preparation becomes stronger when candidates repeatedly practice moving from question wording to the correct reference, chapter, table, formula, code section, definition, diagram, or regulation. The more familiar the references become, the easier it is to answer questions with better pacing and less stress.
-
-## Licensing Steps
-
-Contractor licensing, qualifying party approval, examination registration, business requirements, and classification requirements can vary based on New Mexico contractor licensing rules and the applicant’s specific situation. Candidates preparing for the New Mexico Plumbing Contractor MM-1 exam should follow the instructions provided by the appropriate licensing and examination authority. A practical preparation path commonly includes the following steps:
-
-1. **Review the MM-1 classification** and confirm that the Plumbing Contractor scope matches the work classification being pursued.
-2. **Confirm application requirements** based on the licensing authority’s instructions for qualifying parties, business applicants, experience, identification, fees, and supporting documentation.
-3. **Prepare required documents** before applying or registering, including any forms, approvals, identification, business information, or experience records required for the licensing path.
-4. **Register for the correct exam** and confirm that the exam title, trade classification, and approved references match the New Mexico MM-1 exam.
-5. **Study with the required references** using the plumbing, mechanical, pipe trades, liquid waste, and NFPA references included in this package.
-6. **Practice open-book navigation** so plumbing code, mechanical code, piping, liquid waste, and fuel dispensing facility topics become easier to locate.
-7. **Review technical topics** including fixtures, drainage, venting, water supply, piping materials, fittings, valves, supports, pipe trades calculations, mechanical coordination, liquid waste, and NFPA 30A topics.
-8. **Take the exam** according to the approved testing process and testing rules.
-9. **Submit exam results and licensing documents** according to the requirements of the licensing authority.
-10. **Maintain the license** by following any renewal, business, bonding, insurance, continuing education, or compliance requirements that apply to the license classification.
-
-This package supports the exam-preparation portion of the process. Candidates should use the references consistently, review code and regulation language directly, and practice connecting plumbing scenarios to the correct state code, uniform code, pipe trades, liquid waste, mechanical, or NFPA reference.
-
-## State Requirements
-
-New Mexico contractor licensing requirements for the Plumbing Contractor MM-1 classification may include application, qualifying party, business, exam, fee, and renewal requirements. Candidates should follow the current instructions from the licensing and examination authority for approval, registration, testing, license issuance, renewal, and compliance. This exam book package focuses on the study references connected to the MM-1 contractor exam.
-
-From an exam-prep standpoint, New Mexico MM-1 candidates should focus on building strong competency in the following areas:
-
-- **Plumbing code knowledge:** Understanding New Mexico Plumbing Code and Uniform Plumbing Code organization, definitions, fixtures, traps, cleanouts, water supply, drainage, venting, fittings, and system requirements.
-- **Pipe trades knowledge:** Understanding pipe materials, fittings, valves, supports, measurements, conversions, formulas, symbols, layout, threading awareness, and trade calculations.
-- **Mechanical code awareness:** Understanding Uniform Mechanical Code and New Mexico Mechanical Code organization, equipment installation, combustion air awareness, vents, exhaust, and mechanical system coordination.
-- **Liquid waste regulation awareness:** Understanding how to locate and review state regulatory requirements in New Mexico Liquid Waste Disposal Regulations.
-- **Fuel dispensing and repair garage awareness:** Understanding how to navigate NFPA 30A topics connected to motor fuel dispensing facilities and repair garages.
-- **Reference navigation:** Finding plumbing provisions, mechanical provisions, pipe trades formulas, liquid waste regulations, NFPA requirements, definitions, tables, diagrams, and indexes quickly during timed practice.
-
-MM-1 preparation should combine plumbing code study, pipe trades review, mechanical code awareness, liquid waste regulation review, NFPA 30A navigation, and repeated reference practice. Candidates should practice thinking through field conditions from the perspective of a contractor responsible for safe, code-conscious plumbing installation, system coordination, regulatory compliance, and practical construction workmanship.
-
 ## Reference Books
 
 The New Mexico Plumbing Contractor MM-1 Exam Book Package includes the following references:
@@ -162,64 +90,6 @@ A fire and safety code reference used to study motor fuel dispensing facility an
 ## Reference Books (continued)
 
 **How these references work together:** The New Mexico Plumbing Code and Uniform Plumbing Code support plumbing code preparation. IPT’s Pipe Trades Handbook supports practical pipe trade information, calculations, materials, fittings, and layout review. The Uniform Mechanical Code and New Mexico Mechanical Code support mechanical system coordination. New Mexico Liquid Waste Disposal Regulations support liquid waste regulatory review. NFPA 30A supports motor fuel dispensing facility and repair garage code awareness. Together, these references help candidates prepare for questions connected to plumbing systems, piping, mechanical coordination, liquid waste, fuel dispensing facilities, repair garages, and reference-based decision-making.
-
-## Test Information and Study Materials
-
-The exam book package is designed for candidates who want the reference materials connected to the New Mexico MM-1 exam path. Preparation should be completed with the listed references so candidates can build familiarity with plumbing code organization, mechanical code coordination, pipe trades information, state regulations, NFPA 30A topics, and open-book reference navigation.
-
-**1) Learn the layout of each reference.**
-Begin by reviewing the table of contents, chapter structure, index, definitions, tables, charts, diagrams, formulas, code sections, regulation sections, and major topic areas in each reference. Open-book exams are easier when candidates already know where important information is located.
-
-**2) Study the plumbing codes.**
-Use the New Mexico Plumbing Code and Uniform Plumbing Code to review fixtures, water supply, drainage, venting, traps, cleanouts, fittings, valves, piping materials, code definitions, tables, and system requirements.
-
-**3) Review pipe trades information.**
-Use IPT’s Pipe Trades Handbook to review pipe materials, fittings, valves, supports, symbols, formulas, measurements, conversions, layout information, threading awareness, welding awareness, and practical piping calculations.
-
-**4) Review mechanical code coordination.**
-Use the Uniform Mechanical Code and New Mexico Mechanical Code to study equipment installation, ventilation, combustion air awareness, exhaust, vents, chimneys, mechanical system requirements, and code topics that may connect to plumbing installations.
-
-**5) Study New Mexico liquid waste regulations.**
-Use New Mexico Liquid Waste Disposal Regulations to review state regulatory language, definitions, disposal requirements, system-related provisions, and compliance concepts connected to liquid waste topics.
-
-**6) Review NFPA 30A topics.**
-Use NFPA 30A to review motor fuel dispensing facility and repair garage code topics. Practice locating sections, definitions, and requirements related to those facility types.
-
-**7) Practice reference selection.**
-Before searching, decide which reference best matches the question. Plumbing system questions may belong in the New Mexico Plumbing Code or UPC. Pipe trade questions belong in IPT’s Pipe Trades Handbook. Mechanical coordination questions may belong in the UMC or New Mexico Mechanical Code. Liquid waste questions belong in New Mexico Liquid Waste Disposal Regulations. Motor fuel dispensing and repair garage questions belong in NFPA 30A.
-
-## Test Information and Study Materials (continued)
-
-**8) Build a timed lookup routine.**
-Practice finding information under timed conditions. Use tabs, highlights, notes, and repeated lookup practice in a way that helps you move quickly through codes, regulations, standards, and handbooks. A strong lookup routine can reduce stress and improve pacing during open-book testing.
-
-**9) Review missed questions by cause.**
-
-- **Reference selection error:** The wrong plumbing code, mechanical code, pipe trades handbook, liquid waste regulation, or NFPA reference was used.
-- **Navigation error:** The correct reference was selected, but the wrong chapter, section, table, chart, formula, definition, diagram, regulation, heading, or index entry was used.
-- **Terminology issue:** A plumbing, piping, fixture, drain, vent, trap, cleanout, valve, fitting, mechanical, liquid waste, fuel dispensing, repair garage, or code term was misunderstood.
-- **Reading detail issue:** The question’s system type, pipe material, fixture type, venting condition, drainage layout, code context, regulatory topic, or facility type was overlooked.
-- **Application issue:** The correct reference information was found but applied incorrectly to the scenario.
-- **Time issue:** Too much time was spent searching before choosing an answer.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam supports New Mexico Plumbing Contractor MM-1 candidates with organized study guidance, trade-focused review, practice-oriented preparation, reference familiarity, and confidence-building study structure. This exam book package gives students the key references needed to build a focused preparation routine around the MM-1 exam path.
-
-- **Reference-based preparation:** Candidates receive the listed plumbing, mechanical, pipe trades, liquid waste, and NFPA references needed to study MM-1 exam topics.
-- **Plumbing code review:** The New Mexico Plumbing Code and Uniform Plumbing Code support study of fixtures, water supply, drainage, venting, traps, cleanouts, fittings, valves, and plumbing system requirements.
-- **Pipe trades preparation:** IPT’s Pipe Trades Handbook supports review of pipe materials, fittings, valves, formulas, measurements, conversions, symbols, layout, and practical piping information.
-- **Mechanical code awareness:** The Uniform Mechanical Code and New Mexico Mechanical Code support preparation for equipment installation, combustion air awareness, venting, exhaust, and mechanical coordination topics.
-- **Regulatory reference review:** New Mexico Liquid Waste Disposal Regulations and NFPA 30A support preparation for specialized regulatory and facility-related topics included in the reference set.
-- **Trade-focused study structure:** Candidates can focus on plumbing systems, code requirements, piping, field installation, regulatory topics, and reference-based decision-making.
-- **Reference-navigation practice:** Working directly with the references helps candidates become more comfortable finding information quickly and accurately.
-- **Confidence-building preparation:** A consistent study routine helps candidates approach the exam with stronger familiarity, better pacing, and clearer understanding of the reference materials.
-
-With consistent study, direct reference review, and practical application of plumbing concepts, candidates can approach the New Mexico MM-1 exam with stronger preparation and a clearer understanding of the materials connected to plumbing codes, mechanical codes, pipe trades calculations, liquid waste regulations, NFPA 30A topics, fixtures, drainage, venting, water supply, piping materials, fittings, valves, field installation, and reference-based decision-making.
-
-### Which exam is this book package for?
-
-This exam book package is for candidates preparing for the New Mexico Plumbing Contractor MM-1 exam.
 
 ## What references are included in this package?
 
@@ -256,13 +126,6 @@ Start by learning the layout of each reference, then review plumbing code topics
 ### Does this package guarantee that I will pass the exam?
 
 No. This package is designed to support preparation, reference familiarity, and organized study, but exam results depend on each candidate’s knowledge, study time, preparation, and performance on test day.
-
-## How does the Plumbing Contractor MM-1 exam work?
-
-The Plumbing Contractor MM-1 license comes from the New Mexico Construction Industries Division (Regulation and Licensing Department). PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The New Mexico Construction Industries Division licenses MM-1 plumbing contractors and certifies journeyman plumbers.
-- New Mexico also certifies plumbing inspectors, with their own exam.
 
 ## Other Plumbing Contractor MM-1 options
 

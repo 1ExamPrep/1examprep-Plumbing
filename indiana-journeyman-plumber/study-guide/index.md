@@ -101,13 +101,6 @@ With the right preparation, passing your exam isn’t a guessing game—it’s a
 
 👉 **Start studying today and take the next step toward earning your Indiana Journeyman Plumber License.**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the Indiana Plumbing Commission (Professional Licensing Agency). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Indiana Plumbing Commission licenses journeyman plumbers and plumbing contractors.
-- The 2026 Indiana journeyman packages are built on the 2024 International Plumbing Code.
-
 ## Other Journeyman Plumber options
 
 [**Study Guide and Online Course** 2026 Indiana Journeyman Plumber Exam Prep Study Guide & Onli… $119.99](https://passyourplumbingexam.com/indiana-journeyman-plumber/study-guide-course/) · [**Complete Book Package** Indiana Journeyman Plumber Exam Book Package $195](https://passyourplumbingexam.com/indiana-journeyman-plumber/book-package/) · [**Exam Prep Package (2021 IPC)** Indiana Journeyman Plumber Exam Prep Package [2021 IPC] $175](https://passyourplumbingexam.com/indiana-journeyman-plumber/exam-prep-2021/) · [**Complete Books, Tabs and Course** 2026 Indiana Journeyman Plumber Exam Complete Books, Tabs & … $354.99](https://passyourplumbingexam.com/indiana-journeyman-plumber/complete-books-tabs-course/) · [**Ultimate Exam Prep Package (2021 IPC)** Indiana Journeyman Plumber Ultimate Exam Prep Package [2021 … $325](https://passyourplumbingexam.com/indiana-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/indiana-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

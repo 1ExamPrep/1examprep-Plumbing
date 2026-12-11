@@ -116,13 +116,6 @@ With the right preparation, passing your exam isn’t a guessing game—it’s a
 
 👉 **Start studying today and take the next step toward earning your Tennessee Journeyman Plumber License.**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the Tennessee Board for Licensing Contractors. Prov gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Tennessee Board for Licensing Contractors licenses CMC-A mechanical plumbing contractors and limited licensed plumbers (LLP).
-- Prov gives the Tennessee contractor exams; journeyman plumbers are licensed by some cities.
-
 ## Other Journeyman Plumber options
 
 [**Exam Prep Study Guide** 2026 Tennessee Journeyman Plumber Exam Prep Study Guide (Bas… $59.99](https://passyourplumbingexam.com/tennessee-journeyman-plumber/study-guide/) · [**Exam Prep Package (2021 IPC)** Tennessee Journeyman Plumber Exam Prep Package [2021 IPC] $175](https://passyourplumbingexam.com/tennessee-journeyman-plumber/exam-prep-2021/) · [**Complete Books, Tabs and Course** 2026 Tennessee Journeyman Plumber Exam Complete Books, Tabs … $354.99](https://passyourplumbingexam.com/tennessee-journeyman-plumber/complete-books-tabs-course/) · [**Ultimate Exam Prep Package (2021 IPC)** Tennessee Journeyman Plumber Ultimate Exam Prep Package [202… $325](https://passyourplumbingexam.com/tennessee-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/tennessee-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

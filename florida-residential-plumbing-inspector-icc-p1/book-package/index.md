@@ -51,88 +51,10 @@ Florida candidates preparing for the Residential Plumbing Inspector exam should 
 
 The Residential Plumbing Inspector exam is especially important for individuals who want to demonstrate knowledge of residential plumbing inspection work. Plumbing inspectors must understand how systems are installed, how fixtures are connected, how drainage and venting systems function, how water supply systems are protected, and how code provisions apply in the field. This type of preparation is not just about reading the book once. It requires repeated review, steady practice, and the ability to move through the code efficiently.
 
-## Exam Details
-
-The ICC Residential Plumbing Inspector exam is commonly identified by ICC as the **P1 Residential Plumbing Inspector** exam. This product title uses **ICC 1P**, and candidates should recognize this as referring to the residential plumbing inspector exam path. The exam is based on residential plumbing inspection knowledge and code application. It is designed to measure whether a candidate can inspect residential plumbing systems for compliance with the applicable residential code requirements.
-
-The ICC Residential Plumbing Inspector exam covers major plumbing inspection areas connected to the International Residential Code. These areas include general plumbing requirements, fixtures, water heaters, water supply and distribution, sanitary drainage, and vents. Candidates should prepare to answer questions that require code lookup, interpretation of plumbing provisions, and application of residential plumbing requirements to inspection scenarios.
-
-Important subject areas for study include fixture installation, required fixtures, fixture connections, water heater installation, protection of potable water, water distribution piping, pipe sizing concepts, drainage pipe materials, drainage fittings, cleanouts, traps, trap arms, vent sizing, vent connections, vent terminals, approved materials, joints, connections, and installation requirements. The exam may also require candidates to understand administrative provisions, definitions, inspection responsibilities, and how code language applies to common residential plumbing conditions.
-
-The 2021 International Residential Code is the reference provided with this book package. Candidates should use it as an active study tool, not just as a reading assignment. The exam rewards students who can locate information quickly, follow code cross-references, understand tables, and apply the exact language of the code. Building that skill takes repetition and a study plan that includes both topic review and timed practice.
-
-## Open Book Test
-
-The ICC Residential Plumbing Inspector exam is an open book test. Candidates may use approved references during the exam, which makes reference navigation a major part of preparation. Open book testing does not remove the need to study. It means students must know how to use the book effectively while answering questions within the testing time.
-
-For the ICC 1P Residential Plumbing Inspector exam, students should become comfortable locating plumbing provisions in the 2021 International Residential Code. The goal is not to memorize every section number. The goal is to understand where major topics are located, how the plumbing chapters are organized, how definitions affect code application, and how tables, exceptions, and notes should be read.
-
-Open book preparation should include repeated practice with the book in front of you. Students should look up answers, mark important areas when permitted by exam rules, review topic groupings, and build speed moving from one chapter or section to another. Plumbing questions can be detail-heavy, especially when they involve fixture requirements, trap rules, drainage sizing, venting requirements, or water heater provisions. The more familiar you are with the IRC, the more confidently you can work through those questions.
-
-A good open book study routine also includes learning how to avoid common mistakes. Candidates should read the full question, identify whether it is asking about installation, sizing, material, connection, location, clearance, protection, or inspection responsibility, and then use the code language carefully. Many wrong answers may sound familiar, but the correct answer depends on the applicable code requirement.
-
-## Licensing Steps
-
-Florida candidates pursuing building code inspector certification should follow the current process established by the Florida Department of Business and Professional Regulation and the Florida Building Code Administrators and Inspectors Board. The exact path depends on the certification category, experience, education, examination requirements, and application documentation that apply to the candidate.
-
-A typical preparation path begins with identifying the correct certification or exam category. For a residential plumbing inspection goal, candidates should review the requirements for the Florida credential they are pursuing and confirm which examination is required for that path. After selecting the correct exam, candidates should gather the required reference materials, study the applicable code, complete exam preparation, schedule the exam through the proper testing process, and complete the Florida application steps required for certification.
-
-Students should also prepare for the administrative side of the process. Florida inspector certification may involve submitting an application, documenting qualifying experience or education, meeting examination requirements, and following any additional instructions from the licensing authority. Exam preparation is only one part of the overall path. The book package supports the study and reference portion of that path by giving students the code book used for Residential Plumbing Inspector exam preparation.
-
-For students who are new to code inspection, it is helpful to think of the exam as a professional competency test. The exam does not simply ask whether you have worked around plumbing systems. It asks whether you can apply code requirements accurately. That is why the correct reference book and a disciplined study routine are so important.
-
-## State Requirements
-
-Florida building code administrators, inspectors, and plans examiners are regulated under Florida’s professional licensing framework. Candidates preparing for residential plumbing inspector work should understand that Florida requirements may include application review, qualifying experience or education, required examinations, and compliance with state rules governing code officials.
-
-The Florida Residential Plumbing Inspector exam preparation process may include ICC exam study, Florida application planning, and review of the certification category that matches the candidate’s professional goal. Students should make sure the exam they are preparing for aligns with their Florida licensing or certification path. The Residential Plumbing Inspector exam book package is focused on the exam reference material, while the licensing process is handled through the proper Florida authority.
-
-Residential plumbing inspectors play an important role in code enforcement and public safety. Their work may include inspection of water distribution systems, sanitary drainage, venting, water heaters, fixtures, backflow protection, approved materials, and code-compliant installation. In Florida, candidates should also be aware that local jurisdictions, state certification requirements, and professional rules can affect how inspection credentials are used in practice.
-
-For the best study results, students should separate the process into clear parts: exam reference preparation, code navigation practice, topic review, exam scheduling, and licensing application steps. This keeps the preparation process organized and helps reduce confusion when moving from studying to testing to certification.
-
 ## Reference Books
 
 - **International Residential Code, 2021**
 The primary reference provided for this package. The 2021 International Residential Code includes residential plumbing provisions used to study general requirements, fixtures, water heaters, water supply and distribution, sanitary drainage, vents, materials, joints, connections, and related residential code requirements.
-
-## Test Information and Study Materials
-
-The 2021 International Residential Code should be used as the foundation of your study plan. Candidates should begin by learning the layout of the book and identifying where the plumbing provisions are located. From there, students should move into topic-based review. General requirements help set the foundation for how plumbing systems are regulated. Fixture provisions explain requirements for plumbing fixtures and related installation concerns. Water heater sections address installation, safety, discharge piping, and related requirements. Water supply and distribution provisions cover potable water systems, piping, sizing concepts, protection, and installation. Sanitary drainage provisions address how waste is carried from fixtures to the drainage system. Vent provisions address how drainage systems are protected from siphonage, back pressure, and trap seal loss.
-
-Students should study with the exam format in mind. Open book questions often require more than simply finding a word in the index. You may need to understand whether the question is asking about a fixture, a pipe material, a connection, an installation method, a venting rule, a water heater requirement, or a drainage condition. Once the topic is clear, you can move to the correct part of the IRC and apply the code language.
-
-A productive study session may include reading one topic area, locating important tables, reviewing definitions, answering practice questions, and then returning to the code to confirm each answer. This process helps students build confidence because every question becomes a chance to improve code navigation. Students should also practice with timed questions so they can learn how long it takes to find and apply answers.
-
-For plumbing inspection preparation, pay close attention to definitions. Definitions often control how a code section is applied. Terms related to plumbing fixtures, water distribution, drainage, vents, traps, cleanouts, waste, soil pipe, developed length, and approved materials can affect the answer to a question. Candidates who skip definitions may miss important details.
-
-## Test Information and Study Materials (continued)
-
-Tables and exceptions are also important. Plumbing code questions may require attention to sizing, distances, fixture units, slope, connection limits, or installation conditions. When a table is involved, students should read the title, column headings, footnotes, and related code text. When an exception appears, students should determine whether the question condition qualifies for the exception or follows the general rule.
-
-The best preparation is consistent. Set aside regular study time, work through one topic at a time, and continue practicing until locating information in the IRC feels natural. The goal is to build a practical exam skill: read the question, identify the topic, find the section, apply the requirement, and select the best answer.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps students approach the Florida Residential Plumbing Inspector (ICC 1P) Exam Book Package with organization and purpose. The right book is an important part of exam preparation, but the way students use the book matters just as much. A strong preparation plan should help students become familiar with the code, understand major plumbing inspection topics, and build the confidence needed to work through an open book exam.
-
-Our approach focuses on organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and confidence-building study structure. Residential plumbing inspector candidates need to understand how plumbing systems are installed and inspected, but they also need to know how to find the correct code requirement quickly. That combination of trade knowledge and book navigation is central to successful preparation.
-
-Students using this package should focus on the most important residential plumbing areas: general requirements, fixtures, water heaters, water supply and distribution, sanitary drainage, and vents. Pass Your Plumbing Exam supports a study style that encourages repetition, code familiarity, and practical review. Instead of treating the IRC as an overwhelming book, students can break the content into manageable sections and study each area with a clear purpose.
-
-This package is a strong fit for candidates who want the exam reference book needed for Residential Plumbing Inspector preparation. With steady study and repeated use of the 2021 International Residential Code, students can build the code navigation skills and topic familiarity needed for exam day.
-
-### FAQ: What is included in the Florida Residential Plumbing Inspector (ICC 1P) Exam Book Package?
-
-This package includes the International Residential Code, 2021, which is the reference book provided for this product.
-
-### FAQ: What exam does this book package support?
-
-This book package supports preparation for the ICC Residential Plumbing Inspector exam, commonly identified as the P1 Residential Plumbing Inspector exam.
-
-### FAQ: Is the ICC Residential Plumbing Inspector exam open book?
-
-Yes. The ICC Residential Plumbing Inspector exam is an open book test. Candidates should prepare by learning how to use the 2021 International Residential Code quickly and accurately.
 
 ## FAQ: What book is included with this package?
 
@@ -153,14 +75,6 @@ The product is written for Florida Residential Plumbing Inspector candidates, bu
 ### FAQ: Does this package include licensing approval?
 
 No. This product provides the exam book package. Licensing or certification approval is handled by the proper licensing authority based on the candidate’s application, qualifications, and requirements.
-
-## How does the Residential Plumbing Inspector (ICC P1) exam work?
-
-The Residential Plumbing Inspector (ICC P1) license comes from the Florida Construction Industry Licensing Board (CILB). Pearson VUE gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Florida Construction Industry Licensing Board certifies plumbing contractors statewide; Pearson VUE gives the state trade exam.
-- Florida journeyman and master plumber cards are issued by counties, which use Prov or GITS exams.
-- Florida also certifies plumbing inspectors and plans examiners using ICC exams (1P, 2P and 3P).
 
 ## Other Residential Plumbing Inspector (ICC P1) options
 

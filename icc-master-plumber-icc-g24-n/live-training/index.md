@@ -59,54 +59,6 @@ This training is useful for ICC Master Plumber G24-N candidates, journeyman plum
 
 [Live Class Schedule The live training schedule is organized around the books and technical references used on the exam. [Click Here to View the Current Live Class Schedule
 
-## Exam Details
-
-The ICC Master Plumber G24-N exam preparation path is connected to master-level plumbing code knowledge, plumbing system layout awareness, fixture requirements, drainage and venting, water distribution, sanitary drainage, storm drainage awareness, indirect waste awareness, traps, cleanouts, interceptors, backflow prevention awareness, materials, installation standards, definitions, tables, and the ability to apply plumbing code language to exam-style questions. Students preparing with this live virtual plus self-study training should be ready to work directly with the listed reference and practice open book lookup under timed conditions.
-
-- **Exam Name:** ICC Master Plumber G24-N Exam
-- **Product Type:** Live Virtual + Self Study Training
-- **Question Format:** Multiple-choice exam preparation
-- **Test Format:** Open book plumbing code-based examination preparation
-- **Study Reference:** International Plumbing Code, 2018.
-- **Study Focus:** International Plumbing Code 2018 navigation, master plumber knowledge, definitions, fixtures, drainage systems, venting systems, water distribution, sanitary drainage, storm drainage awareness, indirect waste awareness, traps, cleanouts, interceptors, backflow protection awareness, materials, installation requirements, tables, and reference navigation.
-
-The *International Plumbing Code, 2018* supports review of plumbing code definitions, general regulations, fixtures, faucets, fixture fittings, water heaters, water supply and distribution, sanitary drainage, indirect and special waste, vents, traps, interceptors, separators, storm drainage, special piping and storage systems, nonpotable water systems awareness, referenced standards, tables, notes, exceptions, and plumbing code application. Students should become comfortable using chapters, sections, definitions, tables, footnotes, exceptions, and index entries.
-
-Master plumber preparation should place special emphasis on how plumbing topics connect. A question may describe a fixture, a piping condition, a developed length, a drainage arrangement, a venting condition, a cleanout location, a water distribution issue, a trap condition, a backflow concern, a storm drainage condition, or a material requirement. Students should practice identifying the controlling topic and moving quickly to the correct chapter, section, table, or definition.
-
-## Open Book Test
-
-The ICC Master Plumber G24-N exam should be prepared for as an open book plumbing code-based test. Candidates should prepare to use the approved reference material during the exam, but open book testing still requires serious study. Master plumber questions reward students who can identify the topic, locate the correct code chapter or table, apply related definitions, read exceptions carefully, evaluate installation conditions, and answer efficiently.
-
-Open book preparation should focus on both plumbing knowledge and reference navigation. Students should practice using the table of contents, index, definitions, chapter titles, section numbers, tables, notes, exceptions, sizing references, and installation requirements in the listed reference. Strong preparation includes learning where common master plumber topics are located and practicing how to move through the International Plumbing Code, 2018 without wasting time.
-
-Students should practice breaking each question into keywords. A question about fixture units, drainage pipe size, venting, cleanouts, traps, interceptors, backflow protection, water distribution, water heaters, indirect waste, storm drainage, materials, or installation conditions should point the student toward a specific chapter or table. The open book format is most effective for students who already know where to look and how to confirm the answer.
-
-## Licensing Steps
-
-The ICC Master Plumber G24-N exam may be part of a broader plumbing licensing, master plumber classification, employment, contractor qualification, business, application, registration, certification, or jurisdiction approval process. Requirements, applications, classifications, experience documentation, fees, approval steps, renewal responsibilities, local rules, and exam-day instructions are controlled by the applicable authority or organization requiring the exam. Students should follow the current instructions for their specific ICC Master Plumber path.
-
-A practical preparation path for this live virtual plus self-study training may include the following steps:
-
-- Confirm that the ICC Master Plumber G24-N exam matches your licensing, employment, certification, contractor, business, master plumber, qualifying party, or jurisdiction goal.
-- Gather the study reference listed for this product.
-- Review the *International Plumbing Code, 2018* for definitions, general regulations, fixtures, water heaters, water supply and distribution, sanitary drainage, indirect waste, vents, traps, interceptors, separators, storm drainage, materials, installation requirements, tables, and referenced standards.
-- Attend live virtual training sessions according to the posted class schedule.
-- Use self-study time to reinforce topics covered during training.
-- Practice identifying the correct reference location for each master plumber exam-style question.
-- Practice using the table of contents, index, definitions, tables, section numbers, notes, and exceptions quickly.
-- Complete timed open book lookup drills to build exam pacing.
-- Review missed topics and return to the correct code location.
-- Review current exam-day rules for identification, scheduling, reference materials, calculators, prohibited materials, and testing procedures.
-
-## State Requirements
-
-Master plumber requirements may vary by state, local jurisdiction, application process, experience requirement, classification requirement, approval process, contractor qualification, employment requirement, business requirement, registration requirement, certification requirement, renewal obligation, and current instructions. Students preparing for the ICC Master Plumber G24-N exam should make sure they are following the correct path and using the correct reference for their exam preparation.
-
-This live virtual plus self-study training product supports exam preparation by helping students review the listed reference for the ICC Master Plumber G24-N exam path. It does not replace official applications, eligibility requirements, experience documentation, testing rules, license approvals, certification approvals, registration approvals, employment requirements, renewal responsibilities, local requirements, contractor approvals, business approvals, insurance requirements, bonding requirements, or jurisdiction requirements. Students should complete all required steps connected to the authority or organization requiring the exam.
-
-Students should also understand the relationship between exam preparation and master plumber responsibility. Passing an exam may be one part of the process, but additional steps may apply depending on the classification, approval process, employment requirements, supervision requirements, contractor qualification rules, business requirements, local rules, and current instructions. Candidates should pay close attention to responsibilities that may apply to plumbing installations, system layout, fixture installation, drainage and venting, water distribution, backflow protection, code compliance, documentation, safety practices, and inspection readiness.
-
 ## Reference Books
 
 - **International Plumbing Code, 2018**
@@ -116,52 +68,6 @@ A plumbing code reference used to study definitions, general regulations, fixtur
 
 - **International Plumbing Code, 2018**
 An exam-room reference listed for this product. Students should practice navigating this code reference efficiently for plumbing definitions, fixture requirements, drainage systems, venting systems, water distribution, storm drainage awareness, traps, interceptors, cleanouts, materials, installation requirements, tables, notes, and exceptions.
-
-## Test Information and Study Materials
-
-Students preparing for the ICC Master Plumber G24-N exam should use live virtual training, self-study structure, and the listed reference together. The preparation process should include code navigation, definition review, index practice, chapter practice, table practice, fixture review, drainage review, venting review, water distribution review, sanitary drainage review, indirect waste review, storm drainage awareness, trap review, cleanout review, interceptor review, backflow protection awareness, material review, installation requirement review, and timed lookup drills.
-
-The *International Plumbing Code, 2018* should be studied for code-based master plumber questions. Students should review definitions, general regulations, fixture requirements, fixture fittings, water heaters, water supply and distribution, sanitary drainage, indirect and special waste, vents, traps, interceptors, separators, storm drainage, special piping awareness, nonpotable water system awareness, referenced standards, and conditions that affect plumbing installation requirements.
-
-Fixture preparation should include review of fixture classifications, fixture fittings, minimum plumbing fixture awareness, fixture connection requirements, fixture unit awareness, installation conditions, accessibility awareness, and code terminology. Students should practice locating fixture-related requirements quickly and connecting the wording of a question to the correct chapter or table.
-
-Water distribution preparation should include review of water supply piping, sizing awareness, fixture supply concepts, pressure-related awareness, hot water system awareness, water heater-related topics, backflow protection awareness, materials, valves, connections, and installation conditions. A master plumber exam-style question may describe a supply piping condition, a fixture demand condition, a connection concern, or a protection requirement that must be answered using code language.
-
-Sanitary drainage preparation should include review of drainage piping, fixture unit awareness, slope awareness, pipe sizing concepts, cleanouts, branch drains, stacks, building drains, building sewers, fittings, prohibited connections awareness, installation conditions, and materials. Students should practice using the correct definitions and tables because drainage questions often depend on careful interpretation of the system described.
-
-## Test Information and Study Materials (continued)
-
-Venting should receive focused attention. Students should review vent terminology, vent sizing awareness, vent connection awareness, individual vents, common vents, wet venting awareness, stack vent concepts, vent stack concepts, trap arm awareness, developed length awareness, termination awareness, and code conditions that affect how a venting question is answered. Master plumber candidates should practice locating venting rules quickly and reading exceptions carefully.
-
-Traps, interceptors, and separators should be reviewed as separate but related topics. Students should understand trap requirements, trap seal awareness, prohibited trap awareness, cleanout relationships, interceptor use awareness, separator use awareness, grease interceptor awareness, oil separator awareness, installation conditions, access requirements, and maintenance-related code concepts. These topics often appear in scenario-based questions that require the student to identify the exact condition described.
-
-Indirect waste and special waste topics should be included in the study routine. Students should review indirect waste piping, air gap awareness, air break awareness, receptor concepts, fixture discharge awareness, special waste awareness, equipment connections, and conditions that affect code-compliant disposal. These topics require careful reading because similar terms can lead to different code requirements.
-
-Storm drainage awareness should also be part of master plumber preparation. Students should review roof drainage concepts, storm drainage piping, sizing awareness, secondary drainage awareness, leaders, conductors, building storm drains, and installation conditions. Even when a student’s daily field work focuses mainly on sanitary plumbing, storm drainage topics can require accurate reference navigation.
-
-Materials and installation requirements should be studied throughout preparation. Students should review approved materials awareness, pipe and fitting requirements, joining methods, support requirements, protection from damage, testing awareness, access requirements, cleanout placement, connections, and limitations that affect plumbing installations. Master plumber questions may ask about what is permitted, required, restricted, or prohibited based on the installation condition.
-
-## Test Information and Study Materials (continued)
-
-Definitions should be reviewed repeatedly. Plumbing code terminology is precise, and a defined term may control the correct answer. Students should practice looking up terms related to drainage system, vent system, trap, trap arm, fixture, fixture drain, fixture fitting, water distribution system, building drain, building sewer, cleanout, developed length, indirect waste pipe, air gap, air break, backflow, backpressure, backsiphonage, interceptor, separator, storm drainage, and potable water.
-
-Open book preparation should include timed lookup drills. A useful drill is to choose a plumbing topic, read a question, identify keywords, use the index or table of contents, locate the applicable section, check related definitions, review any table or exception, and answer. Another drill is to choose a sizing or table-based topic, identify the system type, locate the correct table, read the notes carefully, and confirm that the answer fits the condition described in the question.
-
-A strong study routine should include repeated review of the listed reference. Students can begin with code organization, then move into definitions, fixtures, water distribution, water heaters, sanitary drainage, venting, traps, cleanouts, interceptors, indirect waste, storm drainage, materials, installation requirements, tables, and timed lookup practice. This kind of structured review helps students prepare more confidently for the ICC Master Plumber G24-N exam.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps students prepare for the ICC Master Plumber G24-N exam through live virtual training, self-study structure, organized study guidance, trade-focused review, reference-based preparation, and confidence-building study support. This product is designed to help students actively review the International Plumbing Code, 2018, follow a structured preparation path, and become more comfortable with the open book nature of the exam.
-
-The live virtual training format helps students stay organized while working through master plumber exam topics. The self-study portion gives students time to review the listed reference, strengthen weaker areas, revisit class topics, practice code lookup, study table use, reinforce chapter navigation, and build confidence with master-level plumbing exam questions.
-
-For students with plumbing field experience, residential plumbing experience, commercial plumbing experience, service experience, maintenance experience, remodel experience, rough-in experience, fixture installation experience, water distribution experience, drainage and venting experience, troubleshooting experience, supervision experience, or project coordination experience, this product helps connect practical knowledge to exam-style preparation. For students newer to ICC Master Plumber G24-N exam preparation, the training helps break the study process into smaller, more manageable code, fixture, drainage, venting, water distribution, trap, interceptor, material, table, and reference navigation topics.
-
-Pass Your Plumbing Exam supports students through organized study guidance, trade-focused review, practice-oriented preparation, International Plumbing Code 2018 review, master plumber knowledge review, fixture review, water distribution review, drainage review, venting review, sanitary drainage review, storm drainage awareness, trap review, cleanout review, interceptor review, backflow protection awareness, material review, installation requirement review, terminology review, table use, reference navigation practice, and confidence-building study structure. This product does not guarantee a passing score, license approval, certification approval, employment, jurisdiction approval, contractor approval, business approval, or any specific exam outcome, but it gives students a more organized way to prepare for the ICC Master Plumber G24-N exam.
-
-### What is included with the ICC Master Plumber G24-N Live Virtual + Self Study Training?
-
-This product includes live virtual training and self-study support designed to help students prepare for the ICC Master Plumber G24-N exam using International Plumbing Code, 2018.
 
 ## Where can I view the live class schedule?
 
@@ -206,13 +112,6 @@ This listing is for live virtual plus self-study training. Students should revie
 ## Does this product guarantee that I will pass the exam?
 
 No. This product supports preparation through live virtual training, self-study structure, reference-based review, and organized study guidance, but it does not guarantee a passing score, license approval, certification approval, employment, jurisdiction approval, contractor approval, business approval, or any specific exam outcome.
-
-## How does the Master Plumber (ICC G24-N) exam work?
-
-The Master Plumber (ICC G24-N) license comes from the International Code Council (ICC), for the city or state that accepts the exam. Pearson VUE gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- ICC national standard plumber exams (G24, G25, G27, G28 and the F series) are used by many cities and counties that license plumbers.
-- ICC inspector and plans examiner certifications (P1, P2, P3) are open book on the code editions listed in the exam bulletin.
 
 ## Other Master Plumber (ICC G24-N) options
 

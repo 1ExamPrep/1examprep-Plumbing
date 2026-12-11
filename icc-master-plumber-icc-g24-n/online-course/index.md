@@ -65,12 +65,6 @@ Use the online course structure to tailor your prep to your individual learning 
 **Wyoming: **Casper, Cheyenne
 **Examination Outline **- This examination is OPEN BOOK
 
-## How does the Master Plumber (ICC G24-N) exam work?
-The Master Plumber (ICC G24-N) license comes from the International Code Council (ICC), for the city or state that accepts the exam. Pearson VUE gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-    - ICC national standard plumber exams (G24, G25, G27, G28 and the F series) are used by many cities and counties that license plumbers.
-    - ICC inspector and plans examiner certifications (P1, P2, P3) are open book on the code editions listed in the exam bulletin.
-
 ## Other Master Plumber (ICC G24-N) options
 [**Online Practice Questions** ICC G24 National Standard Master Plumber Exam - Online Pract… $79.99](https://passyourplumbingexam.com/icc-master-plumber-icc-g24-n/online-practice-exams/) · [**Online Exam Prep Course** ICC Master Plumber - G24-N - Online Exam Prep $295](https://passyourplumbingexam.com/icc-master-plumber-icc-g24-n/online-course-2/) · [**Live Virtual Training** ICC Master Plumber G24-N Exam Prep - Live Virtual + Self Stu… $395](https://passyourplumbingexam.com/icc-master-plumber-icc-g24-n/live-training/) · [**Complete Book Package** ICC Master Plumber - G24-N Exam Book Package $129](https://passyourplumbingexam.com/icc-master-plumber-icc-g24-n/book-package/) · [**Highlighted and Tabbed Books** ICC Master Plumber - G24-N Highlighted & Tabbed Book Package $245](https://passyourplumbingexam.com/icc-master-plumber-icc-g24-n/highlighted-tabbed/) · [**Books and Courses Rental** ICC Master Plumber - G24-N - Books & Courses Rental Package $540](https://passyourplumbingexam.com/icc-master-plumber-icc-g24-n/rental-package/) [Compare every Master Plumber (ICC G24-N) package →](https://passyourplumbingexam.com/icc-master-plumber-icc-g24-n/) [Choose a different license →](https://passyourplumbingexam.com/)
 

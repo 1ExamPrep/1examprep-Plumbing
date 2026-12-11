@@ -101,13 +101,6 @@ With the right preparation, passing your exam isn’t a guessing game—it’s a
 
 👉 **Start studying today and take the next step toward earning your Nebraska Journeyman Plumber License.**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the city where you work. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Nebraska has no statewide plumber license; cities such as Omaha and Lincoln license plumbers.
-- The 2026 Nebraska journeyman packages are built on the 2024 International Plumbing Code.
-
 ## Other Journeyman Plumber options
 
 [**Study Guide and Online Course** 2026 Nebraska Journeyman Plumber Exam Prep Study Guide & Onl… $119.99](https://passyourplumbingexam.com/nebraska-journeyman-plumber/study-guide-course/) · [**Exam Prep Package (2021 IPC)** Nebraska Journeyman Plumber Exam Prep Package [2021 IPC] $175](https://passyourplumbingexam.com/nebraska-journeyman-plumber/exam-prep-2021/) · [**Complete Books, Tabs and Course** 2026 Nebraska Journeyman Plumber Exam Complete Books, Tabs &… $354.99](https://passyourplumbingexam.com/nebraska-journeyman-plumber/complete-books-tabs-course/) · [**Ultimate Exam Prep Package (2021 IPC)** Nebraska Journeyman Plumber Ultimate Exam Prep Package [2021… $325](https://passyourplumbingexam.com/nebraska-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/nebraska-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

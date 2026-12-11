@@ -51,66 +51,6 @@ Inside, you’ll have the Indiana-adopted plumbing code reference, Indiana amend
 - **Better open-book navigation** with materials you can practice highlighting, indexing, and tabbing as you study (following test-day rules).
 - **A cleaner study plan** by keeping your primary references consistent from day one through exam day.
 
-## Exam Details
-
-The Indiana Plumbing Contractor exam is administered through the state’s approved testing program. The exam is multiple-choice, timed, and structured around both trade knowledge and contractor-level responsibilities.
-
-- **Exam:** Indiana Plumbing Contractor
-- **Number of Questions:** 90
-- **Time Allowed:** 3 hours
-- **Language Availability:** English or Spanish (availability depends on scheduling options)
-- **Exam Fee (testing fee):** Typically paid to the testing provider at scheduling (published testing fee: $100 for the contractor exam)
-
-**Major subject areas commonly listed for the contractor exam include:**
-
-- Indiana Business
-- General Requirements
-- Fixtures
-- Water Heaters
-- Water Supply and Distribution
-- Sanitary Drainage
-- Vents
-- Developed Length / Isometric Analysis
-- Storm Water Systems
-
-Because the exam covers both code application and contractor responsibilities, most successful candidates prepare by splitting study time between (1) code navigation and calculations and (2) business, law, and project-management fundamentals.
-
-## Open Book Test
-
-The Indiana Plumbing Contractor exam is designed to allow the use of authorized references during the examination. That means your strategy should be “open-book ready”: you want to spend as little time as possible flipping pages and as much time as possible answering questions.
-
-**Open-book preparation that actually helps:**
-
-- **Practice fast lookups:** Train yourself to find definitions, sizing rules, venting requirements, and exception language quickly.
-- **Build a repeatable indexing system:** Use consistent tabs and highlights so your hands know where to go before your brain has finished reading the question.
-- **Know what belongs where:** Use the base code for core requirements and the Indiana amendments/supplement for state-specific changes or interpretations.
-
-**Important:** Reference materials are typically checked before you enter the testing room, and only certain preparation methods are allowed (such as highlighting, permanent tabs, and limited note rules). Keeping your books clean, organized, and compliant can prevent test-day issues.
-
-## Licensing Steps
-
-Indiana requires candidates to follow the state’s application and approval process before scheduling an exam attempt. While exact pathways can vary by your background, most candidates move through a sequence like this:
-
-1. **Choose the correct license path** based on your experience and whether you’re applying through apprenticeship, trade experience, or a plumbing business route.
-2. **Submit the state application** with the required fees and supporting documentation.
-3. **Receive eligibility approval** from the Indiana Plumbing Commission before registering for the exam.
-4. **Schedule the exam** through the state’s testing provider once approved.
-5. **Take the exam** at an approved testing center under the published test-day rules.
-6. **Complete any remaining licensing requirements** based on your license type and state review process.
-
-This book package supports the step that tends to feel most overwhelming: preparing for a timed, open-book exam where speed and accuracy matter.
-
-## State Requirements
-
-Indiana publishes licensing requirements through the state licensing authority and the Indiana Plumbing Commission. Requirements can vary depending on how you qualify, but commonly published items include:
-
-- **Minimum age requirement:** Must be at least 18 years old.
-- **Application fees:** Published application fees vary by license/application type (for example, contractor application fee listings commonly show $50 for certain contractor pathways).
-- **Experience documentation:** Many applicants must submit proof of experience in the plumbing trade or plumbing business and may need employer verification/affidavits depending on the pathway.
-- **Exam eligibility approval:** Candidates typically must be approved before registering for the exam.
-
-If you’re unsure which exam or license classification applies to your situation, it’s worth confirming before scheduling so your preparation matches the correct exam blueprint.
-
 ## Reference Books
 
 - **2006 International Plumbing Code, 2nd printing, Indiana**
@@ -121,55 +61,6 @@ Indiana’s amendment language tied to the plumbing code. This helps you align n
 Supports contractor-level exam content such as business practices, project coordination, contracts, risk, and professional responsibility. This is especially useful for the “Indiana Business” portion of the exam and general contractor management knowledge.
 - **Indiana Plumbing Supplement**
 A state-focused supplement that reinforces Indiana-specific expectations and helps bridge code language to practical contractor application. Use it to tighten up areas where Indiana practice and exam emphasis differ from general plumbing code study.
-
-## Test Information and Study Materials
-
-Most candidates improve their score fastest by studying in two tracks at the same time: (1) open-book navigation drills and (2) concept review. Here’s a practical way to use this package for both.
-
-**1) Build a code-navigation routine (open-book skill)**
-
-- **Daily speed rounds:** Pick 10 topics (like vents, trap requirements, fixture counts, water heater provisions, drainage sizing concepts) and time yourself finding the applicable section.
-- **Index recurring exam areas:** General requirements, sanitary drainage, vents, and water distribution are frequent focus areas. Create tabs that lead you into the correct chapters quickly.
-- **Practice “question-to-book” mapping:** Train yourself to identify which reference a question is really asking for—base code vs. Indiana amendments vs. contractor business material.
-
-**2) Review by exam subject area (knowledge skill)**
-
-- **General Requirements:** Definitions, materials, basic installation rules, and common compliance principles.
-- **Fixtures:** Fixture standards, installation rules, and common layout/spacing requirements.
-- **Water Supply and Distribution:** Water pipe sizing concepts, distribution requirements, and performance expectations.
-- **Sanitary Drainage & Vents:** Core drainage and vent principles, typical compliance rules, and scenarios where exceptions matter.
-- **Developed Length / Isometric Analysis:** Read the question carefully, identify what’s being asked, and then use your code reference to confirm the correct method and constraints.
-- **Indiana Business:** Contractor responsibilities and professional practices—use the NASCLA guide as your anchor.
-
-**3) Make your books “test-day ready”**
-
-- **Use permanent tabs for fast entry points** (chapters, key tables, definitions, common sizing topics).
-- **Highlight rules you repeatedly miss** so your eyes land on the answer faster next time.
-- **Keep notes compliant** with test-day reference rules and avoid anything that could cause a book to be rejected at check-in.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Preparing for a contractor exam is different than preparing for a jobsite. On the job, you have time to double-check, ask a lead, or look up the detail again. On exam day, you’re on the clock—and your success depends on how well you can combine trade knowledge with fast, accurate reference navigation.
-
-Pass Your Plumbing Exam supports that reality with a study approach that stays organized and trade-focused. Instead of telling you to “read the book,” effective prep helps you break the exam down into manageable sections, practice finding answers under time pressure, and build confidence in the references you’ll rely on when the questions get specific.
-
-With the right structure, your study time becomes more productive: you spend less energy guessing where information is located and more time learning how to apply it. That’s what this book package is built to support—consistent references, repeatable navigation, and a preparation rhythm that helps you walk into test day ready to work the exam.
-
-### FAQ: What license is this book package intended for?
-
-This package is intended for candidates preparing for the Indiana Plumbing Contractor exam and who want their primary exam references in one organized set.
-
-### FAQ: Does this package include everything I need to pass?
-
-This package includes key reference books used for exam preparation and open-book navigation. Your outcome depends on how you study, your experience level, and how well you practice applying the references under timed conditions.
-
-### FAQ: Is the Indiana Plumbing Contractor exam open book?
-
-The exam is designed to allow authorized references during testing. That’s why this package focuses on the books candidates commonly use and on helping you build strong reference navigation habits.
-
-### FAQ: Can I highlight and tab these books?
-
-Most testing programs allow certain preparation methods (such as highlighting and permanent tabs) while restricting others. It’s smart to prepare your books in a clean, compliant way so they’re accepted at check-in.
 
 ## FAQ: How should I study with these books if I’m short on time?
 
@@ -182,13 +73,6 @@ Indiana typically requires your application to be reviewed and approved for elig
 ### FAQ: Will these books help with both contractor and journeyman exams?
 
 Several references overlap across Indiana plumbing exams, but the subject emphasis and business content can differ. This package is built around contractor-level preparation and the contractor exam blueprint.
-
-## How does the Plumbing Contractor exam work?
-
-The Plumbing Contractor license comes from the Indiana Plumbing Commission (Professional Licensing Agency). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Indiana Plumbing Commission licenses journeyman plumbers and plumbing contractors.
-- The 2026 Indiana journeyman packages are built on the 2024 International Plumbing Code.
 
 ## Other Plumbing Contractor options
 

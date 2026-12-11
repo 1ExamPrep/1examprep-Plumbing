@@ -70,90 +70,6 @@ Please allow up to 15 business days for Ultimate Rental Package book orders.
 - **Package Cost:** $1,145.
 - **Total Due:** $1,395, including the refundable book deposit.
 
-## Exam Details
-
-The Mississippi Plumbing contractor examination evaluates knowledge of plumbing systems, installation requirements, code navigation, jobsite safety, trade calculations, and practical plumbing principles. Candidates should prepare with both field experience and familiarity with the listed references.
-
-The International Plumbing Code, 2021 Edition, is the primary technical plumbing reference included in this package. It covers plumbing fixtures, water-distribution systems, sanitary drainage, venting, traps, interceptors, piping materials, joints, testing, inspections, storm drainage, and related installation requirements.
-
-Plumbing code questions may require candidates to identify an approved material, determine a required pipe size, locate a fixture requirement, evaluate a drainage condition, review a venting provision, or interpret a technical table. Some questions may involve direct code lookup, while others may require practical knowledge and calculation skills.
-
-Water-distribution preparation may involve pipe sizing, demand, pressure, materials, valves, backflow protection, service connections, and installation requirements. Sanitary-drainage preparation may involve fixture units, pipe sizing, slopes, cleanouts, branches, stacks, building drains, building sewers, and testing.
-
-Venting questions may involve vent sizes, developed lengths, connections, wet venting, common venting, circuit venting, air-admittance methods, and prohibited arrangements. Fixture questions may involve installation, clearances, supports, accessibility, water supply, drainage connections, and required quantities.
-
-The Code of Federal Regulations, 29 CFR Part 1926, supports preparation involving federal construction-safety requirements. Plumbing contractors may need to review excavation, trenches, protective systems, ladders, scaffolds, personal protective equipment, tools, material handling, electrical hazards, fall protection, and other workplace responsibilities.
-
-*Mathematics for Plumbers and Pipefitters* supports preparation involving measurements, fractions, decimals, percentages, ratios, geometry, pipe calculations, offsets, areas, volumes, pressures, conversions, and practical plumbing applications. Candidates should be comfortable working through calculations accurately and efficiently.
-
-The NASCLA Mississippi Business and Law guide supports preparation involving contractor licensing, business organization, estimating, bidding, contracts, project management, financial management, taxes, labor responsibilities, insurance, safety, risk management, and contractor operations.
-
-## Exam Details (continued)
-
-The plumbing trade examination and the Mississippi Law and Business Management examination address different areas of responsibility. The trade examination focuses on plumbing systems, code requirements, safety, and calculations. The Business and Law examination focuses on the legal, financial, and administrative responsibilities of operating a contracting company.
-
-The online course helps organize these subjects into manageable study areas. Candidates can review plumbing code topics, complete practice-oriented questions, work through trade-mathematics exercises, and develop familiarity with the highlighted and tabbed references.
-
-## Open Book Test
-
-Mississippi contractor examinations administered through PSI are open book. Candidates are responsible for bringing the permitted references and following the current rules for approved titles, editions, highlighting, tabs, markings, notes, and supplemental materials.
-
-An open-book examination still requires detailed preparation. Access to the correct references does not help when a candidate cannot identify the appropriate book, locate an effective index term, interpret a code requirement, or complete a calculation within the available testing time.
-
-The included rental books are professionally highlighted and tabbed to support efficient navigation. Highlighting identifies important code provisions, safety requirements, formulas, definitions, tables, and contractor business topics. Tabs divide the books into major chapters and frequently reviewed subject areas.
-
-Candidates should study every prepared tab before test day. Learn what each tab identifies, review the surrounding material, and practice moving between the index, table of contents, chapter headings, definitions, tables, and illustrations.
-
-Questions involving fixtures, water distribution, sanitary drainage, venting, traps, piping materials, testing, or storm drainage may lead to the International Plumbing Code. Candidates should practice locating information by chapter, definition, table, fixture type, piping system, and index term.
-
-Construction-safety questions may require 29 CFR Part 1926. Plumbing candidates should become familiar with sections involving excavation, trench protection, access and egress, ladders, scaffolds, personal protective equipment, tools, and material handling.
-
-Mathematical questions may require *Mathematics for Plumbers and Pipefitters*. Candidates should practice fractions, decimals, ratios, conversions, geometry, areas, volumes, pipe measurements, offsets, pressures, and related calculations.
-
-Business and law questions may require the NASCLA Mississippi guide. Candidates should become familiar with sections involving licensing, estimating, contracts, project management, financial management, taxes, employment, insurance, safety, and risk management.
-
-Practice related search terms because the wording used in an examination question may differ from the terminology used in a reference. A sanitary-drainage question may require searches involving fixture units, branches, stacks, building drains, cleanouts, slopes, or building sewers.
-
-## Open Book Test (continued)
-
-Complete timed reference exercises using the full book set. Identify the main subject, select the appropriate reference, locate an effective search term, and read enough surrounding material to confirm that the provision applies.
-
-## Licensing Steps
-
-1. **Confirm the appropriate classification.** Determine that the Mississippi Plumbing classification matches the plumbing services the business intends to provide.
-2. **Select the qualifying party.** Identify the owner, officer, executive staff member, or responsible managing employee who will qualify the company and complete the required examinations.
-3. **Document plumbing experience.** Organize detailed project information involving water distribution, sanitary drainage, venting, fixtures, piping, installation, supervision, or project management.
-4. **Choose the applicant structure.** Determine whether the application will be submitted by an individual, corporation, limited liability company, partnership, or another accepted business entity.
-5. **Prepare the contractor application.** Gather the requested business, ownership, qualifying-party, experience, financial, insurance, reference, and supporting information.
-6. **Submit the application.** Send the completed filing to the Mississippi State Board of Contractors for review.
-7. **Respond to application requests.** Provide missing documents, corrections, explanations, or additional information requested during the review process.
-8. **Receive examination eligibility.** After the qualifying party is approved to test, follow the examination registration and scheduling instructions.
-9. **Schedule the examinations.** Select an available examination date and authorized testing location.
-10. **Prepare with the course and rental books.** Review plumbing code, construction safety, trade mathematics, contractor business topics, and reference navigation.
-11. **Complete timed practice.** Work through plumbing questions, calculations, and book-lookup exercises under structured conditions.
-12. **Take the required examinations.** Bring acceptable identification and only the references and materials permitted under current testing rules.
-13. **Complete outstanding requirements.** Submit any remaining documents, corrections, or supporting records requested during final review.
-14. **Receive licensing approval.** Passing the examinations does not automatically issue a contractor license. The complete application and supporting documentation must also be approved.
-15. **Maintain the license.** After issuance, the contractor is responsible for renewals, insurance, business records, taxes, permits, safety obligations, and ongoing compliance.
-
-## State Requirements
-
-The Mississippi State Board of Contractors administers the applicable contractor licensing process. Applicants should select the classification that accurately reflects the plumbing work their business plans to perform.
-
-The qualifying party must have a relationship with the applicant that satisfies the applicable requirements. Depending on the company structure, the qualifying party may be an owner, officer, executive staff member, or responsible managing employee.
-
-The contractor application may require business-registration records, ownership information, qualifying-party documentation, detailed project experience, references, financial information, insurance records, and other supporting materials.
-
-Application information should be accurate and consistent across business filings, ownership documents, experience records, and supporting materials. Missing or conflicting information can delay the application review process.
-
-Mississippi contractor applicants must complete the applicable examination requirements. The plumbing trade examination addresses technical knowledge, while the Mississippi Law and Business Management examination addresses contractor business and legal responsibilities.
-
-Passing the examinations is one part of the licensing process. The applicant must also satisfy the application, documentation, experience, financial, insurance, and final approval requirements.
-
-Plumbing contractors may also be responsible for local permits, inspections, adopted plumbing codes, utility requirements, employee safety, tax registrations, insurance, and project-specific approvals.
-
-Local plumbing requirements may differ by project location. Contractors should confirm the applicable permitting, inspection, and code requirements before beginning work.
-
 ## Reference Books
 
 - **Included Rental Book: NASCLA Contractor’s Guide to Business, Law and Project Management, Mississippi, 6th Edition**
@@ -170,60 +86,6 @@ All included rental books are professionally highlighted and tabbed. Candidates 
 The $250 refundable deposit applies to the complete rental book set. The books must be returned within one year in similar condition for the deposit to be refunded.
 
 Protect the references from water damage, missing pages, torn covers, damaged bindings, unauthorized attachments, excessive writing, and other alterations. Please allow up to 15 business days for Ultimate Rental Package book orders.
-
-## Test Information and Study Materials
-
-Create a study schedule that separates preparation into plumbing code navigation, fixtures, water distribution, sanitary drainage, venting, traps, piping materials, storm drainage, construction safety, trade mathematics, and contractor business law.
-
-Practice navigating the International Plumbing Code by chapter, definition, table, fixture type, piping system, and index term. Review how general provisions connect with specific requirements and exceptions.
-
-Study water-distribution and sanitary-drainage systems as complete installations. Review materials, sizing, supports, joints, testing, pressure, fixture units, slopes, cleanouts, traps, vents, and related code requirements.
-
-Complete plumbing calculations involving measurements, fractions, decimals, conversions, geometry, areas, volumes, pipe lengths, offsets, pressures, and other trade applications. Rework difficult calculations until the process becomes consistent.
-
-Study OSHA requirements alongside practical plumbing work. Connect excavation safety, protective systems, personal protective equipment, ladder use, tool safety, material handling, and electrical hazards with common plumbing jobsite activities.
-
-Use timed lookup exercises with the complete rental set. Identify the subject, select the correct book, locate an effective index term, and find the supporting provision. Repeat slow searches until navigation becomes more efficient.
-
-When reviewing a missed practice question, determine whether the issue resulted from limited plumbing knowledge, selecting the wrong reference, using an ineffective search term, overlooking an exception, misreading the question, or making a calculation error.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps Mississippi Plumbing contractor candidates organize a broad technical and licensing process into manageable study and application steps. The Ultimate Exam Prep Rental Package combines prepared rental books, one year of course access, and Application Service.
-
-The professionally highlighted and tabbed references support efficient navigation through plumbing code, federal construction-safety requirements, trade mathematics, and contractor business material.
-
-One year of course access provides structured study guidance, plumbing-focused review, practice-oriented preparation, calculation exercises, reference navigation, and a framework for revisiting difficult subjects.
-
-Application Service supports the administrative side of the Mississippi contractor licensing process by helping organize the application and supporting requirements. This creates a coordinated approach to exam preparation and licensing paperwork.
-
-The rental format provides access to the complete listed reference set without requiring candidates to purchase every book. The one-year rental period allows time to study, prepare for the examinations, and work through the licensing process.
-
-This package does not guarantee a passing score, examination eligibility, licensing approval, or license issuance. Outcomes depend on the candidate’s plumbing experience, preparation, technical understanding, calculation skills, examination performance, complete application, and approval by the licensing authority.
-
-### What is included in the Ultimate Exam Prep Rental Package?
-
-The package includes four professionally highlighted and tabbed rental books, one year of course access, and Application Service.
-
-### Are the rental books highlighted and tabbed?
-
-Yes. Every included rental book is professionally highlighted and tabbed to support organized study and efficient open-book exam navigation.
-
-### Is the Mississippi Plumbing contractor examination open book?
-
-Yes. Mississippi contractor examinations administered through PSI are open book. Candidates must follow current rules for permitted references, editions, markings, tabs, and materials.
-
-### How long is the course available?
-
-The package includes 1 year of course access.
-
-### Is Application Service included?
-
-Yes. Application Service is included to help organize the Mississippi contractor licensing application process.
-
-### How long can I keep the rental books?
-
-The complete rental book set may be kept for up to one year.
 
 ## How does the refundable deposit work?
 
@@ -248,13 +110,6 @@ No. Examination results depend on the candidate’s plumbing experience, prepara
 ### Does passing the examinations automatically issue a contractor license?
 
 No. Passing the required examinations is one part of the licensing process. The completed application and supporting documentation must also be reviewed and approved.
-
-## How does the Plumbing Contractor exam work?
-
-The Plumbing Contractor license comes from the Mississippi State Board of Contractors. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Mississippi State Board of Contractors licenses plumbing contractors, with a separate residential class.
-- Plumbing is licensed locally here, so the city or county where you work sets the exam.
 
 ## Other Plumbing Contractor options
 

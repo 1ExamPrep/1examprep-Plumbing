@@ -66,100 +66,6 @@ With three months of access, you can begin by reviewing code fundamentals, conce
 
 Consistent practice helps connect the technical provisions of the International Plumbing Code with the types of situations plumbers encounter in residential and commercial work.
 
-## Exam Details
-
-The **Missouri (Springfield) Master Plumber W24-MO-S examination** is part of the International Code Council (ICC) Contractor/Trades examination program. Testing is administered through Pearson VUE.
-
-The examination evaluates knowledge of plumbing codes and installation requirements, including general regulations, fixtures, water distribution, sanitary drainage, venting, traps, and storm drainage.
-
-- **Exam Name:** Missouri (Springfield) Master Plumber
-- **Exam Code:** W24-MO-S
-- **Examination Organization:** International Code Council (ICC)
-- **Testing Provider:** Pearson VUE
-- **Examination Format:** Multiple-choice questions
-- **Number of Questions:** 100
-- **Time Limit:** 4 hours (240 minutes)
-- **Exam Type:** Open book
-- **Designated Reference:** International Plumbing Code, 2018 Edition
-- **Online Practice Access:** 3 months
-
-The ICC examination outline divides the Master Plumber examination into seven content categories:
-
-- **Administration and General Regulations – 46%:** General installation requirements, code definitions, plan reading, testing, and materials.
-- **Plumbing – 14%:** Water heaters, water closets, urinals, bathtubs, showers, sinks, and lavatories.
-- **Water Supply and Distribution – 11%:** Water services, distribution piping, water pressure, and potable water protection.
-- **Sanitary Drainage – 11%:** Building drainage, sumps, ejectors, and indirect or special waste systems.
-- **Plumbing Vent Requirements – 8%:** Vent connections, grading, and vent terminals.
-- **Traps, Interceptors, and Separators – 8%:** Trap installation and wastewater separation equipment.
-- **Storm Drainage – 2%:** Stormwater drainage requirements.
-
-**Administration and General Regulations is the largest category, accounting for 46% of the examination.** This makes general code knowledge, installation principles, plan interpretation, and testing especially important areas of preparation.
-
-Plumbing fixtures represent another 14%, while Water Supply and Distribution and Sanitary Drainage each account for 11%.
-
-Together, these four categories represent 82% of the examination. Candidates should give them substantial attention while maintaining familiarity with all seven subjects.
-
-The four-hour examination provides an average of 2.4 minutes per question. Developing familiarity with the International Plumbing Code helps reduce the time spent searching for technical requirements.
-
-## Open Book Test
-
-The **Missouri Springfield ICC Master Plumber W24-MO-S examination is an open book test**. The designated examination reference is the **2018 International Plumbing Code**.
-
-Open-book testing allows candidates to consult authorized code materials, but successful preparation requires more than having the publication available. Candidates need to understand the purpose of plumbing code requirements and know where to locate them efficiently.
-
-The International Plumbing Code contains provisions governing plumbing installations, fixtures, water heaters, water supply, sanitary drainage, venting, traps, interceptors, and storm drainage.
-
-Effective preparation includes:
-
-- Learning the organization of the 2018 International Plumbing Code.
-- Reviewing code definitions and terminology.
-- Practicing navigation through general installation provisions.
-- Studying water supply and drainage requirements.
-- Reviewing plumbing fixtures and water heaters.
-- Understanding venting and trap installation concepts.
-- Practicing interpretation of code tables and exceptions.
-- Developing examination time-management skills.
-
-When answering a technical question, begin by identifying the plumbing system involved. Next, determine which installation details are relevant before locating the corresponding code provision.
-
-The ICC uses four-option multiple-choice questions and does not impose a penalty for incorrect guesses. Answering every question is therefore a useful examination strategy.
-
-## Licensing Steps
-
-Springfield, Missouri, administers local building trade certification through its Building Development Services department. The ICC examination evaluates technical knowledge, while the city manages the certification process.
-
-1. **Identify Your Certification Goal:** Determine whether Springfield Master Plumber certification matches your intended professional responsibilities.
-2. **Develop Qualifying Experience:** Build the plumbing experience required for the applicable master-level credential.
-3. **Prepare Supporting Documentation:** Organize professional experience records and other application materials required by Springfield.
-4. **Submit the Local Application:** Apply through Springfield's building trade certification process.
-5. **Obtain Examination Approval:** Receive notification of approval before scheduling the ICC examination.
-6. **Prepare for the W24-MO-S Examination:** Study the seven content categories and the 2018 International Plumbing Code.
-7. **Schedule Your Examination:** Register through the ICC Contractor/Trades program administered by Pearson VUE.
-8. **Complete the Examination:** Demonstrate your knowledge of master-level plumbing code requirements.
-9. **Complete Local Certification:** Satisfy the remaining requirements established by Springfield.
-
-Passing the ICC examination demonstrates technical knowledge. Springfield separately determines whether an applicant meets the qualifications necessary for the local Master Plumber credential.
-
-## State Requirements
-
-Missouri generally administers plumber licensing and trade certification at the local level rather than through one universal statewide Master Plumber examination.
-
-For the W24-MO-S examination, the relevant jurisdiction is **Springfield, Missouri**.
-
-Important licensing and professional considerations include:
-
-- **Local Certification:** Springfield administers Master Plumber certification through its building trade certification process.
-- **Professional Qualifications:** Applicants must meet the experience and other eligibility requirements for the local classification.
-- **Technical Examination:** The ICC W24-MO-S examination evaluates master-level plumbing code knowledge.
-- **Application Review:** The city reviews submitted qualifications before authorizing examination scheduling.
-- **Plumbing Permits:** Regulated plumbing installations and alterations are subject to applicable local requirements.
-- **Code Compliance:** Plumbing work must comply with the plumbing code and local amendments enforced by the jurisdiction.
-- **Professional Responsibilities:** Master-level plumbing work requires a strong understanding of system installations, inspections, and code interpretation.
-
-The examination reference is the 2018 International Plumbing Code. Understanding its requirements provides an important foundation for evaluating plumbing installations and recognizing compliant construction methods.
-
-Individual trade certification and business-level contracting authorization serve different purposes. Professionals planning to perform plumbing contracting work should understand the requirements associated with each.
-
 ## Reference Books
 
 - **International Plumbing Code, 2018**
@@ -327,53 +233,6 @@ Because there is no penalty for guessing, make answering every examination quest
 
 Consistent practice helps reinforce technical knowledge and identify subjects that require additional study.
 
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps plumbing professionals prepare for the Missouri Springfield ICC Master Plumber examination through organized study guidance, trade-focused review, and practice-oriented preparation.
-
-Online practice questions encourage candidates to apply plumbing knowledge, strengthen code interpretation skills, and become more comfortable working with the 2018 International Plumbing Code.
-
-Pass Your Plumbing Exam supports your preparation through:
-
-- **Organized Study Guidance:** Review the seven examination categories using a structured approach.
-- **Master-Level Plumbing Review:** Reinforce knowledge of fixtures, water supply, drainage, venting, and installation requirements.
-- **Code Application Practice:** Strengthen familiarity with the 2018 International Plumbing Code.
-- **Technical Problem-Solving:** Practice evaluating plumbing installation situations and identifying relevant requirements.
-- **Reference Navigation:** Develop familiarity with code chapters, definitions, tables, and exceptions.
-- **Confidence-Building Study Structure:** Use three months of access to revisit difficult subjects and prepare consistently.
-
-Preparing for Springfield Master Plumber certification provides an opportunity to strengthen your technical knowledge and build on your professional plumbing experience.
-
-Pass Your Plumbing Exam offers a focused preparation resource to support your efforts as you work toward your master-level plumbing certification goal.
-
-### What is the Missouri Springfield ICC Master Plumber W24-MO-S exam?
-
-It is an ICC Contractor/Trades examination evaluating knowledge of general plumbing regulations, fixtures, water supply, sanitary drainage, venting, traps, interceptors, and storm drainage.
-
-### How many questions are on the W24-MO-S examination?
-
-The examination contains **100 multiple-choice questions**.
-
-### How much time is allowed for the examination?
-
-Candidates have four hours, or 240 minutes, to complete the examination.
-
-### Is the Missouri Springfield Master Plumber examination open book?
-
-Yes. The ICC W24-MO-S examination is an open book test using the designated plumbing code reference.
-
-### Which code book should I study?
-
-The designated examination reference is the **International Plumbing Code, 2018 Edition**.
-
-### Which examination category is the largest?
-
-Administration and General Regulations represents 46% of the examination and includes installation requirements, definitions, plan reading, testing, and materials.
-
-### Does the exam include plumbing fixtures?
-
-Yes. The Plumbing category represents 14% of the examination and covers water heaters, water closets, urinals, bathtubs, showers, sinks, and lavatories.
-
 ## Does the examination cover water distribution and sanitary drainage?
 
 Yes. Water Supply and Distribution and Sanitary Drainage each account for 11% of the examination.
@@ -411,13 +270,6 @@ No. Applicants must also satisfy Springfield's applicable qualifications, applic
 Pass Your Plumbing Exam provides online practice questions designed to support organized plumbing examination preparation. With three months of access and review focused on the 2018 International Plumbing Code, general regulations, fixtures, water distribution, drainage, venting, and code navigation, candidates can reinforce technical knowledge and approach examination day with greater confidence.
 
 **Start preparing for the Missouri (Springfield) ICC Master Plumber W24-MO-S examination with online practice questions from Pass Your Plumbing Exam and take advantage of three months of focused study access.**
-
-## How does the Springfield Master Plumber (ICC W24) exam work?
-
-The Springfield Master Plumber (ICC W24) license comes from the city or county where you work. ICC gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Missouri has no statewide plumber license; cities such as Springfield and Kansas City license plumbers.
-- Springfield and Kansas City use ICC exams written for their codes.
 
 ## Other Springfield Master Plumber (ICC W24) options
 

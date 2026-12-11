@@ -279,13 +279,6 @@ The South Carolina Residential Plumber Exam is an **open-book exam**, meaning ap
 
 However, successful candidates understand that passing is not simply about having the books—it’s about knowing how to efficiently navigate them under time pressure. Combining live instruction, recorded training, self-study tools, and open-book navigation strategies can significantly improve speed, organization, and overall exam performance.
 
-## How does the Residential Plumber Contractor exam work?
-
-The Residential Plumber Contractor license comes from the South Carolina Contractor's Licensing Board and Residential Builders Commission (LLR). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- South Carolina licenses commercial plumbing contractors through the Contractor's Licensing Board and residential plumbers through the Residential Builders Commission.
-- Both boards sit within the Department of Labor, Licensing and Regulation.
-
 ## Other Residential Plumber Contractor options
 
 [**Pre-Printed Tabs** South Carolina Residential Plumber Exam; Pre-Printed Tabs $49.99](https://passyourplumbingexam.com/south-carolina-residential-plumber-contractor/tabs/) · [**Online Exam Prep Course** South Carolina Residential Plumber - Online Exam Prep Course $295](https://passyourplumbingexam.com/south-carolina-residential-plumber-contractor/online-course/) · [**Complete Book Package** South Carolina Residential Plumber Exam Book Package $395](https://passyourplumbingexam.com/south-carolina-residential-plumber-contractor/book-package/) · [**Highlighted and Tabbed Books** South Carolina Residential Plumber Contractor Exam Complete … $695](https://passyourplumbingexam.com/south-carolina-residential-plumber-contractor/highlighted-tabbed/) · [**Books and Courses Rental** South Carolina Residential Plumber - Books & Courses Rental … $1,285](https://passyourplumbingexam.com/south-carolina-residential-plumber-contractor/rental-package/) · [**Ultimate Exam Prep Package** South Carolina Residential Plumber Contractor Ultimate Exam … $2,010](https://passyourplumbingexam.com/south-carolina-residential-plumber-contractor/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive South Carolina Residential Plum… $2,375](https://passyourplumbingexam.com/south-carolina-residential-plumber-contractor/the-1-package/) [Compare every Residential Plumber Contractor package →](https://passyourplumbingexam.com/south-carolina-residential-plumber-contractor/) [Choose a different license →](https://passyourplumbingexam.com/)

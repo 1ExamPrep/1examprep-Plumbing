@@ -85,13 +85,6 @@ Our Wyoming Journeyman Plumber Exam Prep Package includes:
 
 **For Questions Please Call 1-877-775-9400**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the city where you work. ICC gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Wyoming has no statewide plumber license; cities such as Casper license plumbers with ICC exams.
-- Check with your city for the exam it uses before you order.
-
 ## Other Journeyman Plumber options
 
 [**Exam Prep Study Guide** 2026 Wyoming Journeyman Plumber Exam Prep Study Guide (Based… $59.99](https://passyourplumbingexam.com/wyoming-journeyman-plumber/study-guide/) · [**Study Guide and Online Course** 2026 Wyoming Journeyman Plumber Exam Prep Study Guide & Onli… $119.99](https://passyourplumbingexam.com/wyoming-journeyman-plumber/study-guide-course/) · [**Complete Books, Tabs and Course** 2026 Wyoming Journeyman Plumber Exam Complete Books, Tabs & … $354.99](https://passyourplumbingexam.com/wyoming-journeyman-plumber/complete-books-tabs-course/) · [**Ultimate Exam Prep Package (2021 IPC)** Wyoming Journeyman Plumber Ultimate Exam Prep Package [2021 … $325](https://passyourplumbingexam.com/wyoming-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/wyoming-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

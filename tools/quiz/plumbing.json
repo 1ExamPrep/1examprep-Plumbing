@@ -1,0 +1,217 @@
+{
+ "title": "Free Plumbing Practice Test: 14 Code and Calculation Questions",
+ "seo_title": "Free Plumbing Practice Test (14 Questions)",
+ "description": "Free 14-question plumbing practice test with answers: water pressure, drainage slope, trap seals, pipe volume, offsets, backflow and water heater rules.",
+ "about": "Journeyman and master plumber licensing exams",
+ "lead": "This free plumbing practice test has 14 original questions on the subjects journeyman and master plumber exams test again and again: water pressure and head, drainage slope and fall, trap seals, pipe volume, offsets, backflow protection and water heater relief valves. Check your score at the end and read why each answer is right.",
+ "questions_heading": "Plumbing practice questions",
+ "next": "Plumbing exams mix code lookup with math, so if you missed the pressure, fall or volume questions, drill those formulas until they are automatic. Then practice finding the drainage, venting and water supply chapters of your code book quickly. Section numbers below follow the International Plumbing Code; if your state uses the Uniform Plumbing Code, look up the matching section.",
+ "faq": [
+  [
+   "Are these real plumbing exam questions?",
+   "No. They are original practice questions written to the same subjects. Testing companies keep real exam questions confidential."
+  ],
+  [
+   "Do the questions follow the IPC or the UPC?",
+   "Code questions cite the International Plumbing Code. Most of these rules read the same in the Uniform Plumbing Code, but your exam is written to the code your state adopted, so confirm in your candidate bulletin."
+  ],
+  [
+   "What score should I aim for?",
+   "Most plumbing exams need 70% to pass. Aim for 11 of 14 here before you sit a full timed practice exam."
+  ],
+  [
+   "Do I need an account or an email address?",
+   "No. The test runs in your browser, nothing is saved and nothing is sent anywhere. Refresh the page or press Start over to take it again."
+  ],
+  [
+   "How long does the free practice test take?",
+   "Most people finish in 15 to 25 minutes. Time yourself: licensing exams give roughly 2 to 3 minutes per question, so aim to stay under that pace."
+  ],
+  [
+   "How is it different from the practice exams in the packages?",
+   "The packages include full-length practice exams at the length and time limit of the real exam, with explanations for every question. This free test is a short sample of the same subjects."
+  ]
+ ],
+ "questions": [
+  {
+   "topic": "Water supply",
+   "q": "How many pounds per square inch does a 1-foot column of water exert at its base?",
+   "options": [
+    "0.234 psi",
+    "0.433 psi",
+    "1.0 psi",
+    "2.31 psi"
+   ],
+   "answer": 1,
+   "why": "Water exerts 0.433 psi per foot of height. Going the other way, 1 psi lifts water 2.31 feet."
+  },
+  {
+   "topic": "Water supply",
+   "q": "A storage tank's water level is 100 feet above a fixture. What is the static pressure at the fixture?",
+   "options": [
+    "23.1 psi",
+    "43.3 psi",
+    "100 psi",
+    "231 psi"
+   ],
+   "answer": 1,
+   "why": "100 ft x 0.433 psi per foot = 43.3 psi."
+  },
+  {
+   "topic": "Water supply",
+   "q": "Above what static pressure does the IPC require a pressure-reducing valve on the water service?",
+   "options": [
+    "60 psi",
+    "70 psi",
+    "80 psi",
+    "100 psi"
+   ],
+   "answer": 2,
+   "why": "IPC 604.8 requires a pressure-reducing valve where static water pressure exceeds 80 psi. The UPC uses the same 80 psi limit."
+  },
+  {
+   "topic": "Traps",
+   "q": "What liquid seal depth must a fixture trap hold?",
+   "options": [
+    "1 to 2 inches",
+    "2 to 4 inches",
+    "4 to 6 inches",
+    "At least 6 inches"
+   ],
+   "answer": 1,
+   "why": "IPC 1002.4: a trap seal of not less than 2 inches and not more than 4 inches (deeper seals are allowed only where a fixture standard calls for them)."
+  },
+  {
+   "topic": "Drainage",
+   "q": "Under the IPC, what is the minimum slope for a 2-inch horizontal drainage pipe?",
+   "options": [
+    "1/16 inch per foot",
+    "1/8 inch per foot",
+    "1/4 inch per foot",
+    "1/2 inch per foot"
+   ],
+   "answer": 2,
+   "why": "IPC Table 704.1: pipe 2-1/2 inches and smaller slopes at least 1/4 inch per foot."
+  },
+  {
+   "topic": "Drainage",
+   "q": "Under the IPC, what is the minimum slope for a 4-inch horizontal drainage pipe?",
+   "options": [
+    "1/16 inch per foot",
+    "1/8 inch per foot",
+    "1/4 inch per foot",
+    "1/2 inch per foot"
+   ],
+   "answer": 1,
+   "why": "IPC Table 704.1: 3-inch through 6-inch pipe slopes at least 1/8 inch per foot."
+  },
+  {
+   "topic": "Calculations",
+   "q": "A building drain runs 40 feet at 1/4 inch per foot. How much fall is there from end to end?",
+   "options": [
+    "4 inches",
+    "5 inches",
+    "10 inches",
+    "16 inches"
+   ],
+   "answer": 2,
+   "why": "40 ft x 0.25 in/ft = 10 inches of fall."
+  },
+  {
+   "topic": "Calculations",
+   "q": "About how many gallons of water are in one cubic foot?",
+   "options": [
+    "6.24",
+    "7.48",
+    "8.34",
+    "12.0"
+   ],
+   "answer": 1,
+   "why": "One cubic foot holds 7.48 gallons. (8.34 is the weight in pounds of one gallon of water.)"
+  },
+  {
+   "topic": "Calculations",
+   "q": "About how many gallons does 100 feet of 4-inch pipe hold?",
+   "options": [
+    "16 gallons",
+    "33 gallons",
+    "65 gallons",
+    "131 gallons"
+   ],
+   "answer": 2,
+   "why": "Area = 3.1416 x 2 x 2 = 12.57 sq in; volume = 12.57 x 1,200 in = 15,080 cubic inches; divided by 231 cubic inches per gallon = 65.3 gallons."
+  },
+  {
+   "topic": "Calculations",
+   "q": "A 45-degree offset has a 12-inch offset. What is the travel (center-to-center length of the diagonal)?",
+   "options": [
+    "12.0 inches",
+    "14.1 inches",
+    "16.97 inches",
+    "24.0 inches"
+   ],
+   "answer": 2,
+   "why": "For 45-degree fittings, travel = offset x 1.414 = 12 x 1.414 = 16.97 inches."
+  },
+  {
+   "topic": "Drainage",
+   "q": "Under the IPC, how many drainage fixture units is a lavatory?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "why": "IPC Table 709.1 assigns 1 DFU to a lavatory. The UPC table also lists a lavatory at 1 DFU."
+  },
+  {
+   "topic": "Backflow",
+   "q": "A properly sized air gap is generally at least how large?",
+   "options": [
+    "Equal to the effective opening",
+    "Twice the diameter of the effective opening",
+    "Three times the pipe size",
+    "One inch in all cases"
+   ],
+   "answer": 1,
+   "why": "An air gap is generally twice the diameter of the effective opening, with minimums set by the code table (IPC Table 608.15.1)."
+  },
+  {
+   "topic": "Water heaters",
+   "q": "How large must the discharge pipe from a water heater temperature and pressure relief valve be?",
+   "options": [
+    "At least 1/2 inch",
+    "Not smaller than the valve outlet",
+    "One size smaller than the valve outlet",
+    "Any size, if it is copper"
+   ],
+   "answer": 1,
+   "why": "IPC 504.6: the discharge pipe can be no smaller than the diameter of the relief valve outlet, and it must drain by gravity."
+  },
+  {
+   "topic": "Fixtures",
+   "q": "Under the IPC, hot water to public hand-washing lavatories must be limited to a maximum of:",
+   "options": [
+    "100°F",
+    "110°F",
+    "120°F",
+    "140°F"
+   ],
+   "answer": 1,
+   "why": "IPC 416.5 limits water to public hand-washing facilities to 110°F with a device that conforms to ASSE 1070 or similar."
+  }
+ ],
+ "cite": [
+  [
+   "the International Plumbing Code",
+   "https://codes.iccsafe.org/"
+  ]
+ ],
+ "takeaways": [
+  "14 original questions on water supply, drainage, traps, backflow, water heaters and plumbing math.",
+  "Every answer comes with an explanation and the IPC section to look up.",
+  "Most plumbing exams need 70% to pass, so aim for 11 of 14.",
+  "Free, no account, scored instantly in your browser."
+ ]
+}

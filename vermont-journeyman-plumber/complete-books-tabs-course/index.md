@@ -137,13 +137,6 @@ This complete package gives you the knowledge, strategy, and confidence to walk 
 
 👉 **Get started today and take the next step toward earning your Vermont Journeyman Plumber License.**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the Vermont Division of Fire Safety. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Vermont licenses journeyman and master plumbers through the Division of Fire Safety.
-- The 2026 Vermont journeyman packages are built on the 2024 International Plumbing Code.
-
 ## Other Journeyman Plumber options
 
 [**Exam Prep Study Guide** 2026 Vermont Journeyman Plumber Exam Prep Study Guide (Based… $59.99](https://passyourplumbingexam.com/vermont-journeyman-plumber/study-guide/) · [**Study Guide and Online Course** 2026 Vermont Journeyman Plumber Exam Prep Study Guide & Onli… $119.99](https://passyourplumbingexam.com/vermont-journeyman-plumber/study-guide-course/) · [**Exam Prep Package (2021 IPC)** Vermont Journeyman Plumber Exam Prep Package [2021 IPC] $175](https://passyourplumbingexam.com/vermont-journeyman-plumber/exam-prep-2021/) · [**Ultimate Exam Prep Package (2021 IPC)** Vermont Journeyman Plumber Ultimate Exam Prep Package [2021 … $325](https://passyourplumbingexam.com/vermont-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/vermont-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

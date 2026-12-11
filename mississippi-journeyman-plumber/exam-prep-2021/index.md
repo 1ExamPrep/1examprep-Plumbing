@@ -85,13 +85,6 @@ Our Mississippi Journeyman Plumber Exam Prep Package includes:
 
 **For Questions Please Call 1-877-775-9400**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the Mississippi State Board of Contractors. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Mississippi State Board of Contractors licenses plumbing contractors, with a separate residential class.
-- Plumbing is licensed locally here, so the city or county where you work sets the exam.
-
 ## Other Journeyman Plumber options
 
 [**Reference Book** Mississippi Journeyman Plumber Ultimate Exam Prep [2021 IPC]… $325](https://passyourplumbingexam.com/mississippi-journeyman-plumber/reference-book/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/mississippi-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

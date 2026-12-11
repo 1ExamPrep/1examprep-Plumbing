@@ -67,49 +67,6 @@ This “Ultimate” rental package is ideal if you want the complete study setup
 
 Because the Springfield journeyman plumber exam is code-based, the real goal is not memorizing every requirement—it’s learning how to find, confirm, and apply the right requirement quickly. That’s the skill this package is built to support.
 
-## Exam Details
-
-**Exam Name:** Springfield, Missouri Journeyman Plumber (ICC – W25_MO_S)
-
-**Exam Provider:** International Code Council (ICC), with testing and scheduling provided by **Pearson VUE**.
-
-**Reference Code Basis:International Plumbing Code (IPC), 2018**
-
-Springfield’s journeyman plumber exam is administered through ICC testing, and it is tied directly to the 2018 edition of the International Plumbing Code. The exam focuses on applying IPC rules to realistic plumbing scenarios—exactly the kind of questions that reward strong code navigation and familiarity with how the book is organized.
-
-Your prep should match that reality. Studying from the wrong edition, relying on generic plumbing content, or focusing on broad “trade trivia” can leave you underprepared for the way ICC exam questions are structured. With this package, your work stays centered on the 2018 IPC so your study time translates into better performance when you sit for the W25_MO_S exam.
-
-## Open Book Test
-
-The Springfield (W25) Journeyman Plumber exam is an **open book** test. That means success depends heavily on how well you can use your reference during the exam—not just what you remember.
-
-Open-book doesn’t mean easy. It means you need a plan: understand where to look first, how to confirm exceptions, how to use tables and chapter structure, and how to avoid getting stuck flipping pages when the clock is running. A strong open-book strategy is built from repetition—seeing common question styles, practicing lookups, and learning the “signal words” that point you to the right section of the code.
-
-This is why a rental book paired with structured preparation can be such an effective approach. You’re not studying in the abstract—you’re studying inside the exact code book you’ll rely on while testing.
-
-## Licensing Steps
-
-Journeyman certification in Springfield is handled through the City of Springfield’s Building Development Services trade certification process. While your personal situation may vary, successful applicants typically follow a path like this:
-
-1. **Confirm you meet the experience pathway** required for journeyman plumber certification in Springfield.
-2. **Complete and submit the city’s trade certification application materials**, including documented work history as required.
-3. **Receive approval to test** (when required by the jurisdiction), then schedule your ICC exam through Pearson VUE.
-4. **Take the W25_MO_S exam** using the approved reference material (IPC 2018).
-5. **Submit your passing score notification** to the City of Springfield as part of the certification process.
-
-Because application packets and required documentation can be detail-heavy, staying organized matters. The included Application Service in this Ultimate package is designed to help you keep momentum—so your exam prep and your paperwork move forward together.
-
-## State Requirements
-
-In Springfield, the City’s trade certification process outlines experience pathways for journeyman plumber applicants. For the **Journeyman Plumber** track, Springfield lists the experience requirement as:
-
-- **4 years under supervision of a master in the specific tradeOR**
-- **6 years of experience in the specific trade**
-
-Springfield also references providing an exam score notification with a **minimum 75% passing score** from an accepted exam board (including ICC/Pearson VUE), with the exam needing to match what Springfield requires.
-
-Those requirements are the reason exam prep is only one part of the journey—your documentation and work history matter too. If you’re close to eligibility, now is the time to build your exam readiness while you finalize your application materials, verify the correct exam selection, and ensure your work experience is documented the way the City requests.
-
 ## Reference Books
 
 - **International Plumbing Code, 2018 (ICC)Included Book:** The package includes the 2018 IPC as a rental so you can study from the correct edition and practice fast, accurate code lookups.
@@ -124,50 +81,6 @@ For the Springfield (W25) Journeyman Plumber exam, the allowed book is:
 
 - **International Plumbing Code, 2018 (ICC)**
 This is the approved reference used for this open-book exam. Your prep should focus on navigating this exact edition efficiently.
-
-## Test Information and Study Materials
-
-Code exams reward a specific kind of preparation: you need to recognize what the question is really asking, identify the “breadcrumb words” that point to a chapter or section, and confirm the full requirement (including exceptions, footnotes, and table rules). Effective study time often looks like this:
-
-- **Code navigation drills:** practice finding the same type of rule repeatedly until your lookups speed up.
-- **Chapter familiarization:** learn where major topics live so you don’t start every question at the index.
-- **Table and exception awareness:** many code questions hinge on a table value or an exception statement.
-- **Timed practice habits:** open-book only works if you can find answers within a reasonable time window.
-- **Error review:** when you miss a question, track the “why” (wrong chapter, missed exception, misread term) so you don’t repeat it.
-
-Your rental IPC book is a major advantage here. Instead of trying to prepare from scattered notes or mismatched PDFs, you’re practicing with the same type of printed reference you’ll rely on during the test. That consistency builds speed—and speed is a huge part of open-book success.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Preparing for a journeyman plumber exam is different from learning plumbing on the job. You already have trade experience—now you need an exam-focused system that helps you translate real-world knowledge into code-based answers. That’s where Pass Your Plumbing Exam comes in.
-
-This Ultimate package supports you in three practical ways:
-
-- **Organized study structure:** Instead of guessing what to study next, you follow a clear prep path designed around code use and exam-style questions.
-- **Practice-oriented preparation:** You build confidence through repeated exposure to how questions are asked, how answers are found, and how to avoid common traps—especially in tables and exceptions.
-- **Reference navigation support:** Since the W25_MO_S exam is open book, your ability to move through the IPC matters. The right prep helps you get faster, more accurate, and less stressed when you’re under time pressure.
-
-And because this is an Ultimate package, you’re also supported on the process side with Application Service—helping you stay organized while you work toward eligibility, testing, and certification. The goal is simple: reduce uncertainty, strengthen your study habits, and help you walk into your exam knowing exactly how to use the IPC 2018 to solve code questions.
-
-### What exam is this package for?
-
-This package is built for the **Missouri Springfield Journeyman Plumber** exam with ICC exam designation **W25_MO_S**.
-
-### Which code book does this exam use?
-
-The exam is based on the **International Plumbing Code (IPC), 2018**. This package includes that exact edition as a rental book.
-
-### Is the Springfield W25 journeyman plumber exam open book or closed book?
-
-The Springfield (W25) Journeyman Plumber exam is an **open book** test.
-
-### Which books are allowed in the exam room?
-
-The allowed book for this exam is the **International Plumbing Code, 2018 (ICC)**. This package includes it as a rental so you can study and test with the correct reference.
-
-### What’s included in the $1,019 total?
-
-Your total includes **$919** for the Ultimate Exam Prep Rental Package plus a **$100 refundable deposit** tied to the rental code book.
 
 ## How does the refundable deposit work?
 
@@ -196,13 +109,6 @@ No. It works well for first-time applicants and for retakes—especially if you 
 ### Will this package guarantee I pass?
 
 No exam prep can guarantee an outcome. This package is designed to help you prepare more effectively by building your ability to navigate the IPC, practice exam-style questions, and study with a clear plan.
-
-## How does the Springfield Journeyman Plumber (ICC W25) exam work?
-
-The Springfield Journeyman Plumber (ICC W25) license comes from the city or county where you work. ICC gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Missouri has no statewide plumber license; cities such as Springfield and Kansas City license plumbers.
-- Springfield and Kansas City use ICC exams written for their codes.
 
 ## Other Springfield Journeyman Plumber (ICC W25) options
 

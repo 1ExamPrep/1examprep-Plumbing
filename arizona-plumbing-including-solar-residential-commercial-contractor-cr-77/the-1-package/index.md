@@ -79,83 +79,6 @@ The $1,050 book deposit is refundable when the books are returned within one yea
 
 **All books are highlighted and Tabbed.Please allow up to 15 business days for The 1 Package book orders.**
 
-## Exam Details
-
-The Arizona Registrar of Contractors licenses and regulates residential, commercial, and dual contractors. The CR-77 Plumbing, Including Solar classification is a specialty dual license covering the authorized residential and commercial plumbing scopes established by Arizona.
-
-The qualifying party is the individual whose experience, knowledge, and examination qualifications support the license. This person must meet the applicable requirements and remain associated with the licensed business in the qualifying capacity recognized by the Arizona Registrar of Contractors.
-
-CR-77 preparation covers a wide range of plumbing knowledge. Subjects may include potable water distribution, sanitary drainage, vent systems, fixtures, traps, interceptors, fuel-gas piping, water heaters, boilers, hydronic systems, fire-sprinkler standards, on-site wastewater provisions, solar thermal plumbing, testing, inspections, mathematics, and OSHA safety.
-
-Water-distribution study may involve service piping, materials, sizing, pressure, valves, backflow protection, water heaters, fixture supply, thermal expansion, insulation, supports, and testing. Candidates should understand how demand, elevation, pressure loss, and piping layout affect system performance.
-
-Drainage and vent preparation may include sanitary building drains, sewers, fixture drains, traps, cleanouts, vent sizing, vent connections, slope, developed length, materials, fittings, and testing. Candidates should recognize the purpose of traps and vents and understand how improper installation can affect drainage performance.
-
-Fuel-gas preparation may involve approved piping materials, sizing, appliance connections, shutoff valves, sediment traps, pressure testing, combustion air, regulators, equipment installation, and venting. Candidates should know when to consult the International Fuel Gas Code instead of the plumbing or mechanical code.
-
-Mechanical and hydronic preparation may include boilers, circulating pumps, expansion tanks, air control, heat exchangers, valves, piping arrangements, controls, heat emitters, system filling, purging, and pressure or temperature protection.
-
-Fire-sprinkler preparation may involve system types, design criteria, piping arrangements, sprinklers, valves, water supplies, residential systems, inspection, testing, and installation requirements. The package includes NFPA 13, NFPA 13D, and NFPA 13R to support study across different building and residential occupancy conditions.
-
-Solar plumbing preparation may include solar collectors, storage tanks, heat exchangers, circulation systems, pumps, controls, piping, insulation, mounting coordination, freeze protection, stagnation protection, and system maintenance.
-
-## Exam Details (continued)
-
-On-site wastewater study may address treatment-facility provisions, site conditions, disposal systems, permitting concepts, setbacks, installation, and operational requirements contained in the provided Arizona administrative-code material.
-
-Passing the required examination does not automatically issue a contractor license. The Arizona Registrar of Contractors must review and approve the complete application before the business may operate under the CR-77 classification.
-
-## Open Book Test
-
-The Arizona CR-77 trade examination is an open-book test using approved reference materials. Candidates may consult books permitted for the scheduled examination under PSI’s current rules concerning editions, highlighting, annotations, indexing, tabs, attachments, and book inspection.
-
-An open-book format does not eliminate the need for technical knowledge. Candidates must identify the subject of each question, choose the appropriate reference, locate the controlling provision, interpret the language, and apply it to the plumbing condition presented.
-
-All books are highlighted and Tabbed. Highlighting draws attention to important plumbing provisions, fuel-gas requirements, mechanical rules, sprinkler standards, formulas, tables, safety provisions, hydronic concepts, and Arizona wastewater information. Tabs help candidates move among major chapters and frequently researched topics more efficiently.
-
-The references should be used throughout the course. Repeated navigation practice helps candidates learn where information is located and become familiar with indexes, definitions, tables, exceptions, diagrams, and permanent tab positions.
-
-A question involving sanitary drainage, water distribution, venting, fixtures, or plumbing materials may require the International Plumbing Code. Fuel-gas questions may require the International Fuel Gas Code, while boilers and hydronic equipment may involve the International Mechanical Code.
-
-Sprinkler questions may require NFPA 13, NFPA 13D, or NFPA 13R depending on the occupancy and system described. Excavation, ladders, tools, personal protective equipment, and construction-site safety may require OSHA.
-
-All references remain subject to inspection. Loose pages, temporary tabs, removable notes, unauthorized attachments, and electronic materials are not permitted. Candidates should review the current testing instructions before bringing references to the examination center.
-
-## Licensing Steps
-
-1. **Confirm the CR-77 classification.** Review the residential, commercial, and solar plumbing scope to make sure it matches the services the business plans to offer.
-2. **Select the qualifying party.** Identify the individual who will satisfy the applicable plumbing experience and examination requirements.
-3. **Review the examination requirements.** Determine which trade, solar, and Arizona Statutes and Rules requirements apply to the proposed qualifying party.
-4. **Prepare for the examinations.** Use the included course, highlighted and tabbed books, mathematics practice, code-navigation drills, and trade review.
-5. **Complete the required exams.** Pass the applicable plumbing and solar examination requirements and complete the Arizona Statutes and Rules requirement unless an authorized waiver applies.
-6. **Form the business entity.** Use the included Business Formation service to establish an LLC or corporation for the plumbing business.
-7. **Obtain an EIN.** Complete the included EIN Filing with the IRS for banking, taxation, payroll, hiring, and professional operations.
-8. **Complete applicable background requirements.** Follow Arizona’s process for the individuals required to appear on the contractor application.
-9. **Prepare the solar warranty.** Include the solar warranty documentation required for an Arizona contractor classification containing a solar component.
-10. **Prepare the contractor application.** Organize qualifying-party records, experience information, examination documentation, entity records, and required disclosures.
-11. **Obtain the contractor license bond.** Arrange the bond required for the dual classification and anticipated annual gross volume of work.
-12. **Address residential financial protection.** Complete the applicable Residential Contractors’ Recovery Fund requirement or authorized alternative.
-13. **Submit the application.** Provide the completed application and supporting materials to the Arizona Registrar of Contractors.
-14. **Wait for license issuance.** Do not advertise, bid, contract for, or perform work requiring the CR-77 license until Arizona issues the active license.
-
-## State Requirements
-
-The CR-77 classification is an Arizona specialty dual license covering authorized plumbing work in residential and commercial settings, including qualifying solar plumbing systems.
-
-The proposed qualifying party must demonstrate the experience, knowledge, and skills necessary to supervise or perform the work covered by the classification. Experience documentation may need to describe water piping, drainage, vents, gas piping, fixtures, equipment, hydronic systems, solar thermal work, service, repair, and project supervision.
-
-The legal business entity applying for the license must be properly established and identified. The company name, ownership records, qualifying-party information, EIN documentation, contractor bond, and license application should remain consistent throughout the process.
-
-Arizona contractor applicants must complete applicable background requirements and provide the identification, experience, examination, business, and disclosure information required for state review.
-
-Because CR-77 includes solar authority, solar warranty documentation is required as part of the licensing process. This documentation is separate from the examination requirements.
-
-A contractor license bond is required. As a dual classification, CR-77 is subject to the applicable residential and commercial bonding requirements based on the anticipated gross volume of work.
-
-The residential portion of the license is also subject to Arizona’s residential financial-protection requirements. The applicant must satisfy the applicable Residential Contractors’ Recovery Fund obligation or authorized alternative.
-
-After licensing, the contractor must remain within the CR-77 scope, maintain the required bond, renew the license, and keep business and qualifying-party information current. Changes involving ownership, entity structure, address, bond, or qualifying party may require additional filings.
-
 ## Reference Books
 
 - **Included Book: Code of Federal Regulations – 29 CFR Part 1926 (OSHA)**
@@ -191,54 +114,6 @@ The package includes a $1,050 refundable book deposit. The deposit is refundable
 
 **Please allow up to 15 business days for The 1 Package book orders.**
 
-## Test Information and Study Materials
-
-Effective CR-77 preparation should combine plumbing-code navigation, fuel-gas requirements, mechanical systems, sprinkler standards, hydronic heating, wastewater provisions, solar thermal systems, trade mathematics, and OSHA safety.
-
-Calculation practice may include fixture-unit values, pipe sizing, drainage slope, developed length, pressure loss, gas demand, offsets, elevation, volume, area, flow, and system capacity. Candidates should identify the correct table or formula before performing the calculation.
-
-Solar study may include collector loops, storage, heat exchangers, circulation, controls, valves, insulation, freeze protection, mounting coordination, testing, and maintenance. Hydronic study may include boilers, circulators, expansion control, air elimination, zoning, heat emitters, and system piping.
-
-Safety preparation should address trench protection, utility location, ladders, lifting, hot work, electrical hazards, power tools, personal protective equipment, material storage, and housekeeping.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam supports Arizona CR-77 candidates through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and confidence-building study structure.
-
-The course divides the extensive plumbing library into manageable subjects, including water distribution, drainage, vents, fuel gas, mechanical systems, sprinklers, hydronic heating, wastewater, solar plumbing, mathematics, and safety.
-
-Reference-navigation exercises help candidates identify the correct book, locate useful index terms, find applicable tables, and interpret technical requirements. Practice-oriented preparation connects code provisions and calculations with realistic plumbing situations.
-
-Application Service supports the Arizona licensing stage. Business Formation establishes an LLC or corporation, while EIN Filing provides the federal identification number used to open business bank accounts, manage taxes, hire employees, and operate professionally.
-
-Contractor Compliance Guidance supports a clearer understanding of responsibilities associated with maintaining the contractor license, bond, qualifying party, business records, and approved scope of work.
-
-No preparation program or business service can guarantee an examination result, licensing approval, earnings, or business success. The package provides the references, study structure, application support, and business setup services needed to pursue the CR-77 licensing path with stronger organization and confidence.
-
-### What is included in The 1 Package?
-
-The package includes thirteen plumbing, mechanical, sprinkler, wastewater, mathematics, hydronic, and safety references, 1 year of course access, Application Service, business formation, EIN Filing, and Contractor Compliance Guidance.
-
-### What is the total cost?
-
-The package cost is $3,365. A $1,050 refundable book deposit brings the total due to $4,415. The package is all-inclusive with no hidden fees.
-
-### How does the refundable book deposit work?
-
-The $1,050 deposit is refundable when the books are returned within one year in similar condition.
-
-### Are all books highlighted and tabbed?
-
-Yes. All books are highlighted and Tabbed to support organized study and faster reference navigation.
-
-### How long should I allow for the book order?
-
-Please allow up to 15 business days for The 1 Package book orders.
-
-### Is the Arizona CR-77 examination open book?
-
-Yes. The trade examination is open book using references approved for the scheduled test under PSI’s current examination rules.
-
 ## Does CR-77 cover residential and commercial plumbing?
 
 Yes. CR-77 is a dual classification covering authorized plumbing work in residential and commercial settings.
@@ -254,14 +129,6 @@ Yes. Application Service, LLC or corporation formation, EIN Filing with the IRS,
 ### Does passing the exam automatically issue the license?
 
 No. The Arizona Registrar of Contractors must review and approve the complete application before issuing the CR-77 contractor license.
-
-## How does the Plumbing, Including Solar Residential / Commercial Contractor (CR-77) exam work?
-
-The Plumbing, Including Solar Residential / Commercial Contractor (CR-77) license comes from the Arizona Registrar of Contractors (ROC). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Arizona Registrar of Contractors licenses plumbing contractors in commercial (C-37), dual (CR-37) and residential (R-37R) classes, plus solar plumbing classes.
-- Arizona has no statewide journeyman plumber license; cities that license journeymen set their own exams.
-- Exam-room book packages hold only the references the testing center lets you bring in.
 
 ## Other Plumbing, Including Solar Residential / Commercial Contractor (CR-77) options
 

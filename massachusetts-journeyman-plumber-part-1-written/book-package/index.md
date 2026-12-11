@@ -54,12 +54,6 @@ This package is designed for apprentices and working plumbers who want to tighte
 - **Stronger closed-book readiness** through code-structured learning—definitions, rule intent, common applications, and scenario-based recall.
 - **A clear path for balancing plumbing and gas topics** so one area doesn’t get left behind while you focus on the other.
 
-## Exam Details
-
-The Massachusetts Journeyman Plumber Part 1 exam is the **written** portion of journeyman plumber testing. This portion is designed to confirm your understanding of Massachusetts plumbing code requirements and related gas regulations and supervision rules.
-
-Because Part 1 is code-driven, the most effective preparation uses Massachusetts sources, learns the code’s organization, and practices applying the rules to real job scenarios (even though you will not have the books during the exam).
-
 ## Closed Book Test
 
 The examination is **closed book**. That means you will not be able to rely on your references during testing, so your preparation should focus on building strong recall and practical understanding.
@@ -72,23 +66,6 @@ The examination is **closed book**. That means you will not be able to rely on y
 - **Train definitions and terms:** Massachusetts code language uses specific terms, and exam questions frequently depend on understanding those terms precisely.
 
 **How to study with books for a closed-book exam:** Instead of highlighting and tabbing for quick lookup, your goal is to create repeatable study routines—summarize key rules in your own words, drill definitions, practice “if/then” decision questions, and test yourself until you can explain the rule without opening the book.
-
-## Licensing Steps
-
-Massachusetts plumbing licensure is regulated through Massachusetts rules and the state licensing framework. While the exact steps can vary based on your background and apprenticeship pathway, many candidates follow a general sequence:
-
-1. **Complete the required training and experience** through the pathway that applies to you.
-2. **Apply for journeyman plumber testing** through the Massachusetts process for plumber/gas fitter licensure.
-3. **Pass the written portion (Part 1)** and complete any additional required testing steps for the journeyman credential.
-4. **Meet any remaining state requirements** needed to finalize licensure after exam completion.
-
-This book package supports the part of the process that demands the most focused preparation: learning Massachusetts code expectations and building closed-book recall.
-
-## State Requirements
-
-Massachusetts plumbing work is governed by state code and state law, including rules that address plumbing and gas installations, safety expectations, and supervision responsibilities. A strong journeyman candidate understands not only how to install systems correctly, but also how Massachusetts expects that work to be performed and supervised.
-
-That’s why this package includes both 248 CMR code sections and Massachusetts supervision law. When you study from Massachusetts sources, you build familiarity with the structure, terminology, and scope that the exam is built on—so the questions feel recognizable and the correct answers feel supported by real code logic.
 
 ## Reference Books
 
@@ -113,60 +90,6 @@ LP gas reference used to reinforce safety concepts, system rules, and LP-related
 - **MGL Chapter 142: Supervision of Plumbing**
 Massachusetts supervision law for plumbing. This supports exam readiness around supervision responsibilities and the legal framework governing plumbing practice in the state.
 
-## Test Information and Study Materials
-
-Because this is a closed-book written exam, the most effective study plan is one that builds recall in layers. Instead of trying to memorize everything at once, focus on repeatable practice that turns code rules into usable knowledge.
-
-**1) Build a topic map (plumbing + gas)**
-
-Split preparation into two major lanes so one doesn’t get neglected:
-
-- **Plumbing lane:** Massachusetts Uniform State Plumbing Code topics and system fundamentals you apply on the job (sanitary concepts, venting concepts, fixture-related concepts, and overall Massachusetts plumbing expectations).
-- **Gas lane:** fuel gas fundamentals from NFPA 54, LP gas fundamentals from NFPA 58, and the Massachusetts amendments and specialized equipment coverage within 248 CMR sections that relate to gas utilization and LP requirements.
-
-**2) Use “definition-first” drills**
-
-Closed-book exams frequently hinge on terminology. Create a running list of terms you see repeatedly while studying and drill them until you can define them quickly in your own words. When you can explain a term clearly, you’re also more likely to understand how it applies in a scenario question.
-
-**3) Convert code rules into “if/then” decision cards**
-
-When you encounter a requirement that controls a decision, rewrite it as a decision rule:
-
-- **If** the situation is X, **then** the requirement is Y.
-- **If** a condition changes, **then** the permitted action changes.
-
-This approach helps you handle multiple-choice questions, because you’re training yourself to recognize which condition triggers the correct requirement.
-
-**4) Practice short, frequent recall sessions**
-
-Closed-book performance improves with repetition. Instead of long sessions that fade after a few days, use shorter sessions more often:
-
-- **Daily recall:** definitions + core rule summaries.
-- **Scenario practice:** short sets of applied questions.
-- **Weekly review:** revisit the topics you missed and rewrite them in your own words.
-
-**5) Don’t ignore supervision law**
-
-## Test Information and Study Materials (continued)
-
-MGL Chapter 142 is part of your reference set for a reason. Many candidates focus heavily on technical rules but miss points on supervision responsibilities and legal expectations. Treat supervision law as its own topic lane and practice the concepts until they feel as familiar as technical work rules.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Closed-book testing demands a different kind of preparation than open-book exams. It’s not about how quickly you can flip to a section—it’s about building knowledge you can apply confidently, even when the book isn’t in front of you. Pass Your Plumbing Exam supports that goal with organized study guidance, trade-focused review, and practice-oriented preparation that helps you turn Massachusetts code content into usable recall.
-
-Instead of getting overwhelmed by the size of the code, effective prep breaks study into manageable topics, reinforces key terms and decision rules, and builds confidence through repetition. With a closed-book exam, confidence is earned through practice: recalling requirements, applying them in scenarios, and strengthening the areas that cause hesitation.
-
-This book package gives you the correct Massachusetts-aligned references to study from. Pass Your Plumbing Exam helps you use them effectively—building structure, improving recall, and developing a steady study rhythm that supports real exam-day readiness.
-
-### FAQ: Which exam is this book package for?
-
-This package is for the **Massachusetts Journeyman Plumber Part 1 (Written)** exam.
-
-### FAQ: Is the Massachusetts Journeyman Plumber Part 1 exam open book?
-
-No. This examination is **closed book**.
-
 ## FAQ: If the exam is closed book, why do I need these references?
 
 You need these references to study from the correct Massachusetts sources. Even in a closed-book exam, the questions are built from Massachusetts code and related standards. Studying with the right materials helps you learn the correct terminology, rule intent, and Massachusetts-specific expectations.
@@ -186,13 +109,6 @@ Study the national standard concepts (like NFPA 58 for LP gas) and then reinforc
 ### FAQ: What role does MGL Chapter 142 play in exam prep?
 
 MGL Chapter 142 covers supervision of plumbing. It supports your understanding of legal responsibilities and supervision expectations, which can be tested alongside technical requirements.
-
-## How does the Journeyman Plumber Part 1 (Written) exam work?
-
-The Journeyman Plumber Part 1 (Written) license comes from the Massachusetts Board of State Examiners of Plumbers and Gas Fitters. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Massachusetts licenses journeyman and master plumbers; each exam has a written part and a practical part.
-- The book packages here cover the written Part 1 exams.
 
 ## Other Journeyman Plumber Part 1 (Written) options
 

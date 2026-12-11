@@ -85,13 +85,6 @@ Our South Carolina Journeyman Plumber Exam Prep Package includes:
 
 **For Questions Please Call 1-877-775-9400**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the South Carolina Contractor's Licensing Board and Residential Builders Commission (LLR). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- South Carolina licenses commercial plumbing contractors through the Contractor's Licensing Board and residential plumbers through the Residential Builders Commission.
-- Both boards sit within the Department of Labor, Licensing and Regulation.
-
 ## Other Journeyman Plumber options
 
 [**Ultimate Exam Prep Package (2021 IPC)** South Carolina Journeyman Plumber Ultimate Exam Prep Package… $325](https://passyourplumbingexam.com/south-carolina-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/south-carolina-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

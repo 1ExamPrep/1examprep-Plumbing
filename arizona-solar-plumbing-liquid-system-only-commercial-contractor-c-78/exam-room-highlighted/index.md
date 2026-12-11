@@ -65,52 +65,6 @@ The Arizona C-78 exam is open book, but open-book testing still requires prepara
 
 Please allow up to 15 business days for tabbed and highlighted books allowed into exam package orders
 
-## Exam Details
-
-The Arizona Solar Plumbing, Liquid System Only Commercial Contractor (C-78) trade exam measures knowledge related to solar plumbing liquid systems, commercial plumbing coordination, mechanical coordination, hydronic system awareness, piping, pumps, valves, water heating concepts, temperature and pressure concerns, pipe supports, insulation, equipment placement, drainage, testing awareness, roof or elevated access, and construction safety. Candidates should prepare for both trade-practice questions and reference-based questions involving the listed OSHA, International Plumbing Code, and International Mechanical Code books.
-
-Preparation for the C-78 exam should include plumbing code navigation, mechanical code navigation, OSHA safety, solar thermal system awareness, liquid piping, circulating systems, pumps, valves, controls awareness, pressure relief awareness, temperature control awareness, expansion awareness, heat transfer concepts, pipe insulation, roof penetrations, structural coordination awareness, equipment access, supports, hangers, materials, testing, maintenance access, and jobsite hazard recognition.
-
-The references included in this package support the approved exam-room portion of preparation. OSHA 29 CFR Part 1926 helps candidates review construction safety topics that may apply to solar plumbing liquid system work, including fall protection, ladders, scaffolds, roof access, personal protective equipment, hand and power tools, material handling, housekeeping, and jobsite hazard recognition. The International Plumbing Code, 2018 helps candidates review plumbing provisions related to piping systems, water supply, water heaters, drainage, materials, supports, testing awareness, backflow awareness, fixtures where applicable, and general plumbing installation requirements. The International Mechanical Code, 2018 helps candidates review mechanical coordination, hydronic system awareness, equipment installation, combustion air awareness where applicable, ventilation awareness, piping coordination, and mechanical system provisions that may connect to solar plumbing liquid systems.
-
-C-78 preparation should include both field-based knowledge and reference navigation. A candidate may need to identify a safety requirement for roof work, locate a plumbing code provision, review pipe support requirements, understand a water heating or hydronic coordination topic, evaluate system access, recognize pressure or temperature concerns, or determine whether a question points to OSHA, the IPC, or the IMC. Highlighted and tabbed books can help candidates practice locating these topics in a more organized way.
-
-## Exam Details (continued)
-
-Commercial solar plumbing liquid system work often requires coordination with building owners, general contractors, mechanical contractors, plumbing contractors, electrical contractors, roofers, inspectors, and equipment suppliers. Candidates should understand how system layout, pipe routing, roof access, equipment location, supports, penetrations, safety planning, and code provisions work together on commercial projects.
-
-## Open Book Test
-
-The Arizona Solar Plumbing, Liquid System Only Commercial Contractor (C-78) trade exam is an open-book test. This package is focused on the books allowed into the exam room for this classification: Code of Federal Regulations - 29 CFR Part 1926 (OSHA), International Plumbing Code, 2018, and International Mechanical Code, 2018.
-
-Open-book testing rewards candidates who prepare with the references ahead of time. The highlighted and tabbed format can make study sessions more organized, but candidates should still practice using the books. Study should include locating definitions, reviewing major safety provisions, checking plumbing code chapters, reviewing mechanical system topics, studying pipe support and material provisions, and becoming comfortable with indexes, tables, terminology, and chapter organization.
-
-Reference materials may be highlighted, underlined, annotated, and indexed before the examination session. References may not be written in during the exam. Additional loose or attached papers are not permitted with approved references. Permanent tabs are allowed. Temporary removable tabs are not allowed. Candidates may use a silent, nonprinting, non-programmable calculator in the examination center.
-
-For the C-78 exam, candidates should know when to use each reference. OSHA is used for construction safety and jobsite hazard questions, including fall protection, roof access, ladder safety, scaffold safety, personal protective equipment, material handling, hand and power tools, and housekeeping. The International Plumbing Code is used for plumbing system questions involving piping, water supply, water heating, drainage, materials, supports, testing awareness, backflow awareness, and general plumbing requirements. The International Mechanical Code is used for mechanical coordination, hydronic awareness, equipment installation, ventilation awareness, combustion air awareness where applicable, and related system provisions.
-
-## Licensing Steps
-
-Arizona contractor licensing is handled through the Arizona Registrar of Contractors. Candidates should begin by selecting the correct license classification for the work they plan to perform. The C-78 classification applies to commercial solar plumbing, liquid system only contractor work within the allowed Arizona license scope.
-
-After selecting the correct classification, candidates should review the examination requirements connected to the license. The C-78 trade exam is one part of the licensing process. Contractor applicants may also need to complete the Arizona business management or statutes and rules requirement, application requirements, qualifying party requirements, bonding requirements, experience requirements, and other items required by the Arizona Registrar of Contractors.
-
-Exam preparation and application preparation should be treated as separate tasks. Exam preparation focuses on solar plumbing liquid system trade knowledge, open-book reference navigation, OSHA safety, plumbing code, mechanical code, piping, pumps, valves, liquid circulation, water heating coordination, hydronic awareness, temperature and pressure concerns, equipment access, pipe supports, roof access, penetrations, insulation, testing awareness, and jobsite safety. Application preparation focuses on state forms, business information, qualifying party documentation, bond requirements, fees, and licensing submission requirements.
-
-This highlighted and tabbed books package supports the exam preparation side of the process. It gives candidates the listed exam-room references in an organized format so they can study directly from the books they plan to use. Candidates should use the books consistently before exam day so the tabs, highlighting, chapter layout, and code organization become familiar.
-
-## State Requirements
-
-The Arizona Registrar of Contractors issues licenses by classification. Commercial classifications apply to commercial work, residential classifications apply to residential work, and dual classifications may apply when a contractor qualifies for both residential and commercial work. The C-78 classification is the commercial solar plumbing, liquid system only contractor classification.
-
-Commercial solar plumbing liquid system work can include plumbing-related solar liquid system activities within the allowed Arizona license scope. Candidates preparing for the C-78 exam should understand the safety, code, and trade knowledge involved in liquid piping, water heating coordination, pumps, valves, pressure control, temperature control, pipe insulation, equipment placement, supports, roof access, mechanical coordination, plumbing code use, mechanical code use, and commercial jobsite safety.
-
-Commercial projects can involve larger systems, roof-mounted equipment, mechanical rooms, longer piping runs, equipment platforms, access requirements, coordination with roof systems, coordination with mechanical equipment, and more structured safety planning. Candidates should be prepared to think through both the plumbing side of the system and the mechanical coordination needed for liquid-based solar plumbing applications.
-
-Solar plumbing liquid system contractors should understand the limits of their classification and work within the scope issued by the state. Work outside the classification may require another properly licensed contractor. These projects may involve coordination with roofing, electrical, mechanical, plumbing, structural, sheet metal, insulation, controls, and general building trades depending on project conditions.
-
-Passing the trade exam is not the same as receiving a license. Applicants are responsible for meeting the full Arizona licensing requirements that apply to the classification, qualifying party, business entity, bond, application, and related state requirements. This package supports preparation by providing the listed highlighted and tabbed books allowed into the C-78 exam room.
-
 ## Reference Books
 
 Please allow up to 15 business days for tabbed and highlighted books allowed into exam package orders
@@ -130,64 +84,6 @@ Allowed into the exam room for construction safety, fall protection, roof access
 Allowed into the exam room for plumbing code questions involving piping, water supply, water heating, drainage, materials, supports, testing awareness, backflow awareness, and general plumbing requirements.
 - **International Mechanical Code, 2018**
 Allowed into the exam room for mechanical code questions involving hydronic awareness, equipment installation, piping coordination, ventilation awareness, mechanical equipment access, and related mechanical system provisions.
-
-## Test Information and Study Materials
-
-The Arizona C-78 exam requires preparation across solar plumbing liquid systems, plumbing code, mechanical code, OSHA safety, liquid piping, pumps, valves, water heating coordination, hydronic awareness, roof access, supports, equipment installation, testing awareness, insulation, pressure control, temperature control, and commercial jobsite coordination. Candidates should use the highlighted and tabbed books as part of a broader study plan that includes trade review and reference practice.
-
-OSHA preparation should include personal protective equipment, fall protection, ladders, scaffolds, roof access safety, hand and power tools, material handling, housekeeping, electrical hazard awareness, struck-by hazards, caught-between hazards, and general construction safety. Solar plumbing liquid system work can involve roof areas, mechanical rooms, equipment platforms, hot surfaces, pressurized piping, tools, materials, and active commercial jobsite conditions.
-
-International Plumbing Code preparation should include water supply systems, water heaters, piping materials, supports, valves, backflow awareness, drainage, testing awareness, cleanouts where applicable, equipment connections, pipe sizing awareness, and general plumbing code organization. Candidates should practice using the IPC table of contents, index, definitions, tables, and highlighted sections.
-
-International Mechanical Code preparation should include hydronic system awareness, mechanical equipment installation, equipment access, piping coordination, ventilation awareness, combustion air awareness where applicable, circulation, pumps, piping, supports, insulation awareness, and system coordination. Candidates should understand when a solar plumbing liquid system question may require the mechanical code instead of the plumbing code.
-
-Solar liquid system preparation should include collector and equipment coordination awareness, liquid circulation, piping loops, pump operation awareness, valves, pressure relief awareness, expansion awareness, temperature control, storage tank coordination, heat transfer awareness, insulation, and safe maintenance access. Candidates should focus on how liquid-based systems move heat through piping and equipment while maintaining safety and code coordination.
-
-Piping preparation should include pipe materials, joining methods awareness, supports, hangers, expansion awareness, insulation, slope or drainage where applicable, valves, fittings, access, testing awareness, and protection from physical damage. Commercial systems may involve longer runs and more complex routing than smaller residential systems.
-
-## Test Information and Study Materials (continued)
-
-Water heating and hydronic preparation should include storage tanks, heat exchangers awareness, pumps, circulation, temperature control, pressure control, expansion tanks awareness, valves, gauges, relief devices awareness, insulation, and system operation. Candidates should understand how plumbing and mechanical concepts overlap in liquid solar system work.
-
-Roof and equipment access preparation should include ladders, roof edges, fall protection, walking surfaces, penetrations, equipment platforms, service clearances, material staging, weather conditions, and protection of roof assemblies. Solar plumbing work may occur on roofs or near elevated equipment, making safety preparation especially important.
-
-Pipe support preparation should include hangers, spacing awareness, support methods, protection from movement, thermal expansion awareness, roof supports, wall penetrations, equipment connections, and access for inspection or service. Proper support helps protect piping from damage and supports long-term system performance.
-
-Temperature and pressure preparation should include hot water awareness, system pressure, relief devices awareness, thermal expansion, valves, controls awareness, gauges, and safe system operation. Liquid systems can involve elevated temperatures and pressure changes that candidates should understand at a practical level.
-
-Insulation preparation should include pipe insulation, heat loss awareness, protection from weather, UV exposure awareness, physical protection, and continuity. Insulation helps maintain system performance and protects piping where required by project conditions.
-
-Commercial jobsite coordination should include scheduling with other trades, roof access planning, equipment delivery, crane or lift awareness where applicable, mechanical room coordination, plumbing tie-ins, controls coordination, electrical coordination, inspections, and owner requirements. Commercial solar plumbing projects often require careful sequencing to prevent conflicts with roofing, electrical, mechanical, and plumbing work.
-
-Testing and startup awareness should include leak testing, pressure awareness, system fill awareness, air removal awareness, pump operation awareness, controls coordination, temperature monitoring, and system documentation. Candidates should understand that proper testing helps identify problems before the system is placed into regular operation.
-
-## Test Information and Study Materials (continued)
-
-Using highlighted and tabbed books effectively requires practice. Candidates should spend time opening each reference, locating the highlighted areas, reviewing the tabs, reading surrounding safety or code language, and understanding why each section matters. Tabs and highlighting are tools for navigation, not a substitute for learning the material.
-
-During study, candidates should practice identifying the best reference for each topic. A safety question may point to OSHA. A plumbing system, water heating, piping, material, support, or backflow question may point to the International Plumbing Code. A hydronic, mechanical equipment, access, ventilation, or piping coordination question may point to the International Mechanical Code. A trade-practice question may require solar plumbing liquid system knowledge supported by careful review of common commercial jobsite conditions. Knowing which book to open first can save valuable exam time.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps Arizona contractor candidates prepare with organized study support, trade-focused review, reference navigation tools, and practical exam preparation resources. For the Arizona Solar Plumbing, Liquid System Only Commercial Contractor (C-78) exam, this highlighted and tabbed package supports candidates by providing the listed books allowed into the exam room in an organized format.
-
-Many experienced plumbing and solar professionals understand field work but still need support with the open-book testing format. Contractor exams require careful reading, time management, and the ability to connect each question to the correct safety standard, plumbing code section, mechanical code provision, or trade concept. Highlighted and tabbed references can help candidates build a more efficient study routine and become more comfortable navigating the books.
-
-Pass Your Plumbing Exam prepares books with the exam experience in mind. The goal is to make it easier for candidates to study from the same references they will rely on during the exam. Candidates can use the tabs and highlighting to review major subjects, practice locating information, and build confidence with the organization of OSHA, the International Plumbing Code, and the International Mechanical Code.
-
-This package is promotional but practical. It does not guarantee a passing score, license approval, state approval, or any exam outcome. It gives candidates organized exam-room reference books that can support study, review, and open-book preparation for the Arizona C-78 solar plumbing, liquid system only commercial contractor exam.
-
-### Who is this package for?
-
-This package is for candidates preparing for the Arizona Solar Plumbing, Liquid System Only Commercial Contractor (C-78) exam who need the listed highlighted and tabbed books allowed into the exam room.
-
-### What books are included in this package?
-
-This package includes Code of Federal Regulations - 29 CFR Part 1926 (OSHA), International Plumbing Code, 2018, and International Mechanical Code, 2018.
-
-### Are these books highlighted and tabbed?
-
-Yes. This package is for highlighted and tabbed books allowed into the exam room for the Arizona C-78 solar plumbing, liquid system only commercial contractor exam.
 
 ## How long should I allow for order processing?
 
@@ -236,14 +132,6 @@ No. Permanent tabs are allowed. Temporary removable tabs are not allowed in the 
 ### Does this package guarantee that I will pass?
 
 No. This package supports preparation and reference navigation. It does not guarantee a passing score, license approval, state approval, or any exam outcome.
-
-## How does the Solar Plumbing, Liquid System Only Commercial Contractor (C-78) exam work?
-
-The Solar Plumbing, Liquid System Only Commercial Contractor (C-78) license comes from the Arizona Registrar of Contractors (ROC). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Arizona Registrar of Contractors licenses plumbing contractors in commercial (C-37), dual (CR-37) and residential (R-37R) classes, plus solar plumbing classes.
-- Arizona has no statewide journeyman plumber license; cities that license journeymen set their own exams.
-- Exam-room book packages hold only the references the testing center lets you bring in.
 
 ## Other Solar Plumbing, Liquid System Only Commercial Contractor (C-78) options
 

@@ -67,98 +67,6 @@ Three months of access allows you to study at a consistent pace. Begin with plum
 
 Practice-oriented preparation helps connect the requirements found in the International Plumbing Code with everyday plumbing installation situations.
 
-## Exam Details
-
-The **Missouri (Springfield) Journeyman Plumber W25-MO-S examination** is part of the International Code Council (ICC) Contractor/Trades examination program. Testing is delivered through Pearson VUE.
-
-The examination evaluates technical knowledge involving plumbing installation requirements, fixtures, water distribution, drainage, venting, traps, and storm drainage.
-
-- **Exam Name:** Missouri (Springfield) Journeyman Plumber
-- **Exam Code:** W25-MO-S
-- **Examination Organization:** International Code Council (ICC)
-- **Testing Provider:** Pearson VUE
-- **Examination Format:** Multiple-choice questions
-- **Number of Questions:** 70
-- **Time Limit:** 180 minutes (3 hours)
-- **Exam Type:** Open book
-- **Approved Reference:** International Plumbing Code, 2018 Edition
-- **Online Practice Access:** 3 months
-
-The official ICC examination outline identifies seven principal subject categories:
-
-- **Administration and General Regulations – 40%:** General installation requirements, plumbing terminology, testing, and materials.
-- **Plumbing Fixtures – 17%:** Water heaters, water closets, urinals, specialty fixtures, and related installation requirements.
-- **Water Supply and Distribution – 14%:** Water service piping, distribution systems, pressure requirements, and potable water protection.
-- **Sanitary Drainage – 13%:** Building drainage, sumps, ejectors, and indirect or special waste systems.
-- **Plumbing Vent Requirements – 7%:** Vent connections, grading, and vent terminals.
-- **Traps, Interceptors, and Separators – 7%:** Trap installation and equipment used to separate materials from wastewater.
-- **Storm Drainage – 2%:** Stormwater drainage systems and related plumbing requirements.
-
-**Administration and General Regulations is the largest category, accounting for 40% of the examination.** Plumbing Fixtures follows at 17%, while Water Supply and Distribution represents 14%.
-
-Together, these three categories represent 71% of the examination. Understanding their importance helps candidates organize study time while maintaining familiarity with all seven subjects.
-
-The three-hour examination provides approximately 2.6 minutes per question. Efficient code navigation and strong technical understanding are valuable examination preparation skills.
-
-## Open Book Test
-
-The **Missouri Springfield ICC Journeyman Plumber W25-MO-S examination is an open book test**. The designated examination reference is the **2018 International Plumbing Code**.
-
-Open-book testing allows candidates to consult authorized code materials, but successful preparation requires more than simply locating information. Candidates must understand plumbing terminology, recognize relevant installation conditions, and interpret code requirements accurately.
-
-The International Plumbing Code contains chapters addressing fixtures, water heaters, water supply, drainage, venting, traps, and stormwater systems. Becoming familiar with this organization can help you locate the correct information efficiently.
-
-Helpful preparation methods include:
-
-- Learning the organization of the 2018 International Plumbing Code.
-- Reviewing definitions and general plumbing requirements.
-- Practicing the use of technical tables and code provisions.
-- Studying fixture installation requirements.
-- Reviewing potable water distribution and backflow prevention.
-- Strengthening understanding of sanitary drainage and venting.
-- Practicing questions involving traps and interceptors.
-- Developing efficient examination time-management habits.
-
-ICC examinations use four-option multiple-choice questions. Candidates benefit from carefully identifying the facts in a question before selecting an answer or consulting a reference.
-
-A practical approach is to determine the subject being tested, identify the relevant code chapter, and confirm the installation requirement using the provided conditions.
-
-## Licensing Steps
-
-Springfield, Missouri, administers local building trade certification through its Building Development Services department. The ICC examination evaluates technical knowledge, while the city handles the local certification process.
-
-1. **Identify the Appropriate Certification:** Determine whether Springfield Journeyman Plumber certification matches your intended plumbing responsibilities.
-2. **Develop Qualifying Experience:** Gain practical plumbing experience under appropriate professional supervision.
-3. **Organize Supporting Documentation:** Prepare employment records, experience information, and other required application materials.
-4. **Apply Through Springfield:** Submit the applicable building trade certification application for local review.
-5. **Obtain Examination Approval:** Complete the city's authorization requirements before scheduling the examination.
-6. **Prepare for the W25-MO-S Examination:** Review the seven content categories and study the 2018 International Plumbing Code.
-7. **Schedule Your Examination:** Arrange testing through the ICC Contractor/Trades examination program delivered by Pearson VUE.
-8. **Complete the Examination:** Demonstrate your plumbing code knowledge and technical understanding.
-9. **Finalize Local Certification:** Complete the remaining requirements established by the City of Springfield.
-
-Passing the ICC examination is an important part of demonstrating technical knowledge. Local certification also involves the city's review of an applicant's qualifications and required documentation.
-
-## State Requirements
-
-Missouri does not have a single mandatory statewide Journeyman Plumber examination used by every municipality. Plumbing certification is administered through applicable local jurisdictions.
-
-For the W25-MO-S examination, the relevant certification jurisdiction is **Springfield, Missouri**.
-
-Important requirements and professional responsibilities include:
-
-- **Local Certification:** Journeyman Plumber certification is handled through Springfield's building trade certification process.
-- **Relevant Trade Experience:** Candidates must satisfy the experience qualifications associated with the local credential.
-- **Technical Examination:** The ICC W25-MO-S examination evaluates knowledge of the 2018 International Plumbing Code.
-- **Application Review:** Springfield evaluates supporting information before granting local certification.
-- **Plumbing Permits:** Regulated installations and alterations are subject to applicable local permitting requirements.
-- **Code Compliance:** Plumbing work must follow the codes and amendments enforced by the jurisdiction.
-- **Professional Scope:** Journeyman certification does not automatically replace credentials required for master-level work or plumbing contracting.
-
-Understanding these responsibilities is an important part of professional plumbing practice. Certification, permitting, inspections, and compliance help establish the requirements under which plumbing work is performed.
-
-Plumbers intending to work outside Springfield should follow the licensing and certification requirements applicable to the jurisdiction where the work will occur.
-
 ## Reference Books
 
 - **International Plumbing Code, 2018**
@@ -322,53 +230,6 @@ The ICC examination program does not penalize incorrect guesses, making it usefu
 
 Consistent preparation helps reinforce technical knowledge and identify subjects that deserve additional attention before examination day.
 
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps plumbing professionals prepare for the Missouri Springfield ICC Journeyman Plumber examination through organized study guidance, trade-focused review, and practice-oriented preparation.
-
-Online practice questions encourage candidates to apply plumbing knowledge, strengthen familiarity with code requirements, and develop more consistent study habits.
-
-Pass Your Plumbing Exam supports your preparation through:
-
-- **Organized Study Guidance:** Review the seven ICC examination categories using a focused approach.
-- **Plumbing Trade Review:** Reinforce understanding of fixtures, water supply, drainage, venting, and materials.
-- **Code Application Practice:** Strengthen familiarity with the 2018 International Plumbing Code.
-- **Practice-Oriented Learning:** Apply technical concepts through online examination-style questions.
-- **Reference Navigation:** Develop familiarity with IPC chapters, definitions, tables, and requirements.
-- **Confidence-Building Study Structure:** Use three months of access to review challenging topics consistently.
-
-Preparing for Springfield Journeyman Plumber certification provides an opportunity to strengthen your technical knowledge and build on practical plumbing experience.
-
-Pass Your Plumbing Exam offers a focused preparation resource to support your efforts as you work toward your examination and certification goals.
-
-### What is the Missouri Springfield ICC Journeyman Plumber W25-MO-S exam?
-
-It is an ICC Contractor/Trades examination covering plumbing installation requirements, fixtures, water distribution, drainage, venting, traps, and storm drainage for Springfield, Missouri.
-
-### How many questions are on the W25-MO-S examination?
-
-The examination contains 70 multiple-choice questions covering seven technical subject categories.
-
-### How much time is allowed?
-
-Candidates have three hours, or 180 minutes, to complete the examination.
-
-### Is the Missouri Springfield Journeyman Plumber exam open book?
-
-Yes. The ICC W25-MO-S examination is open book, with the 2018 International Plumbing Code designated as its reference.
-
-### Which plumbing code edition should I study?
-
-The designated examination reference is the **International Plumbing Code, 2018 Edition**.
-
-### Which examination category has the greatest weight?
-
-Administration and General Regulations is the largest category, representing 40% of the examination.
-
-### Does the examination cover water supply and drainage?
-
-Yes. Water Supply and Distribution represents 14% of the examination, while Sanitary Drainage accounts for 13%.
-
 ## Does the examination include plumbing fixtures?
 
 Yes. Plumbing Fixtures accounts for 17% of the examination and includes water heaters, water closets, urinals, and specialty fixtures.
@@ -402,13 +263,6 @@ No. Applicants must also satisfy Springfield's applicable certification requirem
 Pass Your Plumbing Exam provides online practice questions designed to support organized plumbing examination preparation. With three months of access and review focused on the 2018 International Plumbing Code, fixtures, water distribution, drainage, venting, and installation requirements, candidates can reinforce technical understanding and approach examination day with greater confidence.
 
 **Start preparing for the Missouri (Springfield) ICC Journeyman Plumber W25-MO-S examination with online practice questions from Pass Your Plumbing Exam and take advantage of three months of focused study access.**
-
-## How does the Springfield Journeyman Plumber (ICC W25) exam work?
-
-The Springfield Journeyman Plumber (ICC W25) license comes from the city or county where you work. ICC gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Missouri has no statewide plumber license; cities such as Springfield and Kansas City license plumbers.
-- Springfield and Kansas City use ICC exams written for their codes.
 
 ## Other Springfield Journeyman Plumber (ICC W25) options
 

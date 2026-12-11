@@ -56,46 +56,6 @@ The live virtual portion gives students a guided training experience from a dist
 - **Reference Navigation Guidance:** Study support for using the required references more effectively during open-book preparation.
 - **Flexible Study Format:** A training option designed for students who need guided instruction and time for independent review.
 
-## Exam Details
-
-The Tennessee CMC-A Mechanical Plumbing Contractor exam is a trade examination used for Tennessee contractor licensing. It evaluates knowledge related to mechanical plumbing work, plumbing systems, fuel gas systems, construction safety, plumbing calculations, code requirements, and practical contractor-level trade knowledge. Candidates should prepare for questions that require both field understanding and efficient use of approved reference materials.
-
-The Tennessee Mechanical Plumbing exam has **110 questions** and a time limit of **4.5 hours**. Because the exam is broad, students should prepare across every major subject area instead of relying only on field experience or focusing on one book. Important study areas include plumbing code, gas code, water supply and distribution, fixtures, water heaters, drain, waste, and vent systems, indirect and special waste, traps, cleanouts, interceptors, isometric analysis, gas appliances, gas piping, OSHA safety, plumbing math, and contractor-level plumbing fundamentals.
-
-The exam may require candidates to identify code requirements, interpret system information, apply trade knowledge, review safety rules, use formulas, locate reference tables, understand fuel gas installation requirements, or work through plumbing layout concepts. A strong study plan should include subject review, book navigation practice, and repeated exposure to exam-style questions.
-
-Tennessee contractor applicants are generally required to pass the Tennessee Business and Law exam in addition to the required trade exam for the license classification. This product focuses on the Tennessee CMC-A Mechanical Plumbing Contractor trade exam preparation. Passing the trade exam is an important step, but it does not automatically issue a contractor license. Applicants must complete the licensing process through the Tennessee Board for Licensing Contractors and meet the applicable requirements.
-
-## Open Book Test
-
-The Tennessee CMC-A Mechanical Plumbing Contractor exam is an open-book test. Candidates may use authorized reference materials during the exam according to current testing rules. Open-book testing can be helpful for prepared students, but it does not make the exam simple. The exam is timed, and candidates must know how to move through their references quickly and accurately.
-
-Students should practice using the table of contents, indexes, chapter layouts, definitions, formulas, diagrams, code tables, and cross-references in each book. The International Plumbing Code, 2021 should be reviewed for plumbing code requirements, water supply, sanitary drainage, venting, traps, fixtures, water heaters, and related provisions. The International Fuel Gas Code, 2021 should be reviewed for gas appliances, fuel gas piping, combustion air, venting, sizing, shutoff requirements, and fuel gas safety topics.
-
-Mathematics for Plumbers and Pipefitters, 8th Edition should be used for calculations, measurements, conversions, offsets, pipe layout, slope, and trade math. Plumbing Basics for Contractors supports contractor-level plumbing fundamentals and practical field knowledge. Code of Federal Regulations - 29 CFR Part 1926 (OSHA) supports construction safety preparation, including jobsite hazards, personal protective equipment, ladders, scaffolds, excavation, tools, and safe work practices.
-
-Reference materials may be inspected before testing begins. Candidates should follow current rules for tabs, highlighting, underlining, notes, loose papers, and other exam-room materials. Students should bring only authorized references and prepare their books according to the current testing requirements. Strong preparation includes practicing with the books before exam day so locating information becomes familiar and efficient.
-
-## Licensing Steps
-
-The Tennessee CMC-A Mechanical Plumbing Contractor license classification is issued through the Tennessee Board for Licensing Contractors. Candidates should begin by confirming that the CMC-A classification matches the type of mechanical plumbing and gas piping work they plan to perform. This classification is different from the Tennessee Limited Licensed Plumber credential and is intended for contractor-level mechanical plumbing work beyond the limited license scope.
-
-A typical licensing path includes reviewing Tennessee contractor license requirements, identifying the correct classification, confirming the qualifying agent, preparing for the required exams, registering for the correct CMC-A Mechanical Plumbing trade exam, passing the trade exam, passing the Tennessee Business and Law exam when required, completing the contractor license application, and submitting the required documentation to the Tennessee Board for Licensing Contractors.
-
-Candidates should pay close attention when selecting exams. Tennessee has multiple contractor and trade-related examinations, and the CMC-A Mechanical Plumbing Contractor exam is specific to the mechanical plumbing classification. Registering for the wrong exam can delay the licensing process and create unnecessary cost. Students should also keep track of application steps and exam records throughout the process.
-
-After testing, applicants must continue through the state application process. Exam results are only one part of licensing. The Board reviews applications and determines whether the applicant meets the requirements for the license classification. Applicants should keep copies of exam results, application documents, business records, insurance records, and licensing communications for their own files.
-
-## State Requirements
-
-Tennessee contractor applicants must meet the requirements set by the Tennessee Board for Licensing Contractors. The CMC-A Mechanical Plumbing Contractor classification falls under mechanical contracting and is connected to plumbing and gas piping work. Applicants should review current state requirements before registering for exams or submitting a license application.
-
-The CMC-A classification is different from the Tennessee Limited Licensed Plumber license. The Limited Licensed Plumber credential applies to plumbing work with a total cost of less than $25,000 where that license is required. The CMC-A classification is intended for mechanical plumbing contractor work beyond that limited license scope.
-
-State contractor licensing may involve more than the trade exam. Applicants may need to provide business information, financial information, insurance, qualifying agent information, fees, and other documents required by the Board. The Board determines whether an applicant meets the requirements for licensure.
-
-Local permitting and inspection requirements may also apply to plumbing and gas piping work. Contractors are responsible for performing work within the proper license scope and following applicable code, safety, permit, and inspection requirements. Preparing for the CMC-A exam should be viewed as one part of a larger licensing and compliance process.
-
 ## Reference Books
 
 - **International Plumbing Code, 2021**
@@ -125,40 +85,6 @@ Used for fuel gas piping, gas appliances, combustion air, venting, sizing, insta
 Used for OSHA construction safety standards and jobsite safety preparation.
 
 Candidates should prepare and bring only authorized exam references according to current testing rules. Books may be checked before the exam begins. Students should review exam-room rules before test day so their materials are prepared correctly.
-
-## Test Information and Study Materials
-
-The Tennessee CMC-A Mechanical Plumbing Contractor Exam Prep - Live Virtual + Self Study Training helps students prepare by combining guided instruction with independent review. This format is useful for students who want support while studying, but also need time to revisit difficult subjects on their own schedule.
-
-For the trade exam, students should begin with the International Plumbing Code, 2021. Important areas include definitions, general regulations, fixture requirements, water heaters, water supply and distribution, sanitary drainage, vent systems, traps, cleanouts, interceptors, indirect waste, and special piping requirements. Plumbing code questions often depend on exact wording and correct application, so students should practice locating information directly in the book.
-
-The International Fuel Gas Code, 2021 should be reviewed for gas appliances and piping. Important areas include fuel gas terminology, sizing concepts, piping installation, combustion air, venting, appliance connections, shutoff requirements, and general safety provisions. Gas code questions may require careful reading because several rules can apply to one installation situation.
-
-Mathematics for Plumbers and Pipefitters, 8th Edition should be used for regular calculation practice. Candidates should practice measurements, conversions, offsets, slope, pipe lengths, angles, and layout-related problem solving. Math can slow students down when they have not practiced recently, so repetition is important.
-
-Plumbing Basics for Contractors helps connect code and math to practical field knowledge. Students should use it to review system components, trade terms, materials, installation practices, tools, and contractor-level plumbing basics. This reference can help experienced plumbers organize field knowledge into exam-ready understanding.
-
-Code of Federal Regulations - 29 CFR Part 1926 (OSHA) should be reviewed for construction safety. Students should study personal protective equipment, ladders, scaffolds, fall protection, excavation, tools, hazard communication, material handling, and general jobsite safety practices. Safety preparation is important for both exam performance and real jobsite responsibility.
-
-## Test Information and Study Materials (continued)
-
-The live virtual portion of this training helps students organize the major exam topics and understand how to approach the required references. The self study portion gives students time to review weak areas, practice book navigation, and build repetition. Students should use both parts of the training together for a stronger preparation routine.
-
-A strong study routine should include reviewing one topic at a time, practicing with the books open, timing some practice sessions, and returning to difficult categories until they become familiar. Students should also practice switching between references because the actual exam may move from plumbing code to fuel gas, then to math, OSHA safety, or practical trade knowledge.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps students prepare for contractor and trade licensing exams through organized study guidance, trade-focused review, practice-oriented preparation, and reference navigation support. For the Tennessee CMC-A Mechanical Plumbing Contractor exam, that means helping students focus on plumbing code, fuel gas code, OSHA safety, plumbing math, and contractor-level mechanical plumbing knowledge.
-
-The Live Virtual + Self Study Training format gives students a balanced way to prepare. Live virtual training provides structure and guidance, while self study helps students keep reviewing after the live portion is complete. This combination supports students who need direction but also want flexibility in their exam preparation.
-
-Open-book exams require strong reference skills. Pass Your Plumbing Exam supports students by helping them understand how to approach the books, locate important information, and build confidence using the references. The goal is not to memorize every page, but to understand the material and know how to use the books efficiently.
-
-Students still need to study, practice, and complete the Tennessee licensing process, but organized preparation can make the exam feel more manageable. Whether you are preparing as a qualifying agent, moving from field work into contracting, or expanding your plumbing business into larger projects, this training helps you prepare with a clearer plan.
-
-### What is included in the Tennessee CMC-A Mechanical Plumbing Contractor Live Virtual + Self Study Training?
-
-This training includes live virtual exam preparation and self study support designed for the Tennessee CMC-A Mechanical Plumbing Contractor exam. The training focuses on plumbing code, fuel gas code, OSHA safety, plumbing math, practical trade knowledge, and reference navigation.
 
 ## Does this training include books?
 
@@ -199,13 +125,6 @@ Live virtual training gives students guided instruction, while self study gives 
 ## How should I prepare for an open-book mechanical plumbing exam?
 
 Students should review every exam category, learn the structure of each reference book, practice using indexes and tables, strengthen math skills, review fuel gas and OSHA topics, and build confidence locating information under timed conditions.
-
-## How does the CMC-A Mechanical Plumbing exam work?
-
-The CMC-A Mechanical Plumbing license comes from the Tennessee Board for Licensing Contractors. Prov gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Tennessee Board for Licensing Contractors licenses CMC-A mechanical plumbing contractors and limited licensed plumbers (LLP).
-- Prov gives the Tennessee contractor exams; journeyman plumbers are licensed by some cities.
 
 ## Other CMC-A Mechanical Plumbing options
 

@@ -52,50 +52,6 @@ Residential plumbing exam questions may involve fixtures, water supply, sanitary
 
 The South Carolina Residential Plumber - Online Exam Prep Course is built to support steady, structured study. Students can work through exam-focused material, revisit difficult areas, and practice connecting trade topics to the correct reference. The goal is to help students approach the open-book exam with better organization, stronger reference familiarity, and a more confident understanding of residential plumbing exam topics.
 
-## Exam Details
-
-The South Carolina Residential Plumbing technical exam is part of the licensing process for applicants seeking a Residential Plumber license through the South Carolina Residential Builders Commission. The exam is administered through PSI after the applicant has been approved for examination eligibility by the Commission.
-
-The Residential Plumbing technical exam contains 65 multiple-choice questions. Applicants must obtain a passing score of 67.7% on the technical examination. The exam is designed to measure the minimum knowledge needed to perform residential plumbing work for the public in a competent and responsible manner.
-
-The Residential Plumbing exam covers plumbing trade knowledge and code-based subject areas. Students should prepare for questions related to plumbing fixtures, water supply and distribution, sanitary drainage, venting, traps, cleanouts, materials, piping methods, equipment, testing, code definitions, safety, and related residential plumbing installation topics.
-
-South Carolina residential specialty contractor applicants are also generally required to pass the Business Management and Law for Residential Builders examination unless their individual licensing path provides otherwise. The business and law exam is separate from the Residential Plumbing technical exam and focuses on contractor business responsibilities, licensing laws, contracts, project management, estimating, financial management, taxes, liens, insurance, bonding, labor requirements, environmental rules, and related business topics.
-
-This online exam prep course focuses on the Residential Plumbing technical exam listed in the product title. Students preparing for the full South Carolina residential licensing process should also prepare for the business and law requirement when it applies to their licensing path.
-
-## Open Book Test
-
-The South Carolina Residential Plumbing technical exam is an open book test. Candidates may use permitted reference books during the exam. Books may be highlighted, underlined, and indexed. Permanent tabs are allowed. Books must not contain loose papers, removable sticky notes, extra attached pages, or unapproved notes.
-
-Open-book exams require preparation and organization. Simply bringing the books into the exam room is not enough. Students need to understand where information is located, which reference applies to each topic, and how to move efficiently through chapters, indexes, tables, definitions, and code sections.
-
-This course helps students study with an open-book strategy. Plumbing code questions may require the International Plumbing Code. Residential dwelling questions may require the International Residential Code for One- and Two-Family Dwellings. Safety questions may require OSHA 29 CFR Part 1926. Learning when to use each reference is a major part of exam preparation.
-
-Students should practice locating common plumbing topics before exam day. Important areas include fixtures, drainage, venting, water supply, materials, system testing, cleanouts, traps, pipe sizing concepts, residential code provisions, and OSHA construction safety requirements. The more familiar students are with the books, the more prepared they can feel when working through exam questions.
-
-## Licensing Steps
-
-South Carolina Residential Plumber applicants must apply through the South Carolina Residential Builders Commission. Applicants seeking licensure by examination must submit the required application materials, document qualifying experience, and receive approval before scheduling the required examination through PSI.
-
-Once the Commission approves an applicant for testing, the applicant receives examination eligibility and may schedule the required exam with PSI. Applicants should follow the Commission’s instructions for application forms, supporting documentation, experience affidavits, fees, and exam eligibility requirements.
-
-The standard examination path includes the Residential Plumbing technical exam and the Business Management and Law for Residential Builders exam. The technical exam measures residential plumbing trade knowledge. The business and law exam measures knowledge of contractor business practices, licensing responsibilities, contracts, project management, financial responsibilities, insurance, bonding, and legal obligations.
-
-Some applicants may qualify for an examination waiver based on specific licenses or credentials recognized by South Carolina. Applicants who believe they may qualify for a waiver should follow the current Commission instructions and submit the required documentation for review.
-
-After passing the required examinations and meeting state licensing requirements, applicants must submit any required final documents and fees to the Commission. Depending on the scope of work and state requirements, a surety bond may be required for residential plumbing work that exceeds the applicable threshold.
-
-## State Requirements
-
-The South Carolina Residential Builders Commission handles Residential Plumber licensing for residential plumbing work within the Commission’s jurisdiction. Individuals seeking licensure must meet the Commission’s application, experience, and examination requirements before a license can be issued.
-
-Residential plumbing work may involve water supply systems, drainage systems, venting systems, plumbing fixtures, piping, equipment, materials, and related installations in residential structures. Candidates preparing for the license should be ready to demonstrate practical plumbing knowledge and the ability to use approved references during the open-book technical exam.
-
-Applicants pursuing licensure by examination must receive Commission approval before scheduling exams through PSI. The Commission determines eligibility, and PSI administers the examinations. Students should prepare for both the technical trade exam and the business and law exam when both are required for their licensing path.
-
-Licensing is more than passing a test. The process may involve application review, experience verification, examination approval, exam results, final documentation, fees, and bonding requirements where applicable. A clear study plan helps students prepare for the exam portion while staying aware of the broader licensing path.
-
 ## Reference Books
 
 - **International Plumbing Code, 2021**
@@ -104,40 +60,6 @@ A plumbing code reference used to study plumbing fixtures, water supply and dist
 A residential code reference covering one- and two-family dwelling requirements, including residential construction provisions and plumbing-related requirements that may apply to residential plumbing exam preparation.
 - **Code of Federal Regulations - 29 CFR Part 1926 (OSHA)**
 A construction safety reference covering OSHA standards for construction work, including jobsite safety practices, hazard awareness, protective equipment, excavation safety, ladder safety, and other safety topics relevant to residential plumbing work.
-
-## Test Information and Study Materials
-
-The online exam prep course helps students prepare for the South Carolina Residential Plumbing technical exam by organizing the study process around exam-relevant topics and reference use. Instead of reading without direction, students can focus on the subjects most likely to matter during preparation and practice locating information in the books.
-
-The International Plumbing Code is a central reference for plumbing system requirements. Students should review topics related to fixtures, water supply, sanitary drainage, venting, indirect waste, traps, separators, materials, joints, piping methods, and system testing. Plumbing exam questions often require students to identify a requirement, understand a definition, use a table, or apply a code provision to a residential situation.
-
-The International Residential Code for One- and Two-Family Dwellings supports study of residential construction and plumbing provisions. Students should understand how residential code requirements relate to plumbing installations in homes, including fixture placement, system design, piping, drainage, venting, and construction-related limitations or requirements.
-
-OSHA 29 CFR Part 1926 supports safety preparation. Residential plumbers work around excavation hazards, ladders, tools, electrical hazards, materials, trenches, and active construction sites. Safety questions may require students to understand jobsite responsibilities and locate OSHA requirements that apply to construction work.
-
-The course helps students develop a practical study routine. Students should review key topics, practice book navigation, identify weaker areas, and revisit difficult material. Open-book preparation should include timed practice with the references so students can build speed and accuracy before exam day.
-
-Students should also pay attention to definitions and tables. Many code-based questions depend on exact wording, measurements, exceptions, or conditions. Learning how to read the code carefully is just as important as knowing where a section is located. This course supports that approach by encouraging students to connect code language with real residential plumbing work.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps students prepare for the South Carolina Residential Plumber exam with organized study guidance, trade-focused review, practice-oriented preparation, and reference navigation support. This online course is designed to help students move through the material with structure instead of trying to study every topic without a plan.
-
-The course supports preparation for important residential plumbing topics such as fixtures, drainage, venting, water supply, materials, system testing, traps, cleanouts, residential code provisions, and OSHA safety requirements. Students can use the course to strengthen technical understanding while becoming more familiar with the books used during open-book exam preparation.
-
-Because the Residential Plumbing technical exam is open book, reference navigation is an important part of studying. Pass Your Plumbing Exam helps students think about where answers are found, which book applies to each type of question, and how to approach code-based problems with a more organized method. This can help students feel more prepared when working through exam-style questions.
-
-The online course format also gives students flexibility. Students can study around their schedule, revisit lessons, review difficult subjects, and continue building familiarity with the exam references. Consistent review can help reduce stress and make the preparation process more manageable.
-
-No exam prep course can guarantee a passing score, licensing approval, or a specific result. This course is designed to support serious preparation by helping students review residential plumbing trade knowledge, understand reference organization, practice open-book study skills, and build confidence before taking the South Carolina Residential Plumbing technical exam.
-
-### What is included in the South Carolina Residential Plumber Online Exam Prep Course?
-
-This online course provides structured exam preparation for the South Carolina Residential Plumbing technical exam using the International Plumbing Code, 2021; International Residential Code for One- and Two-Family Dwellings, 2018; and OSHA 29 CFR Part 1926 references.
-
-### Is the South Carolina Residential Plumbing technical exam open book?
-
-Yes. The South Carolina Residential Plumbing technical exam is open book. Candidates may use permitted references that follow the exam rules for highlighting, underlining, indexing, and permanent tabs.
 
 ## How many questions are on the South Carolina Residential Plumbing technical exam?
 
@@ -162,13 +84,6 @@ The course helps students review trade topics while developing reference navigat
 ### Can this course guarantee that I will pass the exam?
 
 No. No course can guarantee a passing score or licensing approval. This course is designed to support focused preparation, improve reference familiarity, and help students study with a more organized exam strategy.
-
-## How does the Residential Plumber Contractor exam work?
-
-The Residential Plumber Contractor license comes from the South Carolina Contractor's Licensing Board and Residential Builders Commission (LLR). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- South Carolina licenses commercial plumbing contractors through the Contractor's Licensing Board and residential plumbers through the Residential Builders Commission.
-- Both boards sit within the Department of Labor, Licensing and Regulation.
 
 ## Other Residential Plumber Contractor options
 

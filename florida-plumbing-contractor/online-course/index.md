@@ -61,80 +61,6 @@ Online preparation provides a convenient study option for working professionals 
 
 Build stronger plumbing knowledge, become more familiar with technical publications, and develop a structured approach to preparing for Florida contractor certification.
 
-## Exam Details
-
-The **Florida Plumbing Contractor Trade Knowledge Examination** evaluates knowledge associated with plumbing construction, materials, system installation, technical calculations, and applicable building requirements.
-
-The examination is administered under Florida's contractor certification program, overseen by the Department of Business and Professional Regulation and the Construction Industry Licensing Board.
-
-- **Examination:** Florida Plumbing Contractor Trade Knowledge
-- **Licensing Authority:** Florida Department of Business and Professional Regulation
-- **Licensing Board:** Construction Industry Licensing Board
-- **Question Format:** Multiple choice
-- **Examination Format:** Open book
-- **Trade Examination Delivery:** Scheduled paper-and-pencil testing
-- **Examination Registration:** Professional Testing, Inc.
-- **Additional Certification Examination:** Business and Finance
-
-Florida's Plumbing Contractor trade examination differs from most other state construction trade examinations because it is administered in scheduled paper-and-pencil sessions rather than regular computer-based appointments.
-
-The Business and Finance examination is a separate computer-based examination component.
-
-Technical preparation should include code interpretation, piping principles, fixture installation, mathematical calculations, safety requirements, and familiarity with specialized plumbing systems.
-
-The online course focuses on the trade examination and its associated plumbing knowledge areas. Business and Finance requires separate preparation.
-
-## Open Book Test
-
-The Florida Plumbing Contractor Trade Knowledge Examination is an **open-book test**. Candidates may consult reference publications authorized for their examination category and scheduled testing period.
-
-Open-book testing requires both plumbing knowledge and effective reference navigation. Candidates must recognize the subject of a question, identify the appropriate publication, locate relevant technical information, and apply the requirement correctly.
-
-For example, drainage questions may involve the Florida Plumbing Code, while fuel gas questions may involve the Florida Fuel Gas Code. Mathematical problems may require pipefitting formulas, measurements, or calculations.
-
-Specialized questions may involve accessibility, medical gas systems, standpipe installations, or solar water heating.
-
-Developing familiarity with indexes, definitions, diagrams, sizing tables, and technical standards is an important part of examination preparation.
-
-Florida publishes official Plumbing Contractor examination reference lists identifying authorized materials. Only approved references may be brought into the testing room.
-
-Students benefit from reviewing technical publications alongside their coursework and practicing how to find information efficiently.
-
-Consistent reference-based study helps candidates develop a more systematic approach to technical questions and improve their understanding of the construction requirements involved.
-
-## Licensing Steps
-
-Florida Certified Plumbing Contractor licensing involves examination requirements and professional qualifications established through the Construction Industry Licensing Board.
-
-1. **Understand the Plumbing Contractor Classification:** Review the scope of plumbing work authorized under Florida law.
-2. **Evaluate Licensing Qualifications:** Review applicable professional experience, education, and eligibility requirements.
-3. **Organize Trade Experience:** Document qualifying plumbing installation, repair, construction, or supervisory work.
-4. **Begin Trade Examination Preparation:** Study plumbing systems, codes, mathematics, and installation principles.
-5. **Review Technical References:** Become familiar with the listed plumbing handbooks, codes, standards, and safety publications.
-6. **Practice Reference Navigation:** Locate sizing tables, formulas, definitions, and plumbing requirements.
-7. **Prepare for Business and Finance:** Study the separate examination concerning contractor business responsibilities.
-8. **Register for Testing:** Complete the applicable Florida Plumbing Contractor examination registration process.
-9. **Complete Required Examinations:** Satisfy the examination requirements associated with certification.
-10. **Apply for Certification:** Submit the appropriate licensing application and meet remaining qualifications.
-
-Online study supports the technical preparation stage while candidates organize the broader requirements associated with becoming a licensed contractor.
-
-## State Requirements
-
-Florida regulates Plumbing Contractors under **Chapter 489 of the Florida Statutes**.
-
-The Plumbing Contractor classification covers installing, maintaining, repairing, altering, extending, and, when permitted by law, designing plumbing systems.
-
-The authorized scope includes sanitary and storm drainage, venting, water supply systems, septic tanks, drainage and supply wells, swimming pool piping, irrigation, and solar water heating systems.
-
-Florida Plumbing Contractors may also perform specified work involving natural gas, liquefied petroleum gas, medical gas systems, pressure piping, and related installations within their authorized scope.
-
-Other authorized activities include certain standpipe and fire sprinkler work when permitted by law, specialized piping systems, and excavation incidental to plumbing construction.
-
-Contractors must follow applicable construction codes, approved plans, specifications, safety requirements, and professional regulations.
-
-Certification also involves satisfying applicable experience, examination, financial responsibility, insurance, and administrative requirements.
-
 ## Reference Books
 
 The **Florida Plumbing Contractor Online Exam Prep Course** focuses on the following 12 technical study references:
@@ -167,32 +93,6 @@ Addresses fuel gas piping, appliances, combustion air, venting, installation met
 ## Reference Books (continued)
 
 **Physical reference books are not included with this online course.** The listed publications identify the technical references associated with the course's preparation focus.
-
-## Test Information and Study Materials
-
-Effective Plumbing Contractor examination preparation involves studying essential plumbing systems while strengthening technical reasoning and reference-navigation skills.
-
-**Water Supply:** Review water distribution, piping materials, fittings, pressure, and system installation concepts.
-
-**Sanitary Drainage:** Study drainage components, piping layouts, fixture connections, and applicable requirements.
-
-**Venting:** Review plumbing ventilation systems, vent configurations, and drainage system operation.
-
-**Plumbing Mathematics:** Practice measurements, conversions, geometry, formulas, and piping-related calculations.
-
-**Plumbing Fixtures:** Study fixture installation principles, sanitary facilities, and accessibility considerations.
-
-**Fuel Gas:** Review gas piping, appliances, combustion air, venting, and installation safety.
-
-**Onsite Sewage:** Study septic systems, wastewater treatment terminology, and relevant regulatory requirements.
-
-**Medical Gas:** Review specialized healthcare facility piping and system requirements.
-
-**Standpipe Systems:** Study standpipe and hose system components and installation principles.
-
-**Solar Thermal:** Review solar water heating, pool heating, and related equipment.
-
-**Construction Safety:** Study OSHA requirements involving excavation, tools, equipment, and workplace protection.
 
 ## Benefits of Online Plumbing Contractor Exam Preparation
 
@@ -262,55 +162,6 @@ Then review how that information applies to the technical question.
 
 Repeating this process supports stronger reference familiarity and helps candidates approach examination problems systematically.
 
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-**Pass Your Plumbing Exam** supports Florida Plumbing Contractor candidates through organized online preparation focused on trade knowledge, practical applications, reference navigation, and consistent study habits.
-
-- **Organized Study Guidance:** Preparation across important plumbing trade examination subjects.
-- **Trade-Focused Review:** Learning centered on water supply, drainage, venting, piping, fixtures, and fuel gas.
-- **Mathematics Preparation:** Reinforcement of measurements, calculations, and plumbing-related problem-solving.
-- **Reference Navigation:** Developing familiarity with Florida codes, NFPA standards, and technical plumbing publications.
-- **Specialized System Review:** Study of medical gas, standpipes, onsite sewage, solar thermal applications, and accessibility.
-- **Confidence-Building Structure:** Encouraging systematic study and stronger familiarity with technical examination subjects.
-
-This online course helps candidates organize plumbing trade preparation while strengthening the knowledge associated with Florida Certified Plumbing Contractor licensing.
-
-### What Does the Florida Plumbing Contractor Online Exam Prep Course Cover?
-
-The course focuses on plumbing codes, water supply, drainage, venting, pipefitting mathematics, fixtures, fuel gas, accessibility, specialized systems, and construction safety.
-
-### Are Physical Reference Books Included?
-
-No. Physical copies of the 12 listed study references are not included with the online course.
-
-### Is the Florida Plumbing Contractor Trade Exam Open Book?
-
-Yes. The Florida Plumbing Contractor Trade Knowledge Examination is open book, subject to the state's approved-reference requirements.
-
-### Is the Plumbing Trade Exam Computer-Based?
-
-No. Florida administers the Plumbing Contractor Trade Knowledge Examination through scheduled paper-and-pencil testing sessions.
-
-### Does the Course Cover Plumbing Mathematics?
-
-Yes. Plumbing measurements, conversions, formulas, and piping calculations are important areas of preparation.
-
-### Does the Course Cover Fuel Gas Systems?
-
-Yes. Fuel gas piping, appliance installations, combustion air, venting, and related safety concepts are included in the study focus.
-
-### Are NFPA 14 and NFPA 99 Part of the Study References?
-
-Yes. The listed references include NFPA 14 for standpipe and hose systems and NFPA 99 for healthcare facility systems.
-
-### Does the Course Include Solar Water Heating Topics?
-
-Yes. The Solar Thermal Manual supports study of solar water heating and related applications.
-
-### Does the Course Cover Accessibility Requirements?
-
-Yes. Accessibility requirements affecting plumbing fixtures and sanitary facilities are included among the preparation subjects.
-
 ## Is Business and Finance Included in This Trade Course?
 
 The course focuses on Plumbing Contractor Trade Knowledge. Business and Finance is a separate certification examination.
@@ -320,14 +171,6 @@ The course focuses on Plumbing Contractor Trade Knowledge. Business and Finance 
 No. The course provides examination preparation. Candidates must pass the required examinations and satisfy Florida's licensing qualifications.
 
 **Prepare for the Florida Plumbing Contractor Trade Exam with organized online study from 1 Exam Prep.** Strengthen your understanding of plumbing systems, technical calculations, Florida building codes, fuel gas requirements, accessibility, and construction safety while developing effective open-book examination skills.
-
-## How does the Plumbing Contractor exam work?
-
-The Plumbing Contractor license comes from the Florida Construction Industry Licensing Board (CILB). Pearson VUE gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Florida Construction Industry Licensing Board certifies plumbing contractors statewide; Pearson VUE gives the state trade exam.
-- Florida journeyman and master plumber cards are issued by counties, which use Prov or GITS exams.
-- Florida also certifies plumbing inspectors and plans examiners using ICC exams (1P, 2P and 3P).
 
 ## Other Plumbing Contractor options
 

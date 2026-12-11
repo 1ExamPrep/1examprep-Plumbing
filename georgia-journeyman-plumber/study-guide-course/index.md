@@ -114,12 +114,6 @@ This package covers all major areas tested on the Georgia Journeyman Plumber Exa
 With the right preparation, passing your exam isn’t a guessing game—it’s a system. This Study Guide & Online Course gives you the knowledge, structure, and confidence to succeed.
 👉 **Start studying today and take the next step toward earning your Georgia Journeyman Plumber License.**
 
-## How does the Journeyman Plumber exam work?
-The Journeyman Plumber license comes from the Georgia State Construction Industry Licensing Board, Division of Master Plumbers and Journeyman Plumbers. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-  - Georgia licenses master plumbers in Class I (Restricted) and Class II (Unrestricted), plus journeyman plumbers.
-  - Georgia candidates also study the NASCLA business and law guide written for the Georgia board.
-
 ## Other Journeyman Plumber options
 [**Exam Prep Study Guide** 2026 Georgia Journeyman Plumber Exam Prep Study Guide (Based… $59.99](https://passyourplumbingexam.com/georgia-journeyman-plumber/study-guide/) · [**Online Exam Prep Course** Georgia Journeyman Plumber - Online Exam Prep Course $295](https://passyourplumbingexam.com/georgia-journeyman-plumber/online-course/) · [**Live Virtual Training** Georgia Journeyman Plumber Exam Prep - Live Virtual + Self S… $595](https://passyourplumbingexam.com/georgia-journeyman-plumber/live-training/) · [**Complete Book Package** Georgia Journeyman Plumber Book Package $1,445](https://passyourplumbingexam.com/georgia-journeyman-plumber/book-package/) · [**Highlighted and Tabbed Books** Georgia Journeyman Plumber Highlighted & Tabbed Book Package $1,995](https://passyourplumbingexam.com/georgia-journeyman-plumber/highlighted-tabbed/) · [**Exam Prep Package (2021 IPC)** Georgia Journeyman Plumber Exam Prep Package [2021 IPC] $175](https://passyourplumbingexam.com/georgia-journeyman-plumber/exam-prep-2021/) · [**Complete Books, Tabs and Course** 2026 Georgia Journeyman Plumber Exam Complete Books, Tabs & … $354.99](https://passyourplumbingexam.com/georgia-journeyman-plumber/complete-books-tabs-course/) · [**Books and Courses Rental** Georgia Journeyman Plumber - Books & Course Rental Package $2,290](https://passyourplumbingexam.com/georgia-journeyman-plumber/rental-package/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/georgia-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
 

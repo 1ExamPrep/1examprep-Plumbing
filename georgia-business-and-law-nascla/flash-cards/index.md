@@ -69,97 +69,6 @@ The highlighted and tabbed NASCLA guide serves as the primary reference book inc
 
 This product includes the physical highlighted and tabbed reference book and supplemental flash cards. Online courses, digital practice examination subscriptions, and application services are not included.
 
-## Exam Details
-
-The **Georgia Construction Industry Licensing Board** oversees licensing programs for several skilled construction trades through its respective divisions.
-
-The Georgia NASCLA Contractor's Guide, Construction Industry Licensing Board, 5th Edition, is identified for contractor business and law preparation involving the following trade categories:
-
-- **Plumbing:** Applicable Georgia plumbing contractor and plumber classifications.
-- **Conditioned Air:** Conditioned Air Contractor Class I and Class II.
-- **Low Voltage:** Applicable Georgia low voltage contractor classifications.
-- **Electrical:** Applicable Georgia electrical contractor classifications.
-- **Utility:** Applicable Georgia utility contractor and utility management classifications.
-
-Examination requirements differ by trade and classification. Technical subjects, testing formats, examination length, and authorized reference materials depend on the specific license being pursued.
-
-This NASCLA publication focuses on the business and management responsibilities that complement technical trade knowledge.
-
-- **Reference Publication:** NASCLA Contractor's Guide to Business, Law and Project Management
-- **Edition:** Georgia Construction Industry Licensing Board, 5th Edition
-- **Publisher:** National Association of State Contractor Licensing Agencies
-- **ISBN-13:** 9781934234440
-- **State:** Georgia
-- **Licensing Authority:** Georgia Construction Industry Licensing Board
-- **Trade Categories:** Plumbing, Conditioned Air, Low Voltage, Electrical, and Utility
-- **Product Format:** Physical highlighted and tabbed reference book with supplemental flash cards
-
-The publication is organized into three major parts: business planning and startup, construction business operations, and business administration.
-
-These sections help candidates develop an understanding of how contracting companies are established, how construction projects are managed, and how administrative responsibilities affect professional business operations.
-
-## Open Book Test
-
-Applicable **Georgia Construction Industry Licensing Board examinations**, including Georgia Conditioned Air Contractor examinations, use an **open-book format** and permit designated reference materials.
-
-The NASCLA Contractor's Guide to Business, Law and Project Management, Georgia Construction Industry Licensing Board, 5th Edition, is associated with applicable Georgia trade examination reference lists.
-
-The Georgia Conditioned Air Contractor Class I and Class II examinations allow designated publications to be used during testing. Reference rules differ for plumbing, electrical, low voltage, and utility licensing examinations.
-
-Open-book testing requires candidates to understand the subject of a question and locate relevant information within the designated references.
-
-The professionally highlighted and tabbed NASCLA guide supports this preparation by emphasizing important information and making chapters easier to identify.
-
-For example, a question about construction agreements may involve contract management principles. Another question may require information about estimating, insurance, financial management, or lien laws.
-
-Repeated practice with the reference helps readers become familiar with its organization and locate important topics efficiently.
-
-**The included flash cards are supplemental study materials and are not authorized examination-room references.** They are intended for review and memorization practice before testing.
-
-Combining reading, reference navigation, and flash card review supports a structured approach to preparing for applicable examinations.
-
-## Licensing Steps
-
-Georgia trade contractor licensing is administered through the **Georgia Construction Industry Licensing Board** and its respective divisions.
-
-Licensing requirements depend on the construction activities performed and the classification being pursued.
-
-1. **Identify Your Trade:** Determine whether your intended work involves plumbing, conditioned air, low voltage, electrical, or utility contracting.
-2. **Select the Appropriate Classification:** Identify the credential corresponding to your trade responsibilities.
-3. **Review Georgia Licensing Requirements:** Understand the qualifications, experience, documentation, and examination requirements for the classification.
-4. **Prepare Application Information:** Organize the professional experience and applicant records requested by the appropriate division.
-5. **Complete the Application Process:** Follow the licensing procedures established for your selected credential.
-6. **Prepare for Technical Testing:** Review the trade-specific knowledge, codes, and materials associated with your examination.
-7. **Study Business and Law:** Use the Georgia NASCLA Contractor's Guide, 5th Edition, to review construction business responsibilities.
-8. **Review With Flash Cards:** Reinforce important terminology and concepts through repeated study.
-9. **Practice Reference Navigation:** Use the highlighted passages and permanent tabs to locate important sections.
-10. **Complete Applicable Examinations:** Satisfy the testing and remaining licensing requirements for your classification.
-
-The NASCLA guide provides business and law knowledge that complements the technical preparation required for skilled construction trades.
-
-## State Requirements
-
-The **Georgia Construction Industry Licensing Board** regulates several professional construction trades, including plumbing, conditioned air, electrical, low voltage, and utility contracting.
-
-Each trade division establishes qualifications and licensing responsibilities appropriate to the construction activities performed.
-
-Georgia plumbing licensing includes journeyman and master plumber classifications. Conditioned air licensing includes Class I and Class II contractor classifications. Electrical, low voltage, and utility contracting operate under their respective licensing programs.
-
-Contractors must understand the credential required for their work and the responsibilities associated with operating a professional contracting business.
-
-Important business topics addressed in the Georgia NASCLA guide include:
-
-- Business planning and company organization.
-- Contractor licensing and insurance fundamentals.
-- Construction estimating and project pricing.
-- Contract administration and project scheduling.
-- Employee and subcontractor management.
-- Workplace safety and environmental responsibilities.
-- Financial management and tax fundamentals.
-- Construction lien laws and payment documentation.
-
-Understanding these subjects helps construction professionals develop a stronger foundation in business operations and administrative management.
-
 ## Reference Books
 
 - **NASCLA Contractor's Guide to Business, Law and Project Management, Georgia Construction Industry Licensing Board, 5th Edition**
@@ -336,55 +245,6 @@ The NASCLA guide complements this preparation by addressing construction busines
 
 Combining regular reading, flash card review, and reference navigation practice helps candidates strengthen familiarity with contractor business subjects and the NASCLA publication.
 
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam supports Georgia contractor licensing candidates through organized study guidance, trade-focused review, practice-oriented preparation, and confidence-building reference navigation.
-
-The **Georgia NASCLA Highlighted & Tabbed Contractor's Guide, Construction Industry Licensing Board, 5th Edition + Flash Cards Bundle** combines a Georgia-specific business and law reference with convenient supplemental study tools.
-
-Professional highlighting emphasizes important material, permanent reference tabs make chapter navigation easier, and flash cards encourage repeated review.
-
-Benefits of this bundle include:
-
-- **Georgia-Specific Reference:** Review contractor business and law topics associated with Georgia construction trade licensing.
-- **Professional Highlighting:** Important passages emphasized for focused study.
-- **Permanent Reference Tabs:** Pre-installed tabs support convenient chapter navigation.
-- **Supplemental Flash Cards:** Reinforce contractor business and law concepts through repeated review.
-- **Multiple Trade Applications:** Study business knowledge relevant to plumbing, conditioned air, low voltage, electrical, and utility contracting.
-- **Construction Operations:** Review estimating, contracts, scheduling, and project management.
-- **Financial Administration:** Strengthen understanding of accounting, taxes, and lien laws.
-- **Organized Study Structure:** Combine focused reading, active recall, and reference navigation practice.
-
-This bundle provides a practical way to organize Georgia contractor business and law preparation while strengthening knowledge of professional construction management.
-
-### What is included in the Georgia NASCLA Highlighted &amp; Tabbed Guide + Flash Cards Bundle?
-
-The bundle includes the Georgia NASCLA Contractor's Guide, Construction Industry Licensing Board, 5th Edition, professionally highlighted and tabbed, plus supplemental flash cards.
-
-### Which construction trades is this publication intended for?
-
-The edition is identified for plumbing, conditioned air, low voltage, electrical, and utility contractors.
-
-### What is the ISBN?
-
-The ISBN-13 is **9781934234440**.
-
-### Who publishes the Georgia NASCLA guide?
-
-The National Association of State Contractor Licensing Agencies publishes the reference.
-
-### Which licensing board is associated with this edition?
-
-The Georgia Construction Industry Licensing Board is associated with the publication.
-
-### Is this book used for Georgia contractor examinations?
-
-Yes. The Georgia Construction Industry Licensing Board, 5th Edition, is identified for applicable Georgia trade examination preparation.
-
-### Are Georgia Construction Industry Licensing Board examinations open book?
-
-Applicable Georgia trade examinations, including conditioned air examinations, permit designated references. Testing formats depend on the trade and license classification.
-
 ## Is the NASCLA reference book already highlighted?
 
 Yes. Important study passages are professionally highlighted throughout the publication.
@@ -428,13 +288,6 @@ The bundle combines professional highlighting, permanent reference tabs, and sup
 **Prepare for applicable Georgia plumbing, conditioned air, low voltage, electrical, and utility contractor examinations with the Georgia NASCLA Highlighted & Tabbed Contractor's Guide to Business, Law and Project Management, Georgia Construction Industry Licensing Board, 5th Edition + Flash Cards Bundle from 1 Exam Prep.**
 
 All products and company names are trademarks™ or registered ® trademarks and/or copyrights of their respective holders. Use of them does not imply any affiliation with or endorsement by the respective holders.
-
-## How does the Business and Law (NASCLA) exam work?
-
-The Business and Law (NASCLA) license comes from the Georgia State Construction Industry Licensing Board, Division of Master Plumbers and Journeyman Plumbers. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Georgia licenses master plumbers in Class I (Restricted) and Class II (Unrestricted), plus journeyman plumbers.
-- Georgia candidates also study the NASCLA business and law guide written for the Georgia board.
 
 ## Other Business and Law (NASCLA) options
 

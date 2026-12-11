@@ -67,110 +67,6 @@ Three months of access allows you to organize preparation into manageable stages
 
 Online practice questions encourage active learning by helping you apply knowledge rather than relying entirely on reading code books and technical publications.
 
-## Exam Details
-
-The Maryland Master Plumber/Gas Fitter examination is administered by **PSI Services LLC** through the licensing examination program of the Maryland State Board of Plumbing.
-
-The examination evaluates knowledge of plumbing installations, water supply systems, drainage and venting, backflow prevention, gas appliances, fuel gas piping, plumbing mathematics, and safety.
-
-- **Exam Name:** Maryland Master Plumber/Gas Fitter
-- **Testing Provider:** PSI Services LLC
-- **Licensing Authority:** Maryland State Board of Plumbing
-- **Examination Format:** Multiple-choice questions
-- **Number of Questions:** 100
-- **Time Limit:** 240 minutes (4 hours)
-- **Passing Score:** 70%
-- **Exam Type:** Open book
-- **Online Practice Access:** 3 months
-
-The PSI Master Plumber/Gas Fitter content outline identifies ten examination categories:
-
-- **Plumbing Fundamentals and Safety – 5 Questions:** Plumbing principles, terminology, regulations, and safety.
-- **Materials, Uses, and Specifications – 6 Questions:** Piping materials, fittings, joining methods, and installation requirements.
-- **Traps, Interceptors, and Backwater Valves – 4 Questions:** Drainage components and protective devices.
-- **Plumbing Fixtures, Fixture Fittings, and Plumbing Appliances – 4 Questions:** Fixtures, connections, installation, and equipment requirements.
-- **Water Supply Systems – 8 Questions:** Potable water distribution, pressure, piping, and supply protection.
-- **Backflow Prevention – 10 Questions:** Cross-connection control and backflow prevention methods.
-- **Drain, Waste, and Vent Systems – 13 Questions:** Sanitary drainage, venting, and related installation requirements.
-- **Special Topics – 3 Questions:** Specialized plumbing requirements and applications.
-- **Gas Appliances and Piping – 40 Questions:** Fuel gas systems, piping, appliances, combustion air, and venting.
-- **Plumbing Mathematics – 7 Questions:** Calculations, measurements, and trade mathematics.
-
-**Gas Appliances and Piping is the largest examination category, accounting for 40% of the test.** Drain, Waste, and Vent Systems accounts for 13%, while Backflow Prevention represents 10%.
-
-These three categories account for 63 of the 100 questions. Understanding their relative importance helps you establish study priorities while continuing to review all ten subject areas.
-
-With four hours available for 100 questions, candidates have an average of 2.4 minutes per question. Efficient reference navigation and strong technical understanding are valuable preparation priorities.
-
-## Open Book Test
-
-The **Maryland Master Plumber-Gas Fitter (PSI) examination is an open book test**. Candidates may bring approved reference publications into the examination room under PSI testing rules.
-
-Approved references include the 2018 International Plumbing Code, 2018 International Fuel Gas Code, Mathematics for Plumbers and Pipefitters, 8th Edition, any standard backflow text, and the designated OSHA construction safety publications.
-
-Reference books may contain highlighting, underlining, and acceptable indexing tabs. Handwritten notes, additional loose or attached papers, and study guides are not permitted.
-
-PSI permits designated permanent indexing tabs. Tabs that can be removed without damaging the page are not accepted, and tabs containing paper inserts are not permitted.
-
-Approved reference books are not supplied at the testing center.
-
-Effective open-book preparation includes:
-
-- Learning the organization of the International Plumbing Code.
-- Practicing navigation through the International Fuel Gas Code.
-- Reviewing important plumbing and gas piping tables.
-- Understanding water supply, drainage, and venting terminology.
-- Strengthening knowledge of backflow prevention.
-- Practicing plumbing mathematics and pipe-related calculations.
-- Reviewing OSHA construction safety requirements.
-- Developing efficient time-management habits.
-
-Open-book examinations require more than finding individual answers. Candidates benefit from understanding the subject being tested and recognizing which publication addresses the relevant requirement.
-
-Regularly studying with the listed references can help you locate technical information more efficiently and develop stronger code interpretation skills.
-
-## Licensing Steps
-
-Maryland Master Plumber/Gas Fitter licensing is administered by the Maryland State Board of Plumbing.
-
-The licensing process establishes qualifications for professionals seeking master-level authority to perform plumbing and gas fitting services.
-
-1. **Obtain Journey-Level Licensing:** Hold the appropriate journey plumber/gas fitter license.
-2. **Complete Required Experience:** Accumulate qualifying work experience under the direction and control of a licensed master plumber/gas fitter.
-3. **Maintain Backflow Certification:** Complete the approved backflow prevention device testing training required for examination eligibility.
-4. **Organize Documentation:** Prepare employment verification, license information, and training records.
-5. **Register With PSI:** Submit the examination application and supporting documents through PSI's online examination system.
-6. **Prepare for the Examination:** Review the approved references and study the ten examination categories.
-7. **Schedule and Complete the Examination:** Arrange testing after receiving PSI approval.
-8. **Apply for Master Licensure:** Complete the Maryland State Board of Plumbing application after passing the examination.
-
-PSI requires applicants to submit documentation demonstrating examination eligibility before scheduling the test.
-
-Preparing your employment verification and training records early helps create a more organized licensing process.
-
-## State Requirements
-
-The Maryland State Board of Plumbing regulates Master Plumber/Gas Fitter licensing and establishes professional qualification requirements.
-
-The standard Maryland qualification pathway includes:
-
-- **Two Years as a Licensed Journey Plumber/Gas Fitter:** Applicants must have held the applicable journey-level license for at least two years.
-- **3,750 Hours of Qualifying Experience:** Applicants must complete practical plumbing experience under the direction and control of a licensed master plumber/gas fitter.
-- **Experience Verification:** Applicants must provide documentation supporting the required professional experience.
-- **Backflow Prevention Training:** PSI examination eligibility requires evidence of an approved, non-expired 32-hour backflow prevention device testing course.
-- **Passing Examination:** Applicants must achieve at least 70% on the comprehensive examination.
-- **License Application:** Applicants must complete the Maryland State Board of Plumbing licensing process.
-
-Additional documentation provisions apply to candidates with qualifying experience obtained outside Maryland or through certain local licensing jurisdictions.
-
-Maryland recognizes specific reciprocal licensing arrangements involving qualifying credentials from designated jurisdictions.
-
-**Only an appropriately insured master plumber may enter into contracts to perform plumbing or gas fitting services under Maryland's state licensing rules.**
-
-State licensing requirements also distinguish between the jurisdiction of the Maryland State Board of Plumbing and certain local jurisdictions with separate plumbing licensing systems.
-
-Understanding the responsibilities associated with master-level licensing is an important part of preparing for professional plumbing and gas fitting work.
-
 ## Reference Books
 
 The following references support preparation for the Maryland Master Plumber-Gas Fitter examination.
@@ -306,50 +202,6 @@ Consistent preparation helps reinforce knowledge and identify subjects requiring
 
 When reviewing unfamiliar questions, locate the applicable code provision and concentrate on understanding the technical requirement behind the answer.
 
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps plumbing and gas fitting professionals prepare for the Maryland PSI Master Plumber/Gas Fitter examination through structured study guidance, trade-focused technical review, and practice-oriented preparation.
-
-The online practice questions encourage candidates to apply plumbing knowledge, strengthen familiarity with applicable codes, and develop consistent study habits.
-
-Pass Your Plumbing Exam supports preparation through:
-
-- **Structured Study Guidance:** Organize preparation around the ten PSI examination categories.
-- **Plumbing Trade Review:** Reinforce understanding of water supply, drainage, venting, fixtures, and piping systems.
-- **Fuel Gas Preparation:** Strengthen knowledge of gas piping, appliances, combustion air, and venting.
-- **Backflow Prevention Review:** Reinforce concepts involving potable water protection and cross-connection control.
-- **Practice-Oriented Learning:** Apply technical knowledge through online examination-style questions.
-- **Reference Navigation:** Develop familiarity with the International Plumbing Code, International Fuel Gas Code, and trade mathematics references.
-- **Flexible Preparation:** Use three months of access to maintain an organized study schedule.
-
-Preparing for Maryland Master Plumber/Gas Fitter licensing offers an opportunity to strengthen technical knowledge and build on your professional experience.
-
-Pass Your Plumbing Exam provides a focused approach to reviewing important trade subjects as you work toward your examination goal.
-
-### What is the Maryland Master Plumber-Gas Fitter PSI exam?
-
-The examination evaluates technical knowledge involving plumbing systems, fuel gas installations, water supply, drainage, venting, backflow prevention, plumbing mathematics, and workplace safety.
-
-### How long can I access the online practice questions?
-
-This product includes **3 months of online access**, allowing you to organize preparation around your professional schedule.
-
-### Is the Maryland Master Plumber-Gas Fitter examination open book?
-
-Yes. The PSI examination is open book, and candidates may bring approved references into the examination room according to the testing rules.
-
-### How many questions are on the examination?
-
-The Maryland Master Plumber/Gas Fitter examination contains 100 multiple-choice questions covering ten technical subject areas.
-
-### How much time is allowed for the examination?
-
-Candidates have four hours, or 240 minutes, to complete the examination.
-
-### What is the passing score?
-
-The required passing score is 70%.
-
 ## Which examination category has the most questions?
 
 Gas Appliances and Piping is the largest category, accounting for 40 of the 100 examination questions.
@@ -387,13 +239,6 @@ No. Candidates must also satisfy the applicable experience, training, documentat
 Pass Your Plumbing Exam provides online practice questions designed to support organized plumbing and gas fitting examination preparation. With three months of access and review focused on fuel gas systems, plumbing codes, drainage, water distribution, backflow prevention, mathematics, and safety, candidates can reinforce their technical knowledge and approach examination day with greater confidence.
 
 **Start preparing for the Maryland Master Plumber-Gas Fitter (PSI) examination with online practice questions from Pass Your Plumbing Exam and take advantage of three months of focused study access.**
-
-## How does the Master Plumber / Master Gasfitter Contractor exam work?
-
-The Master Plumber / Master Gasfitter Contractor license comes from the Maryland State Board of Plumbing (Maryland Department of Labor). PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Maryland State Board of Plumbing licenses journeyman and master plumbers and gas fitters.
-- PSI gives the Maryland plumbing and gas fitting exams, with content outlines for each.
 
 ## Other Master Plumber / Master Gasfitter Contractor options
 

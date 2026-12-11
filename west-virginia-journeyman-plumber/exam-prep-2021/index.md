@@ -85,13 +85,6 @@ Our West Virginia Journeyman Plumber Exam Prep Package includes:
 
 **For Questions Please Call 1-877-775-9400**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the West Virginia State Fire Marshal. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The West Virginia State Fire Marshal licenses plumbers; plumbing contractors also hold a West Virginia contractor license.
-- West Virginia also certifies plumbing inspectors and plans examiners using ICC P1, P2 and P3 exams.
-
 ## Other Journeyman Plumber options
 
 [**Exam Prep Study Guide** 2026 West Virginia Journeyman Plumber Exam Prep Study Guide … $59.99](https://passyourplumbingexam.com/west-virginia-journeyman-plumber/study-guide/) · [**Study Guide and Online Course** 2026 West Virginia Journeyman Plumber Exam Prep Study Guide … $119.99](https://passyourplumbingexam.com/west-virginia-journeyman-plumber/study-guide-course/) · [**Complete Books, Tabs and Course** 2026 West Virginia Journeyman Plumber Exam Complete Books, T… $354.99](https://passyourplumbingexam.com/west-virginia-journeyman-plumber/complete-books-tabs-course/) · [**Ultimate Exam Prep Package (2021 IPC)** West Virginia Journeyman Plumber Ultimate Exam Prep Package … $325](https://passyourplumbingexam.com/west-virginia-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/west-virginia-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

@@ -64,75 +64,6 @@ The approved fuel-gas reference identified for the Washington DC Journeyman Plum
 
 The tabs and highlighting are most valuable when candidates use the references repeatedly before test day. Learn what each tab represents, become familiar with the surrounding chapters, and practice using the highlighted provisions in the context of exam-style questions.
 
-## Exam Details
-
-The official examination is identified as the **310 Washington DC Journeyman Plumber with Gas** exam.
-
-- **Exam:** 310 Washington DC Journeyman Plumber with Gas
-- **Number of Questions:** 70 multiple-choice questions
-- **Time Allowed:** 4 hours
-- **Exam Type:** Open book
-- **Approved Plumbing Reference:** 2012 International Plumbing Code
-- **Approved Fuel Gas Reference:** 2012 International Fuel Gas Code
-
-The published examination content outline includes:
-
-- **Plumbing Fixtures and Terminology:** 5%
-- **Plumbing Fundamentals:** 13%
-- **Traps, Cleanouts, and Interceptors:** 4%
-- **Special Requirements:** 4%
-- **Drainage Requirements:** 14%
-- **Venting Requirements:** 14%
-- **Water Distribution:** 12%
-- **Plan Reading:** 14%
-- **Gas:** 20%
-
-**Gas** is the largest individual content category at 20%. Drainage Requirements, Venting Requirements, and Plan Reading each represent 14%, while Plumbing Fundamentals represents 13% and Water Distribution represents 12%.
-
-This distribution means candidates should prepare across both books. Focusing only on plumbing subjects leaves a substantial portion of the examination uncovered, while focusing too heavily on gas material can leave important plumbing categories underprepared.
-
-## Open Book Test
-
-The Washington DC Journeyman Plumber with Gas examination is an **open book test**. The approved references are the **2012 International Plumbing Code** and the **2012 International Fuel Gas Code**.
-
-Open book testing rewards familiarity with the references. With 70 questions and four hours available, candidates should avoid beginning every question with a broad search through both books. A better approach is to identify the subject first, select the correct reference, move to the relevant chapter, and then locate the applicable section, table, or definition.
-
-The highlighted and tabbed format helps support that process. Tabs provide recognizable visual locations, while highlighting can make important information easier to identify once the correct section has been reached.
-
-Practice using tables in both codes. Plumbing questions may require fixture-unit calculations, drainage sizing, vent sizing, or water-distribution information. Fuel-gas questions may require candidates to identify the appropriate piping-sizing table and apply information such as system length, demand, or piping conditions.
-
-Candidates should also practice following cross-references. A question may begin in one code section but require consultation of another section, table, exception, or definition before the correct answer becomes clear.
-
-## Licensing Steps
-
-Washington DC plumbing and gasfitting licenses are regulated through the **District of Columbia Board of Industrial Trades**. Candidates pursuing a Journeyman Plumber with Gas credential through the examination pathway must satisfy the applicable experience and documentation requirements.
-
-1. **Accumulate qualifying plumbing and gasfitting experience.** Applicants using the examination pathway must document the qualifying work experience required for Journeyman licensure.
-2. **Prepare employment verification documentation.** Qualifying experience must be supported with employment verification signed by the appropriate master tradesperson.
-3. **Prepare supporting tax records.** Journeyman applicants using the examination pathway must provide tax records along with experience verification.
-4. **Apply through the District licensing system.** Submit the required application and supporting documentation through the District of Columbia occupational and professional licensing process.
-5. **Establish examination eligibility.** Applicants must demonstrate the appropriate amount of qualifying experience before sitting for the examination.
-6. **Schedule the examination.** Washington DC industrial trades examinations may be scheduled through PSI.
-7. **Study both approved references.** Use the 2012 International Plumbing Code and 2012 International Fuel Gas Code to prepare across the complete examination outline.
-8. **Take the open book examination.** Complete the 70-question Journeyman Plumber with Gas exam within the 4-hour time limit.
-9. **Complete remaining licensing requirements.** Follow the District's licensing instructions after satisfying the applicable examination and application requirements.
-
-The District also recognizes an examination-waiver pathway for individuals who provide acceptable proof of completion of a nationally certified apprenticeship program. Applicants using that pathway must provide the required completion documentation.
-
-## State Requirements
-
-Washington DC offers licenses for plumbing, gasfitting, and combined plumbing and gasfitting work through the Board of Industrial Trades.
-
-For a Journeyman applicant using the examination pathway, the District identifies a requirement of **4 years or 8,000 work hours** of qualifying experience. Applicants must provide **tax records and an employment verification letter** documenting that experience.
-
-Before sitting for the examination, applicants must show the appropriate amount of experience. Employment verification letters should document the length of employment and the nature of the work performed and be signed by the appropriate master tradesperson.
-
-Applicants who have completed a nationally certified apprenticeship program may qualify for a waiver of the Journeyman examination when acceptable proof of completion is submitted. Accepted documentation may include a certification of completion, formal designation certificate, or official transcripts as applicable.
-
-The District's current licensing information identifies a **certificate of completion** and an **employment verification letter** among the documents used for plumbing and gasfitting applicants.
-
-Candidates preparing for the combined Journeyman Plumber with Gas credential should make sure their study plan covers both plumbing and fuel-gas requirements. The dedicated Gas category represents 20% of the examination, making fuel-gas preparation essential for this classification.
-
 ## Reference Books
 
 - **2012 International Plumbing Code**
@@ -150,66 +81,6 @@ The 2012 International Plumbing Code is identified as an approved reference for 
 The 2012 International Fuel Gas Code is identified as an approved reference for the Washington DC Journeyman Plumber with Gas open book examination.
 
 These are the specific approved references included in this highlighted and tabbed package. Regular study with the prepared books helps candidates become familiar with the tabs, highlighted sections, tables, chapter locations, and overall organization of both codes.
-
-## Test Information and Study Materials
-
-**Plumbing Fixtures and Terminology:** Review fixture requirements, fixture installation, plumbing terminology, definitions, and common code concepts. Understanding definitions can make it easier to interpret questions that depend on precise plumbing terminology.
-
-**Plumbing Fundamentals:** This category represents 13% of the examination. Study general plumbing requirements, materials, piping principles, installation methods, protection requirements, and the fundamental rules that apply across multiple plumbing systems.
-
-**Traps, Cleanouts, and Interceptors:** Review trap seals, prohibited configurations, cleanout placement, accessibility, interceptors, separators, and related requirements. Understand the purpose of these components as well as the code provisions governing installation.
-
-**Special Requirements:** Study plumbing installations that require specialized provisions beyond ordinary drainage, water distribution, fixture, and venting rules. Recognizing specialized conditions can help candidates locate the proper code section quickly.
-
-**Drainage Requirements:** Drainage represents 14% of the exam. Review drainage fixture units, horizontal and vertical drainage piping, pipe sizing, slope, fittings, building drains, branches, cleanouts, and applicable tables.
-
-**Venting Requirements:** Venting also represents 14%. Review vent sizing, vent connections, terminals, individual vents, common vents, wet venting, circuit venting, and other permitted arrangements. Understanding why the vent system is required can help candidates apply code rules to unfamiliar layouts.
-
-**Water Distribution:** Water Distribution represents 12% of the examination. Study potable water piping, sizing, materials, pressure considerations, valves, connections, backflow-related provisions, and other water-system requirements.
-
-**Plan Reading:** Plan Reading accounts for 14%. Candidates should practice interpreting plumbing plans, layouts, fixture arrangements, piping routes, and system information while applying applicable code requirements. These questions may combine several plumbing concepts in a single problem.
-
-**Gas:** Gas represents 20% of the examination, making it the largest individual category. Study the 2012 International Fuel Gas Code carefully, including fuel-gas piping systems, sizing methods, appliance connections, combustion air, venting systems, chimneys, and installation requirements.
-
-For gas-piping sizing questions, candidates should practice choosing the correct table based on the system information provided. Carefully read table headings, notes, and conditions rather than assuming every sizing table is used in the same way.
-
-## Test Information and Study Materials (continued)
-
-Candidates should also distinguish between plumbing venting and fuel-gas venting. These systems serve different purposes and are governed by different provisions. Recognizing the type of venting involved is an important first step in choosing the correct reference.
-
-A useful study routine is to separate preparation into plumbing sessions and gas sessions, then combine the subjects during timed practice sets. This builds familiarity with each book while also developing the ability to switch references quickly.
-
-Timed practice can reveal whether missed questions come from weak trade knowledge, choosing the wrong reference, difficulty finding a code section, or mistakes interpreting a table. Use those results to guide additional study.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps Washington DC Journeyman Plumber with Gas candidates organize preparation around the approved code references and the published subject areas included on the examination.
-
-This highlighted and tabbed package provides prepared copies of the **2012 International Plumbing Code** and the **2012 International Fuel Gas Code**. Tabs create easy-to-recognize navigation points throughout both books, while highlighting helps important provisions stand out during repeated review.
-
-Pass Your Plumbing Exam encourages trade-focused study rather than simply reading code books from cover to cover. Candidates can use the published examination outline to divide preparation into plumbing fundamentals, drainage, venting, water distribution, plan reading, and fuel-gas subjects.
-
-For an open book examination, reference navigation should be practiced alongside technical knowledge. Learn how to identify the subject of a problem, choose the appropriate code, locate the relevant chapter or table, and confirm the answer based on the conditions presented.
-
-Practice-oriented preparation can also help candidates strengthen calculations, piping-sizing work, plan interpretation, table navigation, and code application. These skills are especially important for questions that require multiple steps rather than a simple definition lookup.
-
-Field experience can strengthen this preparation when it is connected to the code. Candidates who regularly install or service plumbing and gas systems can compare familiar situations with the exact provisions contained in the approved references.
-
-The highlighted and tabbed package provides an organized foundation for building code familiarity, improving reference-navigation skills, and developing a consistent study routine before exam day.
-
-**Please allow up to 15 business days for tabbed and highlighted book package orders.**
-
-### Is the Washington DC Journeyman Plumber with Gas exam open book?
-
-Yes. The Washington DC Journeyman Plumber with Gas examination is an **open book exam**.
-
-### What books are included in this package?
-
-The package includes the **2012 International Plumbing Code** and the **2012 International Fuel Gas Code**. Both books are highlighted and tabbed for organized exam preparation.
-
-### How long does a highlighted and tabbed book package order take?
-
-Please allow up to **15 business days** for tabbed and highlighted book package orders.
 
 ## How many questions are on the Washington DC Journeyman Plumber with Gas exam?
 
@@ -266,13 +137,6 @@ Review gas-piping systems, sizing tables, appliance installation, combustion and
 ## Is this the same exam as the Washington DC Journeyman Plumber exam?
 
 No. The Journeyman Plumber with Gas examination includes a dedicated fuel-gas component and uses both the 2012 International Plumbing Code and the 2012 International Fuel Gas Code.
-
-## How does the Journeyman Plumber with Gas exam work?
-
-The Journeyman Plumber with Gas license comes from the DC Department of Licensing and Consumer Protection (DLCP). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Washington DC licenses journeyman and master plumbers, with separate licenses that add gas fitting.
-- Book packages come plain or highlighted and tabbed for the DC exams.
 
 ## Other Journeyman Plumber with Gas options
 

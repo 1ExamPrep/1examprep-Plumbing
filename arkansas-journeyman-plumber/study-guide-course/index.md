@@ -102,12 +102,6 @@ Passing the Arkansas Journeyman Plumber Exam doesn’t have to be overwhelming. 
 👉 Start your exam prep today and take the next step toward becoming a licensed Arkansas Journeyman Plumber.
 br>
 
-## How does the Journeyman Plumber exam work?
-The Journeyman Plumber license comes from the Arkansas Department of Health, Plumbing and Natural Gas Section. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-  - Arkansas licenses plumbers through the Department of Health, Plumbing and Natural Gas Section.
-  - The 2026 Arkansas journeyman packages are built on the 2024 International Plumbing Code.
-
 ## Other Journeyman Plumber options
 [**Exam Prep Study Guide** 2026 Arkansas Journeyman Plumber Exam Prep Study Guide (Base… $59.99](https://passyourplumbingexam.com/arkansas-journeyman-plumber/study-guide/) · [**Complete Books, Tabs and Course** 2026 Arkansas Journeyman Plumber Exam Complete Books, Tabs &… $354.99](https://passyourplumbingexam.com/arkansas-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/arkansas-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
 

@@ -53,84 +53,6 @@ The Live Virtual + Self Study format gives candidates a structured way to prepar
 
 The live training schedule is organized around the books and technical references used for preparation. [**Click Here to View the Current Live Class Schedule**.
 
-## Exam Details
-
-The Tennessee Limited Licensed Plumber examination is administered through Prov for the Tennessee Board for Licensing Contractors.
-
-- **Exam:** Tennessee LLP - Limited Licensed Plumber
-- **Number of Questions:** 40
-- **Time Allowed:** 2 hours
-- **Passing Standard:** 73%
-- **Testing Provider:** Prov
-
-The current LLP examination outline includes the following subject areas:
-
-- **General Knowledge:** 3 questions
-- **Plumbing Math:** 2 questions
-- **Code Requirements:** 4 questions
-- **Water Supply and Distribution:** 4 questions
-- **Water Heaters:** 2 questions
-- **Drain, Waste, and Vent Systems:** 10 questions
-- **Fixtures & Fittings:** 2 questions
-- **Isometrics:** 7 questions
-- **Fuel Gas Systems:** 4 questions
-- **OSHA Safety:** 2 questions
-
-**Drain, Waste, and Vent Systems** is the largest individual subject area, accounting for 10 of the 40 exam questions. Candidates should devote substantial study time to drainage systems, fixture connections, traps, vents, sizing concepts, cleanouts, drainage piping, and the code requirements that govern proper DWV installation.
-
-**Isometrics** is the second-largest category with seven questions. Candidates should practice reading and interpreting plumbing drawings, identifying pipe directions, following vertical and horizontal piping, understanding fixture relationships, and translating a plumbing arrangement into an isometric representation.
-
-**Code Requirements**, **Water Supply and Distribution**, and **Fuel Gas Systems** each account for four questions. These areas reward candidates who understand practical plumbing work and can locate applicable requirements quickly.
-
-**General Knowledge** covers three questions, while Plumbing Math, Water Heaters, Fixtures and Fittings, and OSHA Safety contain two questions each. Smaller categories still matter on a 40-question examination, so a complete study plan should address the entire outline.
-
-## Open Book Test
-
-The Tennessee Limited Licensed Plumber examination administered by Prov is an **open-book test**. The current primary references listed for the LLP examination are:
-
-- **International Plumbing Code, 2021**
-- **Mathematics for Plumbers and Pipefitters, 8th edition**
-- **Plumbing Basics for Contractors, 4th Edition**
-
-Open-book testing does not eliminate the need for preparation. Candidates have two hours for 40 questions, so efficient navigation matters. A candidate who knows the structure of the International Plumbing Code can locate specific requirements much faster than someone opening the book for the first time on test day.
-
-Code-navigation practice should include drainage, venting, water distribution, fixtures, water heaters, piping requirements, sizing tables, definitions, and other plumbing provisions represented on the examination.
-
-Mathematics for Plumbers and Pipefitters should be used repeatedly during preparation. Plumbing calculations become easier when candidates understand the process instead of trying to relearn formulas during the exam.
-
-Plumbing Basics for Contractors supports practical trade knowledge across several examination categories. Candidates should become familiar with the organization of the book and how its material relates to common plumbing installations and exam questions.
-
-The **International Fuel Gas Code, 2021** is used in this training to strengthen preparation for the Fuel Gas Systems category. The **Code of Federal Regulations - 29 CFR Part 1926 (OSHA)** is used to reinforce safety preparation. These two books are study resources for this course and are not part of Prov's current primary LLP exam-reference list.
-
-## Licensing Steps
-
-The Tennessee Limited Licensed Plumber credential is issued to individuals through the Tennessee Board for Licensing Contractors. The process is different from obtaining Tennessee's full contractor license classifications.
-
-1. **Determine whether the LLP license applies to your work.** The LLP credential applies to qualifying plumbing work costing less than $25,000 per project in jurisdictions where the state license is recognized.
-2. **Check local requirements.** Before performing plumbing work, determine whether the municipality or county accepts the state LLP credential or requires separate local licensing, testing, permits, or inspections.
-3. **Prepare for the LLP trade examination.** Study DWV systems, isometrics, code requirements, water distribution, fuel gas systems, plumbing math, fixtures, water heaters, general plumbing knowledge, and safety.
-4. **Schedule the exam through Prov.** Tennessee's current LLP trade examination is administered through Prov.
-5. **Complete the LLP examination.** Candidates must achieve the required passing standard established for the examination.
-6. **Complete the initial LLP application.** The Tennessee Board for Licensing Contractors provides the Limited Licensed Plumber application through the state's licensing system.
-7. **Provide required identification information.** The LLP licensing requirements include photo identification and Social Security number information.
-8. **Submit the applicable application fee.** Tennessee currently lists a $75 initial LLP application fee.
-9. **Receive the state LLP credential.** The license is issued to the qualifying individual after applicable examination and application requirements are satisfied.
-10. **Continue checking local jurisdiction requirements.** Holding the Tennessee LLP credential does not eliminate additional local permitting or licensing rules where they apply.
-
-## State Requirements
-
-Tennessee defines the Limited Licensed Plumber credential around plumbing work costing less than $25,000 per project. The state LLP program applies where a plumber is required to hold the credential and where the applicable jurisdiction uses the state licensing structure.
-
-The Tennessee Board advises applicants to check with local government before beginning work. Some jurisdictions have local plumbing licensing requirements, while the LLP credential is particularly relevant in municipalities utilizing the Tennessee Division of Fire Prevention for permits or inspections.
-
-Plumbing work within the LLP framework includes qualifying work involving piping, fixtures, and appliances inside residential or commercial buildings for the supply of gas, water, or other liquids and for disposal of wastewater or sewage.
-
-The current state information distinguishes the LLP credential from plumbing work performed outside residential or commercial buildings, including utility connections and irrigation systems.
-
-Tennessee also identifies general maintenance work costing less than $500 as exempt from the LLP license requirement. Candidates should understand that licensing requirements and project limits are separate from the technical examination itself.
-
-The LLP credential is issued to an individual rather than being the same type of entity-based contractor license used for Tennessee's larger contractor classifications. The state LLP process centers on the trade examination, individual application, identification requirements, and applicable licensing fee.
-
 ## Reference Books
 
 - **International Plumbing Code, 2021**
@@ -143,64 +65,6 @@ This current primary LLP exam reference supports practical plumbing preparation 
 This study reference supports preparation involving fuel-gas piping, appliance connections, combustion considerations, venting, and other fuel-gas concepts. It is used as a study resource for the Fuel Gas Systems portion of preparation rather than as a current primary Prov LLP exam reference.
 - **Code of Federal Regulations - 29 CFR Part 1926 (OSHA)**
 This study reference supports construction-safety preparation involving personal protective equipment, ladders, excavations, tools, jobsite hazards, and other safety concepts relevant to the OSHA Safety portion of the examination.
-
-## Test Information and Study Materials
-
-A strong Tennessee LLP study plan should reflect the examination weighting. Drain, Waste, and Vent Systems and Isometrics together account for a major portion of the 40-question test, making these areas especially important.
-
-**Prioritize DWV systems.** Review drainage piping, venting, traps, fixture connections, sizing, cleanouts, installation requirements, and code navigation. Practice locating answers in the International Plumbing Code rather than relying only on memory.
-
-**Practice plumbing isometrics.** Learn to recognize vertical and horizontal pipe runs, fixture relationships, branch connections, drainage paths, and vent arrangements. Isometric questions can become more manageable with repeated drawing and interpretation practice.
-
-**Strengthen water supply and distribution knowledge.** Review water piping, sizing concepts, pressure, distribution methods, valves, and applicable IPC requirements.
-
-**Review fuel gas systems.** Study gas piping concepts, appliance relationships, venting, combustion, and installation requirements. Use the International Fuel Gas Code as a study resource to strengthen this area.
-
-**Practice plumbing math.** Use Mathematics for Plumbers and Pipefitters to work calculations repeatedly. Focus on understanding how to set up a problem and identify the correct units before calculating an answer.
-
-**Study fixtures and water heaters.** Although these categories contain fewer questions, candidates should understand fixture installation principles, fittings, water heater requirements, and related code provisions.
-
-**Prepare OSHA safety for recall.** Review common construction hazards, protective equipment, ladders, excavation considerations, tools, and other jobsite safety topics.
-
-**Use timed practice.** With 40 questions and two hours available, candidates should practice answering questions efficiently while knowing when to use a reference lookup.
-
-**Track weak subjects.** Missed questions should guide the next study session. If errors are concentrated in DWV, isometrics, math, fuel gas, or code navigation, spend additional time in that category before repeating a full practice set.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam supports Tennessee Limited Licensed Plumber candidates through organized study guidance, plumbing trade-focused review, live virtual instruction, self-study preparation, practice-oriented learning, reference navigation, and confidence-building study structure.
-
-The Live Virtual component provides scheduled training around major LLP subjects such as plumbing code, DWV systems, water distribution, plumbing math, isometrics, fuel gas, fixtures, water heaters, and safety.
-
-The Self Study component allows candidates to continue preparing between live sessions. Difficult topics can be revisited, code-navigation exercises can be repeated, and additional practice can be directed toward the examination areas that need the most attention.
-
-Reference-navigation preparation focuses heavily on the International Plumbing Code. Candidates learn to approach an exam question by identifying the subject, determining where the requirement is likely located, and using the reference efficiently.
-
-Practice-oriented preparation helps turn reading into active problem solving. A candidate may understand plumbing installation in the field but need more practice with isometrics or code questions. Another candidate may be comfortable with DWV systems but need additional repetition with plumbing math or fuel gas.
-
-The course structure also helps candidates prioritize their time. Because DWV and isometrics represent significant portions of the examination, those areas can receive greater attention without neglecting water supply, code requirements, fuel gas, fixtures, water heaters, safety, and general knowledge.
-
-By combining Live Virtual training, flexible self-study, plumbing reference navigation, practice-oriented questions, math review, isometric preparation, and trade-focused study, Pass Your Plumbing Exam provides a structured path for professionals preparing for the Tennessee Limited Licensed Plumber examination.
-
-### Is the Tennessee Limited Licensed Plumber exam open book?
-
-Yes. The current Tennessee LLP examination administered through Prov is open book with approved exam references.
-
-### Who administers the Tennessee LLP examination?
-
-Prov administers the Tennessee Limited Licensed Plumber trade examination for the Tennessee Board for Licensing Contractors.
-
-### How many questions are on the Tennessee LLP exam?
-
-The examination contains 40 questions.
-
-### How much time is allowed for the LLP exam?
-
-Candidates have two hours to complete the examination.
-
-### What is the passing standard?
-
-Prov currently scores Tennessee contractor examinations against a 73% passing standard.
 
 ## What is the largest topic on the LLP exam?
 
@@ -233,13 +97,6 @@ The combination provides scheduled instructor-led preparation plus flexible inde
 ### Where can I find the current live training schedule?
 
 Visit the [**Pass Your Plumbing Exam Live Class Schedule** to view current live virtual training dates.
-
-## How does the Limited Licensed Plumber Contractor exam work?
-
-The Limited Licensed Plumber Contractor license comes from the Tennessee Board for Licensing Contractors. Prov gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Tennessee Board for Licensing Contractors licenses CMC-A mechanical plumbing contractors and limited licensed plumbers (LLP).
-- Prov gives the Tennessee contractor exams; journeyman plumbers are licensed by some cities.
 
 ## Other Limited Licensed Plumber Contractor options
 

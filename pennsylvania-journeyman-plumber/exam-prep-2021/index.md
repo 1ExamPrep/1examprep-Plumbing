@@ -85,13 +85,6 @@ Our Pennsylvania Journeyman Plumber Exam Prep Package includes:
 
 **For Questions Please Call 1-877-775-9400**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the city where you work. ICC gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Pennsylvania has no statewide plumber license; cities such as Reading license plumbers with ICC exams.
-- The 2026 Pennsylvania journeyman packages are built on the 2024 International Plumbing Code.
-
 ## Other Journeyman Plumber options
 
 [**Exam Prep Study Guide** 2026 Pennsylvania Journeyman Plumber Exam Prep Study Guide (… $59.99](https://passyourplumbingexam.com/pennsylvania-journeyman-plumber/study-guide/) · [**Study Guide and Online Course** 2026 Pennsylvania Journeyman Plumber Exam Prep Study Guide &… $119.99](https://passyourplumbingexam.com/pennsylvania-journeyman-plumber/study-guide-course/) · [**Complete Books, Tabs and Course** 2026 Pennsylvania Journeyman Plumber Exam Complete Books, Ta… $354.99](https://passyourplumbingexam.com/pennsylvania-journeyman-plumber/complete-books-tabs-course/) · [**Ultimate Exam Prep Package (2021 IPC)** Pennsylvania Journeyman Plumber Ultimate Exam Prep Package [… $325](https://passyourplumbingexam.com/pennsylvania-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/pennsylvania-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

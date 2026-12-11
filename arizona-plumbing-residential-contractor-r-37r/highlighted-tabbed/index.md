@@ -62,52 +62,6 @@ The package contains the references listed for the Arizona Plumbing, Residential
 
 Each reference serves a different purpose. The international codes address core plumbing, fuel gas, and mechanical requirements. The NFPA standards cover sprinkler installations for different residential applications. OSHA regulations address construction-site safety, while the Arizona materials focus on wastewater and underground utility-location practices. The mathematics, pipe-trade, boiler, and hydronic heating books support technical calculations and specialized trade knowledge.
 
-## Exam Details
-
-The Arizona Registrar of Contractors regulates contractor licensing in the state. PSI administers Arizona’s trade-specific contractor examinations. A person applying as the qualifying party for an R-37R license may be required to satisfy the applicable trade examination and experience requirements as part of the licensing process.
-
-The Arizona Plumbing, Residential Contractor trade examination contains 100 questions. Candidates receive 240 minutes to complete the examination, and a score of at least 70 percent is required to pass.
-
-The examination content includes drainage, waste and vent systems; indirect waste; water supply systems; backflow prevention; roof drains and storm drainage; plumbing fixtures; water heaters; accessibility; general regulations; specialty plumbing; interceptors and traps; isometric analysis; fuel gas; septic and sewer systems; fire sprinklers; and excavation.
-
-Exam questions may require a candidate to interpret code provisions, identify the correct material or installation method, use a sizing table, apply a formula, evaluate a piping arrangement, or determine which standard governs a specific situation. Practical trade knowledge remains important because some questions may be based on accepted industry practices in addition to the published references.
-
-Candidates should be prepared to recognize the subject of a question before opening a book. A drainage sizing question will usually lead to the plumbing code, while a fuel gas sizing problem belongs in the fuel gas code. Residential sprinkler questions may require NFPA 13D or NFPA 13R, depending on the occupancy and system described. Excavation safety questions may involve OSHA, while hydronic heating and boiler questions require the specialized technical references.
-
-## Open Book Test
-
-The Arizona R-37R trade examination is an open-book test. Candidates may use approved reference materials during the examination, subject to the current rules established by PSI. Open-book testing rewards candidates who understand the trade and know how to navigate their books efficiently.
-
-Because the exam library includes numerous codes and technical publications, searching without a clear method can consume valuable testing time. Highlighting and tabs help create recognizable visual landmarks within the books. They can guide a candidate toward major chapters, important tables, definitions, formulas, and frequently used requirements.
-
-Good open-book preparation should include repeated practice with the actual books. Candidates should learn how each reference is organized, which topics it covers, how the index describes common subjects, and where major tables or diagrams appear. The goal is not simply to know that an answer exists somewhere in the library. The goal is to determine which book contains it and locate the relevant provision efficiently.
-
-Candidates should review the current PSI candidate bulletin before reporting for the examination. Testing rules may regulate how references are bound, tabbed, highlighted, marked, or otherwise prepared. Only materials accepted under the current testing rules should be taken into the examination.
-
-## Licensing Steps
-
-The first step is to review the Arizona Registrar of Contractors’ license classifications and determine whether the R-37R residential plumbing classification matches the work the business plans to perform. The residential classification should not automatically be treated as authorization for commercial plumbing or work outside its defined scope.
-
-The license applicant must identify a qualifying party. The qualifying party is the person who meets the applicable knowledge, experience, and examination requirements for the requested classification and maintains the required relationship with the licensed business.
-
-The qualifying party must complete the required trade examination unless the Arizona Registrar of Contractors approves an applicable waiver. New license applicants may also be required to complete the Arizona Statutes and Rules course and examination. This requirement is separate from the R-37R plumbing trade examination.
-
-The applicant must complete the required background checks and organize the documentation requested for the selected business structure. Arizona licenses may be issued to entities such as sole proprietorships, partnerships, limited liability companies, and corporations. The information provided in the application should match the business’s legal records.
-
-A contractor bond must be obtained in the amount and form required for the applicant’s license type and circumstances. The applicant must then submit the completed license application, qualifying-party information, examination results, background-check documentation, bond, entity records, and other required supporting materials to the Arizona Registrar of Contractors.
-
-The agency reviews the application before issuing a license. Missing, inconsistent, or incomplete information may delay the review. Applicants should use the current application forms and instructions available from the Arizona Registrar of Contractors.
-
-## State Requirements
-
-Arizona contractor licenses are issued by the Arizona Registrar of Contractors. Applicants must meet the requirements associated with the requested classification, including the qualifying-party requirements, examinations or approved waivers, experience documentation, background checks, contractor bond, business records, and completed application materials.
-
-The R-37R classification applies to residential plumbing contracting within the scope established by Arizona’s classification rules. Candidates should understand the difference between residential, commercial, and dual classifications when selecting a license. The correct classification depends on the type of structures, projects, and plumbing work the business intends to perform.
-
-Experience submitted for the qualifying party should be relevant to the requested plumbing classification. Applicants should maintain clear records describing their employment, responsibilities, projects, supervision, and hands-on trade experience. The Arizona Registrar of Contractors determines whether the submitted experience satisfies the applicable requirements.
-
-The names and details shown on the application, business formation documents, identification records, bond, background-check reports, and qualifying-party forms should be consistent. Applicants should also monitor expiration periods that may apply to examination results or supporting documents during the application process.
-
 ## Reference Books
 
 Please allow up to 15 business days for tabbed and highlighted book package orders
@@ -142,56 +96,6 @@ Provides Arizona utility-location and safe-digging guidance intended to prevent 
 - **Included Book: Modern Hydronic Heating for Residential and Light Commercial Buildings, John Siegenthaler, P.E., 2022**
 Covers hydronic heating design, boilers, piping arrangements, heat emitters, circulators, controls, zoning, radiant systems, and system performance.
 
-## Test Information and Study Materials
-
-Begin studying by dividing the references into subject groups. Place the International Plumbing Code at the center of drainage, venting, water supply, fixtures, traps, storm drainage, and water-heater review. Use the International Fuel Gas Code for gas piping, appliances, combustion air, and venting. Use the International Mechanical Code for mechanical and hydronic system requirements.
-
-Review the differences among NFPA 13, NFPA 13D, and NFPA 13R. Each standard applies to different sprinkler-system circumstances. Candidates should practice identifying the occupancy and system described in a question before selecting the applicable NFPA book.
-
-Practice drainage and vent calculations, water-pipe sizing, fuel gas sizing, slopes, offsets, areas, volumes, pressure relationships, and isometric interpretation. Mathematics questions are easier to manage when the candidate understands the formula and has practiced finding supporting tables.
-
-Use timed practice sessions with the highlighted and tabbed books. Record how long it takes to locate answers, which index terms work best, and which references remain difficult to navigate. Revisit those books until their organization becomes familiar.
-
-Do not depend exclusively on highlighting. Read the surrounding sections so that each highlighted provision is understood in context. Definitions, exceptions, notes, footnotes, table headings, and related sections may affect the correct answer.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps candidates build an organized approach to the Arizona R-37R examination. The highlighted and tabbed package reduces the time required to prepare a large technical library and gives students a clearer starting point for open-book study.
-
-The prepared references support trade-focused review across plumbing, fuel gas, mechanical systems, fire sprinklers, wastewater, excavation safety, hydronic heating, boilers, mathematics, and pipe-trade subjects. Candidates can use the books to follow a structured study plan, review important material, and practice applying code provisions to exam-style questions.
-
-Reference navigation is a major part of the preparation process. Tabs help candidates recognize major sections, while highlighting makes selected information easier to identify during review. Continued practice can improve familiarity with chapter layouts, index terminology, tables, formulas, and technical diagrams.
-
-Pass Your Plumbing Exam also supports a practical, confidence-building study routine. Candidates can identify weak subjects, repeat difficult calculations, improve time management, and become more comfortable working with the complete reference set. The objective is to arrive at the examination with an organized library and a clear method for using it.
-
-### What is included in this highlighted and tabbed book package?
-
-The package includes the listed OSHA regulations, international codes, NFPA sprinkler standards, Arizona wastewater provisions, plumbing mathematics book, pipe-trade handbook, boiler guide, Arizona 811 brochure, and hydronic heating reference.
-
-### Are the books highlighted and tabbed?
-
-Yes. The books in this package are prepared with highlighting and tabs to support organized study and more efficient reference navigation.
-
-### Is the Arizona R-37R examination open book?
-
-Yes. The R-37R trade examination is open book, subject to PSI’s current rules regarding approved references and book preparation.
-
-### Does this package include an exam-preparation course?
-
-This product is a highlighted and tabbed book package. Only the books and preparation described on this product page are included.
-
-### How many questions are on the R-37R exam?
-
-The examination contains 100 questions.
-
-### How much time is allowed?
-
-Candidates receive 240 minutes to complete the examination.
-
-### What is the passing score?
-
-A minimum score of 70 percent is required to pass.
-
 ## Why does the package contain three NFPA sprinkler standards?
 
 NFPA 13, NFPA 13D, and NFPA 13R address different sprinkler-system applications and residential occupancy conditions. Candidates must be able to identify which standard applies to the situation described in a question.
@@ -211,14 +115,6 @@ No. Passing the trade examination is one part of the licensing process. The appl
 ### Can I take every included book into the testing room?
 
 Reference materials must comply with PSI’s current examination rules. Candidates should review the latest candidate bulletin before testing to confirm which materials and book-preparation methods are permitted.
-
-## How does the Plumbing, Residential Contractor (R-37R) exam work?
-
-The Plumbing, Residential Contractor (R-37R) license comes from the Arizona Registrar of Contractors (ROC). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Arizona Registrar of Contractors licenses plumbing contractors in commercial (C-37), dual (CR-37) and residential (R-37R) classes, plus solar plumbing classes.
-- Arizona has no statewide journeyman plumber license; cities that license journeymen set their own exams.
-- Exam-room book packages hold only the references the testing center lets you bring in.
 
 ## Other Plumbing, Residential Contractor (R-37R) options
 

@@ -62,91 +62,6 @@ Whether you are completing your apprenticeship or reviewing knowledge gained thr
 
 Your three-month access period allows you to divide preparation into manageable stages. Begin with plumbing fundamentals, focus on the largest examination subjects, and revisit challenging concepts before taking the PSI examination.
 
-## Exam Details
-
-The Maryland Journey Plumber-Gas Fitter examination is administered by **PSI Services LLC** for the Maryland State Board of Plumbing.
-
-The examination evaluates trade knowledge involving plumbing installations, water supply systems, backflow prevention, drainage, venting, gas appliances, piping, and mathematics.
-
-- **Exam Name:** Maryland Journey Plumber/Gas Fitter
-- **Testing Provider:** PSI Services LLC
-- **Licensing Authority:** Maryland State Board of Plumbing
-- **Examination Format:** Multiple-choice questions
-- **Number of Questions:** 100
-- **Time Limit:** 240 minutes (4 hours)
-- **Passing Score:** 70%
-- **Exam Type:** Open book
-- **Online Practice Access:** 3 months
-
-The PSI Journey Plumber/Gas Fitter content outline divides the examination into nine technical categories:
-
-- **Plumbing Fundamentals and Safety – 8 Questions:** Plumbing principles, terminology, general regulations, and safety practices.
-- **Materials, Uses, and Specifications – 6 Questions:** Plumbing materials, fittings, joining methods, and installation requirements.
-- **Traps, Interceptors, and Backwater Valves – 4 Questions:** Fixture traps, interceptors, drainage protection, and backwater prevention.
-- **Plumbing Fixtures, Fixture Fittings, and Plumbing Appliances – 4 Questions:** Fixture installation, connections, and applicable requirements.
-- **Water Supply Systems – 8 Questions:** Water distribution, piping, supply protection, and installation principles.
-- **Backflow Prevention – 10 Questions:** Cross-connection protection and backflow prevention equipment.
-- **Drain, Waste, and Vent Systems – 13 Questions:** Sanitary drainage, venting, drainage piping, and system requirements.
-- **Gas Appliances and Piping – 40 Questions:** Fuel gas installations, appliance connections, piping, combustion air, and venting.
-- **Plumbing Mathematics – 7 Questions:** Trade calculations, dimensions, quantities, and mathematical problem-solving.
-
-**Gas Appliances and Piping is the largest examination category, accounting for 40% of the exam.** Drain, Waste, and Vent Systems accounts for 13 questions, while Backflow Prevention represents 10 questions.
-
-Understanding this distribution helps prioritize study time. Candidates should develop strong fuel gas knowledge while maintaining familiarity with every plumbing category.
-
-## Open Book Test
-
-The **Maryland Journey Plumber-Gas Fitter (PSI) examination is an open book test**. Candidates may bring approved reference materials into the examination room under PSI testing rules.
-
-The examination allows four hours for 100 questions. Knowing how to navigate approved references can help you manage your testing time more efficiently.
-
-The approved reference materials include:
-
-- International Plumbing Code, 2018
-- International Fuel Gas Code, 2018
-- Mathematics for Plumbers and Pipefitters, 8th Edition, by Lee Smith
-- Any standard backflow text
-- Code of Federal Regulations - 29 CFR Part 1926 (OSHA), with current amendments, or the permitted PSI selections
-
-PSI permits approved reference books containing highlighting, underlining, and acceptable indexing tabs. Books must not contain handwritten notes, additional loose papers, or attached study materials. Study guides are not permitted inside the testing room.
-
-Reference materials are not supplied at the testing center, making familiarity with the books an important part of examination preparation.
-
-Effective open-book study strategies include learning the organization of the plumbing and fuel gas codes, practicing reference navigation, reviewing important tables, and developing confidence interpreting technical requirements.
-
-## Licensing Steps
-
-Maryland plumber and gas fitter licensing is regulated by the Maryland State Board of Plumbing. Applicants must meet the appropriate training and examination qualifications before receiving a journey-level license.
-
-1. **Register as an Apprentice:** Obtain the applicable Maryland apprentice plumber/gas fitter license.
-2. **Complete Qualifying Training:** Accumulate the required apprenticeship experience under the direction and control of a licensed master plumber.
-3. **Complete Backflow Education:** Fulfill the required backflow prevention device testing training.
-4. **Document Your Qualifications:** Organize apprenticeship records, experience verification, and training documentation.
-5. **Apply Through PSI:** Submit the examination application and supporting information through the online PSI examination system.
-6. **Prepare for the Examination:** Review the approved references and practice the nine examination subject areas.
-7. **Schedule and Take the Test:** Complete your examination after receiving the required approval.
-8. **Apply for Licensure:** Submit the Maryland journey plumber/gas fitter license application after satisfying the examination requirements.
-
-Organizing your experience records, training documentation, and study schedule can help you approach both the examination and the licensing application process more efficiently.
-
-## State Requirements
-
-The Maryland State Board of Plumbing establishes the qualifications for Journey Plumber/Gas Fitter licensing.
-
-The established Maryland licensing pathway requires:
-
-- **Four Years as an Apprentice:** Applicants must have held an apprentice plumber/gas fitter license for at least four years.
-- **7,500 Hours of Training:** Applicants must complete qualifying plumbing training under the direction and control of a licensed master plumber.
-- **32 Hours of Backflow Prevention Training:** Completion of approved backflow prevention device testing training is required.
-- **Passing Examination:** Applicants must pass the comprehensive written examination.
-- **Licensing Application:** Applicants must submit the required information to the Maryland State Board of Plumbing.
-
-Maryland examination guidance provides for credit toward qualifying experience from certain approved educational study. The examination application process requires documentation demonstrating eligibility.
-
-A Maryland Journey Plumber/Gas Fitter performs plumbing and gas fitting work within the scope of the state's licensing rules and under the applicable direction and control of a licensed master plumber.
-
-The journeyman credential represents an important stage in professional development, recognizing the knowledge and training needed to perform skilled plumbing and gas fitting work.
-
 ## Reference Books
 
 The following technical references support preparation for the Maryland Journey Plumber-Gas Fitter examination.
@@ -252,53 +167,6 @@ Regular study sessions can help reinforce technical knowledge and identify areas
 
 When reviewing an unfamiliar question, locate the relevant code provision and focus on understanding why the requirement applies.
 
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps plumbing and gas fitting professionals prepare for the Maryland Journey Plumber-Gas Fitter examination through organized study guidance, trade-focused technical review, and practice-oriented preparation.
-
-The online practice questions encourage candidates to apply plumbing knowledge, become familiar with important code requirements, and develop consistent study habits.
-
-Pass Your Plumbing Exam supports preparation through:
-
-- **Structured Study Guidance:** Organize preparation around the nine PSI examination categories.
-- **Plumbing Trade Review:** Reinforce knowledge of water supply, drainage, venting, fixtures, and piping systems.
-- **Fuel Gas Preparation:** Strengthen understanding of gas appliances, piping, combustion air, and venting principles.
-- **Practice-Oriented Learning:** Apply technical knowledge through online examination-style questions.
-- **Reference Navigation:** Build familiarity with plumbing codes, fuel gas codes, and trade calculation references.
-- **Consistent Study Structure:** Use three months of access to maintain an organized preparation schedule.
-
-Preparing for Maryland Journey Plumber-Gas Fitter licensing offers an opportunity to strengthen trade knowledge and become more familiar with professional plumbing responsibilities.
-
-Pass Your Plumbing Exam provides a focused approach to preparation as you work toward your examination goal.
-
-### What is the Maryland Journey Plumber-Gas Fitter PSI exam?
-
-The examination evaluates plumbing and gas fitting knowledge involving water supply, drainage, venting, backflow prevention, fuel gas systems, plumbing materials, mathematics, and safety.
-
-### How long can I access the online practice questions?
-
-This product includes **3 months of online access**, allowing you to study around your work schedule and examination date.
-
-### Is the Maryland Journey Plumber-Gas Fitter exam open book?
-
-Yes. The PSI examination is open book. Candidates may use approved references according to the testing provider's rules.
-
-### How many questions are on the examination?
-
-The Maryland Journey Plumber/Gas Fitter examination contains 100 questions.
-
-### How much time is allowed for the examination?
-
-Candidates have four hours to complete the examination.
-
-### What is the passing score?
-
-The required passing score is 70%.
-
-### Which examination category has the most questions?
-
-Gas Appliances and Piping is the largest category, representing 40 of the 100 examination questions.
-
 ## What books should I study?
 
 The listed references include the 2018 International Plumbing Code, 2018 International Fuel Gas Code, Mathematics for Plumbers and Pipefitters 8th Edition, and OSHA 29 CFR Part 1926.
@@ -328,13 +196,6 @@ No. Candidates must also satisfy Maryland's experience, training, documentation,
 Pass Your Plumbing Exam provides online practice questions designed to support organized plumbing and gas fitting examination preparation. With three months of access and review centered on plumbing codes, fuel gas requirements, mathematics, and safety, candidates can reinforce technical knowledge and approach examination day with greater confidence.
 
 **Start preparing for the Maryland Journey Plumber-Gas Fitter (PSI) examination with online practice questions from Pass Your Plumbing Exam and take advantage of three months of focused study access.**
-
-## How does the Plumber Gas Fitter Journeyman exam work?
-
-The Plumber Gas Fitter Journeyman license comes from the Maryland State Board of Plumbing (Maryland Department of Labor). PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Maryland State Board of Plumbing licenses journeyman and master plumbers and gas fitters.
-- PSI gives the Maryland plumbing and gas fitting exams, with content outlines for each.
 
 ## Other Plumber Gas Fitter Journeyman options
 

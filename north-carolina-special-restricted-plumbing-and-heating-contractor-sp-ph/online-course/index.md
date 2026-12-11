@@ -66,56 +66,6 @@ Included for business, law, and project management study and not allowed in the 
 - **Structured study guidance** to help students organize preparation time across NEC review, licensing law, Board rules, and business topics.
 - **Practice-oriented preparation** to help candidates build familiarity with the references and improve study confidence before exam day.
 
-## Exam Details
-
-The North Carolina Special Restricted Plumbing and Heating Contractor examination is part of the licensing process administered by the North Carolina State Board of Examiners of Electrical Contractors. Candidates preparing for this classification should study electrical code material, North Carolina electrical contractor licensing law, Board rules, business law, and project management concepts.
-
-The National Electrical Code, NEC, 2020 is the primary technical reference for this exam preparation path. Candidates should become familiar with the layout of the NEC, including definitions, general requirements, wiring and protection, wiring methods and materials, equipment for general use, special equipment, special conditions, tables, calculations, and the index. Strong NEC navigation is one of the most important parts of electrical exam preparation.
-
-For plumbing and heating contractor preparation, candidates should pay close attention to NEC requirements that may affect equipment connections, branch circuits, feeders, conductors, raceways, overcurrent protection, grounding and bonding, motors, disconnecting means, service equipment, working clearances, and related electrical installations. Plumbing and heating work may involve equipment with electrical connections, controls, motors, disconnects, and wiring methods that require safe and compliant installation. Candidates should practice finding these requirements in the NEC and applying code language to practical plumbing and heating electrical situations.
-
-The Electrical Contractors Licensing Law and the Board’s Rules for the Implementation of the Electrical Contractors Licensing Law support study of the legal and regulatory side of electrical contracting in North Carolina. These materials help candidates understand licensing responsibilities, Board authority, contractor obligations, qualification requirements, professional conduct, and the rules that apply to electrical contractors. These materials are included for study only and are not allowed in the exam room.
-
-The NASCLA Contractors’ Guide to Business, Law, and Project Management: North Carolina Electrical Edition supports preparation for the business side of contracting. Candidates should review business organization, contracts, estimating, scheduling, project management, financial controls, insurance, risk management, employment topics, safety, and professional business operations. Licensed contractors need to understand both the technical work and the management responsibilities that come with operating a contracting business.
-
-## Exam Details (continued)
-
-Effective preparation should include repeated review of the allowed exam reference and thorough study of the materials included for licensing and business review. Candidates should practice locating definitions, using the index, reviewing tables, identifying important code articles, and connecting code language to practical plumbing and heating work. A strong study routine helps students become more comfortable with the reference and improves their ability to work through exam-style questions with better focus.
-
-## Open Book Test
-
-The North Carolina Special Restricted Plumbing and Heating Contractor examination is open book, but only approved reference materials are allowed in the exam room. Candidates are responsible for preparing with the correct reference and following the exam rules for any book or material used during the testing process. Open book preparation requires more than simply owning the NEC. Candidates need to know how the reference is organized, where important information appears, and how to locate material efficiently.
-
-For this product, the exam-room reference is the National Electrical Code, NEC, 2020. This book should be used consistently during preparation so candidates become familiar with article structure, definitions, chapter organization, tables, indexes, and common requirements. Candidates should practice using the NEC while answering study questions so reference navigation becomes part of the learning process.
-
-The following included materials are not allowed in the exam room: Electrical Contractors Licensing Law, The Board’s Rules for the Implementation of the Electrical Contractors Licensing Law, and NASCLA Contractors’ Guide to Business, Law, and Project Management: North Carolina Electrical Edition. These references are included because they support licensing law, Board rules, business law, and project management preparation, but they should be studied before the exam rather than treated as exam-room materials.
-
-Candidates should keep exam-room references clean, organized, and compliant with applicable exam rules. Books used during the testing process should not contain unauthorized notes, loose pages, copied materials, noncompliant inserts, or other materials that are not permitted. Students should focus on learning how to use the NEC correctly and practicing the process of finding information quickly and accurately.
-
-Open book exams still require serious preparation. Candidates who have not practiced using the NEC may spend too much time searching for answers or may struggle to connect a question to the correct section. A better approach is to use the book consistently during study, practice finding information, and become familiar with how the reference is arranged.
-
-## Licensing Steps
-
-The North Carolina Special Restricted Plumbing and Heating Contractor licensing process is administered by the North Carolina State Board of Examiners of Electrical Contractors. Candidates pursuing this license path must follow the Board’s application and examination process for the SP-PH classification. The process generally includes reviewing the Board’s requirements, gathering required documentation, submitting the appropriate application, receiving approval to test, preparing with the required reference, and completing the examination process.
-
-Preparation should begin before the exam date is scheduled. SP-PH Plumbing and Heating Contractor exam preparation includes NEC review, licensing law, Board rules, and business law concepts. Candidates need enough time to review technical electrical requirements related to plumbing and heating work, legal materials, and business management topics. A rushed study plan can make it harder to become familiar with the NEC and understand how the topics connect.
-
-A practical preparation plan may include reviewing one subject area at a time, practicing code navigation, working through course lessons, revisiting difficult topics, and studying business and licensing material consistently. Candidates should spend time with the law, Board rules, and business law content because contractor licensing preparation involves professional responsibility concepts, not just technical trade questions.
-
-After completing the examination process, applicants must follow any remaining Board requirements for licensure. This may include administrative steps, compliance with Board rules, and maintaining the responsibilities connected to licensed plumbing and heating electrical contracting. Candidates should treat the exam as one part of a larger professional licensing process that includes safety, compliance, technical competence, business responsibility, and public protection.
-
-## State Requirements
-
-North Carolina electrical contractor licensing is regulated by the North Carolina State Board of Examiners of Electrical Contractors. The Board establishes standards for applicants and licensees, administers examinations, maintains licensing rules, and regulates electrical contracting within its authority.
-
-Candidates preparing for the Special Restricted Plumbing and Heating Contractor license should understand that state requirements are tied to safe electrical installations, responsible business operation, and professional accountability. Plumbing and heating-related electrical work must be performed with careful attention to code requirements, safety standards, inspection expectations, and Board rules. Licensed contractors are expected to understand the work itself and the rules that govern professional practice.
-
-The state licensing process makes it important for candidates to study the correct references. The National Electrical Code supports technical code knowledge, while law, rules, and business references support the responsibilities that come with licensed contracting. The Electrical Contractors Licensing Law and the Board’s Rules reference help candidates understand the regulatory framework for applicants, qualifiers, licensees, and contracting businesses.
-
-Contractor preparation should include review of electrical code provisions, equipment connection requirements, motor and disconnecting means requirements, licensing obligations, business management, contracts, estimating, safety, risk control, and Board responsibilities. These areas work together because a plumbing and heating contractor must be able to perform work properly, manage projects responsibly, and operate within the rules established by the state.
-
-The SP-PH classification is focused on electrical work connected to plumbing and heating systems, so candidates should treat preparation as both a code study process and a professional responsibility review. The exam preparation process should help students understand how the technical work, licensing rules, and business duties fit together in actual contracting practice.
-
 ## Reference Books
 
 - **National Electrical Code, NEC, 2020**
@@ -131,38 +81,6 @@ This study-only reference supports preparation for contractor business law, proj
 
 - **National Electrical Code, NEC, 2020**
 Primary technical code reference for electrical installation requirements, wiring methods, grounding and bonding, branch circuits, feeders, raceways, motors, equipment, disconnecting means, and related plumbing and heating electrical applications.
-
-## Test Information and Study Materials
-
-The online exam prep course supports a study method based on organization, reference familiarity, and repeated review. Candidates should use the course alongside the listed references so they can connect lesson topics to the books used for preparation. The goal is to develop both subject knowledge and the ability to locate information efficiently in the approved exam-room reference.
-
-For NEC preparation, candidates should review definitions, general requirements, wiring and protection, wiring methods and materials, equipment for general use, special equipment, special conditions, tables, and calculations. Topics such as grounding and bonding, conductor sizing, overcurrent protection, box fill, conduit fill, branch circuits, feeders, motors, raceways, disconnecting means, equipment installation, working clearances, and service requirements are important areas for plumbing and heating contractor study.
-
-For plumbing and heating-related electrical preparation, candidates should practice locating requirements that apply to equipment connections, motor circuits, conductors, controllers, disconnecting means, grounding and bonding, overcurrent protection, equipment wiring, installation locations, and applicable wiring methods. Since plumbing and heating work may involve specific equipment and electrical connection conditions, candidates should become comfortable connecting NEC language to real jobsite scenarios.
-
-For licensing law and Board rule preparation, candidates should study the responsibilities of applicants, licensees, qualifiers, and electrical contracting businesses. The law and rules materials help candidates understand how North Carolina regulates electrical contracting and what professional conduct is expected. These references are not allowed in the exam room, so candidates should study them thoroughly before test day.
-
-For business and project management preparation, candidates should review contracts, estimating, bidding, scheduling, project planning, financial controls, insurance, taxes, employment responsibilities, safety, lien concepts, risk management, and customer communication. Plumbing and heating contractors need both technical skill and business knowledge because licensed contracting involves managing work, people, money, risk, and compliance.
-
-## Test Information and Study Materials (continued)
-
-A practical study routine should divide preparation into smaller sections. Students may spend one session reviewing NEC definitions, another reviewing wiring methods, another reviewing motor and equipment requirements, another reviewing Board rules, and another reviewing contracts or estimating. Breaking study into smaller categories makes the material easier to manage and helps candidates return to difficult topics more effectively.
-
-Practice questions and review exercises should be used as learning tools. When a candidate misses a question, the next step should be to return to the reference and locate the related section. This builds stronger retention and helps students understand why the correct answer makes sense. Repeated review is especially important for topics that involve tables, calculations, definitions, detailed code language, and contractor responsibilities.
-
-Candidates should also practice reference navigation. Knowing how to use an index, locate an article, find a definition, and move between related sections can make study sessions more productive. The more comfortable a student becomes with the NEC, the easier it is to review material and approach exam-style questions with a clear method.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps electrical contractor candidates prepare with organized study guidance, trade-focused review, practice-oriented preparation, reference navigation support, and confidence-building structure. For the North Carolina Special Restricted Plumbing and Heating Contractor exam, candidates need to understand NEC requirements, plumbing and heating-related electrical provisions, licensing law, Board rules, business law, and project management concepts.
-
-This online exam prep course gives students a more structured way to study the required references. Instead of trying to decide what to review without direction, candidates can follow a guided approach that supports repeated exposure to important topics. The course helps organize the preparation process so students can spend more time learning the material and less time feeling overwhelmed by code and business references.
-
-Pass Your Plumbing Exam supports students by helping them connect reference material to exam preparation. Candidates can review NEC concepts, revisit code sections, study equipment-related electrical provisions, review licensing law, study Board rules, work through business law topics, and build a clearer understanding of how the references apply to contractor responsibilities. This is especially helpful for students who have field experience but need stronger support with code navigation, licensing law, or business management concepts.
-
-The goal is realistic preparation. No course can guarantee passing, licensing approval, or a specific exam result. This online exam prep course is designed to support candidates by helping them study with more structure, improve reference familiarity, review important subject areas, and build confidence through consistent preparation.
-
-For Special Restricted Plumbing and Heating Contractor candidates, a strong preparation plan should include regular study, repeated reference review, attention to safety and code requirements, and serious review of contractor responsibility. Pass Your Plumbing Exam helps candidates approach that process with clearer direction and a more organized study path.
 
 ## What is included in this North Carolina Special Restricted Plumbing and Heating Contractor online exam prep?
 
@@ -207,13 +125,6 @@ No. No exam prep course can guarantee an exam result. This course is designed to
 ### Who should take this online exam prep course?
 
 This course is a good fit for candidates preparing for the North Carolina Special Restricted Plumbing and Heating Contractor examination who want structured online support for studying the NEC, licensing law, Board rules, business law, and project management references.
-
-## How does the Special Restricted Plumbing and Heating Contractor (SP-PH) exam work?
-
-The Special Restricted Plumbing and Heating Contractor (SP-PH) license comes from the North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- North Carolina licenses plumbing contractors in Class I and Class II, plus plumbing technicians and restricted limited and special restricted classes.
-- Each North Carolina class has its own exam, and the SP-PH exam has exam-room book packages.
 
 ## Other Special Restricted Plumbing and Heating Contractor (SP-PH) options
 

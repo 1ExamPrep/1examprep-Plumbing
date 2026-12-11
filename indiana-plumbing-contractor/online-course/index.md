@@ -50,13 +50,6 @@ Get one step closer to becoming a Indiana Plumbing contractor with a prep course
 
 **Android and iOS Compatible - Complete the course on your phone, anytime or anywhere.**
 
-## How does the Plumbing Contractor exam work?
-
-The Plumbing Contractor license comes from the Indiana Plumbing Commission (Professional Licensing Agency). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Indiana Plumbing Commission licenses journeyman plumbers and plumbing contractors.
-- The 2026 Indiana journeyman packages are built on the 2024 International Plumbing Code.
-
 ## Other Plumbing Contractor options
 
 [**Complete Book Package** Indiana Plumbing Contractor Exam Book Package $195](https://passyourplumbingexam.com/indiana-plumbing-contractor/book-package/) [Compare every Plumbing Contractor package →](https://passyourplumbingexam.com/indiana-plumbing-contractor/) [Choose a different license →](https://passyourplumbingexam.com/)

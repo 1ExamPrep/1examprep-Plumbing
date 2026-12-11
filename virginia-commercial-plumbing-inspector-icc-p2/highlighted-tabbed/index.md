@@ -65,54 +65,6 @@ A highlighted and tabbed copy of the 2021 International Fuel Gas Code for studyi
 - **ICC A117.1-2017 Standard for Accessible and Usable Buildings and Facilities**
 A highlighted and tabbed copy of the accessibility standard used to study accessible plumbing fixture requirements, including clearances, heights, spacing, and arrangements for accessible and usable facilities.
 
-## Exam Details
-
-The ICC P2 Commercial Plumbing Inspector exam is a national certification exam offered by the International Code Council. It is associated with the Commercial Plumbing Inspector certification and evaluates a candidate’s ability to inspect commercial plumbing systems for code compliance.
-
-The ICC P2 exam is listed as a 60-question multiple-choice exam with a 2 1/2-hour time limit. Candidates should expect questions that require them to locate, interpret, and apply provisions from the approved references. The exam is based on code application, so preparation should be built around direct use of the required books.
-
-The listed references for the 2021 ICC P2 Commercial Plumbing Inspector exam include the 2021 International Plumbing Code, the 2021 International Fuel Gas Code, and ICC A117.1-2017 Accessible and Usable Buildings and Facilities. This package includes those three references in highlighted and tabbed format to support exam preparation.
-
-Major exam content areas include general requirements, piping protection, piping installation, fixtures, accessible fixtures, water heaters, fuel gas piping, combustion air, venting, water supply and distribution, sanitary drainage, vents, traps, interceptors, separators, special piping, storage systems, and storm drainage. Candidates should be prepared to work across several chapters and standards, especially when a question involves both plumbing and accessibility requirements.
-
-Commercial plumbing inspection questions may ask you to verify approved materials, joints, and connections; inspect fixture installation; evaluate accessible fixture clearances and arrangements; review water heater safety devices; verify water supply protection; inspect sanitary drainage sizing; evaluate vent installation; inspect traps and interceptors; and review storm drainage systems. The exam measures how well you can apply code language to inspection conditions.
-
-For many candidates, the most challenging part of the P2 exam is the timed open book format. Sixty questions in 2 1/2 hours gives candidates limited time to read, search, verify, and answer. A successful study routine should include repeated practice finding answers in the books, not simply reading the code from front to back.
-
-## Open Book Test
-
-The ICC P2 Commercial Plumbing Inspector exam is an open book test. The approved references for the 2021 exam include the 2021 International Plumbing Code, the 2021 International Fuel Gas Code, and ICC A117.1-2017 Accessible and Usable Buildings and Facilities.
-
-An open book exam does not mean the answers are easy to find. It means candidates must know how to use the references efficiently. You should be comfortable with the table of contents, chapter organization, definitions, index, and major subject areas. You should also know when a question is more likely to be answered in the International Plumbing Code, the International Fuel Gas Code, or the accessibility standard.
-
-Tabs can help create a visual path through each book. When studying fixtures, vents, water heaters, storm drainage, fuel gas piping, or accessible fixture requirements, tabs can reduce the time spent searching for the correct chapter. Highlighting can help reinforce important provisions and make repeated review more focused.
-
-Open book preparation should include timed code navigation. Read a question carefully, identify the subject, choose the correct reference, locate the applicable section, and confirm the answer from the code language. This process should be practiced repeatedly before exam day. The more familiar your books become, the more confidently you can use them under pressure.
-
-Commercial plumbing inspection questions often include small details that affect the answer. A question may turn on the type of fixture, the location of piping, whether the installation involves accessibility, the type of waste connection, the need for backflow protection, or whether fuel gas requirements apply. Careful reading and organized code navigation work together on this exam.
-
-## Licensing Steps
-
-Virginia code official certification is administered through the Virginia Department of Housing and Community Development and the Virginia Building Code Academy process. Candidates pursuing Commercial Plumbing Inspector certification should follow Virginia’s certification path for the applicable code enforcement role.
-
-Virginia lists Commercial Plumbing Inspector under its commercial inspector certification categories. For this certification, Virginia identifies the Core class and Plumbing Inspection class as required VBCA classes. Virginia lists the ICC P2 Commercial Plumbing Inspector exam as an accepted exam option, with the NCPCCI 5B Plumbing General exam listed as an alternative exam option.
-
-Candidates preparing through the ICC route should complete the required Virginia training components, pass the ICC P2 Commercial Plumbing Inspector exam, and submit the required certification application through the state process. Candidates should also keep track of any certification timeframes, employment-related requirements, and application procedures that apply to their position.
-
-Commercial plumbing inspection certification should be approached as both a training process and an exam process. The ICC P2 exam supports the testing portion, while Virginia’s VBCA and DHCD structure governs the state certification process. This highlighted and tabbed book package supports the exam-preparation side by providing organized versions of the required references.
-
-After certification, code officials are responsible for maintaining their credentials according to Virginia requirements. Continuing education, code change training, and other required training may apply. Commercial plumbing inspectors should be prepared to stay current with adopted codes and inspection responsibilities throughout their careers.
-
-## State Requirements
-
-Virginia’s Commercial Plumbing Inspector certification is tied to the state’s code official certification framework. The required Virginia Building Code Academy classes listed for Commercial Plumbing Inspector include Core and Plumbing Inspection. The accepted exam options include ICC P2 Commercial Plumbing Inspector or NCPCCI 5B Plumbing General.
-
-The ICC P2 exam path is commonly used by candidates preparing for commercial plumbing inspection responsibilities. Candidates choosing this route should study the 2021 International Plumbing Code, the 2021 International Fuel Gas Code, and ICC A117.1-2017 Accessible and Usable Buildings and Facilities, since these references are connected to the 2021 P2 exam content.
-
-Commercial plumbing inspectors in Virginia may inspect plumbing work in commercial buildings and other nonresidential settings according to the applicable adopted codes and local enforcement responsibilities. Inspection duties may include reviewing installed plumbing systems for proper materials, piping support, fixtures, water distribution, sanitary drainage, venting, storm drainage, interceptors, special waste systems, water heaters, fuel gas connections, and accessible fixture requirements.
-
-Because commercial plumbing inspection can involve multiple systems, candidates should develop a broad understanding of the code. The work may require recognizing when a condition is governed by plumbing provisions, when fuel gas provisions apply, and when accessibility requirements affect fixture installation. The highlighted and tabbed books in this package are intended to help candidates build that reference familiarity during study.
-
 ## Reference Books
 
 - **International Plumbing Code, 2021**
@@ -121,42 +73,6 @@ The primary plumbing code reference for commercial plumbing inspection preparati
 The fuel gas reference used for study areas involving fuel gas piping, piping protection, combustion air, venting, appliance connections, and other fuel gas provisions that may apply to commercial plumbing inspection questions.
 - **ICC A117.1-2017 Standard for Accessible and Usable Buildings and Facilities**
 The accessibility standard used to study accessible plumbing fixture installation, including required clearances, fixture heights, spacing, arrangements, and usability provisions for accessible facilities.
-
-## Test Information and Study Materials
-
-The best preparation for the ICC P2 Commercial Plumbing Inspector exam begins with the actual references. Candidates should study from the 2021 International Plumbing Code, the 2021 International Fuel Gas Code, and ICC A117.1-2017 throughout their preparation. These books should become familiar working tools before exam day.
-
-Start by learning the structure of the International Plumbing Code. Review the table of contents, definitions, general regulations, fixtures, water heaters, water supply and distribution, sanitary drainage, indirect waste, vents, traps, interceptors, special piping, and storm drainage chapters. Candidates should understand where major subjects are located and how the code groups related requirements.
-
-Next, study the International Fuel Gas Code topics that connect to the P2 exam. Focus on piping protection, fuel gas piping, combustion air, venting, and appliance-related provisions. Even though the exam is a plumbing inspector exam, fuel gas content is part of the listed subject matter, so candidates should not ignore the fuel gas reference.
-
-Accessibility study is also important. ICC A117.1-2017 is used for accessible and usable building and facility requirements. Candidates should become comfortable finding provisions related to accessible plumbing fixtures, clear floor space, heights, spacing, approach, reach, and arrangements. Commercial plumbing inspection often requires applying accessibility requirements to fixture installation, so this standard should be part of regular study practice.
-
-A strong study routine should include timed practice. Since the exam includes 60 questions and a 2 1/2-hour time limit, candidates should practice pacing. Avoid spending too long on one question. Learn to identify the subject quickly, move to the right reference, confirm the code language, and select the best answer.
-
-Definitions are also essential. Many plumbing code questions depend on the exact meaning of a term. A question involving a fixture, trap, interceptor, vent, indirect waste, potable water, nonpotable water, or drainage system may be easier to answer when the candidate understands the defined terms. During study, review definitions regularly and note how they affect code application.
-
-## Test Information and Study Materials (continued)
-
-Use the highlighted and tabbed books actively. Do not simply look at the tabs once and set the books aside. Practice using them during question review. Build habits around moving to the right chapter, scanning the surrounding sections, and reading enough context to avoid selecting an answer from the wrong provision.
-
-Commercial plumbing inspection requires attention to details. Materials, locations, clearances, protection, sizing, joints, supports, venting methods, drainage connections, and accessibility measurements can all affect the correct answer. Candidates should practice slowing down enough to read each question accurately while still working efficiently within the exam time limit.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps candidates prepare for the Virginia Commercial Plumbing Inspector (ICC - P2) exam with organized study support, trade-focused review, and practical reference navigation tools. For an open book code exam, one of the most important skills a candidate can build is confidence using the approved references. This highlighted and tabbed book package is designed to support that goal.
-
-The 2021 International Plumbing Code, 2021 International Fuel Gas Code, and ICC A117.1-2017 can feel overwhelming when candidates first begin studying. Tabs and highlighting help create structure, making it easier to return to important areas during review. This can be especially useful for candidates balancing exam preparation with full-time work, field inspection responsibilities, or Virginia certification training.
-
-Pass Your Plumbing Exam’s approach focuses on realistic preparation. Candidates are encouraged to study the code, learn the layout of each reference, review commercial plumbing inspection topics, practice locating answers, and build confidence through repetition. The goal is to help you become more comfortable with the books and the type of code application expected on the ICC P2 exam.
-
-For commercial plumbing inspector candidates, preparation should include both technical understanding and reference navigation. You need to understand plumbing systems, but you also need to know how the code organizes those requirements. Pass Your Plumbing Exam supports that process by providing study materials that help you work through the references in a more organized way.
-
-This package does not guarantee an exam result, licensing approval, or certification outcome. It is a preparation tool designed to help you study more effectively, use the required references with greater confidence, and approach the ICC P2 Commercial Plumbing Inspector exam with a clearer plan.
-
-### What books are included in this Virginia Commercial Plumbing Inspector package?
-
-This package includes the 2021 International Plumbing Code, the 2021 International Fuel Gas Code, and ICC A117.1-2017 Standard for Accessible and Usable Buildings and Facilities in highlighted and tabbed format.
 
 ## Is the ICC P2 Commercial Plumbing Inspector exam open book?
 
@@ -195,13 +111,6 @@ No. Highlighted and tabbed books are study tools. They help with organization an
 The package is useful for Virginia Commercial Plumbing Inspector candidates, code enforcement personnel, commercial combination inspector candidates, plumbing professionals moving into inspection work, and anyone preparing for the ICC P2 Commercial Plumbing Inspector exam.
 
 **Please allow up to 15 business days for tabbed and highlighted book package orders.**
-
-## How does the Commercial Plumbing Inspector (ICC P2) exam work?
-
-The Commercial Plumbing Inspector (ICC P2) license comes from the Virginia Board for Contractors (DPOR). PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Virginia licenses journeyman, master and residential plumbing tradesmen through DPOR; PSI gives the exams.
-- Virginia also certifies plumbing inspectors and plans examiners using ICC P1, P2 and P3 exams.
 
 ## Other Commercial Plumbing Inspector (ICC P2) options
 

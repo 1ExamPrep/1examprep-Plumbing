@@ -131,12 +131,6 @@ With the right tools, passing your exam isn’t about luck—it’s about prepar
 This complete package gives you the **knowledge, strategy, and confidence** to walk into your exam ready to succeed.
 👉 **Get started today and take the next step toward earning your Minnesota Journeyman Plumber License.**
 
-## How does the Journeyman Plumber exam work?
-The Journeyman Plumber license comes from the Minnesota Department of Labor and Industry (DLI). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-    - The Minnesota Department of Labor and Industry licenses journeyworker and master plumbers.
-    - Minneapolis and St. Paul have their own licenses for gas work and plumbing contractors.
-
 ## Other Journeyman Plumber options
 [**Exam Prep Study Guide** 2026 Minnesota Journeyman Plumber Exam Prep Study Guide (Bas… $59.99](https://passyourplumbingexam.com/minnesota-journeyman-plumber/study-guide/) · [**Study Guide and Online Course** 2026 Minnesota Journeyman Plumber Exam Prep Study Guide & On… $119.99](https://passyourplumbingexam.com/minnesota-journeyman-plumber/study-guide-course/) · [**Complete Book Package** Minnesota Journeyworker Plumber Book Package $195](https://passyourplumbingexam.com/minnesota-journeyman-plumber/book-package/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/minnesota-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
 

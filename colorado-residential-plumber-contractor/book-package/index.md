@@ -94,31 +94,6 @@ Sanitary drainage, venting, and water supply collectively account for 60% of the
 
 The Colorado Residential Plumber Contractor Book Package provides reference materials that help candidates explore these subjects and develop familiarity with residential plumbing requirements.
 
-## Open Book Test
-
-The Colorado Residential Plumber exam is an open-book examination. PSI supplies the designated International Plumbing Code and International Residential Code references at the testing center.
-
-**The books included in this package are intended for personal study and professional reference. Candidates use the reference materials supplied by the testing center rather than bringing their personal copies into the examination room.**
-
-Writing, highlighting, underlining, or adding indexes to the examination references is prohibited. Personal reference materials and formula sheets are not permitted during the test.
-
-Although the examination is open book, candidates should develop a solid understanding of plumbing principles before examination day. Efficient reference navigation is particularly important because candidates must complete the examination within the allotted time.
-
-The Colorado Residential Plumber Contractor Book Package allows you to practice working with the designated code publications before taking your licensing examination. Developing familiarity with chapter organization, technical terminology, definitions, and installation requirements can help improve your ability to locate information efficiently.
-
-Consider incorporating the following strategies into your examination preparation:
-
-- Become familiar with the contents and organization of both reference books.
-- Practice locating specific plumbing code requirements.
-- Review technical definitions and frequently used plumbing terminology.
-- Develop familiarity with code provisions and applicable exceptions.
-- Practice interpreting technical charts and sizing information.
-- Review plumbing calculations without relying on personal formula sheets.
-- Complete timed reference-navigation exercises.
-- Practice working with unmarked reference books.
-
-Consistent practice with the 2024 IPC and IRC can help candidates become more comfortable navigating technical references and applying plumbing requirements to examination questions.
-
 ## Colorado Residential Plumber Licensing Steps
 
 Obtaining a Colorado Residential Plumber license involves developing qualifying practical experience, passing the required examination, and completing the state licensing application process.
@@ -164,32 +139,6 @@ Studying both publications allows candidates to explore general plumbing require
 
 The Colorado Residential Plumber Contractor Book Package provides a convenient way to obtain both updated reference books in one purchase.
 
-## Test Information and Study Materials
-
-Effective Colorado Residential Plumber exam preparation begins with a structured understanding of the technical subjects covered by the examination. Candidates can use the included reference books to review individual plumbing systems before progressing to more complex installation scenarios.
-
-**Sanitary Drainage Systems:** Review drainage pipe sizing, drainage fixture units, cleanouts, pipe slopes, fittings, building drains, and sanitary drainage configurations. Understanding how wastewater moves through residential plumbing systems is an important part of technical examination preparation.
-
-**Venting Systems:** Study vent sizing, vent configurations, trap protection, and the relationship between drainage and venting systems. Become familiar with different venting arrangements and the conditions associated with their installation.
-
-**Water Supply Systems:** Review potable water distribution, pipe sizing, pressure considerations, backflow prevention, cross-connection protection, and residential water supply installation requirements.
-
-**Plumbing Fixtures and Equipment:** Develop familiarity with residential fixture installation requirements, fixture connections, clearances, and equipment-related plumbing provisions. Practice identifying relevant requirements for different residential installation scenarios.
-
-**General Plumbing Regulations:** Study general code provisions, plumbing materials, installation practices, technical definitions, and other requirements associated with residential plumbing systems.
-
-**Water Heaters:** Review water heater installation requirements, safety provisions, temperature and pressure relief considerations, discharge piping, and residential equipment connections.
-
-**Plumbing Traps:** Understand the purpose of plumbing traps, trap seals, trap installation requirements, and the relationship between traps and venting systems.
-
-**Residential Fire Sprinklers:** Become familiar with applicable residential fire sprinkler provisions and their relationship to residential water supply systems.
-
-**Plumbing Calculations:** Strengthen your understanding of basic plumbing mathematics, pipe measurements, slope calculations, fixture units, and sizing methods. Practice applying common formulas without depending on personal reference sheets.
-
-When studying with the Colorado Residential Plumber Contractor Book Package, begin by reviewing the contents and organization of each publication. Understanding where major technical subjects are located can make detailed code review more productive.
-
-Set aside regular study time, focus on challenging subjects, and practice locating technical information within a predetermined period. Combining consistent code review with practical plumbing experience can help you develop a stronger understanding of residential plumbing requirements.
-
 ## Benefits of Studying with Updated Plumbing Code Books
 
 Using updated plumbing code references is an important part of preparing for a professional licensing examination. The 2024 International Plumbing Code and International Residential Code provide technical information that supports both examination preparation and professional development.
@@ -206,40 +155,6 @@ The Colorado Residential Plumber Contractor Book Package offers several advantag
 - Allows candidates to establish a consistent independent study routine.
 
 Developing familiarity with professional plumbing publications can benefit individuals throughout their careers. These references can help strengthen technical understanding, improve familiarity with installation requirements, and support continued learning within the plumbing trade.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-At Pass Your Plumbing Exam, we understand that preparing for a professional plumbing licensing examination requires dedication, practical experience, and access to appropriate study materials. Our approach emphasizes organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and confidence-building study techniques.
-
-The Colorado Residential Plumber Contractor Book Package provides two updated code references that support your technical preparation and help you become more comfortable interpreting residential plumbing requirements.
-
-Pass Your Plumbing Exam encourages aspiring plumbing professionals to combine practical field experience with consistent technical study. Reviewing plumbing systems individually and practicing code navigation can help candidates identify subjects that require additional attention.
-
-Whether you are beginning your residential plumbing licensing journey or completing your final examination review, having the appropriate reference books provides a valuable foundation for your preparation.
-
-Our goal is to help aspiring licensed professionals approach their examinations with greater familiarity, technical knowledge, and confidence.
-
-**Order your Colorado Residential Plumber Contractor Book Package from Pass Your Plumbing Exam today and take the next step toward your Colorado residential plumbing licensing goals.**
-
-### What books are included in the Colorado Residential Plumber Contractor Book Package?
-
-The package includes the 2024 International Plumbing Code (IPC) and the 2024 International Residential Code (IRC). Both publications provide important technical reference information for Colorado Residential Plumber examination preparation.
-
-### Is the Colorado Residential Plumber exam open book?
-
-Yes. Candidates can consult the designated IPC and IRC references supplied by PSI during the examination.
-
-### Can I bring my own plumbing code books into the examination room?
-
-No. PSI provides the designated code references at the testing center. The books included in this package are intended for personal study, examination preparation, and professional reference.
-
-### How many questions are on the Colorado Residential Plumber exam?
-
-The examination contains 100 scored questions and may include up to 10 additional unscored questions used for examination development.
-
-### What is the passing score for the Colorado Residential Plumber exam?
-
-Candidates must correctly answer at least 70 of the 100 scored questions to achieve the required passing score of 70%.
 
 ## How long is the Colorado Residential Plumber examination?
 
@@ -276,13 +191,6 @@ Yes. Both publications serve as valuable professional references for reviewing p
 ### Why purchase the Colorado Residential Plumber Contractor Book Package from Pass Your Plumbing Exam?
 
 The package conveniently combines both updated examination reference books in one purchase. It provides a strong foundation for structured technical study, residential plumbing code review, reference navigation practice, and professional licensing examination preparation.
-
-## How does the Residential Plumber Contractor exam work?
-
-The Residential Plumber Contractor license comes from the Colorado State Plumbing Board (Division of Professions and Occupations). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Colorado State Plumbing Board licenses residential, journeyman and master plumbers statewide.
-- Some cities, such as Commerce City, also license plumbers with ICC exams.
 
 ## Other Residential Plumber Contractor options
 

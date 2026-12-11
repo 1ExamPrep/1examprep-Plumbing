@@ -50,13 +50,6 @@ Get one step closer to becoming a Michigan Journeyman Plumber with a prep course
 
 **Android and iOS Compatible - Complete the course on your phone, anytime or anywhere.**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the Michigan State Plumbing Board (LARA, Bureau of Construction Codes). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Michigan licenses plumbers through the State Plumbing Board in the Bureau of Construction Codes.
-- The 2026 Michigan journeyman packages are built on the 2024 International Plumbing Code.
-
 ## Other Journeyman Plumber options
 
 [**Exam Prep Study Guide** 2026 Michigan Journeyman Plumber Exam Prep Study Guide (Base… $59.99](https://passyourplumbingexam.com/michigan-journeyman-plumber/study-guide/) · [**Study Guide and Online Course** 2026 Michigan Journeyman Plumber Exam Prep Study Guide & Onl… $119.99](https://passyourplumbingexam.com/michigan-journeyman-plumber/study-guide-course/) · [**Complete Books, Tabs and Course** 2026 Michigan Journeyman Plumber Exam Complete Books, Tabs &… $354.99](https://passyourplumbingexam.com/michigan-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/michigan-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

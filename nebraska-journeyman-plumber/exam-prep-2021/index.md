@@ -43,13 +43,6 @@ The Exam Prep Package (2021 IPC) costs $175 and is written for the Journeyman Pl
 The Nebraska Journeyman Plumber Exam Prep Package by Pass Your Plumbing Exam is designed to prepare candidates for the Nebraska Journeyman Plumbing License examination administered under the authority of the Nebraska Department of Labor and the State Plumbing Board. This course aligns with the 2021 International Plumbing Code (IPC), focusing on plumbing system design, installation standards, venting, drainage, and potable water distribution. It includes reference to the required study materials and covers exam topics such as fuel gas systems, fixture requirements, and code interpretation. Pass Your Plumbing Exam provides access to practice exams and detailed code reviews that match the testing format used by PSI, the Nebraska-approved exam vendor, ensuring compliance with state licensing standards for journeyman plumbers seeking certification in residential and commercial plumbing applications.
 br>
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the city where you work. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Nebraska has no statewide plumber license; cities such as Omaha and Lincoln license plumbers.
-- The 2026 Nebraska journeyman packages are built on the 2024 International Plumbing Code.
-
 ## Other Journeyman Plumber options
 
 [**Exam Prep Study Guide** 2026 Nebraska Journeyman Plumber Exam Prep Study Guide (Base… $59.99](https://passyourplumbingexam.com/nebraska-journeyman-plumber/study-guide/) · [**Study Guide and Online Course** 2026 Nebraska Journeyman Plumber Exam Prep Study Guide & Onl… $119.99](https://passyourplumbingexam.com/nebraska-journeyman-plumber/study-guide-course/) · [**Complete Books, Tabs and Course** 2026 Nebraska Journeyman Plumber Exam Complete Books, Tabs &… $354.99](https://passyourplumbingexam.com/nebraska-journeyman-plumber/complete-books-tabs-course/) · [**Ultimate Exam Prep Package (2021 IPC)** Nebraska Journeyman Plumber Ultimate Exam Prep Package [2021… $325](https://passyourplumbingexam.com/nebraska-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/nebraska-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

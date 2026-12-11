@@ -52,93 +52,6 @@ The P1 exam is an open-book exam, which means candidates must know how to use th
 
 For Virginia candidates, this package supports preparation for the ICC Residential Plumbing Inspector exam while also building knowledge that applies to residential plumbing inspection responsibilities. Virginia code official certification requirements may involve state training, exam completion, application submission, and continuing education. This book package focuses on the technical reference needed for the ICC P1 exam and helps candidates prepare to study residential plumbing code requirements directly from the source.
 
-## Exam Details
-
-The ICC Residential Plumbing Inspector exam is identified by exam code **P1**. It is intended for candidates who inspect residential plumbing systems for compliance with the applicable residential code. The exam focuses on the plumbing provisions of the International Residential Code and measures the ability to apply code requirements to real inspection conditions.
-
-The ICC P1 Residential Plumbing Inspector exam is commonly presented as a multiple-choice exam with **60 questions** and a **2-hour time limit**. Because the exam is timed, candidates should prepare by practicing code lookup, reviewing important plumbing chapters, and learning how to move through the IRC efficiently. The exam requires more than general plumbing experience. Candidates need to answer based on the code language, not habit, local custom, or field preference.
-
-Major study areas include general plumbing requirements, fixtures, water heaters, water supply and distribution, sanitary drainage, vents, traps, cleanouts, materials, joints, connections, grades, pipe support, testing, and inspection procedures. Candidates should be prepared to interpret code requirements, apply tables, recognize minimum installation standards, and identify whether a described installation meets the IRC plumbing provisions.
-
-The **International Residential Code, 2021** contains the residential plumbing provisions needed for P1 exam preparation. Candidates should focus heavily on the plumbing chapters, while also understanding how definitions and administrative provisions affect inspection decisions. The IRC is organized to support residential construction inspection across building, mechanical, fuel gas, plumbing, energy, and related requirements, but P1 candidates should concentrate their study on plumbing-related requirements and the related code sections that affect plumbing inspections.
-
-Students should approach the P1 exam as a code-application test. Many questions require the candidate to decide where the answer is located, read the full requirement, check any exceptions or table notes, and select the most accurate response. Memorization can help with familiar topics, but the strongest preparation comes from knowing how to locate and apply the code under timed conditions.
-
-## Open Book Test
-
-The ICC Residential Plumbing Inspector P1 exam is an **open book test**. Candidates may use approved reference material during the exam, which makes code-book familiarity extremely important. Open book does not mean the exam is simple. Candidates still need to understand the organization of the IRC, know where key plumbing topics are found, and apply the code correctly within the time limit.
-
-Open-book preparation should include repeated practice using the International Residential Code. Candidates should become familiar with chapter organization, definitions, tables, exceptions, notes, and section headings. The goal is to reduce the time spent searching and increase the time spent applying the correct requirement.
-
-For the P1 exam, candidates should practice locating requirements for fixtures, water heaters, water supply piping, sanitary drainage systems, venting, traps, cleanouts, pipe sizing, pipe support, joints, materials, testing, and inspection. These topics appear throughout residential plumbing inspection work, and the exam expects candidates to apply the minimum code requirements accurately.
-
-A good study strategy is to work through the IRC by topic. For example, one study session may focus on water supply and distribution, another on sanitary drainage, another on venting, and another on water heaters. During each session, candidates should read the relevant sections, review tables, practice finding definitions, and complete timed lookup exercises. This builds confidence with the book and improves exam-day speed.
-
-Candidates should also pay close attention to the wording of exam questions. A question may ask for a minimum size, a required test, an approved material, a required location, a slope, a venting method, a trap requirement, or an inspection condition. Identifying the key phrase in the question helps point the candidate to the correct section of the IRC.
-
-## Licensing Steps
-
-Virginia code official certification is administered through the Virginia Department of Housing and Community Development and the Virginia Building Code Academy process. Candidates pursuing residential plumbing inspector certification should understand that passing the ICC P1 exam may be one part of a larger certification pathway. State requirements may also involve required academy training, application submission, employment-related rules, and continuing education obligations.
-
-A typical Virginia code official preparation path may include reviewing the current Virginia certification requirements, completing required Virginia Building Code Academy coursework, studying the appropriate ICC reference book, passing the required ICC examination, and submitting the certification application through the state process. Candidates should maintain copies of training records, exam results, and application documents as they move through the certification process.
-
-The ICC P1 exam supports the residential plumbing inspector knowledge area. Candidates should make sure the code edition they are studying matches the exam they plan to take. This package is based on the **2021 International Residential Code**. Using the correct edition is important because code language, tables, section numbers, exceptions, and technical requirements can change between code cycles.
-
-After exam preparation, candidates should continue building practical inspection knowledge. Residential plumbing inspectors may be responsible for checking rough-in plumbing, final plumbing, fixture installation, water heater installations, drainage and vent systems, water distribution piping, required tests, supports, protection from damage, and code-required clearances. Strong code-book knowledge helps inspectors make accurate decisions and communicate corrections clearly.
-
-## State Requirements
-
-Virginia uses a statewide code enforcement framework for building and trade inspection. Residential plumbing inspector candidates should understand how ICC model code knowledge, Virginia code adoption, Virginia amendments, local building department procedures, and state certification requirements work together. The ICC P1 exam tests residential plumbing inspector knowledge using the International Residential Code, while Virginia certification requirements are handled through the state certification process.
-
-Residential plumbing inspectors in Virginia may inspect plumbing work in one- and two-family dwellings and townhouses within the scope of the residential code. Inspection responsibilities may involve checking installed piping, fixture connections, water heaters, drainage and vent systems, water supply systems, testing, cleanouts, traps, supports, and protection of building components. The inspector must be able to identify noncompliant conditions and support corrections with accurate code references.
-
-Virginia candidates should also be prepared for the administrative side of code enforcement. Inspectors may work with permit records, inspection reports, correction notices, approved plans, contractors, homeowners, builders, and other building department staff. Technical knowledge is important, but clear documentation and consistent code application are also essential.
-
-This exam book package supports the technical study portion of the process by providing the 2021 International Residential Code reference needed for P1 exam preparation. Candidates should also follow current Virginia DHCD and Virginia Building Code Academy instructions for training, exam documentation, application procedures, and certification maintenance.
-
-### Reference Books
-
-- **International Residential Code, 2021**
-This reference supports study for residential plumbing inspection topics, including fixtures, water heaters, water supply and distribution, sanitary drainage, vents, traps, cleanouts, pipe materials, joints, supports, testing, and related residential plumbing requirements.
-
-## Test Information and Study Materials
-
-The best way to prepare for the ICC P1 Residential Plumbing Inspector exam is to study directly from the International Residential Code while practicing code lookup under timed conditions. Candidates should begin by learning the layout of the book. Review the table of contents, plumbing chapter titles, definitions, major tables, exceptions, and section headings. Knowing where information is located helps reduce stress and saves time during the exam.
-
-Fixtures are an important study area. Candidates should understand requirements related to fixture installation, fixture fittings, minimum required fixtures, clearances, approved materials, connections, and inspection considerations. Fixture questions may require candidates to identify proper installation requirements or determine whether a described condition meets the code.
-
-Water heaters are another major topic. Candidates should review provisions related to installation, location, access, safety devices, temperature and pressure relief, discharge piping, protection, and related inspection requirements. Water heater questions often require careful reading because small details in the question can affect the correct answer.
-
-Water supply and distribution should be studied carefully. Candidates should become familiar with pipe materials, sizing concepts, pressure requirements, protection from contamination, valves, supports, joints, and installation requirements. Inspection questions may involve determining whether a water distribution system is properly installed, protected, tested, or supported.
-
-Sanitary drainage is a core P1 topic. Candidates should review drainage pipe sizing, slope, cleanouts, fixture connections, fittings, materials, joints, and installation rules. Drainage questions may require table use or careful application of minimum slope and sizing requirements. Students should practice reading tables and checking notes because drainage provisions often depend on exact conditions.
-
-Venting is one of the most important areas for residential plumbing inspector preparation. Candidates should review vent types, vent sizing, vent connections, vent termination, wet venting, common venting concepts, and minimum installation requirements. Venting questions can be challenging because candidates must understand both the purpose of the vent and the code rules that govern its installation.
-
-## Test Information and Study Materials (continued)
-
-Traps and cleanouts should also be reviewed in detail. Candidates should understand trap requirements, trap seals, prohibited traps, cleanout access, cleanout locations, and inspection expectations. These topics frequently appear in residential plumbing inspection because they affect system function, maintenance access, and health protection.
-
-Materials, joints, connections, grades, pipe support, and testing are also important. Candidates should know how to locate approved materials, determine proper joining methods, check support spacing, review required tests, and identify installation conditions that may damage building components or compromise system performance.
-
-A strong study plan should include topic review, code reading, lookup drills, and timed practice. Candidates should avoid relying only on field experience. Field experience is valuable, but the exam is based on the code. The correct answer is the one supported by the International Residential Code, even when common jobsite practices vary.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam supports students by helping them approach technical code exams with structure and purpose. The ICC P1 Residential Plumbing Inspector exam requires candidates to understand residential plumbing topics and use the code book effectively. A strong preparation plan helps students move from general familiarity to practical exam readiness.
-
-For the P1 exam, Pass Your Plumbing Exam encourages focused review of the areas that matter most for residential plumbing inspection. This includes fixtures, water heaters, water supply and distribution, sanitary drainage, vents, traps, cleanouts, materials, joints, pipe support, testing, and inspection procedures. Studying by topic helps candidates understand the code in a practical way instead of feeling overwhelmed by the size of the book.
-
-Reference navigation is one of the most important skills for an open-book exam. Pass Your Plumbing Exam helps students understand the value of working directly from the International Residential Code, using the table of contents, chapter organization, definitions, tables, and section headings to find answers efficiently. The more candidates practice with the book, the more confident they become under exam conditions.
-
-Pass Your Plumbing Exam also supports confidence-building study habits. Candidates benefit from repeated practice, organized review, and a clear exam-day strategy. Instead of searching randomly, students can learn to identify the topic of a question, move to the correct chapter, read the applicable section, and answer based on the code language.
-
-Pass Your Plumbing Exam does not guarantee passing, certification approval, licensing approval, employment, or any specific outcome. The goal is to help students prepare seriously with the right reference, a practical study structure, and stronger confidence using the code book required for the ICC P1 Residential Plumbing Inspector exam.
-
-### What book is included in the Virginia Residential Plumbing Inspector P1 Exam Book Package?
-
-This package includes the **International Residential Code, 2021**. This is the primary reference used to study residential plumbing inspection topics for the ICC P1 exam.
-
 ## Is the ICC P1 Residential Plumbing Inspector exam open book?
 
 Yes. The ICC P1 Residential Plumbing Inspector exam is an open book test. Candidates should practice using the International Residential Code during timed study sessions so they can locate requirements efficiently during the exam.
@@ -170,13 +83,6 @@ Field experience can be helpful, but candidates should still study directly from
 ### Does this book package guarantee that I will pass the exam?
 
 No. This package provides the code reference needed for exam preparation. Exam results depend on the candidate’s study time, code understanding, reference navigation, practice, and ability to apply the IRC during the test.
-
-## How does the Residential Plumbing Inspector (ICC P1) exam work?
-
-The Residential Plumbing Inspector (ICC P1) license comes from the Virginia Board for Contractors (DPOR). PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Virginia licenses journeyman, master and residential plumbing tradesmen through DPOR; PSI gives the exams.
-- Virginia also certifies plumbing inspectors and plans examiners using ICC P1, P2 and P3 exams.
 
 ## Other Residential Plumbing Inspector (ICC P1) options
 

@@ -71,91 +71,6 @@ The rental cost is **$1,045**, plus a **$250 refundable book deposit**, for a to
 
 **Order Processing:** Please allow up to **15 business days** for Ultimate book package orders.
 
-## Exam Details
-
-The Oklahoma Residential Journeyman Plumbing and Natural Gas examination evaluates knowledge of residential plumbing installations, fuel gas systems, piping, trade calculations, and construction safety.
-
-The **Oklahoma Construction Industries Board** administers plumbing licensing, while **PSI** provides the examination.
-
-- **Exam Name:** Oklahoma Residential Journeyman Plumbing and Natural Gas
-- **Licensing Authority:** Oklahoma Construction Industries Board
-- **Testing Provider:** PSI
-- **Number of Scored Questions:** 85
-- **Time Allowed:** 180 minutes
-- **Passing Score:** 75%
-- **Minimum Correct Answers:** 64
-- **Examination Format:** Open book
-
-The examination covers ten major technical categories:
-
-- **General Plumbing Knowledge and Regulations:** 10 questions.
-- **Piping, Valves, and Control Valves:** 8 questions.
-- **Fixtures and Equipment:** 8 questions.
-- **Water Supply:** 10 questions.
-- **Drains and Sewers:** 10 questions.
-- **Vents:** 13 questions.
-- **Traps, Interceptors, Indirect, and Special Waste:** 5 questions.
-- **Isometric Analysis:** 7 questions.
-- **Fuel Gas:** 10 questions.
-- **Safety:** 4 questions.
-
-Venting is the largest individual examination category. General plumbing knowledge, water supply, drains and sewers, and fuel gas also represent important portions of the test.
-
-Candidates should understand how residential plumbing systems operate, recognize common installation requirements, and practice interpreting plumbing diagrams, mathematical formulas, and technical code tables.
-
-With 180 minutes available for 85 scored questions, candidates have approximately two minutes and seven seconds per question. Familiarity with technical references and regular examination preparation can help support efficient time management.
-
-## Open Book Test
-
-The Oklahoma Residential Journeyman Plumbing and Natural Gas examination is an **open-book test**. Candidates may consult approved examination references according to PSI testing requirements.
-
-Open-book examinations require both technical understanding and effective reference navigation. Candidates must recognize the subject being tested, locate the appropriate information, and interpret applicable requirements within the examination time limit.
-
-The International Residential Code addresses residential plumbing and fuel gas systems, including water distribution, sanitary drainage, venting, fixtures, piping materials, and natural gas installations.
-
-Mathematics for Plumbers and Pipefitters supports preparation involving measurements, geometry, pipe offsets, and practical plumbing calculations. OSHA construction regulations provide important information involving workplace safety requirements.
-
-Oklahoma adopted the 2024 International Residential Code with state amendments effective September 14, 2026. The Oklahoma Construction Industries Board established an examination transition period from **September 14 through December 14, 2026**.
-
-During this transition period, candidates taking affected examinations may test using either the previously adopted or newly adopted code. Beginning **December 15, 2026**, affected examinations are based exclusively on the newly adopted codes.
-
-Approved examination references may be highlighted, underlined, and indexed according to PSI rules. Permanent reference tabs are permitted, while temporary removable tabs and unauthorized additional papers are not allowed.
-
-The three rental books in this Ultimate Package are highlighted and tabbed to support preparation. Regular practice locating information in these references helps candidates develop familiarity with important sections and technical terminology.
-
-## Licensing Steps
-
-Oklahoma Residential Plumbing and Natural Gas Journeyman licensing is administered by the Oklahoma Construction Industries Board. The Ultimate Package includes Application Service to support candidates with the administrative process of pursuing their license.
-
-1. **Gain Qualifying Plumbing Experience:** Develop practical trade knowledge through apprenticeship training or another recognized qualification pathway.
-2. **Review Journeyman Requirements:** Understand the applicable age, experience, education, and documentation requirements.
-3. **Prepare for the Examination:** Study residential plumbing systems, natural gas piping, construction mathematics, and workplace safety.
-4. **Review Examination References:** Become familiar with the International Residential Code, OSHA regulations, and Mathematics for Plumbers and Pipefitters.
-5. **Complete the Licensing Application:** Use the included Application Service for assistance with the applicable application process.
-6. **Receive Examination Authorization:** Complete the Construction Industries Board's eligibility review.
-7. **Schedule the Examination:** Arrange testing through PSI after receiving authorization.
-8. **Complete Licensing Requirements:** Pass the examination and satisfy the remaining requirements associated with residential journeyman licensure.
-
-Oklahoma plumbing journeyman applicants must satisfy the applicable qualifying plumbing experience requirements. Approved educational programs and recognized training pathways may contribute toward eligibility under state regulations.
-
-Coordinating application preparation with technical study helps candidates approach the licensing process in an organized manner.
-
-## State Requirements
-
-Residential plumbing and natural gas work in Oklahoma is regulated under the state's plumbing licensing laws and administrative regulations. The Oklahoma Construction Industries Board oversees licensing qualifications and related professional requirements.
-
-Residential plumbing work involves installation, maintenance, repair, and alteration of plumbing systems within the scope of the applicable journeyman license.
-
-Important technical responsibilities include water distribution, sanitary drainage, venting, plumbing fixtures, piping materials, fuel gas systems, and appropriate installation methods.
-
-The International Residential Code provides technical requirements for qualifying residential buildings, including one- and two-family dwellings and townhouses within its scope.
-
-Oklahoma applies state amendments to its adopted construction codes. Familiarity with the relevant code requirements supports professional understanding of residential plumbing installations.
-
-Journeyman licensing differs from contractor licensing. A residential journeyman performs authorized plumbing work within Oklahoma's licensing framework, while independently operating a plumbing contracting business requires the appropriate contractor authorization.
-
-Construction safety is another important professional responsibility. Plumbing professionals may encounter excavation hazards, ladders, power tools, equipment, and other workplace conditions covered by OSHA construction safety regulations.
-
 ## Reference Books
 
 The Oklahoma Residential Plumbing and Natural Gas Journeyman Ultimate Exam Prep Rental Package includes three highlighted and tabbed rental references:
@@ -185,74 +100,6 @@ The Ultimate Package combines technical reference materials, course access, and 
 **Convenient Rental Format:** Renting provides access to the three listed study references without requiring permanent ownership.
 
 **Refundable Deposit:** The $250 deposit is refundable when the rental books are returned in similar condition within one year of receipt.
-
-## Test Information and Study Materials
-
-Effective Oklahoma Residential Plumbing and Natural Gas Journeyman examination preparation combines technical review, reference navigation, mathematical practice, and familiarity with residential installations.
-
-**General Plumbing Knowledge:** Review common plumbing terminology, code definitions, materials, installation principles, and testing procedures.
-
-**Water Supply Systems:** Study residential water distribution, piping, valves, pressure, sizing concepts, and fixture connections.
-
-**Sanitary Drainage:** Review drainage piping, slopes, fixture units, cleanouts, building drains, and residential sewer connections.
-
-**Venting Systems:** Study vent piping, vent sizing, connections, installation methods, and the relationship between venting and drainage operation.
-
-**Plumbing Fixtures:** Review residential sinks, toilets, lavatories, bathtubs, showers, water heaters, and related installation requirements.
-
-**Natural Gas Piping:** Study piping materials, sizing tables, shutoff valves, regulators, appliance connections, and system testing.
-
-**Trade Mathematics:** Practice measurements, fractions, decimals, conversions, pipe offsets, area, volume, and geometry.
-
-**Isometric Analysis:** Develop familiarity with reading plumbing drawings, identifying pipe connections, and interpreting system layouts.
-
-**Construction Safety:** Review OSHA standards relating to excavation, protective equipment, ladders, fall protection, and workplace hazards.
-
-**Reference Navigation:** Practice locating information through highlighted passages, tabs, code indexes, technical tables, and diagrams.
-
-**Course-Based Study:** Use the included 1 year of course access to organize regular preparation sessions and reinforce important concepts.
-
-Consistent review helps candidates connect technical knowledge with practical plumbing applications while developing greater familiarity with examination references.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-At **Pass Your Plumbing Exam**, we understand that preparing for a plumbing licensing examination requires technical understanding, organized study resources, and consistent preparation.
-
-The Oklahoma Residential Plumbing and Natural Gas Journeyman Ultimate Exam Prep Rental Package combines highlighted and tabbed rental books, 1 year of course access, and Application Service to support candidates pursuing their professional licensing goals.
-
-Our preparation approach emphasizes:
-
-- **Organized Study Resources:** Three highlighted and tabbed rental references prepared for focused technical review.
-- **Trade-Focused Preparation:** Study involving residential water supply, drainage, venting, fixtures, and natural gas piping.
-- **Residential Code Familiarity:** Review using the International Residential Code, 2024.
-- **Mathematics Practice:** Strengthening calculation skills used in plumbing and pipefitting.
-- **Construction Safety Knowledge:** Review of OSHA construction safety requirements.
-- **Course Access:** 1 year of course access for ongoing examination preparation.
-- **Application Service:** Assistance with the Oklahoma residential journeyman licensing application process.
-- **Reference Navigation:** Practice finding information through highlighted sections, tabs, indexes, and tables.
-- **Confidence-Building Preparation:** Encouraging consistent study habits and stronger understanding of technical subjects.
-
-Pass Your Plumbing Exam supports plumbing professionals with practical study materials and preparation resources designed to help organize the journey toward Oklahoma residential journeyman licensing.
-
-### What Is Included in the Oklahoma Residential Plumbing and Natural Gas Journeyman Ultimate Package?
-
-The package includes three highlighted and tabbed rental books, 1 year of course access, and Application Service.
-
-### How Much Does the Ultimate Exam Prep Rental Package Cost?
-
-The rental cost is **$1,045**, plus a **$250 refundable deposit**, for a total initial payment of **$1,295**.
-
-### Is the $250 Book Deposit Refundable?
-
-Yes. The $250 deposit is refundable if the rental books are returned in similar condition within **1 year from the date they are received**.
-
-### Are All Three Rental Books Highlighted and Tabbed?
-
-Yes. All three books are highlighted and tabbed to support organized study and efficient reference navigation.
-
-### How Long Does It Take to Process Ultimate Book Package Orders?
-
-Please allow up to **15 business days** for Ultimate book package orders.
 
 ## Is the Oklahoma Residential Journeyman Plumbing and Natural Gas Examination Open Book?
 
@@ -285,13 +132,6 @@ No. The package provides examination preparation resources and Application Servi
 **Deposit Return Period:** Within 1 year from the date the rental books are received, in similar condition.
 
 **Order Processing:** Please allow up to 15 business days for Ultimate book package orders.
-
-## How does the Residential Plumbing and Natural Gas Journeyman exam work?
-
-The Residential Plumbing and Natural Gas Journeyman license comes from the Oklahoma Construction Industries Board (CIB). PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Oklahoma Construction Industries Board licenses plumbing and natural gas contractors and journeymen, including residential classes.
-- PSI gives the Oklahoma plumbing exams, and contractors also take a plumbing business and law exam.
 
 ## Other Residential Plumbing and Natural Gas Journeyman options
 

@@ -131,12 +131,6 @@ With the right tools, passing your exam isn’t about luck—it’s about prepar
 This complete package gives you the **knowledge, strategy, and confidence** to walk into your exam ready to succeed.
 👉 **Get started today and take the next step toward earning your Oklahoma Journeyman Plumber License.**
 
-## How does the Journeyman Plumber exam work?
-The Journeyman Plumber license comes from the Oklahoma Construction Industries Board (CIB). PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-    - The Oklahoma Construction Industries Board licenses plumbing and natural gas contractors and journeymen, including residential classes.
-    - PSI gives the Oklahoma plumbing exams, and contractors also take a plumbing business and law exam.
-
 ## Other Journeyman Plumber options
 [**Exam Prep Study Guide** 2026 Oklahoma Journeyman Plumber Exam Prep Study Guide (Base… $59.99](https://passyourplumbingexam.com/oklahoma-journeyman-plumber/study-guide/) · [**Study Guide and Online Course** 2026 Oklahoma Journeyman Plumber Exam Prep Study Guide & Onl… $119.99](https://passyourplumbingexam.com/oklahoma-journeyman-plumber/study-guide-course/) · [**Exam Prep Package (2021 IPC)** Oklahoma Journeyman Plumber Exam Prep Package [2021 IPC] $175](https://passyourplumbingexam.com/oklahoma-journeyman-plumber/exam-prep-2021/) · [**Ultimate Exam Prep Package (2021 IPC)** Oklahoma Journeyman Plumber Ultimate Exam Prep Package [2021… $325](https://passyourplumbingexam.com/oklahoma-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/oklahoma-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
 

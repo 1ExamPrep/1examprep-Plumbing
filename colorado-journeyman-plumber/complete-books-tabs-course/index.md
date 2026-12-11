@@ -115,12 +115,6 @@ Passing your exam isn’t about luck—it’s about preparation.
 This complete package gives you the **knowledge, strategy, and confidence** to walk into your exam ready to succeed.
 👉 **Get started today and take the next step toward becoming a licensed Colorado Journeyman Plumber.**
 
-## How does the Journeyman Plumber exam work?
-The Journeyman Plumber license comes from the Colorado State Plumbing Board (Division of Professions and Occupations). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-    - The Colorado State Plumbing Board licenses residential, journeyman and master plumbers statewide.
-    - Some cities, such as Commerce City, also license plumbers with ICC exams.
-
 ## Other Journeyman Plumber options
 [**Exam Prep Study Guide** 2026 Colorado Journeyman Plumber Exam Prep Study Guide (Base… $59.99](https://passyourplumbingexam.com/colorado-journeyman-plumber/study-guide/) · [**Study Guide and Online Course** 2026 Colorado Journeyman Plumber Exam Prep Study Guide & Onl… $119.99](https://passyourplumbingexam.com/colorado-journeyman-plumber/study-guide-course/) · [**Complete Book Package** Colorado Journeyworker Plumber Book Package $395](https://passyourplumbingexam.com/colorado-journeyman-plumber/book-package/) · [**Exam Prep Package (2021 IPC)** Colorado Journeyman Plumber Exam Prep Package [2021 IPC] $175](https://passyourplumbingexam.com/colorado-journeyman-plumber/exam-prep-2021/) · [**Ultimate Exam Prep Package (2021 IPC)** Colorado Journeyman Plumber Ultimate Exam Prep Package [2021… $325](https://passyourplumbingexam.com/colorado-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/colorado-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
 

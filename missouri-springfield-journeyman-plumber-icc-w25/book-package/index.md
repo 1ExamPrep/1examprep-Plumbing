@@ -50,106 +50,6 @@ This package is built for apprentices moving up, experienced plumbers formalizin
 - **International Plumbing Code (IPC), 2018**
 The required code book reference for the Springfield, Missouri ICC W25 Journeyman Plumber exam.
 
-## Exam Details
-
-The Springfield, Missouri Journeyman Plumber exam is administered through the International Code Council (ICC) contractor/trades testing program, with testing delivered at Pearson VUE test centers. The W25 Missouri (Springfield) Journeyman Plumber exam is a **70-question**, multiple-choice exam with a **3-hour time limit**. The listed reference for this exam is the **2018 International Plumbing Code**.
-
-To stay on pace, treat the exam like a job-site call: read carefully, identify what the question is really asking, and go straight to the code section that controls the answer. Many candidates lose time by searching broadly. Strong candidates use the IPC structure—definitions, scoping language, tables, and exceptions—to confirm the correct choice quickly.
-
-**Major content areas** for the W25 Journeyman Plumber exam are weighted toward practical code use. Expect your study time to pay off most when you focus on:
-
-- **Administration / General Regulations (40%)** – installation requirements, definitions/terms, testing, and materials
-- **Plumbing Fixtures (17%)** – including water heaters, water closets and urinals, and specialty fixtures
-- **Water Supply and Distribution (14%)** – distribution/piping, pressure, and potable water protection
-- **Sanitary Drainage (13%)** – building drainage, sumps/ejectors, indirect and special waste systems
-- **Plumbing Vent Requirements (7%)** – vent connections/grades and vent terminals
-- **Traps, Interceptors, and Separators (7%)** – installation and application requirements
-- **Storm Drainage (2%)**
-
-That breakdown is useful for planning your prep: hit the bigger sections first, then tighten up your accuracy on the smaller categories. A smart approach is to study by “navigation sets”—learn how the IPC organizes each system, then practice finding answers until it becomes routine.
-
-## Open Book Test
-
-The Springfield, Missouri W25 Journeyman Plumber exam is an **open book** exam. Open book doesn’t mean easy—it means the exam rewards candidates who can **locate code answers efficiently**. The clock moves fast, and you won’t have time to look up everything. The goal is to be familiar enough with the IPC that you can confirm details quickly while relying on your baseline trade knowledge for straightforward items.
-
-To prepare for an open book code exam, build these habits early:
-
-- **Learn the IPC layout** (chapter themes, where key systems live, how definitions and exceptions work).
-- **Practice with realistic timing** so you can answer and move on without second-guessing.
-- **Use the index strategically**—then confirm by reading the controlling section language.
-- **Watch for exceptions and table notes**, which often separate a correct answer from a close distractor.
-
-## Licensing Steps
-
-For Springfield, Missouri contractor/trades testing, the licensing process begins with the local jurisdiction. Before you can schedule the ICC/Pearson VUE examination, you must submit a license application to the local licensing agency (Building Development Services). After you receive approval/notification from the licensing agency, you may apply for and schedule your exam.
-
-Once approved, you schedule your exam through Pearson VUE under the ICC contractor/trades program. After you test, electronic exam results are typically available immediately upon completion at the test center. If you do not pass, ICC policy requires waiting **10 days** before retaking a failed exam—use that window to tighten up code navigation and the sections where you lost time.
-
-If you have questions about which exam you need for your role or certification level, the local jurisdiction is the final authority on which exam(s) apply to your situation. Your best move is to confirm your trade category and required exam code (W25_MO_S) before scheduling.
-
-## State Requirements
-
-Plumbing licensing and trade certification requirements can be jurisdiction-specific. For the Springfield, Missouri ICC contractor/trades process, candidates are directed to work with:
-
-- **Building Development Services**
-840 Boonville Avenue, PO Box 8368, Springfield, MO 65801
-Phone: (877) 775-9400
-
-This is the point of contact for the local application/approval step required prior to scheduling the ICC exam. If your employment, scope of work, or project types require a specific credential level, confirm that with the jurisdiction before testing so your exam results apply correctly to your trade certification path.
-
-### Reference Books
-
-- **International Plumbing Code, 2018**
-The core reference for the Springfield, Missouri W25 Journeyman Plumber exam. Use it to study code intent, locate requirements quickly, and build repeatable navigation habits for fixtures, drainage, vents, water supply, and general regulations.
-
-## Test Information and Study Materials
-
-The exam is multiple-choice and designed to measure how well you apply code concepts—not just whether you can memorize a rule. The most effective study strategy is to combine **code reading** with **targeted practice**:
-
-- **Start with the big-weight sections**: Administration/General Regulations and Plumbing Fixtures. Build comfort with common terms, installation requirements, and where the IPC places key requirements.
-- **Create a navigation routine**: When you miss a question in practice, don’t just note the right answer—write down the exact IPC section and what clue in the question should have sent you there.
-- **Practice “two-step confirmation”**: (1) locate the likely section quickly, then (2) confirm by reading the controlling sentence, exception, or table note.
-- **Train your timing**: The exam is 70 questions in 3 hours. Practice answering with a steady pace, leaving time to review flagged questions at the end.
-
-When you study the IPC, focus on how code writers communicate requirements. Words like “shall,” “shall not,” “exception,” “where,” “listed,” and “approved” matter. Getting comfortable with that language helps you avoid common multiple-choice traps that feel right in the field but don’t match the written code requirement.
-
-If you’re returning to test after time in the trade, this book package helps you shift gears from “how we do it on the job” to “how the code requires it.” That difference is exactly what most ICC-style questions are designed to measure.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Preparing for a code-based licensing exam is different than preparing for a hands-on day at work. You already know the trade—now you need a structured way to prove it in a timed, code-referenced format. That’s where Pass Your Plumbing Exam supports your path.
-
-Pass Your Plumbing Exam helps you turn the IPC into a tool you can use under pressure. Instead of reading cover-to-cover and hoping it sticks, you build a practical study rhythm: focus on the content areas that matter most, practice finding answers quickly, and reinforce what the exam is actually testing—code comprehension and navigation.
-
-With trade-focused guidance and practice-oriented preparation habits, you can study smarter:
-
-- **Organized study guidance** that keeps your time focused on the sections most likely to impact your score.
-- **Code navigation habits** so you can locate requirements efficiently during an open book exam.
-- **Practice-driven preparation** that builds confidence through repetition, timing, and targeted review.
-- **Realistic exam mindset**—learning how to read questions carefully, confirm answers in the code, and avoid time traps.
-
-The result is a more confident, more efficient test-day approach—built on the same reference you’ll be allowed to use during the exam.
-
-### FAQ: Is this the correct book for the Missouri Springfield Journeyman Plumber (W25_MO_S) exam?
-
-Yes. The W25 Missouri (Springfield) Journeyman Plumber exam uses the **2018 International Plumbing Code (IPC)** as its listed reference.
-
-### FAQ: Is the Springfield W25 Journeyman Plumber exam open book or closed book?
-
-The Springfield, Missouri W25 Journeyman Plumber exam is an **open book** exam.
-
-### FAQ: How many questions are on the W25 Missouri (Springfield) Journeyman Plumber exam?
-
-The exam contains **70 multiple-choice questions**.
-
-### FAQ: How long do I have to complete the exam?
-
-The time limit for the W25 Missouri (Springfield) Journeyman Plumber exam is **3 hours**.
-
-### FAQ: Who administers the exam?
-
-The exam is part of the ICC contractor/trades program and is delivered at **Pearson VUE** test centers.
-
 ## FAQ: Do I apply with ICC first or with the City of Springfield first?
 
 For Springfield contractor/trades testing, you begin by submitting a license application to the local licensing agency (Building Development Services). After you receive approval, you can schedule the exam.
@@ -173,13 +73,6 @@ This listing is a **book package** centered on the **2018 International Plumbing
 ### FAQ: Can I highlight or tab my code book?
 
 Many candidates prepare for open book code exams by organizing their reference for faster navigation. Always follow the current exam-day rules for what is permitted in the testing room.
-
-## How does the Springfield Journeyman Plumber (ICC W25) exam work?
-
-The Springfield Journeyman Plumber (ICC W25) license comes from the city or county where you work. ICC gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Missouri has no statewide plumber license; cities such as Springfield and Kansas City license plumbers.
-- Springfield and Kansas City use ICC exams written for their codes.
 
 ## Other Springfield Journeyman Plumber (ICC W25) options
 

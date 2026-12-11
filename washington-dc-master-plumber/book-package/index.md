@@ -49,74 +49,6 @@ The **2012 International Plumbing Code** covers essential requirements for plumb
 
 Because the Washington DC Master Plumber test is open book, candidates should develop strong reference-navigation skills before test day. Knowing how the International Plumbing Code is organized can help candidates move efficiently between chapters, tables, definitions, sizing requirements, and installation provisions during the timed examination.
 
-## Exam Details
-
-The current **Washington DC Master Plumber examination** is identified by PSI as examination **303 Washington DC Master Plumber**.
-
-The examination contains **100 multiple-choice questions** and provides candidates with a **4-hour time limit**.
-
-The current examination content outline is:
-
-- **Plumbing Fixtures and Terminology – 7%**
-- **Plumbing Fundamentals – 13%**
-- **Traps, Cleanouts, and Interceptors – 7%**
-- **Special Requirements – 3%**
-- **Drainage Requirements – 19%**
-- **Vent Requirements – 17%**
-- **Water Distribution – 11%**
-- **Plan and Analysis – 23%Plan and Analysis** is the largest portion of the examination at 23%. Drainage Requirements account for 19%, while Vent Requirements represent another 17%. Together, those three categories make up 59% of the published examination outline.
-
-Plumbing Fundamentals account for 13%, and Water Distribution represents 11%. Candidates should therefore prepare for both code-navigation questions and plumbing calculations involving sizing, fixture units, drainage systems, water supply, venting, and plan interpretation.
-
-The four-hour testing period provides an average of approximately **2.4 minutes per question**. Candidates who are comfortable navigating the 2012 International Plumbing Code can use more of that time to analyze plans, perform calculations, and work through multi-step plumbing questions.
-
-## Open Book Test
-
-The Washington DC Master Plumber examination is an **open book test**.
-
-PSI currently identifies the **2012 International Plumbing Code** as the approved reference for the Washington DC Master Plumber examination. Candidates preparing specifically for this examination should study from the 2012 edition because code-based questions are tied to the edition listed in the current examination reference information.
-
-An open-book exam still requires a strong working knowledge of the code. Candidates should know where to locate definitions, general regulations, plumbing fixtures, water-supply provisions, sanitary drainage requirements, venting rules, traps, interceptors, storm drainage provisions, and referenced tables.
-
-Rather than trying to look up every question from the beginning, candidates should practice recognizing which chapter or subject area is likely to contain the answer. For example, a drainage-sizing question should immediately direct attention toward the drainage provisions and applicable tables, while a vent-sizing or vent-location problem should direct the candidate toward the venting chapter.
-
-Reference materials are subject to PSI examination-center rules and inspection. Candidates should prepare their book before test day in accordance with current testing requirements and become comfortable navigating it under timed conditions.
-
-## Licensing Steps
-
-The **District of Columbia Board of Industrial Trades** regulates plumbers and gasfitters in Washington DC. Candidates pursuing Master Plumber licensure through examination must satisfy the applicable experience and documentation requirements before completing the licensing process.
-
-1. **Confirm the Master Plumber license category.** Washington DC offers plumbing, gasfitting, and combined plumbing/gasfitting credentials. Candidates seeking the standard Master Plumber credential should prepare for the Master Plumber examination rather than the Master Plumber with Gas examination.
-2. **Complete the required qualifying experience.** The current examination pathway for a Master Plumber requires substantial documented plumbing experience.
-3. **Gather employment documentation.** Applicants using the examination pathway must provide tax records and employment verification letters documenting qualifying work experience.
-4. **Have employment verification completed appropriately.** The District instructs applicants to submit employment verification signed by the master supervising the qualifying experience. The documentation should describe the length of employment and the plumbing experience performed.
-5. **Prepare the general application materials.** Current Board application requirements include a passport-style photograph, government-issued identification, and payment information for applicable licensing charges.
-6. **Submit the Washington DC licensing application.** Complete the applicable plumbing license application through the District's occupational and professional licensing system.
-7. **Complete the examination process.** Washington DC trade examinations are administered through PSI.
-8. **Prepare with the approved code book.** Study the 2012 International Plumbing Code according to the official Master Plumber examination outline.
-9. **Take the Master Plumber examination.** The current exam contains 100 multiple-choice questions and allows four hours.
-10. **Complete the remaining licensing requirements.** Follow the Board of Industrial Trades instructions for completing the Master Plumber licensing process after satisfying the examination and documentation requirements.
-
-## State Requirements
-
-Washington DC is a federal district rather than a state, but plumbing licenses are regulated locally through the **District of Columbia Board of Industrial Trades**.
-
-For the **Master Plumber examination pathway**, current District application instructions identify an experience requirement of **8 years, or 16,000 hours, of qualifying work experience**.
-
-Candidates pursuing the license through examination must provide supporting documentation that includes **tax records and an employment verification letter**. The employment verification letter should be signed by the master and detail the length and nature of the qualifying plumbing experience.
-
-The District's current application information also identifies a certificate of completion and employment verification among the documentation used for plumbing and gasfitting applications, depending on the licensing pathway.
-
-Washington DC licenses plumbing and gasfitting separately as well as through combined license categories. Candidates should select the examination that corresponds to the credential they intend to obtain. The **Master Plumber** exam is different from the **Master Plumber with Gas** exam. The latter includes gas questions and uses both the International Plumbing Code and International Fuel Gas Code.
-
-Plumbing and gasfitting licenses in the District currently expire on **March 31 of even-numbered years**. Renewal is handled separately from the initial examination and licensing process.
-
-A Master Plumber license should also be distinguished from a **Plumbing Contractor license**. The individual master credential and the contracting business credential serve different purposes. Washington DC trade contractors must meet separate business and contractor requirements.
-
-Current District contractor requirements include proof of business registration or a certificate of good standing, a designated DC-licensed master tradesperson, and the applicable plumbing and gasfitting contractor bond.
-
-Candidates who intend to use their Master Plumber credential as part of a contracting business should therefore plan for both the individual trade-license requirements and the separate business licensing requirements that apply to the company.
-
 ## Reference Books
 
 - **2012 International Plumbing Code**
@@ -128,84 +60,6 @@ The official reference identified for the current Washington DC Master Plumber e
 The 2012 International Plumbing Code is listed by PSI as the approved reference for the current Washington DC Master Plumber examination.
 
 The standard Washington DC Master Plumber examination does not list the International Fuel Gas Code as an approved reference. Candidates seeking the combined **Master Plumber with Gas** credential take a different examination that includes gas content and an additional fuel-gas reference.
-
-## Test Information and Study Materials
-
-**Plumbing Fixtures and Terminology** account for 7% of the exam. Candidates should understand plumbing terminology, fixture classifications, fixture requirements, installation clearances, fixture connections, and the code provisions governing common plumbing fixtures.
-
-Definitions are important because a code question may depend on the precise meaning of a term. Candidates should become familiar with terminology used throughout the International Plumbing Code instead of relying only on everyday trade usage.
-
-**Plumbing Fundamentals** represent 13%. This section can involve general plumbing principles, system operation, code fundamentals, materials, calculations, and the relationship between different components of a plumbing system.
-
-Candidates should understand how water-supply, drainage, venting, fixture, and trap requirements work together. Master-level questions can involve more than one code concept, making it useful to practice problems that require several steps.
-
-**Traps, Cleanouts, and Interceptors** account for 7%. Review trap requirements, trap seals, prohibited arrangements, cleanout locations, accessibility, interceptors, separators, and the applications where specialized equipment is required.
-
-Questions may require the candidate to identify when a cleanout is required, how it must be located, whether an interceptor is necessary, or what type of trap arrangement complies with the code.
-
-**Special Requirements** represent 3% of the examination. Although this is the smallest category, candidates should still review specialized plumbing provisions because several questions can affect the overall exam result.
-
-**Drainage Requirements** account for **19%**, making this one of the largest sections. Study drainage fixture units, pipe sizing, horizontal and vertical drainage piping, building drains, building sewers, changes in direction, slopes, connections, sanitary drainage, and applicable sizing tables.
-
-Drainage calculations should receive substantial preparation time. Candidates should practice identifying fixture-unit loads and using the appropriate IPC tables to size drainage piping.
-
-**Vent Requirements** account for **17%**. Review individual vents, common vents, wet venting, circuit venting, vent sizing, vent connections, vent terminals, and the relationship between traps, drainage piping, and vent systems.
-
-Vent questions can require careful reading because the correct answer may depend on pipe size, distance, fixture arrangement, drainage configuration, or the type of venting method being used.
-
-## Test Information and Study Materials (continued)
-
-**Water Distribution** represents 11%. Candidates should study water-service piping, distribution systems, fixture supply requirements, pipe sizing, pressure, backflow protection, valves, water heaters, and other components associated with potable-water delivery.
-
-Master Plumber candidates should practice both code lookups and water-distribution calculations. Being able to move efficiently between tables and related code text can save significant examination time.
-
-**Plan and Analysis** represents **23%**, making it the largest section of the examination. Candidates should be comfortable interpreting plumbing plans, identifying system components, understanding piping layouts, evaluating fixture connections, and analyzing plumbing-system design.
-
-Plan-analysis questions can combine several code areas. A plan may require the candidate to calculate fixture units, size drainage piping, determine venting requirements, evaluate water distribution, or identify a code-compliance problem.
-
-A useful study strategy is to practice reading a plumbing layout and then tracing each system independently. First evaluate the sanitary drainage system, then venting, then water distribution, then fixtures and special equipment. This makes complex plans easier to analyze systematically.
-
-The examination provides **four hours for 100 questions**. Candidates should practice pacing themselves so that detailed plan-analysis questions do not consume too much time early in the test.
-
-Repeated use of the **2012 International Plumbing Code** is one of the most important parts of preparation. Candidates should learn where major chapters begin, which tables are frequently used, and how related provisions are cross-referenced throughout the code.
-
-When a practice question is answered incorrectly, identify the reason. Common problems include choosing the wrong table, overlooking an exception, using the wrong fixture-unit value, confusing drainage and vent sizing, misreading a plan, or missing a special requirement.
-
-As preparation progresses, candidates should work toward solving straightforward questions from knowledge while reserving the code book for confirmation, tables, calculations, and less familiar requirements. This approach can make open-book testing more efficient.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam supports Washington DC Master Plumber candidates through organized study guidance, plumbing-focused review, practice-oriented preparation, code calculations, plan-analysis practice, and reference navigation.
-
-The **2012 International Plumbing Code** gives candidates the exact reference identified for the current Washington DC Master Plumber exam. Preparing directly from the tested code edition helps candidates become familiar with the chapters, tables, terminology, and requirements they will use during the open-book examination.
-
-A structured preparation approach can help candidates prioritize study according to the official exam weighting. Plan and Analysis, Drainage Requirements, and Vent Requirements should receive substantial attention because they make up the majority of the published examination outline.
-
-Water Distribution, Plumbing Fundamentals, Fixtures and Terminology, Traps and Cleanouts, and Special Requirements should also be included in a complete study schedule. These topics connect closely with the larger drainage, venting, and plan-analysis sections.
-
-Practice-oriented preparation helps candidates develop the ability to identify what a question is testing, locate the appropriate IPC provision, use the correct table, perform the required calculation, and manage time effectively.
-
-Pass Your Plumbing Exam focuses on helping candidates build stronger plumbing-code knowledge, improve calculation and plan-analysis skills, develop more efficient book-navigation habits, and create an organized study structure without guaranteeing a particular examination score or licensing outcome.
-
-### How many questions are on the Washington DC Master Plumber exam?
-
-The current examination contains **100 multiple-choice questions**.
-
-### How much time is allowed for the exam?
-
-Candidates receive a **4-hour time limit**.
-
-### Is the Washington DC Master Plumber exam open book?
-
-Yes. The current examination is an **open book test**.
-
-### Which code book is used for the Washington DC Master Plumber exam?
-
-PSI currently identifies the **2012 International Plumbing Code** as the approved reference for the Washington DC Master Plumber examination.
-
-### Does the standard Master Plumber exam include gas?
-
-The standard Master Plumber examination does not include the separate gas category found on the Washington DC Master Plumber with Gas exam. The combined Master Plumber with Gas examination is a different test and uses an additional fuel-gas reference.
 
 ## What is the largest section of the Master Plumber exam?
 
@@ -250,13 +104,6 @@ Focus on plan analysis, drainage, venting, water distribution, plumbing fundamen
 ## Why choose the Washington DC Master Plumber Book Package?
 
 The package centers preparation on the **2012 International Plumbing Code**, the official reference identified for the current Washington DC Master Plumber examination. It provides the code foundation needed to study plumbing systems, calculations, drainage, venting, water distribution, fixtures, and plan analysis while building faster open-book reference skills.
-
-## How does the Master Plumber exam work?
-
-The Master Plumber license comes from the DC Department of Licensing and Consumer Protection (DLCP). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Washington DC licenses journeyman and master plumbers, with separate licenses that add gas fitting.
-- Book packages come plain or highlighted and tabbed for the DC exams.
 
 ## Other Master Plumber options
 

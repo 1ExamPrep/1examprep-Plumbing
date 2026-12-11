@@ -61,60 +61,6 @@ The training is useful for Maryland master plumber candidates, master gasfitter 
 
 [Live Class Schedule The live training schedule is organized around the books and technical references used on the exam. [Click Here to View the Current Live Class Schedule
 
-## Exam Details
-
-The Maryland Master Plumber / Master Gasfitter Contractor exam is connected to plumbing systems, gasfitting systems, plumbing code organization, fuel gas code organization, trade math, pipe sizing awareness, construction safety, fixtures, water supply and distribution, sanitary drainage, venting, traps, cleanouts, water heaters, indirect waste awareness, materials, joints, supports, gas piping, gas appliances, combustion air, appliance venting, valves, regulators, connectors, pressure testing awareness, OSHA safety topics, definitions, tables, figures, formulas, and the application of reference material to exam-style questions.
-
-- **Exam Name:** Maryland Master Plumber / Master Gasfitter Contractor Exam
-- **Product Type:** Live Virtual + Self Study Training
-- **Question Format:** Multiple-choice exam
-- **Test Format:** Open book examination
-- **Study References:** International Plumbing Code, 2018; International Fuel Gas Code, 2018; Mathematics for Plumbers and Pipefitters, 8th edition; and Code of Federal Regulations - 29 CFR Part 1926 (OSHA).
-- **Study Focus:** Plumbing systems, fuel gas systems, plumbing code navigation, gas code navigation, plumbing math, pipe calculations, water supply, drainage, venting, fixtures, gas piping, combustion air, appliance venting, OSHA construction safety, definitions, tables, figures, formulas, and reference navigation.
-
-The *International Plumbing Code, 2018* supports review of plumbing system requirements, fixtures, water supply and distribution, sanitary drainage, storm drainage where addressed, venting, traps, cleanouts, indirect waste, interceptors and separators, water heaters, materials, fittings, joints, supports, testing awareness, definitions, tables, figures, and exception language. Plumbing questions may describe a fixture, pipe material, drainage condition, venting condition, water supply issue, or installation requirement that points students toward the IPC.
-
-The *International Fuel Gas Code, 2018* supports review of fuel gas system requirements, gas piping, gas pipe sizing awareness, materials, valves, regulators, connectors, appliance installation, combustion air, venting, pressure testing awareness, fuel gas safety, definitions, tables, and exception language. Gasfitting questions may describe a gas appliance, pipe sizing condition, combustion air issue, venting condition, connector, regulator, valve, or installation detail that points students toward the IFGC.
-
-## Exam Details (continued)
-
-*Mathematics for Plumbers and Pipefitters, 8th edition* supports review of trade math used in plumbing and pipefitting work. Students should review arithmetic, fractions, decimals, percentages, measurements, conversions, slopes, offsets, angles, pipe calculations, area, volume, pressure awareness, and formula use. *Code of Federal Regulations - 29 CFR Part 1926 (OSHA)* supports review of construction safety topics, jobsite hazard recognition, personal protective equipment awareness, ladders, scaffolds, trenching and excavation awareness where applicable, tools, electrical safety awareness, material handling, fire protection awareness, and jobsite safety responsibilities.
-
-## Open Book Test
-
-The Maryland Master Plumber / Master Gasfitter Contractor examination is an open book test. Candidates should prepare to use approved reference materials during the exam, but open book does not mean the exam should be approached casually. Plumbing and gasfitting contractor exam questions reward students who can identify the subject being tested, choose the correct reference, locate the controlling code language or explanation, check related definitions, tables, figures, formulas, OSHA safety topics, or trade math examples, and answer efficiently.
-
-Open book preparation should focus on both trade knowledge and reference navigation. Students should practice using tables of contents, indexes, definitions, chapter headings, section headings, code tables, figures, formula examples, notes, exceptions, safety subparts, and technical explanations in the *International Plumbing Code, 2018*, *International Fuel Gas Code, 2018*, *Mathematics for Plumbers and Pipefitters, 8th edition*, and *Code of Federal Regulations - 29 CFR Part 1926 (OSHA)*.
-
-Students should practice deciding which reference to use first. A plumbing code question may point toward the IPC. A fuel gas, combustion air, appliance venting, or gas piping question may point toward the IFGC. A calculation, conversion, slope, offset, area, volume, or pipe math question may point toward Mathematics for Plumbers and Pipefitters. A construction safety question may point toward OSHA 29 CFR Part 1926. Open book performance depends on recognizing the subject quickly, choosing the best starting reference, and confirming the answer without over-searching.
-
-## Licensing Steps
-
-The Maryland Master Plumber / Master Gasfitter Contractor exam may be part of a broader contractor licensing, master plumber classification, master gasfitter classification, qualifying party, business approval, employment, local registration, or jurisdiction approval process. Requirements, applications, classifications, experience documentation, fees, approval steps, renewal responsibilities, continuing education responsibilities, insurance requirements, business requirements, local requirements, and testing procedures are controlled by the applicable authority or organization requiring the exam. Students should follow the current instructions for their specific Maryland Master Plumber / Master Gasfitter Contractor path.
-
-A practical preparation path for this live virtual plus self-study training may include the following steps:
-
-- Confirm that the Maryland Master Plumber / Master Gasfitter Contractor exam matches your licensing, employment, classification, qualification, registration, or business goal.
-- Gather the study references listed for this product.
-- Review the *International Plumbing Code, 2018* for plumbing systems, fixtures, water supply, drainage, venting, traps, cleanouts, water heaters, materials, definitions, tables, and exceptions.
-- Review the *International Fuel Gas Code, 2018* for gas piping, gas appliances, combustion air, venting, materials, valves, regulators, connectors, definitions, tables, and exceptions.
-- Review *Mathematics for Plumbers and Pipefitters, 8th edition* for trade math, fractions, decimals, conversions, slope, offsets, area, volume, pipe calculations, and formula use.
-- Review *Code of Federal Regulations - 29 CFR Part 1926 (OSHA)* for construction safety and hazard recognition.
-- Attend live virtual training sessions according to the posted class schedule.
-- Use self-study time to reinforce topics covered during training.
-- Practice identifying which reference applies before searching.
-- Practice timed open book lookup to build exam pacing.
-- Review missed topics and return to the correct reference location.
-- Review current exam-day rules for identification, scheduling, reference materials, calculators, prohibited materials, and testing procedures.
-
-## State Requirements
-
-Maryland Master Plumber / Master Gasfitter Contractor requirements may vary by classification, application process, experience requirement, renewal obligation, continuing education requirement, insurance requirement, business requirement, local code adoption, employer requirement, and current instructions. Students preparing for the Maryland Master Plumber / Master Gasfitter Contractor exam should make sure they are following the correct path and using the correct references for their exam preparation.
-
-This live virtual plus self-study training product supports exam preparation by helping students review the listed Maryland Master Plumber / Master Gasfitter Contractor reference materials. It does not replace official applications, eligibility requirements, experience documentation, testing rules, license approvals, business approvals, registration approvals, local requirements, employment requirements, renewal responsibilities, continuing education requirements, insurance requirements, or jurisdiction requirements. Students should complete all required steps connected to the authority or organization requiring the exam.
-
-Students should also understand the relationship between exam preparation and master-level plumbing and gasfitting contractor responsibilities. Passing an exam may be one part of the process, but additional steps may apply depending on the classification, approval process, business requirements, insurance requirements, supervision rules, local requirements, and current instructions. Candidates should pay close attention to responsibilities that may apply to plumbing installations, gas piping, water supply, drainage, venting, fuel gas appliances, combustion air, appliance venting, OSHA safety awareness, field documentation, and contractor-level reference-based decision-making where required by the applicable authority.
-
 ## Reference Books
 
 - **International Plumbing Code, 2018**
@@ -125,46 +71,6 @@ A fuel gas code reference used to study gas piping, gas appliances, combustion a
 A trade math reference used to study arithmetic, fractions, decimals, percentages, measurement conversions, slope, offsets, angles, area, volume, pipe calculations, pressure awareness, formula use, and practical plumbing and pipefitting math.
 - **Code of Federal Regulations - 29 CFR Part 1926 (OSHA)**
 A construction safety reference used to study OSHA construction safety organization, jobsite hazard recognition, personal protective equipment awareness, fall protection awareness, ladders, scaffolds, trenching and excavation awareness where applicable, tools, electrical safety awareness, material handling, fire protection awareness, and construction safety responsibilities.
-
-## Test Information and Study Materials
-
-Students preparing for the Maryland Master Plumber / Master Gasfitter Contractor exam should use live virtual training, self-study structure, and the listed references together. The preparation process should include IPC navigation, IFGC navigation, trade math review, OSHA 1926 navigation, definition review, index practice, table practice, formula practice, plumbing system review, fuel gas system review, construction safety review, calculation practice, fixture review, water supply review, drainage review, venting review, gas piping review, combustion air review, appliance venting review, and repeated open book lookup practice.
-
-The *International Plumbing Code, 2018* should be studied for plumbing code questions. Students should review definitions, fixtures, fixture fittings, water supply and distribution, sanitary drainage, storm drainage where addressed, traps, cleanouts, venting, indirect waste, interceptors, separators, water heaters, materials, joints, supports, testing awareness, tables, figures, notes, and exceptions. IPC questions may describe a plumbing fixture, drainage system, venting condition, water supply condition, water heater condition, material issue, or code-defined term.
-
-The *International Fuel Gas Code, 2018* should be reviewed for gasfitting questions. Students should study gas piping, pipe sizing awareness, materials, valves, regulators, connectors, gas appliances, appliance installation, combustion air, venting, pressure testing awareness, gas safety, definitions, tables, and exception language. Fuel gas questions may describe an appliance, piping condition, combustion air issue, venting condition, regulator, connector, valve, or installation detail.
-
-*Mathematics for Plumbers and Pipefitters, 8th edition* should receive focused attention for calculation-based questions. Students should review fractions, decimals, percentages, unit conversions, measurement, slope, grade, offsets, right triangles, angles, circumference, area, volume, pipe length, fitting allowances where addressed, and formula use. Math questions may require careful reading, correct unit handling, and a repeatable process instead of guesswork.
-
-*Code of Federal Regulations - 29 CFR Part 1926 (OSHA)* should be reviewed for construction safety topics. Students should review OSHA construction safety organization, jobsite safety responsibilities, hazard recognition, personal protective equipment awareness, fall protection awareness, scaffolds, ladders, stairways, trenching and excavation awareness where applicable, electrical safety awareness, tools, equipment, material handling, fire protection awareness, and safety terminology.
-
-## Test Information and Study Materials (continued)
-
-Drainage and venting topics should receive steady attention. Students should review sanitary drainage system organization, fixture connections, traps, trap arms, cleanouts, vent systems, vent sizing awareness, stack terminology, drainage fittings, indirect waste awareness, and related definitions. Drainage and venting questions often require students to identify the system part before searching the IPC.
-
-Water supply topics should be part of the study routine. Students should review water distribution, pipe materials, valves, water heaters, fixtures, fixture units where addressed, backflow prevention awareness where addressed, pressure awareness, and system design concepts. Water supply questions may involve pipe sizing awareness, fixture demand, materials, protection, or installation conditions.
-
-Fuel gas topics should be studied as a complete system. Students should understand how gas piping, gas pressure, appliances, combustion air, venting, regulators, valves, connectors, shutoffs, and testing awareness work together. A question may describe an appliance installation, piping material, combustion air condition, venting issue, or pressure testing topic that requires IFGC navigation.
-
-Plumbing and gasfitting definitions should be reviewed often. Code terms may differ from everyday field language, and a defined term may control the answer. Students should practice looking up terms related to fixture, trap, vent, drainage, water distribution, cleanout, indirect waste, interceptor, separator, water heater, gas piping, appliance, combustion air, vent connector, regulator, valve, fuel gas, approved, listed, accessible, and readily accessible.
-
-Tables, figures, formulas, and safety subparts should be reviewed carefully. Students should learn how to read table headings, units, notes, limitations, plumbing tables, fuel gas tables, math examples, formula steps, OSHA topic organization, and code exceptions. Open book plumbing and gasfitting contractor questions may depend on choosing the correct reference and applying the listed condition accurately.
-
-## Test Information and Study Materials (continued)
-
-Open book preparation should include timed lookup drills. A useful drill is to choose a plumbing, gasfitting, math, or OSHA safety topic, decide which reference is the best starting point, locate the correct chapter, section, table, figure, formula, example, safety topic, or definition, read the surrounding information, answer the question, and then review whether the lookup path was efficient. Repeated drills help students build reference familiarity and exam pacing.
-
-A strong study routine should include repeated review of all listed references. Students can begin with IPC organization, then move into IFGC organization, plumbing math, OSHA construction safety, definitions, tables, figures, formulas, fixtures, water supply, drainage, venting, gas piping, combustion air, appliance venting, safety responsibilities, and timed lookup practice. This kind of structured review helps students prepare more confidently for the Maryland Master Plumber / Master Gasfitter Contractor exam.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps students prepare for the Maryland Master Plumber / Master Gasfitter Contractor exam through live virtual training, self-study structure, organized study guidance, trade-focused review, reference-based preparation, and confidence-building study support. This product is designed to help students actively review the material, follow a structured preparation path, and become more comfortable with the open book nature of the exam.
-
-The live virtual training format helps students stay organized while working through the exam topics. The self-study portion gives students time to review all listed references, strengthen weaker areas, revisit class topics, practice open book lookup, study IPC plumbing provisions, study IFGC fuel gas provisions, work through Mathematics for Plumbers and Pipefitters, review OSHA construction safety, and build confidence with master plumber and master gasfitter contractor exam questions.
-
-For students with plumbing installation experience, gasfitting experience, service experience, pipefitting experience, commercial or residential plumbing experience, fuel gas appliance experience, construction safety experience, field supervision experience, or contractor experience, this product helps connect practical knowledge to exam-style preparation. For students newer to Maryland Master Plumber / Master Gasfitter Contractor exam preparation, the training helps break the study process into smaller, more manageable plumbing code, fuel gas code, math, safety, and reference navigation topics.
-
-Pass Your Plumbing Exam supports students through organized study guidance, trade-focused review, practice-oriented preparation, International Plumbing Code review, International Fuel Gas Code review, Mathematics for Plumbers and Pipefitters review, OSHA 29 CFR Part 1926 review, master plumber knowledge review, master gasfitter knowledge review, drainage review, venting review, water supply review, fixture review, gas piping review, combustion air review, appliance venting review, math practice, safety review, reference navigation practice, terminology review, table use, formula review, and confidence-building study structure. This product does not guarantee a passing score, license approval, employment, jurisdiction approval, contractor approval, business approval, or any specific exam outcome, but it gives students a more organized way to prepare for the Maryland Master Plumber / Master Gasfitter Contractor exam.
 
 ## What is included with the Maryland Master Plumber / Master Gasfitter Contractor Live Virtual + Self Study Training?
 
@@ -217,13 +123,6 @@ This listing is for live virtual plus self-study training. Students should revie
 ### Does this product guarantee that I will pass the exam?
 
 No. This product supports preparation through live virtual training, self-study structure, reference-based review, and organized study guidance, but it does not guarantee a passing score, license approval, employment, jurisdiction approval, contractor approval, business approval, or any specific exam outcome.
-
-## How does the Master Plumber / Master Gasfitter Contractor exam work?
-
-The Master Plumber / Master Gasfitter Contractor license comes from the Maryland State Board of Plumbing (Maryland Department of Labor). PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Maryland State Board of Plumbing licenses journeyman and master plumbers and gas fitters.
-- PSI gives the Maryland plumbing and gas fitting exams, with content outlines for each.
 
 ## Other Master Plumber / Master Gasfitter Contractor options
 

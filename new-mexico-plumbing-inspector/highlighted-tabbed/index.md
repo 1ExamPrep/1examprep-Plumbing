@@ -52,52 +52,6 @@ The highlighted and tabbed format helps support open-book preparation by making 
 
 **Please allow up to 15 business days for tabbed and highlighted book package orders.**
 
-## Exam Details
-
-The New Mexico Plumbing Inspector exam is intended for candidates preparing to demonstrate knowledge of plumbing code requirements, inspection-related plumbing provisions, New Mexico plumbing code material, Uniform Plumbing Code organization, fuel gas code awareness, mechanical code awareness, liquid waste disposal requirements, and proper use of approved reference materials. This package supports that preparation with the provided references in a highlighted and tabbed format.
-
-Important study areas include plumbing code definitions, general regulations, fixtures, drainage systems, venting, traps, indirect waste, water supply and distribution, pipe materials, joints and connections, cleanouts, installation requirements, plumbing tables, fuel gas code provisions, mechanical code awareness, New Mexico plumbing code provisions, New Mexico mechanical code provisions, New Mexico liquid waste disposal regulations, and reference navigation.
-
-The **Uniform Plumbing Code, 2021** supports study of plumbing code structure, definitions, tables, chapters, general requirements, drainage, venting, water supply, fixtures, materials, and system provisions. The **New Mexico Plumbing Code (NMAC 14.8.2), 2015** supports state-specific plumbing code preparation. Candidates should study both plumbing references together so they understand the relationship between the model plumbing code and New Mexico plumbing code provisions.
-
-The **NFPA 54 – National Fuel Gas Code, 2015** supports preparation for fuel gas-related inspection topics. Candidates should become familiar with fuel gas terminology, code organization, appliance and equipment-related provisions, piping concepts, installation requirements, venting-related awareness, and the structure of the standard. When fuel gas questions appear, candidates should be able to recognize that the answer may be located outside the plumbing code references.
-
-The **New Mexico Liquid Waste Disposal Regulations (NMAC 20.7.3), 2005** support preparation for liquid waste disposal topics. This reference should be reviewed for terminology, regulatory organization, state-specific requirements, disposal system provisions, and liquid waste material that may connect to plumbing inspection responsibilities.
-
-The **Uniform Mechanical Code, 2021** and **New Mexico Mechanical Code (NMAC 14.9.2), 2015** support preparation for mechanical code material that may be useful for plumbing inspection study. Plumbing inspectors may need awareness of mechanical code organization, equipment-related provisions, ventilation-related topics, fuel-related systems, definitions, and installation conditions where plumbing and mechanical systems connect.
-
-## Open Book Test
-
-The New Mexico Plumbing Inspector examination is an **open book test** using approved references. Candidates are responsible for bringing their own approved reference materials to the examination center when required by testing instructions. This package includes the listed references for study and exam preparation: **New Mexico Plumbing Code (NMAC 14.8.2), 2015**, **Uniform Plumbing Code, 2021**, **NFPA 54 – National Fuel Gas Code, 2015**, **New Mexico Liquid Waste Disposal Regulations (NMAC 20.7.3), 2005**, **Uniform Mechanical Code, 2021**, and **New Mexico Mechanical Code (NMAC 14.9.2), 2015**.
-
-Open-book testing does not mean candidates can rely on searching the books for the first time during the exam. The most prepared candidates know how the references are organized before test day. They understand how to use the table of contents, index, definitions, chapter headings, tables, code sections, notes, exceptions, and state-specific provisions. They also understand when a question is likely asking for Uniform Plumbing Code language, New Mexico Plumbing Code material, NFPA 54 fuel gas code material, liquid waste disposal regulations, Uniform Mechanical Code material, or New Mexico Mechanical Code provisions.
-
-Reference materials must be bound and may be highlighted, underlined, and indexed before the examination session. Permanent tabs are allowed. Temporary tabs, including Post-it notes, are not allowed and must be removed before the exam begins. Reference materials containing writing are not allowed into the examination, and candidates are not permitted to write in the references during the testing session.
-
-This highlighted and tabbed package is built to support open-book preparation by helping candidates become more familiar with the structure of each reference. Candidates should still study consistently, read the code language carefully, and practice locating information without relying only on memory. The goal is to combine code understanding with efficient book navigation.
-
-## Licensing Steps
-
-Candidates preparing for the New Mexico Plumbing Inspector exam should begin by confirming the correct inspector classification connected to their goal. Plumbing inspection work requires code knowledge, inspection awareness, plumbing system understanding, and the ability to apply written requirements to field conditions. Candidates should make sure they are preparing for the correct exam before purchasing materials, studying, or scheduling.
-
-A practical preparation path includes reviewing the plumbing inspector classification, gathering required information, completing the proper application or approval process when required, scheduling the exam, studying the listed references, practicing open-book navigation, and arriving at the test center with proper identification and approved materials. Candidates should also review any instructions provided by the testing program before exam day.
-
-Because inspector exams are code-focused, candidates should build a study routine around the actual references. Reading summaries alone is not enough. Candidates should spend time inside the books, moving from topic to topic, finding definitions, using tables, comparing model code language with New Mexico code provisions, and locating fuel gas, liquid waste, and mechanical code material when a question points outside the plumbing code.
-
-Plumbing inspector candidates should also prepare to read questions carefully. Inspection-based questions often include details that affect the correct answer, such as the type of system, material, location, fixture, connection, venting condition, drainage condition, water supply issue, fuel gas appliance condition, liquid waste topic, or code-defined term. A steady study routine helps candidates slow down, identify key words, and confirm answers directly from the correct reference.
-
-## State Requirements
-
-New Mexico Plumbing Inspector exam preparation requires study of both New Mexico-specific references and model code references. The listed references include New Mexico plumbing, New Mexico mechanical, New Mexico liquid waste disposal regulations, Uniform Plumbing Code, Uniform Mechanical Code, and NFPA 54. Candidates should use the books together during preparation so they understand how state-specific code provisions, model code organization, fuel gas requirements, and liquid waste regulations support exam preparation.
-
-The **New Mexico Plumbing Code (NMAC 14.8.2), 2015** supports state-specific plumbing code review. Candidates should become familiar with the structure of the reference, terminology, provisions, and relationship to plumbing code requirements used in New Mexico. This reference should be reviewed alongside the **Uniform Plumbing Code, 2021**, which supports broader plumbing code organization and system requirements.
-
-The **New Mexico Mechanical Code (NMAC 14.9.2), 2015** supports state-specific mechanical code review. The **Uniform Mechanical Code, 2021** supports broader mechanical code organization and mechanical system provisions. Plumbing inspection preparation may include mechanical code awareness where plumbing, mechanical equipment, fuel-related systems, ventilation, or installation conditions overlap.
-
-The **NFPA 54 – National Fuel Gas Code, 2015** supports fuel gas code preparation. Candidates should be familiar with the structure of NFPA 54 and should practice recognizing questions that involve fuel gas piping, appliances, combustion, venting-related awareness, installation conditions, and code-defined fuel gas terms.
-
-The **New Mexico Liquid Waste Disposal Regulations (NMAC 20.7.3), 2005** support state-specific liquid waste preparation. Candidates should review terminology, regulatory organization, disposal system provisions, installation-related requirements, and state-specific liquid waste material.
-
 ## Reference Books
 
 - **New Mexico Plumbing Code (NMAC 14.8.2), 2015**
@@ -114,34 +68,6 @@ This reference supports study of mechanical code organization, definitions, mech
 This reference supports study of New Mexico mechanical code requirements and state-specific mechanical provisions. Candidates should review it alongside the Uniform Mechanical Code for mechanical code preparation and system-awareness topics that may connect to inspection work.
 
 These references are provided in a highlighted and tabbed format to support exam-focused study. Candidates should still spend time learning the organization of each book. Tabs and highlighting are most useful when paired with repeated practice, careful reading, and an understanding of how each code reference is structured.
-
-## Test Information and Study Materials
-
-The New Mexico Plumbing Inspector Highlighted & Tabbed Book Package is built for candidates who want to study directly from the listed references. Plumbing inspector preparation should focus on code organization, system requirements, inspection-related details, definitions, tables, state-specific provisions, fuel gas code material, liquid waste regulations, and mechanical code awareness. Candidates should use the highlighted and tabbed references as active study tools, not just as books to bring on exam day.
-
-Plumbing code preparation should include the **Uniform Plumbing Code, 2021** and **New Mexico Plumbing Code (NMAC 14.8.2), 2015**. Candidates should review definitions, general regulations, plumbing fixtures, drainage systems, venting, traps, water supply and distribution, materials, joints, connections, cleanouts, tables, and code interpretation. Plumbing questions often require precise reading because the correct answer can depend on one detail in the question.
-
-Fuel gas preparation should include **NFPA 54 – National Fuel Gas Code, 2015**. Candidates should become familiar with definitions, fuel gas system organization, piping concepts, appliance-related provisions, installation requirements, venting-related awareness, tables, and safety-related code language. Fuel gas questions should be approached by identifying the system type first and then locating the correct section in NFPA 54.
-
-Liquid waste preparation should include the **New Mexico Liquid Waste Disposal Regulations (NMAC 20.7.3), 2005**. Candidates should review definitions, regulatory structure, disposal system material, installation-related requirements, and state-specific language. Since regulatory language can be precise, candidates should practice confirming exact wording before selecting an answer.
-
-Mechanical code preparation should include the **Uniform Mechanical Code, 2021** and **New Mexico Mechanical Code (NMAC 14.9.2), 2015**. Candidates should review mechanical code organization, definitions, equipment-related provisions, installation conditions, ventilation-related awareness, and areas where plumbing, fuel gas, liquid waste, and mechanical systems may connect.
-
-## Test Information and Study Materials (continued)
-
-Reference navigation should be practiced throughout study. Candidates should learn how to move from the table of contents to the correct chapter, use the index effectively, identify definitions, read tables carefully, follow exceptions, and confirm the exact code language before choosing an answer. Highlighted and tabbed references can make this process smoother by helping candidates return to important areas during repeated review.
-
-A helpful study routine is to organize topics by system. Candidates can study drainage one day, venting another day, water supply on a separate day, fuel gas in another session, liquid waste regulations in another session, and mechanical code awareness in a separate review. After each topic review, candidates should practice locating the applicable code sections in the correct reference. This builds familiarity and helps reduce time spent searching during the exam.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps candidates prepare with organized, code-focused support designed around the way open-book inspector exams are actually taken. For the New Mexico Plumbing Inspector exam, preparation is not only about having the listed references. It is about learning how to use those references, recognize key terms, locate sections quickly, and apply plumbing, mechanical, fuel gas, and liquid waste code knowledge with confidence.
-
-This highlighted and tabbed book package supports candidates by organizing the required study references in a way that is easier to use during preparation. Students can focus their review on Uniform Plumbing Code navigation, New Mexico Plumbing Code material, NFPA 54 fuel gas code topics, New Mexico Liquid Waste Disposal Regulations, Uniform Mechanical Code navigation, New Mexico Mechanical Code provisions, definitions, tables, drainage, venting, water supply, fixtures, fuel gas systems, mechanical system awareness, and reference navigation.
-
-Pass Your Plumbing Exam’s approach is practical and exam-oriented. The goal is to help candidates reduce confusion, organize their study routine, and build confidence through repeated reference navigation and code-focused review. Candidates still need to study consistently and understand the material, but the correct highlighted and tabbed references can make the preparation process more manageable.
-
-Many plumbing inspector candidates have plumbing, fuel gas, mechanical, construction, inspection, service, repair, installation, liquid waste, or code experience but are less familiar with moving through several references under exam pressure. Pass Your Plumbing Exam helps support that transition by providing organized study materials that encourage reference familiarity, practice-oriented preparation, and a clearer plan for exam-day book navigation.
 
 ## What is included in this highlighted and tabbed book package?
 
@@ -182,13 +108,6 @@ This product is a highlighted and tabbed book package. It is focused on the list
 ### Does this package guarantee a passing score?
 
 No product can guarantee an exam result. This package supports candidates through organized highlighted and tabbed references, code-focused study, and reference navigation practice.
-
-## How does the Plumbing Inspector exam work?
-
-The Plumbing Inspector license comes from the New Mexico Construction Industries Division (Regulation and Licensing Department). PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The New Mexico Construction Industries Division licenses MM-1 plumbing contractors and certifies journeyman plumbers.
-- New Mexico also certifies plumbing inspectors, with their own exam.
 
 ## Other Plumbing Inspector options
 

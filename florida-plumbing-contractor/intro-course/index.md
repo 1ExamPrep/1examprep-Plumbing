@@ -59,13 +59,6 @@ Get started on your path to becoming a licensed Florida Plumbing Contractor by l
 
 /ul> br>
 
-## How does the Plumbing Contractor exam work?
-The Plumbing Contractor license comes from the Florida Construction Industry Licensing Board (CILB). Pearson VUE gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-  - The Florida Construction Industry Licensing Board certifies plumbing contractors statewide; Pearson VUE gives the state trade exam.
-  - Florida journeyman and master plumber cards are issued by counties, which use Prov or GITS exams.
-  - Florida also certifies plumbing inspectors and plans examiners using ICC exams (1P, 2P and 3P).
-
 ## Other Plumbing Contractor options
 [**Pre-Printed Tabs** Florida Plumbing Contractor Exam Book; Pre-Printed Tabs (Tab… $69.99](https://passyourplumbingexam.com/florida-plumbing-contractor/tabs/) · [**Pre-Printed Tabs and Highlights** Florida Plumbing Contractor Exam; Pre-Printed Tabs and Highl… $119.99](https://passyourplumbingexam.com/florida-plumbing-contractor/tabs-highlights/) · [**Flash Cards** Florida Plumbing Contractor Exam Prep Study Flash Cards $75](https://passyourplumbingexam.com/florida-plumbing-contractor/flash-cards/) · [**Flash Card Combo** Florida Plumbing Contractor + Business & Finance Flash Card … $99](https://passyourplumbingexam.com/florida-plumbing-contractor/flash-combo/) · [**Online Practice Questions** Florida Plumbing Contractor Exam - Online Practice Questions $79.99](https://passyourplumbingexam.com/florida-plumbing-contractor/online-practice-exams/) · [**Online Exam Prep Course** Florida Plumbing Contractor Trade Exam - Online Exam Prep Co… $395](https://passyourplumbingexam.com/florida-plumbing-contractor/online-course/) · [**Live Virtual Training** Florida Plumbing Contractor Exam Prep - Live Virtual + Self … $695](https://passyourplumbingexam.com/florida-plumbing-contractor/live-training/) · [**Books Refresher Class** Florida Plumbing Contractor Exam Prep – 2-Day Books Refreshe… $395](https://passyourplumbingexam.com/florida-plumbing-contractor/refresher-class/) [Compare every Plumbing Contractor package →](https://passyourplumbingexam.com/florida-plumbing-contractor/) [Choose a different license →](https://passyourplumbingexam.com/)
 

@@ -56,58 +56,6 @@ For Casper, Wyoming, plumbing licensing is handled locally through the City of C
 - **Exam-Focused Book Preparation:** Highlighting and tabs are designed to support faster reference navigation during study and open book exam preparation.
 - **Physical Code References:** Books are prepared for students who want organized, hands-on study materials for the ICC G28-N Journeyman Plumber with Gas exam.
 
-## Exam Details
-
-The ICC G28-N National Standard Journeyman Plumber with Gas exam is a Contractor/Trades exam used by jurisdictions to evaluate journeyman-level plumbing and fuel gas knowledge. For Casper, Wyoming, this exam supports preparation for the journeyman plumber with gas licensing path.
-
-The exam is administered through the ICC Contractor/Trades testing program, with testing commonly scheduled through Pearson VUE. Candidates should follow current ICC testing procedures for registration, scheduling, identification, rescheduling, exam-day check-in, approved references, and testing rules.
-
-The G28-N exam is based on plumbing and fuel gas code requirements. Students should prepare for questions involving general plumbing regulations, fixtures, fixture fittings, water heaters, water supply and distribution, sanitary drainage, traps, cleanouts, indirect waste, vents, storm drainage, special plumbing systems, fuel gas piping, gas appliance connections, combustion air, chimneys, vents, pressure testing, and safety requirements.
-
-Because this exam includes both plumbing and gas content, candidates should be ready to move between two references. The International Plumbing Code supports plumbing system requirements, while the International Fuel Gas Code supports fuel gas piping, gas appliances, venting, combustion air, and related fuel gas safety provisions.
-
-Students should prepare for code-application questions rather than simple recall questions. A question may describe a fixture, drainage connection, venting condition, water heater installation, pipe sizing issue, gas piping arrangement, appliance connection, combustion air opening, or vent termination. The candidate must identify the topic, choose the correct reference, locate the correct section or table, and apply the requirement accurately.
-
-This highlighted and tabbed book package supports that process by giving students prepared references. Tabs can help students move to important chapters and subject areas more quickly, while highlighting can help draw attention to important code language during study. Students should still use the books regularly before the exam so the organization becomes familiar.
-
-## Open Book Test
-
-The ICC G28-N National Standard Journeyman Plumber with Gas exam is an open book test using approved references. Open book testing allows candidates to use permitted code books during the exam, but it still requires preparation. The books are only helpful when the student knows where to look and how to apply the section correctly.
-
-This package is built for open book exam preparation. The highlighted and tabbed format can help students move through the references more efficiently, which is important during a timed exam. Students should use the books during practice, not only on exam day. The more often a student works through code lookups, the easier it becomes to recognize where answers are located.
-
-Open book does not mean the exam is simple. The International Plumbing Code and International Fuel Gas Code contain detailed requirements, tables, notes, definitions, exceptions, and cross-references. A student who has not practiced with the books may understand the trade but still lose time searching. Strong preparation includes learning chapter layout, table locations, index structure, definitions, and common topic areas.
-
-Students should become familiar with plumbing regulations, fixtures, water supply, water heaters, sanitary drainage, venting, traps, cleanouts, storm drainage, gas piping, pipe sizing, shutoff valves, appliance connections, combustion air, chimneys, and vents. These topics appear across both references, so students need to know when to use the plumbing code and when to use the fuel gas code.
-
-Students should follow current ICC and testing provider rules for book condition, tabs, highlighting, notes, loose papers, inserted pages, and other materials. Exam-room rules may be strict, and materials that do not meet current requirements may not be allowed during testing.
-
-## Licensing Steps
-
-For Casper, Wyoming, plumbing and individual contractor licensing is administered through the City of Casper Community Development Department and Building Inspection Division. The city provides licensing information for plumbing, mechanical, and individual contractor classifications, including journeyman plumber with gas licensing.
-
-A practical licensing path begins with identifying the correct Casper license classification. A candidate preparing for this product should focus on the journeyman plumber with gas path and review the city’s current requirements for that classification. The license category should match the work the applicant plans to perform.
-
-Plumbing work may include fixtures, water distribution, sanitary drainage, venting, storm drainage, water heaters, indirect waste, and related code-regulated systems. The “with gas” portion adds fuel gas piping, gas appliance connections, combustion air, chimneys, vents, and related fuel gas safety requirements. Candidates should understand both the trade scope and the local licensing process before applying.
-
-Applicants should complete the required city application and provide documentation requested by the Building Inspection Division. The licensing process may involve proof of experience, proof of successful testing, application review, fee payment, and other documentation required by the city before the license is issued.
-
-This highlighted and tabbed book package supports the testing portion of the process. Students can use the prepared references to study for the ICC G28-N exam, practice code navigation, and build familiarity with the materials used for open book preparation. The package does not replace the city’s application process or licensing requirements.
-
-Passing the ICC G28-N exam does not automatically issue a Casper journeyman plumber with gas license. The exam supports the technical testing portion, while the City of Casper controls application review, documentation acceptance, fee payment, and final license issuance.
-
-## State Requirements
-
-The product is focused on Casper, Wyoming. Plumbing licensing requirements can vary by local jurisdiction, classification, and trade scope. For work performed in Casper, applicants should follow the City of Casper’s local licensing requirements for plumbing and individual contractor classifications.
-
-Casper provides plumbing license classifications connected to apprentice, journeyman, and master-level work. A journeyman plumber with gas classification is connected to a worker’s qualification level and the type of plumbing and gas-related work allowed under the city’s licensing structure.
-
-The ICC G28-N National Standard Journeyman Plumber with Gas exam supports the technical testing portion for journeyman plumber with gas preparation. This highlighted and tabbed book package helps students prepare for the code-based exam by providing the listed references in a prepared study format.
-
-Students should understand that a book package supports exam preparation but does not replace licensing approval. Applicants must still satisfy the city’s application requirements, provide required documentation, and follow the process controlled by the local licensing authority.
-
-Contractors and trade workers planning to work outside Casper should review the requirements of the jurisdiction where the work will be performed. Local rules can differ by city, county, license type, trade scope, and classification.
-
 ## Reference Books
 
 Please allow up to 15 business days for tabbed and highlighted book package orders
@@ -123,56 +71,6 @@ This reference covers fuel gas piping systems, pipe sizing, materials, appliance
 The approved reference supports plumbing code topics, including fixtures, water heaters, water supply, sanitary drainage, traps, cleanouts, indirect waste, vents, storm drainage, and general plumbing requirements.
 - **International Fuel Gas Code, 2018**
 This approved reference supports fuel gas code topics, including gas piping, pipe sizing, appliance connections, shutoff valves, combustion air, chimneys, vents, gas appliances, testing, and safety requirements.
-
-## Test Information and Study Materials
-
-The highlighted and tabbed book package helps students prepare for the Casper Wyoming Journeyman Plumber with Gas (ICC - G28-N) exam by making the required references easier to use during study. The books are central to open book exam preparation because students must be able to locate and apply code sections efficiently.
-
-Students should begin by learning the purpose of each reference. The International Plumbing Code supports plumbing system requirements, including fixtures, water supply, drainage, vents, traps, cleanouts, storm drainage, indirect waste, and water heaters. The International Fuel Gas Code supports fuel gas piping, appliance installation, combustion air, chimneys, vents, testing, and gas safety requirements.
-
-General plumbing regulations are an important study area. Students should review permits, inspections, approvals, testing, maintenance requirements, materials, joints, connections, and general code compliance responsibilities. Journeyman plumbers must understand how plumbing work is installed, inspected, and maintained under the code.
-
-Plumbing fixtures and fixture fittings should receive focused attention. Students should review fixture requirements, fixture-unit concepts, fixture spacing, installation requirements, minimum facilities, floor drains, sinks, lavatories, water closets, showers, bathtubs, and related fixture provisions. Many plumbing exam questions require careful reading of tables and notes.
-
-Water supply and distribution are major exam topics. Students should review water service, distribution piping, pipe sizing concepts, allowable materials, valves, pressure requirements, hot water distribution, backflow protection, water heater installation, temperature control, and safety devices. Questions in this area may require the student to identify a minimum requirement, prohibited condition, or proper installation method.
-
-Sanitary drainage and venting should be studied carefully. Students should review drainage fixture units, pipe sizing, slope, building drains, building sewers, cleanouts, traps, trap arms, vent connections, vent sizing, vent terminals, and special venting methods. These topics often require table use and strong reference navigation.
-
-Indirect waste and storm drainage should also be included in the study routine. Indirect waste questions may involve receptors, air gaps, food-handling equipment, condensate, and special discharge conditions. Storm drainage questions may involve roof drainage, conductors, leaders, secondary drainage, and sizing requirements.
-
-## Test Information and Study Materials (continued)
-
-Fuel gas piping should be studied through the International Fuel Gas Code. Students should review pipe materials, sizing methods, developed length, appliance input, gas pressure, shutoff valves, sediment traps, pipe supports, appliance connectors, protection from damage, inspection, and pressure testing. Many gas code questions require careful use of sizing tables, notes, and installation details.
-
-Combustion air, chimneys, and vents are essential study topics for the gas portion of the exam. Students should review indoor combustion air, outdoor combustion air, openings, ducts, appliance enclosures, chimney requirements, gas vents, vent connectors, draft, clearances, termination locations, and prohibited conditions. These subjects connect directly to gas appliance safety.
-
-The highlighted and tabbed format can support a stronger study routine. Tabs provide quick access points to important areas of the references, while highlighting can help students notice important code language. These features work best when paired with active study, repeated lookups, and exam-style practice.
-
-A strong study method is to read an exam-style question, identify the key words, decide which book applies, locate the chapter, review the tabbed section or index entry, and confirm the answer in the code text. This process helps students build speed and accuracy while reducing reliance on guessing.
-
-Students should also practice using tables, exceptions, definitions, and cross-references. Plumbing and fuel gas questions often depend on exact details. A table note, exception, fixture type, pipe size, venting condition, trap requirement, or appliance input can change the answer. Highlighting and tabs can help guide the student, but the full code section still needs to be read carefully.
-
-Because this product is a book package, students may choose to pair it with a separate online exam prep course or practice questions for additional study support. The highlighted and tabbed books provide the physical references needed for code review and open book exam navigation, while regular practice helps students apply the material more effectively.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps students prepare for the Casper Wyoming Journeyman Plumber with Gas (ICC - G28-N) exam by providing organized study materials that support real exam preparation. This highlighted and tabbed book package gives students the required references in a format designed to make code navigation more efficient.
-
-For plumbing professionals, field experience is valuable, but the exam requires code-based answers. Pass Your Plumbing Exam helps students connect practical plumbing and gas knowledge with the structure of the code books. Highlighted sections and tabs can make it easier to return to important topics during study and can help students build familiarity with the layout of each reference.
-
-Reference navigation is one of the most important skills for an open book exam. Students need to know which book applies, where the topic is located, and how to confirm the answer in the code text. This package supports that process by giving students prepared references that are easier to use during practice and review.
-
-Pass Your Plumbing Exam also helps students build confidence through practical organization. The books support study of plumbing requirements, fixtures, water supply, drainage, vents, storm drainage, fuel gas piping, combustion air, chimneys, vents, appliances, and gas safety requirements. Students can use the package to create a steady study routine, practice code lookups, and become more comfortable with the materials they will rely on for exam preparation.
-
-This product does not guarantee a passing score, licensing approval, or any specific outcome. It provides highlighted and tabbed references that support code-focused study, open book navigation, and preparation for the technical exam portion of the Casper journeyman plumber with gas licensing path.
-
-### Who is this highlighted and tabbed book package for?
-
-This package is for plumbing workers, apprentices, experienced tradespeople, contractors, and licensing candidates preparing for the ICC G28-N National Standard Journeyman Plumber with Gas exam for Casper, Wyoming.
-
-### What books are included in this package?
-
-This package includes the International Plumbing Code, 2018 and the International Fuel Gas Code, 2018.
 
 ## Are the books highlighted and tabbed?
 
@@ -209,13 +107,6 @@ Highlighted and tabbed books can help students move through the references more 
 ### Which jurisdiction is this product focused on?
 
 This product is focused on Casper, Wyoming journeyman plumber with gas exam preparation using the ICC G28-N National Standard Journeyman Plumber with Gas exam.
-
-## How does the Casper Journeyman Plumber with Gas (ICC G28-N) exam work?
-
-The Casper Journeyman Plumber with Gas (ICC G28-N) license comes from the city where you work. ICC gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Wyoming has no statewide plumber license; cities such as Casper license plumbers with ICC exams.
-- Check with your city for the exam it uses before you order.
 
 ## Other Casper Journeyman Plumber with Gas (ICC G28-N) options
 

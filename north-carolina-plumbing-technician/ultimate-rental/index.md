@@ -56,50 +56,6 @@ This Ultimate Package supports that process with the North Carolina Administrati
 - **Total Due Today:** $1,715.
 - **Order Processing:** Please allow up to 15 business days for Ultimate book package orders.
 
-## Exam Details
-
-The North Carolina Plumbing Technician examination is part of the licensing process administered by the North Carolina State Board of Examiners of Plumbing, Heating & Fire Sprinkler Contractors. Examinations are computer based and are administered through PSI testing centers.
-
-The Plumbing Technician technical examination has a four-hour testing period. Board examinations require a passing grade of 70. Applicants who receive examination authorization must schedule and take the examination within the authorization period provided by the Board, which is generally 90 days from the eligibility notification.
-
-The examination process focuses on the technical knowledge required for plumbing work as well as applicable North Carolina Board laws and rules. Candidates should be prepared to work with plumbing code requirements, water distribution systems, drainage and venting, fixtures, materials, fuel gas provisions, residential applications, code administration, inspections, and regulatory responsibilities.
-
-An important distinction applies to this credential: a North Carolina Plumbing Technician license is a technician license and is not itself a contracting license. A Plumbing Technician may work within the scope permitted by the Board while employed by and appropriately associated with a licensed plumbing contractor. Class I and Class II technician classifications have different scopes, so candidates should apply for the classification that corresponds to their experience and intended work.
-
-## Open Book Test
-
-The North Carolina Plumbing Technician examination uses approved reference materials. Candidates are expected to bring the allowed books required for their examination, and the testing center reviews reference materials for compliance with Board requirements.
-
-An open-book exam still requires serious preparation. Four hours may sound like a substantial amount of testing time, but candidates who are unfamiliar with their references can lose valuable minutes searching through the wrong codebook or looking in the wrong chapter. The objective is to know both the technical concepts and where to locate supporting information.
-
-Use the included highlighted and tabbed books throughout your study period. Practice identifying whether a question belongs in the Plumbing Code, Fuel Gas Code, Residential Code, Administration Code and Policies, or Board Laws & Rules. Repeated navigation builds familiarity with chapter organization, definitions, tables, exceptions, diagrams, and cross-references.
-
-Candidates should also review the current examination-day book requirements before testing. Reference materials must comply with the Board and testing provider's rules when presented at the examination center.
-
-## Licensing Steps
-
-1. **Choose the appropriate Plumbing Technician classification.** North Carolina recognizes Plumbing Technician Class I and Class II credentials, with different scopes of work.
-2. **Confirm that you meet the experience requirement.** Applicants must document qualifying hands-on experience related to the installation, maintenance, service, or repair of plumbing systems.
-3. **Prepare and submit the required application.** The application is submitted to the North Carolina State Board of Examiners of Plumbing, Heating & Fire Sprinkler Contractors with the required supporting information and fee.
-4. **Complete required background-check documentation.** Applicants follow the Board's current application instructions for criminal-history information and supporting documentation.
-5. **Receive examination eligibility.** After an application is approved, the Board provides instructions for scheduling the examination with PSI.
-6. **Schedule and take the examination.** Candidates must test within the authorization period provided by the Board and bring the allowed reference materials required for their examination.
-7. **Complete the licensing process after passing.** Passing applicants must follow the Board's instructions for activating the license within the required timeframe.
-
-The included Application Service provides support with the application portion of this process. Candidates remain responsible for meeting the Board's eligibility requirements, providing accurate documentation, completing required examinations, and satisfying all licensing conditions.
-
-## State Requirements
-
-North Carolina Plumbing Technician applicants must meet experience requirements established by the State Board. For Class I technician licensure, applicants must have 18 months, or 3,000 hours, of qualifying on-site full-time experience in the installation, maintenance, service, or repair of plumbing systems related to the license category. Class II technician applicants must have 15 months, or 2,500 hours, of qualifying experience.
-
-The Class I Plumbing Technician scope covers potable water and drain, waste, and vent piping systems. A Class I Plumbing Technician must operate within the technician licensing structure established by the Board and may serve as a sublicensee of a Plumbing Contractor where applicable.
-
-The Class II Plumbing Technician classification also addresses potable water and drain, waste, and vent piping systems but is limited in scope. Class II technicians may supervise qualifying work in single-family detached dwellings within the limits of their classification.
-
-A technician credential should not be confused with a North Carolina Plumbing Contractor license. The Board specifically identifies technician licensure as a separate credential. Candidates who intend to contract directly with the public should understand the difference between technician and contractor qualifications before selecting a licensing path.
-
-The Board currently accepts applications throughout the year. Once approved, applicants receive examination authorization and scheduling information. Candidates who fail an examination must follow the Board's re-examination procedures and applicable waiting period before testing again.
-
 ## Reference Books
 
 - **Included Book: North Carolina Administration Code and Policies, 2018 Edition**
@@ -129,32 +85,6 @@ Used where applicable for fuel gas piping, appliance-related provisions, testing
 Used where applicable for residential plumbing and fuel gas provisions affecting one- and two-family dwellings.
 - **NC Board's Laws & Rules - 2026 Edition**
 Supports examination preparation involving Board laws, licensing rules, technician responsibilities, and regulatory requirements.
-
-## Test Information and Study Materials
-
-A productive study plan begins with learning how the references work together. Technical plumbing questions may require the Plumbing Code, while residential applications can point toward the Residential Code. Fuel gas questions may require a different reference entirely, and questions concerning licensing responsibilities, permits, inspections, or Board authority may depend on administrative material or the Board's Laws & Rules.
-
-Use the 1 year of course access to create a repeatable study routine. Work through lessons, review related sections in the books, practice locating information, and revisit subjects that take longer to understand. Rather than simply reading every codebook from beginning to end, connect each lesson or practice question to the reference where the answer is located.
-
-Plumbing candidates should devote study time to water supply and distribution, sanitary drainage, vents, traps, fixtures, cleanouts, piping materials, installation requirements, water heaters, fuel gas piping, appliance connections, residential plumbing applications, administrative responsibilities, and state licensing rules.
-
-Practice book navigation under timed conditions as the exam approaches. Select a question, identify the likely reference, locate the relevant chapter or section, confirm the answer, and move on. This process develops the combination of technical understanding and reference-navigation ability that is important for an open-book examination.
-
-### Live Class Schedule
-
-The live training schedule is organized around the books and technical references used on the exam.
-
-[Click Here to View the Current Live Class Schedule
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps North Carolina Plumbing Technician candidates organize a large amount of technical and regulatory material into a more manageable preparation plan. Instead of approaching several codebooks without direction, students can use structured course material alongside the included highlighted and tabbed references.
-
-The course supports trade-focused review of plumbing systems, code requirements, fuel gas provisions, residential applications, administrative requirements, and Board rules. Students can use the books directly while working through their training so they become familiar with the same type of reference navigation needed for an open-book examination.
-
-Practice-oriented preparation also helps identify weak areas. Candidates can spend additional time reviewing difficult plumbing concepts, working through reference lookups, and becoming more comfortable with sections that are unfamiliar from day-to-day field experience.
-
-The included Application Service adds support beyond exam study by helping candidates navigate the application stage of the North Carolina licensing process. Combined with 1 year of course access and the prepared books, the Ultimate Package provides a structured path for candidates who want both exam preparation and application support in one package.
 
 ## What Is Included in the North Carolina Plumbing Technician Ultimate Package?
 
@@ -207,13 +137,6 @@ Class I applicants must have 18 months, or 3,000 hours, of qualifying experience
 ## How Should I Use the Books While Studying?
 
 Use the books alongside the course. Practice identifying the correct reference for each question, locating chapters and sections, reading tables and exceptions carefully, and confirming answers directly from the applicable code or rule. Regular reference practice helps build the speed and familiarity needed for an open-book examination.
-
-## How does the Plumbing Technician exam work?
-
-The Plumbing Technician license comes from the North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- North Carolina licenses plumbing contractors in Class I and Class II, plus plumbing technicians and restricted limited and special restricted classes.
-- Each North Carolina class has its own exam, and the SP-PH exam has exam-room book packages.
 
 ## Other Plumbing Technician options
 

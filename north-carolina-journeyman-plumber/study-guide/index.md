@@ -101,13 +101,6 @@ With the right preparation, passing your exam isn’t a guessing game—it’s a
 
 👉 **Start studying today and take the next step toward earning your North Carolina Journeyman Plumber License.**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- North Carolina licenses plumbing contractors in Class I and Class II, plus plumbing technicians and restricted limited and special restricted classes.
-- Each North Carolina class has its own exam, and the SP-PH exam has exam-room book packages.
-
 ## Other Journeyman Plumber options
 
 [**Study Guide and Online Course** 2026 North Carolina Journeyman Plumber Exam Prep Study Guide… $119.99](https://passyourplumbingexam.com/north-carolina-journeyman-plumber/study-guide-course/) · [**Complete Books, Tabs and Course** 2026 North Carolina Journeyman Plumber Exam Complete Books, … $354.99](https://passyourplumbingexam.com/north-carolina-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/north-carolina-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

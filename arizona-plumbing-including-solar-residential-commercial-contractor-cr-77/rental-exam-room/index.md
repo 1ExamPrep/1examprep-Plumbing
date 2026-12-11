@@ -61,44 +61,6 @@ This package is priced at **$1,390 plus a $800 refundable deposit, for a total o
 - **Open-Book Study Support:** Preparation focused on reference navigation, code review, and trade-specific exam practice.
 - **Plumbing and Solar-Focused Review:** Study support for plumbing systems, solar-related plumbing applications, drainage, venting, water supply, fuel gas, hydronics, wastewater, fire sprinklers, excavation, and jobsite safety.
 
-## Exam Details
-
-The Arizona Plumbing, Including Solar Residential / Commercial Contractor (CR-77) exam is connected to the dual residential and commercial plumbing, including solar, classification. The C-77 / CR-77 Plumbing, Including Solar examination includes a plumbing portion and a solar portion. The plumbing exam contains **100 questions**, allows **240 minutes**, and requires a **70% minimum passing score**. The solar exam contains **30 questions**, allows **75 minutes**, and requires a **70% minimum passing score**.
-
-Students preparing for the CR-77 exam should expect a broad range of plumbing and solar-related trade topics. Plumbing preparation may include drainage, waste and vents, indirect waste, water supply systems, backflow prevention, roof drains and storm drainage systems, plumbing fixtures, water heaters, accessibility, general plumbing knowledge, specialty plumbing, interceptors and traps, fuel gas, septic and sewer, hydronics, fire sprinklers, excavation, and construction safety.
-
-Solar-related plumbing preparation should be approached through the lens of plumbing systems that involve water heating, piping, tanks, pressure, controls, system components, and related installation knowledge. The CR-77 classification includes plumbing, including solar, so students should be prepared to connect plumbing trade knowledge with solar water heating and hydronic concepts where applicable.
-
-The listed references support a wide preparation base. The International Plumbing Code supports core plumbing code topics. The International Fuel Gas Code supports gas piping, appliance connections, combustion air, venting, and fuel gas safety. The International Mechanical Code supports mechanical systems, hydronic concepts, ventilation, and equipment-related code requirements. OSHA 29 CFR Part 1926 supports construction safety, while the Arizona 811 - Arizona Blue Stake Brochure supports underground utility awareness and safe digging practices.
-
-The NFPA sprinkler references support fire sprinkler topics. The Arizona wastewater reference supports septic and on-site wastewater preparation. Mathematics for Plumbers and Pipefitters and IPT’s Pipe Trades Handbook support calculations, piping data, formulas, conversions, and practical trade information. Boiler Operator’s Guide and Modern Hydronic Heating for Residential and Light Commercial Buildings help support boiler, heating, hydronic, and solar-related plumbing study areas.
-
-## Open Book Test
-
-The Arizona Plumbing, Including Solar Residential / Commercial Contractor (CR-77) exam is an open-book test. Approved references may be used during the exam, and students should prepare by learning how to navigate the books before test day. Open book does not mean the exam is simple. The exam still requires trade knowledge, code familiarity, good time management, and the ability to locate answers efficiently.
-
-Reference materials can be valuable only when students know how to use them. During preparation, students should become familiar with each book’s table of contents, index, definitions, chapter structure, charts, tables, and key subject areas. A drainage question may lead to the International Plumbing Code. A fuel gas question may lead to the International Fuel Gas Code. A safety question may require OSHA. A septic or wastewater question may require the Arizona Administrative Code wastewater reference. A hydronic or boiler question may require the mechanical, boiler, or hydronic heating references.
-
-Because this package includes a large reference set, students should avoid waiting until the last minute to open the books. The best study approach is steady practice. Students should work through the course, review each reference, practice finding topics, and build a repeatable method for answering open-book questions. Speed and accuracy both matter. The more familiar students become with the books, the more confident they can feel when moving through the exam.
-
-## Licensing Steps
-
-Arizona contractor licensing is handled through the Arizona Registrar of Contractors. Contractors pursuing the CR-77 Plumbing, Including Solar classification should follow the state licensing process for the correct license classification and business structure. The CR-77 classification is a dual residential and commercial classification, so it is important to match the license path to the type of work the contractor plans to perform.
-
-A practical licensing path begins with confirming that CR-77 is the correct classification. The applicant then identifies the qualifying party for the license. The qualifying party is the person who demonstrates the required trade knowledge and experience connected to the classification. From there, the applicant follows Arizona ROC instructions for the application, business information, ownership structure, required documents, and any additional requirements that apply to the license.
-
-Exam preparation should begin early because the CR-77 exam covers multiple subject areas and uses several references. Students who begin studying with the books ahead of time have more opportunity to build code familiarity, practice calculations, review trade concepts, and improve reference-navigation speed. This rental package supports that process with **6 months of course access** and the listed books for hands-on study.
-
-Passing an exam and receiving license approval are separate parts of the licensing process. This package supports preparation for the Arizona Plumbing, Including Solar Residential / Commercial Contractor (CR-77) exam. License approval is handled by the Arizona Registrar of Contractors and depends on the applicant’s complete file, qualifications, and compliance with state requirements.
-
-## State Requirements
-
-The Arizona Registrar of Contractors regulates contractor licensing in Arizona. The CR-77 Plumbing, Including Solar classification is associated with residential and commercial plumbing work, including solar-related plumbing work within the classification scope. Contractors pursuing this classification should be prepared to follow Arizona ROC licensing rules, complete the required application materials, and comply with the requirements that apply to licensed contractors in the state.
-
-The CR-77 scope includes plumbing work connected to piping, fixtures, appliances, water supply, pressure vessels and tanks, venting, sanitary drainage systems, septic tanks and leaching lines, roof leaders, lawn sprinkler systems, water conditioning equipment, swimming pool piping and equipment, gas piping, piping for steam, hot water heating, hot water supply, chilled water, compressed air, vacuum systems, and related plumbing work within the limits of the classification.
-
-Because the classification includes solar, students should also be prepared for plumbing-related solar knowledge connected to water heating systems, piping, tanks, hydronic principles, and system components. A strong preparation plan should include both traditional plumbing code review and solar-related plumbing concepts, especially where solar water heating and hydronic heating knowledge overlap.
-
 ## Reference Books
 
 Please allow up to 15 business days for book & course rental -exam room approved package orders.
@@ -155,40 +117,6 @@ The Arizona Plumbing, Including Solar Residential / Commercial Contractor (CR-77
 
 Students should treat these books as active study tools. The exam-room references are most useful when students understand which book applies to each topic. Plumbing code questions usually point to the International Plumbing Code. Fuel gas questions generally require the International Fuel Gas Code. Safety and excavation questions may require OSHA or Arizona 811 information. Septic and sewer questions may require the Arizona wastewater reference. Solar-related plumbing and hydronic questions may require the mechanical, boiler, or hydronic heating references.
 
-## Test Information and Study Materials
-
-Preparation for the Arizona CR-77 Plumbing, Including Solar exam should include both subject review and reference-navigation practice. Students should begin with the International Plumbing Code because it supports many core plumbing topics, including drainage, waste and vents, indirect waste, water supply, fixtures, traps, cleanouts, storm drainage, and specialty plumbing systems.
-
-The International Fuel Gas Code should be studied for fuel gas piping, appliance installation, combustion air, venting, pressure regulation, shutoff valves, materials, and sizing. Students should practice using gas code tables and definitions because fuel gas questions often require both code familiarity and practical field understanding.
-
-The International Mechanical Code, Boiler Operator’s Guide, and Modern Hydronic Heating for Residential and Light Commercial Buildings support mechanical, boiler, hydronic, and solar-related plumbing preparation. Students should understand basic relationships between pumps, piping, tanks, pressure, temperature, controls, boilers, heat transfer, and water heating systems. This is especially important for a plumbing classification that includes solar-related work.
-
-OSHA 29 CFR Part 1926 helps students prepare for construction safety topics. Contractors should be familiar with safe work practices, protective equipment, hazard recognition, ladders, scaffolds, tools, trenching, excavation, and general construction safety concepts. Arizona 811 utility awareness supports safe digging and underground utility notification concepts, both of which are important for plumbing contractors performing excavation or underground piping work.
-
-NFPA 13, NFPA 13D, and NFPA 13R support fire sprinkler preparation. Students should understand the differences between the sprinkler references and the types of occupancies each book addresses. The Arizona wastewater reference supports septic and sewer preparation, while Mathematics for Plumbers and Pipefitters and IPT’s Pipe Trades Handbook support calculations, formulas, conversions, piping data, layout, and trade reference needs.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps students prepare for the Arizona Plumbing, Including Solar Residential / Commercial Contractor (CR-77) exam with organized study guidance, trade-focused review, and practice-oriented preparation. This package is designed to give students a structured path through a large reference set, helping them study with direction instead of trying to work through every book without a plan.
-
-The course access helps organize preparation around the plumbing and solar-related topics that matter for this license path. Students can focus on code navigation, plumbing systems, safety, fuel gas, hydronics, wastewater, fire sprinklers, calculations, and practical trade knowledge. The rental books allow students to practice with the materials throughout the study period, which is essential for open-book exam preparation.
-
-Reference navigation is one of the most important skills for contractor exams. Pass Your Plumbing Exam encourages students to learn indexes, tables, definitions, chapter headings, and topic groupings. This helps students decide which book to open first and how to search efficiently. For CR-77 preparation, that skill is especially important because questions may involve plumbing code, gas code, OSHA, NFPA references, wastewater rules, hydronic heating, boiler concepts, solar-related plumbing, or pipe trade calculations.
-
-This package also supports confidence-building through consistent study structure. Students can review important trade concepts, practice locating information, and develop a repeatable exam approach. While no course can guarantee a passing score or licensing approval, a well-organized study plan can help students prepare more effectively and approach the exam with greater confidence.
-
-### What is included in this Arizona CR-77 books and course rental package?
-
-This package includes the listed rental reference books for the Arizona Plumbing, Including Solar Residential / Commercial Contractor (CR-77) exam preparation path and 6 months of course access.
-
-### How much does this CR-77 rental package cost?
-
-The rental price is $1,390 plus a $800 refundable deposit, for a total of $2,190.
-
-### Is the Arizona CR-77 Plumbing, Including Solar exam open book?
-
-Yes. The Arizona Plumbing, Including Solar Residential / Commercial Contractor (CR-77) exam is an open-book test. Students should prepare by learning how to use the approved references quickly and accurately.
-
 ## How long do I get course access?
 
 The books and course rental package includes 6 months of course access.
@@ -212,14 +140,6 @@ No. This package provides rental books, course access, study organization, and p
 ## Who is this package designed for?
 
 The package is designed for contractors, qualifying parties, plumbers, solar water heating professionals, and trade professionals preparing for the Arizona Plumbing, Including Solar Residential / Commercial Contractor (CR-77) exam who want rental books and structured course access in one package.
-
-## How does the Plumbing, Including Solar Residential / Commercial Contractor (CR-77) exam work?
-
-The Plumbing, Including Solar Residential / Commercial Contractor (CR-77) license comes from the Arizona Registrar of Contractors (ROC). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Arizona Registrar of Contractors licenses plumbing contractors in commercial (C-37), dual (CR-37) and residential (R-37R) classes, plus solar plumbing classes.
-- Arizona has no statewide journeyman plumber license; cities that license journeymen set their own exams.
-- Exam-room book packages hold only the references the testing center lets you bring in.
 
 ## Other Plumbing, Including Solar Residential / Commercial Contractor (CR-77) options
 

@@ -101,13 +101,6 @@ With the right preparation, passing your exam isn’t a guessing game—it’s a
 
 👉 **Start studying today and take the next step toward earning your New Hampshire Journeyman Plumber License.**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the New Hampshire Mechanical Licensing Board (OPLC). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- New Hampshire licenses journeyman and master plumbers through the Mechanical Licensing Board.
-- The 2026 New Hampshire journeyman packages are built on the 2024 International Plumbing Code.
-
 ## Other Journeyman Plumber options
 
 [**Study Guide and Online Course** 2026 New Hampshire Journeyman Plumber Exam Prep Study Guide … $119.99](https://passyourplumbingexam.com/new-hampshire-journeyman-plumber/study-guide-course/) · [**Complete Book Package** New Hampshire Journeyman Plumber Exam Book Package $195](https://passyourplumbingexam.com/new-hampshire-journeyman-plumber/book-package/) · [**Exam Prep Package (2021 IPC)** New Hampshire Journeyman Plumber Exam Prep Package [2021 IPC… $175](https://passyourplumbingexam.com/new-hampshire-journeyman-plumber/exam-prep-2021/) · [**Complete Books, Tabs and Course** 2026 New Hampshire Journeyman Plumber Exam Complete Books, T… $354.99](https://passyourplumbingexam.com/new-hampshire-journeyman-plumber/complete-books-tabs-course/) · [**Ultimate Exam Prep Package (2021 IPC)** New Hampshire Journeyman Plumber Ultimate Exam Prep Package … $325](https://passyourplumbingexam.com/new-hampshire-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/new-hampshire-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

@@ -72,73 +72,6 @@ Rather than purchasing separate study resources and arranging business setup ass
 
 **Order Processing:** Please allow up to 15 business days for The 1 Package book orders.
 
-## Exam Details
-
-Florida Certified Plumbing Contractor applicants must prepare for two main examination components: **Plumbing Trade Knowledge** and **Business and Finance**.
-
-The examinations are part of Florida's contractor certification program overseen by the Department of Business and Professional Regulation (DBPR) and the Construction Industry Licensing Board.
-
-- **License Classification:** Florida Certified Plumbing Contractor
-- **Trade Examination:** Plumbing Contractor Trade Knowledge
-- **Additional Examination:** Business and Finance
-- **Examination Format:** Open book
-- **Question Format:** Multiple choice
-- **Plumbing Trade Delivery:** Scheduled paper-and-pencil testing
-- **Business and Finance Delivery:** Computer-based testing
-- **Examination Registration:** Professional Testing, Inc.
-- **Computer-Based Testing Provider:** Pearson VUE
-
-The Plumbing Trade Knowledge examination addresses technical plumbing principles, piping systems, construction requirements, materials, calculations, and professional installation practices.
-
-The Business and Finance examination evaluates knowledge relating to contractor business operations, financial management, contracts, project responsibilities, and professional administration.
-
-The 1 Package includes separate online courses and rental references for these two examination areas, helping candidates organize their preparation across both technical and business subjects.
-
-## Open Book Test
-
-Florida's Plumbing Contractor Trade Knowledge and Business and Finance examinations are **open-book tests**. Candidates may consult reference publications specifically authorized for their examination category and testing period.
-
-Open-book preparation requires understanding how technical publications are organized. Candidates must recognize the subject of a question, identify the appropriate book, locate the relevant information, and apply it correctly.
-
-For plumbing questions, that may involve researching drainage requirements, water distribution, fuel gas piping, accessibility provisions, or mathematical formulas. Business questions may involve contractor accounting, construction contracts, or professional responsibilities.
-
-All 18 rental references included with The 1 Package are **highlighted and tabbed** to support efficient navigation during study.
-
-Florida permits highlighting in authorized examination references, subject to examination-room restrictions. Tabs and other book preparation must comply with the applicable testing rules.
-
-Only approved references for the particular examination and scheduled testing period may be brought into the testing room.
-
-Combining prepared books with online coursework and live classes gives candidates multiple ways to develop reference familiarity and reinforce technical concepts.
-
-## Licensing Steps
-
-Florida Plumbing Contractor certification involves demonstrating professional qualifications, completing examination requirements, and satisfying the applicable licensing process.
-
-1. **Review the Plumbing Contractor Classification:** Understand the authorized scope of plumbing work in Florida.
-2. **Evaluate Licensing Qualifications:** Review applicable experience, education, and professional requirements.
-3. **Organize Trade Experience:** Prepare documentation relating to plumbing installation, repair, construction, or supervisory work.
-4. **Prepare for Trade Knowledge:** Study plumbing systems, codes, calculations, materials, and installation practices.
-5. **Prepare for Business and Finance:** Review accounting, contracts, bidding, and business administration.
-6. **Use the Included Courses:** Study through the Business and Trade online courses and attend included live classes.
-7. **Practice Reference Navigation:** Become familiar with the highlighted and tabbed rental books.
-8. **Complete Required Examinations:** Register for and complete the applicable Florida examinations.
-9. **Use the Application Service:** Address the licensing application stage with the included service.
-10. **Establish the Business:** Use the LLC or Corporation setup, EIN filing support, and contractor compliance guidance included in The 1 Package.
-
-## State Requirements
-
-Florida regulates Plumbing Contractors under **Chapter 489 of the Florida Statutes**.
-
-The Certified Plumbing Contractor classification covers extensive plumbing activities, including water supply, sanitary and storm drainage, venting, septic systems, irrigation, swimming pool piping, and solar water heating.
-
-The authorized scope also includes specified natural gas, liquefied petroleum gas, medical gas, pressure piping, and related installations.
-
-Contractors must operate within their licensed classification and comply with applicable building codes, permits, safety requirements, and professional regulations.
-
-Certification involves meeting the applicable examination, experience, financial responsibility, insurance, and administrative qualifications.
-
-Establishing a business entity does not replace the contractor certification process. The 1 Package addresses both areas through its included Application Service and business setup support.
-
 ## Reference Books
 
 The package includes **18 highlighted and tabbed rental references**, divided into Plumbing Trade Knowledge and Business and Finance materials.
@@ -168,24 +101,6 @@ The package includes **18 highlighted and tabbed rental references**, divided in
 - **AIA 201 General Conditions of the Contract for Construction, 2017Included Rental Book:** Covers general construction contract conditions, payments, project changes, and contractual responsibilities.
 - **AIA 401, Standard Form of Agreement between Contractor-Subcontractor, 2017Included Rental Book:** Addresses contractor-subcontractor agreements, obligations, and construction project relationships.
 - **AIA 701, Instructions to Bidders, 2018Included Rental Book:** Covers construction bidding procedures, submission requirements, and bidder responsibilities.
-
-## Test Information and Study Materials
-
-The 1 Package supports preparation across essential Plumbing Trade Knowledge and Business and Finance subjects.
-
-**Plumbing Systems:** Review water distribution, drainage, venting, fixtures, piping materials, and installation requirements.
-
-**Plumbing Mathematics:** Study measurements, geometry, conversions, pipe calculations, and technical formulas.
-
-**Specialized Systems:** Review fuel gas, onsite sewage, medical gas, standpipes, solar thermal installations, and accessibility.
-
-**Construction Safety:** Study excavation, equipment, tools, personal protection, and OSHA requirements.
-
-**Accounting and Finance:** Review financial records, contractor accounting, and business financial responsibilities.
-
-**Contracts and Bidding:** Study construction contract provisions, subcontract agreements, and bidding documents.
-
-**Reference Navigation:** Practice finding technical requirements and business information in highlighted and tabbed publications.
 
 ## One Year of Online Courses and Live Classes
 
@@ -223,55 +138,6 @@ The package includes the specified examination preparation materials, courses, l
 
 **Please allow up to 15 business days for The 1 Package book orders.**
 
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-**Pass Your Plumbing Exam** provides a coordinated solution for candidates preparing for Florida Plumbing Contractor licensing and business ownership.
-
-- **Organized Study Guidance:** Business and Trade online courses covering the major examination areas.
-- **Trade-Focused Review:** Technical preparation involving plumbing systems, calculations, codes, and safety.
-- **Reference Navigation:** Eighteen highlighted and tabbed rental references for open-book study.
-- **Live Instruction:** Included live classes supporting the preparation process.
-- **Application Support:** Application Service included with the package.
-- **Business Setup:** LLC or Corporation formation support, EIN filing assistance, and contractor compliance guidance.
-
-By combining exam preparation, licensing application assistance, and business setup services, The 1 Package supports multiple stages of becoming a Florida plumbing contractor and establishing a contracting business.
-
-### What Is Included in The 1 Package?
-
-The package includes 18 highlighted and tabbed rental references, Business and Trade online courses, one year of course access, live classes, Business and Finance flash cards, Application Service, business formation, EIN filing support, and contractor compliance guidance.
-
-### How Much Does The 1 Package Cost?
-
-The package price is $3,299, plus a refundable $700 book deposit, totaling **$3,999 due at purchase**.
-
-### Is the $700 Book Deposit Refundable?
-
-Yes. The deposit is refunded if the rental books are returned in similar condition within one year from the date they are shipped.
-
-### How Long Is the Online Course Access?
-
-The package includes **1 year of course access** to the Business and Trade online courses.
-
-### Are Live Classes and Flash Cards Included?
-
-Yes. Live classes and Business and Finance flash cards are included.
-
-### Are All Rental Books Highlighted and Tabbed?
-
-Yes. All 18 included rental references are highlighted and tabbed to support technical review and reference navigation.
-
-### Does The 1 Package Include Application Service?
-
-Yes. Application Service is included with this all-inclusive package.
-
-### Can The 1 Package Help Me Set Up an LLC or Corporation?
-
-Yes. The package includes business formation support for establishing an LLC or Corporation in Florida.
-
-### Is EIN Filing Support Included?
-
-Yes. EIN filing support is included to assist with obtaining an Employer Identification Number from the IRS.
-
 ## Does the Package Include Contractor Compliance Guidance?
 
 Yes. The package includes guidance concerning Florida contractor compliance requirements and business operating responsibilities.
@@ -287,14 +153,6 @@ No. The package provides examination preparation materials and the listed servic
 **Prepare for Florida Plumbing Contractor certification and business ownership with The 1 Package from 1 Exam Prep.** Get 18 highlighted and tabbed rental references, Business and Trade online courses, live classes, flash cards, one year of access, Application Service, business formation support, EIN filing assistance, and contractor compliance guidance.
 
 **Total Due at Purchase: $3,999, including the $700 refundable book deposit.Please allow up to 15 business days for The 1 Package book orders.**
-
-## How does the Plumbing Contractor exam work?
-
-The Plumbing Contractor license comes from the Florida Construction Industry Licensing Board (CILB). Pearson VUE gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Florida Construction Industry Licensing Board certifies plumbing contractors statewide; Pearson VUE gives the state trade exam.
-- Florida journeyman and master plumber cards are issued by counties, which use Prov or GITS exams.
-- Florida also certifies plumbing inspectors and plans examiners using ICC exams (1P, 2P and 3P).
 
 ## Other Plumbing Contractor options
 

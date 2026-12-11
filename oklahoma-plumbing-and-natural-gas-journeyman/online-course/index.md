@@ -54,91 +54,6 @@ The course focuses on four important study references: the **International Plumb
 
 Whether you are completing apprenticeship training or reviewing experience gained through residential and commercial plumbing work, this course supports focused preparation for the technical requirements associated with Oklahoma Plumbing and Natural Gas Journeyman licensing.
 
-## Exam Details
-
-The **Oklahoma Plumbing Journeyman and Natural Gas examination** evaluates technical knowledge involving plumbing installations, fuel gas systems, piping materials, calculations, and construction safety.
-
-The Oklahoma Construction Industries Board administers plumbing licensing, while PSI provides the applicable licensing examination.
-
-- **Examination:** Oklahoma Plumbing Journeyman and Natural Gas
-- **Licensing Authority:** Oklahoma Construction Industries Board
-- **Testing Provider:** PSI
-- **Number of Scored Questions:** 85
-- **Time Allowed:** 180 minutes
-- **Passing Score:** 75%
-- **Examination Format:** Open book
-- **Code Study References:** International Plumbing Code, 2024, and International Fuel Gas Code, 2024, with applicable Oklahoma amendments
-
-Important examination subjects include:
-
-- **General Plumbing Knowledge:** Plumbing terminology, code requirements, measurements, and system testing.
-- **Piping and Valves:** Piping materials, fittings, connections, valves, and installation methods.
-- **Fixtures and Equipment:** Plumbing fixtures, water heaters, equipment connections, and installation provisions.
-- **Water Supply:** Distribution systems, pressure, piping arrangements, and sizing requirements.
-- **Drains and Sewers:** Sanitary drainage, pipe slopes, cleanouts, and building drainage systems.
-- **Venting:** Vent sizing, connections, configurations, and drainage protection.
-- **Traps and Special Waste:** Traps, interceptors, indirect waste, and related requirements.
-- **Isometric Analysis:** Piping diagrams, offsets, measurements, and system interpretation.
-- **Fuel Gas:** Gas piping, regulators, sizing, appliance connections, and system testing.
-- **Safety:** Construction hazards and workplace protective practices.
-
-With 180 minutes available for 85 scored questions, candidates have approximately two minutes and seven seconds per question. Organized preparation and reference-navigation practice support effective examination time management.
-
-## Open Book Test
-
-The Oklahoma Plumbing Journeyman and Natural Gas examination is an **open-book test**. Candidates may consult approved examination references according to PSI testing requirements.
-
-Open-book testing requires technical understanding and the ability to locate information efficiently. Candidates must identify the relevant plumbing subject, select the appropriate reference, interpret technical provisions, and apply the requirements accurately.
-
-The International Plumbing Code addresses water supply, drainage, venting, fixtures, piping materials, and system testing. The International Fuel Gas Code addresses natural gas piping, regulators, sizing, appliance connections, and related installation requirements.
-
-Mathematics for Plumbers and Pipefitters supports calculation practice, while OSHA regulations cover construction safety requirements.
-
-Oklahoma adopted the **2024 International Plumbing Code and International Fuel Gas Code**, with applicable state amendments, effective September 14, 2026.
-
-For the Plumbing Journeyman and Natural Gas examination, the code transition period runs from **October 8, 2026, through January 8, 2027**. During this period, candidates may test using either the previously adopted or newly adopted code editions.
-
-Beginning **January 9, 2027**, the examination will use the newly adopted code editions exclusively.
-
-Approved references may be highlighted, underlined, and indexed in accordance with PSI requirements. Permanent tabs are permitted, while temporary removable tabs and unauthorized handwritten notes are not allowed.
-
-Practicing reference navigation is an important preparation strategy. Candidates should become familiar with code indexes, chapter headings, pipe sizing tables, technical diagrams, and mathematical formulas.
-
-## Licensing Steps
-
-Oklahoma Plumbing Journeyman licensing is administered through the Oklahoma Construction Industries Board. Applicants must satisfy the applicable experience qualifications and complete the licensing examination process.
-
-1. **Gain Plumbing Experience:** Develop qualifying plumbing knowledge through apprenticeship employment or another recognized experience pathway.
-2. **Review Eligibility Requirements:** Understand the applicable experience, age, education, and documentation requirements.
-3. **Prepare for the Examination:** Study plumbing systems, natural gas installations, trade mathematics, and workplace safety.
-4. **Review Technical References:** Become familiar with the plumbing code, fuel gas code, mathematics textbook, and OSHA regulations.
-5. **Submit the Licensing Application:** Complete the appropriate application through the Oklahoma Construction Industries Board.
-6. **Receive Examination Authorization:** Complete the Board's eligibility review.
-7. **Schedule Testing:** Arrange the examination through the approved testing provider.
-8. **Complete Licensing Requirements:** Pass the examination and satisfy the remaining requirements for journeyman licensure.
-
-Oklahoma journeyman plumbing applicants must be at least **18 years old** and meet the applicable qualifying plumbing experience requirements. A standard qualification pathway involves three years of plumbing trade experience while employed by a licensed plumbing contractor.
-
-Recognized educational and military experience pathways may also contribute toward qualification under Oklahoma requirements.
-
-Journeyman licensing is different from independent plumbing contractor licensing, which involves additional experience and business responsibilities.
-
-## State Requirements
-
-Plumbing and natural gas work in Oklahoma is regulated through state plumbing licensing laws, administrative regulations, and adopted construction codes.
-
-The Oklahoma Construction Industries Board oversees licensing qualifications and professional responsibilities associated with regulated plumbing work.
-
-Plumbing journeymen perform authorized work involving water distribution, sanitary drainage, venting, plumbing fixtures, piping systems, and associated installations within the scope of their credential.
-
-Natural gas work requires knowledge of piping materials, regulator arrangements, shutoff valves, gas sizing, appliance connections, and pressure testing.
-
-The International Plumbing Code and International Fuel Gas Code establish important technical installation requirements together with applicable Oklahoma amendments.
-
-Licensed journeymen must perform regulated activities within the authorized licensing framework and applicable contractor supervision requirements.
-
-Construction safety is another important responsibility. Plumbing projects may involve excavation, ladders, tools, material handling, and workplace hazards addressed by OSHA construction standards.
-
 ## Reference Books
 
 The Oklahoma Plumbing and Natural Gas Journeyman Online Exam Prep Course focuses on the following four technical study references:
@@ -155,30 +70,6 @@ Contains federal construction safety regulations addressing personal protective 
 These four references complement one another by addressing plumbing installations, fuel gas requirements, trade mathematics, and construction safety.
 
 **Physical copies of all four study references are not included with the online course.** The course provides structured online preparation centered on their technical subjects and practical applications.
-
-## Test Information and Study Materials
-
-Effective examination preparation combines plumbing code knowledge, natural gas installation principles, mathematical practice, diagram interpretation, and safety review.
-
-**General Plumbing:** Review terminology, materials, testing methods, and applicable installation requirements.
-
-**Water Supply:** Study distribution systems, pressure, valves, fixture connections, and pipe sizing.
-
-**Sanitary Drainage:** Review drainage piping, slopes, cleanouts, fixture units, and building drains.
-
-**Venting Systems:** Study vent piping, connections, sizing, and drainage system protection.
-
-**Fixtures and Equipment:** Review plumbing fixtures, water heaters, equipment connections, and installation provisions.
-
-**Natural Gas Piping:** Study piping materials, sizing tables, pressure regulation, valves, and testing requirements.
-
-**Trade Mathematics:** Practice measurements, conversions, geometry, offsets, area, and volume calculations.
-
-**Isometric Drawings:** Review piping diagrams, branches, elevations, and layout interpretation.
-
-**Construction Safety:** Study excavation, protective equipment, ladders, tools, and workplace hazards.
-
-**Reference Navigation:** Practice locating technical information using code indexes, tables, diagrams, and definitions.
 
 ## Benefits of Online Plumbing and Natural Gas Journeyman Exam Preparation
 
@@ -250,51 +141,6 @@ Candidates can develop focused sessions involving plumbing codes, natural gas re
 
 Breaking preparation into individual subjects makes extensive technical content more manageable and encourages regular review.
 
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-**Pass Your Plumbing Exam** supports Oklahoma Plumbing and Natural Gas Journeyman candidates through organized online examination preparation centered on plumbing knowledge, fuel gas requirements, trade mathematics, and effective study strategies.
-
-The preparation approach emphasizes:
-
-- **Organized Study Guidance:** Structured review of important examination subjects.
-- **Trade-Focused Preparation:** Study involving water supply, drainage, venting, fixtures, and natural gas piping.
-- **Plumbing Code Knowledge:** Developing familiarity with the International Plumbing Code, 2024.
-- **Fuel Gas Code Navigation:** Reviewing the International Fuel Gas Code and its sizing and installation provisions.
-- **Mathematical Preparation:** Reinforcing measurements, conversions, pipe offsets, and related calculations.
-- **Construction Safety:** Reviewing OSHA workplace safety requirements.
-- **Practice-Oriented Learning:** Connecting technical concepts with plumbing installation situations.
-- **Confidence-Building Preparation:** Encouraging consistent review and stronger examination familiarity.
-
-This approach supports candidates in developing organized study habits and greater familiarity with the technical knowledge associated with Oklahoma Plumbing and Natural Gas Journeyman licensing.
-
-### What Does the Oklahoma Plumbing and Natural Gas Journeyman Online Exam Prep Course Cover?
-
-The course focuses on plumbing installations, water supply, drainage, venting, natural gas piping, trade mathematics, plumbing and fuel gas codes, and construction safety.
-
-### Are Physical Reference Books Included with the Online Course?
-
-No. Physical copies of the four listed references are not included. The course provides structured online preparation centered on their technical subjects.
-
-### Is the Oklahoma Plumbing and Natural Gas Journeyman Examination Open Book?
-
-Yes. The examination is open book, with approved reference materials permitted according to PSI testing requirements.
-
-### How Many Questions Are on the Examination?
-
-The examination contains 85 scored questions, allows 180 minutes, and requires a passing score of 75%.
-
-### Which Plumbing and Fuel Gas Codes Does the Course Focus On?
-
-The course focuses on the International Plumbing Code, 2024, and International Fuel Gas Code, 2024, including applicable Oklahoma amendments.
-
-### What Plumbing Mathematics Should Candidates Study?
-
-Important subjects include measurements, fractions, decimals, conversions, geometry, area, volume, and pipe offset calculations.
-
-### Does the Course Cover Natural Gas Piping?
-
-Yes. Preparation includes gas piping materials, regulators, sizing, appliance connections, valves, and system testing requirements.
-
 ## What Experience Is Required for Journeyman Licensing?
 
 A standard qualification pathway requires three years of qualifying plumbing trade experience while employed by a licensed plumbing contractor. Other recognized qualification pathways are established under Oklahoma requirements.
@@ -308,13 +154,6 @@ Yes. Journeyman licensing authorizes regulated plumbing trade work within the ap
 No. The course provides examination preparation. Applicants must satisfy the Oklahoma Construction Industries Board's eligibility, examination, and licensing requirements.
 
 **Prepare for the Oklahoma Plumbing and Natural Gas Journeyman examination through structured online study.** Strengthen plumbing code knowledge, improve fuel gas reference navigation, develop trade mathematics skills, and build familiarity with technical installation and safety requirements.
-
-## How does the Plumbing and Natural Gas Journeyman exam work?
-
-The Plumbing and Natural Gas Journeyman license comes from the Oklahoma Construction Industries Board (CIB). PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Oklahoma Construction Industries Board licenses plumbing and natural gas contractors and journeymen, including residential classes.
-- PSI gives the Oklahoma plumbing exams, and contractors also take a plumbing business and law exam.
 
 ## Other Plumbing and Natural Gas Journeyman options
 

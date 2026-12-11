@@ -59,94 +59,12 @@ The Commerce City Colorado Master Plumber with Gas (ICC - G27-N) - Online Exam P
 - **Reference Navigation Practice:** Preparation designed to help students become more comfortable locating answers during an open-book exam.
 - **Exam-Focused Review:** Study structure built around plumbing systems, fixtures, water supply, drainage, venting, traps, backflow prevention, storm drainage, gas piping, pipe sizing, combustion air, venting, appliances, and fuel gas safety requirements.
 
-## Exam Details
-
-The ICC G27 National Standard Master Plumber with Gas exam is part of the ICC Contractor/Trades testing program. ICC Contractor/Trades exams are used by licensing agencies and jurisdictions to evaluate trade knowledge for licensing, registration, and qualification purposes. The G27-N exam focuses on master-level plumbing knowledge combined with fuel gas code knowledge.
-
-The references provided for this product are the International Plumbing Code, 2018 and the International Fuel Gas Code, 2018. These books support preparation for the plumbing and gas portions of the exam. Students should prepare to work directly with both references and understand how to move between them when a question involves plumbing work, fuel gas work, or an installation condition that requires both plumbing and gas code knowledge.
-
-The plumbing portion of the exam may include code administration, definitions, fixtures, faucets, fixture fittings, water heaters, water supply and distribution, sanitary drainage, indirect waste, traps, interceptors, separators, vents, storm drainage, special piping systems, nonpotable water systems, and plumbing safety provisions. Candidates should study how the International Plumbing Code organizes these subjects and how tables, notes, definitions, and exceptions affect the correct answer.
-
-The fuel gas portion of the exam may include gas piping systems, pipe sizing, gas demand, pipe materials, joints, fittings, supports, shutoff valves, regulators, appliance connections, combustion air, venting, chimneys, connectors, pressure testing, inspections, and safety-related installation requirements. Candidates should become especially comfortable using fuel gas sizing tables and reading the conditions that apply to a specific gas system.
-
-Because the G27-N exam is code-based, candidates should prepare for questions that require more than general jobsite knowledge. A question may require the student to identify the correct system type, locate a definition, apply a table, recognize an exception, calculate a plumbing or gas requirement, or interpret a condition described in the question. Strong preparation includes both content review and repeated practice using the references efficiently.
-
-## Open Book Test
-
-The ICC G27 National Standard Master Plumber with Gas exam is an open-book exam. Open-book testing allows candidates to use approved references during the exam, but it still requires serious preparation. The International Plumbing Code and International Fuel Gas Code are detailed references, and candidates must know how to locate information quickly and apply it accurately.
-
-Open book does not mean the exam is simple. Students who are unfamiliar with the layout of the code books may spend too much time searching for answers. A successful preparation plan should include regular practice with the table of contents, index, definitions, chapter headings, section numbers, tables, notes, and exceptions in both references.
-
-Students should practice identifying the topic being tested before searching for the answer. For example, a question may involve fixture counts, drainage fixture units, water supply fixture units, pipe sizing, trap requirements, vent sizing, cleanout locations, backflow protection, indirect waste, storm drainage, gas pipe sizing, combustion air, appliance venting, shutoff valves, regulators, or testing. Recognizing the subject helps the student choose the correct code book, chapter, section, or table faster.
-
-Tables are especially important for both plumbing and fuel gas preparation. Plumbing questions may require use of fixture unit tables, pipe sizing tables, drainage tables, vent sizing tables, or minimum fixture requirements. Fuel gas questions may require use of pipe sizing tables based on gas type, pressure, developed length, connected load, and pipe material. Students should practice reading the full table title, column headings, footnotes, and related section language before selecting an answer.
-
-Definitions also deserve careful attention. The code books use specific terms that may differ from casual field language. Candidates should practice locating and applying definitions so they understand exactly what the question is asking. This is important for topics involving plumbing fixtures, fixture fittings, traps, vents, drainage systems, potable water, backflow, appliances, equipment, vents, chimneys, regulators, and fuel gas piping components.
-
-## Licensing Steps
-
-Students pursuing the Commerce City Colorado Master Plumber with Gas path should begin by confirming the licensing and registration requirements that apply to the work they plan to perform. Commerce City uses an online portal for contractor licensing, construction permits, development projects, and inspections. Plumbing work may also require a valid Colorado plumbing credential through the Colorado State Plumbing Board.
-
-A typical preparation path begins with identifying the correct license or credential category. Candidates preparing through the ICC G27-N route should study the required references, schedule the ICC exam through the applicable ICC testing process, complete the exam, and retain official exam documentation for licensing or qualification records.
-
-After the exam step is complete, applicants should follow the required Commerce City contractor licensing, registration, permit, or inspection process for the work being performed. Applicants should also satisfy any Colorado state plumbing licensing requirements that apply to master plumbing work. The local process and state credentialing process are separate from exam preparation, so candidates should keep their exam results, license records, insurance documents, and application materials organized.
-
-Passing the ICC G27-N exam does not automatically issue a Commerce City contractor license or a Colorado plumbing license. The exam result may support the qualification process, but candidates must still complete the applicable licensing, registration, and application steps before performing covered work. Contractors should also follow permit and inspection requirements for plumbing and fuel gas work.
-
-Plumbing and fuel gas work can involve safety-critical systems, including potable water, sanitary drainage, storm drainage, backflow protection, water heaters, gas piping, combustion air, chimneys, vents, and gas-fired appliances. Proper licensing, code compliance, permits, and inspections help protect building occupants, property owners, contractors, and the public.
-
-## State Requirements
-
-Colorado regulates plumbing through the Colorado State Plumbing Board. Master plumbers, journeyworker plumbers, and residential plumbers may be subject to state licensing requirements. Candidates pursuing plumbing work in Commerce City should understand that local contractor licensing or registration requirements do not replace Colorado state plumbing requirements when state licensing applies.
-
-Commerce City handles local permitting, inspections, and contractor licensing through its city resources and online portal. For plumbing contractors, this means candidates should pay attention to both state plumbing licensing requirements and local Commerce City requirements for permits, inspections, and contractor records. The correct path depends on the work being performed and the credential required for that work.
-
-Students preparing for the Commerce City Master Plumber with Gas path should focus on the ICC G27-N exam references, the plumbing and fuel gas topics tested on the exam, and the licensing or registration steps required by the applicable authority. This course supports the study portion of that process by helping students organize their review and prepare for the open-book ICC exam.
-
-Specialized trades may have separate requirements. Electrical work, mechanical work, plumbing work, and gas-related work may be regulated differently depending on the jurisdiction and the scope of work. Candidates should make sure they do not perform work outside the scope of their license, credential, or local authorization.
-
 ## Reference Books
 
 - **International Plumbing Code, 2018**
 The 2018 International Plumbing Code establishes minimum regulations for plumbing systems using prescriptive and performance-related provisions. It covers plumbing fixtures, water heaters, water supply and distribution, sanitary drainage, indirect waste, traps, interceptors, separators, vents, storm drainage, special piping systems, nonpotable water systems, and related plumbing safety requirements.
 - **International Fuel Gas Code, 2018**
 The 2018 International Fuel Gas Code addresses the design and installation of fuel gas systems and gas-fired appliances. It includes fuel gas piping, pipe sizing, combustion air, venting, appliance installation, materials, joints, fittings, valves, regulators, connectors, testing, inspections, and safety-related fuel gas provisions.
-
-## Test Information and Study Materials
-
-The Commerce City Colorado Master Plumber with Gas (ICC - G27-N) - Online Exam Prep course is centered on practical use of the 2018 International Plumbing Code and the 2018 International Fuel Gas Code. Students should study with these references directly because the exam requires code application, not just general plumbing and gas piping familiarity.
-
-The International Plumbing Code is the primary reference for plumbing system topics. Students should review administration, definitions, general regulations, fixtures, faucets, fixture fittings, water heaters, water supply and distribution, sanitary drainage, indirect waste, traps, interceptors, separators, vents, storm drainage, nonpotable water systems, special piping systems, and testing requirements. Many questions require candidates to connect a condition in the question to the correct table, definition, section, or exception.
-
-The International Fuel Gas Code is essential for the gas portion of the exam. Students should review fuel gas piping systems, pipe sizing, pipe materials, joints, fittings, supports, shutoff valves, regulators, appliance connections, combustion air, venting, chimneys, connectors, pressure testing, and safety requirements. Fuel gas questions often require close attention to tables and system conditions, so students should practice using those parts of the book regularly.
-
-Water supply and drainage topics deserve focused review. Students should understand how to locate requirements for potable water protection, fixture supply, water distribution sizing, backflow prevention, drainage fixture units, building drains, building sewers, cleanouts, indirect waste, traps, and venting. These topics often involve tables and definitions, so students should practice moving from a question to the correct section with accuracy.
-
-Gas pipe sizing is another important study area. Students should practice identifying system pressure, pipe material, developed length, connected load, appliance input, and the correct sizing table. The correct answer often depends on reading the table title, notes, and conditions carefully. Practicing these steps before the exam helps reduce mistakes under time pressure.
-
-## Test Information and Study Materials (continued)
-
-Combustion air, chimneys, and vents should also be reviewed carefully. Students should understand how to locate requirements for appliance locations, combustion air openings, vent connectors, chimney and vent requirements, termination locations, and installation methods. These topics are safety-critical and often depend on the specific condition described in the question.
-
-Students should also practice with definitions, calculations, and code organization. Plumbing and fuel gas exams often test whether candidates can apply a defined term correctly, use a table properly, or recognize when an exception changes the result. Repeated practice with the code books helps students build the familiarity needed for open-book testing.
-
-Timed practice is an important part of preparation. Students should practice answering questions while using the code books, not just reading the references passively. A strong testing rhythm includes reading the question, identifying keywords, selecting the correct code book, locating the correct chapter or table, confirming the answer, and moving forward without getting stuck.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps students prepare for the Commerce City Colorado Master Plumber with Gas (ICC - G27-N) exam path with organized online study guidance, plumbing code review, fuel gas code review, and practice-oriented preparation. The course is designed to help students move through the 2018 International Plumbing Code and 2018 International Fuel Gas Code with more structure and confidence.
-
-Many plumbing candidates already have field experience, but field experience alone may not be enough for a timed code exam. The test requires students to understand how to locate, read, and apply code language. Pass Your Plumbing Exam supports that process by helping students focus on tested plumbing and fuel gas categories and build stronger reference-navigation habits.
-
-The course supports review of major G27-N topics, including plumbing fixtures, water supply, drainage, venting, traps, indirect waste, storm drainage, backflow protection, fuel gas piping, pipe sizing, appliance connections, combustion air, chimneys, vents, testing, inspections, and safety requirements. By organizing these areas into a focused study path, students can spend less time guessing what to study and more time strengthening the skills needed for the exam.
-
-For an open-book exam, confidence comes from familiarity. Students who know where to look, how to interpret the code language, and how to apply tables and exceptions are better prepared to manage the exam. Pass Your Plumbing Exam helps students build that familiarity through structured review, reference navigation, and exam-focused preparation.
-
-The course does not guarantee a passing score, licensing approval, or any specific exam result. It provides a focused preparation structure to help students study more effectively, improve plumbing and fuel gas code familiarity, and approach the ICC G27-N exam with a clearer plan.
-
-### What exam does this course prepare me for?
-
-This course prepares students for the ICC G27 National Standard Master Plumber with Gas exam, also identified as ICC - G27-N in the product title.
 
 ## Is the ICC G27-N Master Plumber with Gas exam open book?
 
@@ -183,13 +101,6 @@ Field experience is helpful, but the exam also requires strong code navigation. 
 ### Can this course guarantee that I will pass the ICC G27-N exam?
 
 No. Exam results depend on the student’s preparation, study consistency, code knowledge, reference-navigation skills, and performance on test day. This course is designed to support preparation and improve exam readiness.
-
-## How does the Commerce City Master Plumber with Gas (ICC G27-N) exam work?
-
-The Commerce City Master Plumber with Gas (ICC G27-N) license comes from the Colorado State Plumbing Board (Division of Professions and Occupations). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Colorado State Plumbing Board licenses residential, journeyman and master plumbers statewide.
-- Some cities, such as Commerce City, also license plumbers with ICC exams.
 
 ## Other Commerce City Master Plumber with Gas (ICC G27-N) options
 

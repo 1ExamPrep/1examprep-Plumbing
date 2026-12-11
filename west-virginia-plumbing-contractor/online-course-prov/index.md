@@ -65,78 +65,6 @@ The online format allows candidates to study around active projects, service cal
 - **Practice-Oriented Study:** Preparation that supports question-reading skills, trade knowledge, code interpretation, reference navigation, and exam confidence.
 - **Flexible Online Learning:** Study around your schedule and revisit difficult plumbing or fuel-gas topics as needed.
 
-## Exam Details
-
-The West Virginia Plumbing Contractor examination is administered through Prov. Candidates should prepare to work with technical plumbing and fuel-gas information and locate applicable requirements within the listed references.
-
-The preparation process should combine plumbing trade review, fuel-gas study, code navigation, technical terminology, and repeated use of all three books. Each reference supports a different part of the exam-preparation process.
-
-Plumbing contractor exam preparation may involve plumbing fixtures, water distribution, sanitary drainage, vent systems, storm drainage, traps, interceptors, piping materials, joining methods, testing, inspections, gas piping, appliance connections, combustion air, venting systems, and general installation practices.
-
-The International Plumbing Code, 2018, contains formal plumbing requirements organized through chapters, definitions, sections, tables, exceptions, and cross-references. Candidates should become familiar with how the code addresses fixtures, water supply, drainage, venting, storm systems, materials, testing, and inspections.
-
-The International Fuel Gas Code, 2018, contains formal requirements for fuel-gas systems. Candidates can use it to review gas piping, appliance installation, combustion air, venting, materials, testing, and related safety provisions.
-
-Plumbing Basics for Contractors, 4th Edition, supports broad trade preparation. Candidates can use it to organize practical plumbing subjects, reinforce terminology, and identify areas that require additional attention.
-
-Some exam questions may focus on practical plumbing knowledge, while others may require candidates to locate a formal code provision. Learning which reference is most likely to contain the answer can make preparation more efficient.
-
-The online course helps candidates organize these subjects into a repeatable study process. Lessons can be paired with the references so candidates can review a topic, locate the related material, and practice applying that information to exam-style questions.
-
-Official registration procedures, scheduling requirements, identification rules, testing policies, and exam-day instructions should be reviewed through current Prov candidate materials.
-
-## Open Book Test
-
-The West Virginia Plumbing Contractor examination is an open-book test. Candidates may use approved references in accordance with current Prov rules. Open book does not mean the examination is easy or that every answer can be located quickly without preparation.
-
-Technical plumbing and fuel-gas references contain detailed chapters, definitions, tables, illustrations, exceptions, indexes, and cross-references. Candidates who are unfamiliar with the books may spend too much time searching or may locate related information without finding the complete answer.
-
-Begin by learning the structure of all three references. Review how the International Plumbing Code organizes plumbing systems, how the International Fuel Gas Code presents gas-piping and appliance provisions, and how Plumbing Basics for Contractors organizes broader trade subjects.
-
-Practice identifying the type of question before opening a reference. Determine whether the question is primarily about fixtures, water distribution, drainage, venting, fuel-gas piping, appliances, combustion air, testing, or practical plumbing knowledge. Then select the book most likely to contain the answer.
-
-Do not rely only on a familiar word or phrase. The correct response may depend on a definition, exception, table heading, related section, illustration, or surrounding paragraph. Read enough material to understand the complete requirement or trade principle.
-
-The International Plumbing Code often requires candidates to move between definitions, fixture provisions, drainage sections, venting chapters, water-distribution requirements, tables, and exceptions. Repeated navigation practice can improve familiarity and efficiency.
-
-The International Fuel Gas Code also requires careful navigation. A gas-piping question may involve sizing information, material requirements, appliance provisions, combustion-air rules, venting sections, or testing requirements.
-
-Plumbing Basics for Contractors should be used actively to review practical systems, terminology, installation methods, materials, tools, fixtures, drainage, venting, water supply, and other contractor-level trade subjects.
-
-Use only tabs, highlighting, notes, markings, or other book-preparation methods permitted by current Prov rules. Review current exam-day instructions before modifying or bringing any reference into the testing room.
-
-## Licensing Steps
-
-Preparing for the Plumbing Contractor examination is one part of pursuing a West Virginia contractor license. Applicants must also complete the official licensing process and satisfy the requirements connected with the applicable classification, qualifications, business structure, and intended scope of work.
-
-Begin by reviewing the current application materials for the plumbing contractor classification. Confirm which examinations apply and identify the forms and supporting documents required for your situation.
-
-Use accurate and consistent legal names, business names, addresses, and contact information throughout examination registration, licensing applications, insurance records, tax documents, and other business filings.
-
-Create a checklist that separates exam-preparation tasks from licensing responsibilities. Study tasks may include obtaining the correct references, completing course lessons, reviewing plumbing and fuel-gas topics, practicing code navigation, and answering practice questions.
-
-Administrative responsibilities may include examination registration, document collection, application completion, business record preparation, and responding to requests for additional information.
-
-Allow enough time for preparation before scheduling the examination. Plumbing-code navigation, fuel-gas review, and trade study improve through repetition. Candidates should avoid relying on a brief period of last-minute preparation.
-
-After completing the examination, continue with all applicable licensing steps. Passing an exam does not automatically issue a contractor license. Applicants must complete the official process and receive approval through the appropriate authority.
-
-Keep copies of examination confirmations, applications, supporting documents, and licensing correspondence. Organized records support both the application process and the long-term operation of a plumbing contracting business.
-
-## State Requirements
-
-West Virginia plumbing contractor requirements should be reviewed through current state licensing and application materials. The selected contractor classification should match the plumbing work the business intends to perform.
-
-New plumbing contractors should understand the difference between exam preparation and licensing approval. This online course supports preparation for the examination, while licensing approval depends on satisfying all current requirements connected with the applicant and the business.
-
-Contractors may also need to address business registration, insurance, taxes, permits, inspections, renewals, and local compliance responsibilities. Requirements can depend on the business structure, project location, scope of work, and services offered.
-
-A contractor license does not replace the responsibility to obtain required permits, follow approved plans, coordinate inspections, comply with applicable codes, and perform work within the authorized scope of the business.
-
-Plumbing contractors should maintain accurate project documentation, including plans, specifications, material information, testing records, inspection reports, change orders, contracts, and permit documents.
-
-Maintain organized copies of examination records, applications, business documents, insurance information, permits, inspection records, contracts, and renewal materials. Strong recordkeeping supports professional operations and future compliance responsibilities.
-
 ## Reference Books
 
 - **International Plumbing Code, 2018**
@@ -155,60 +83,6 @@ Create a topic map while studying. Note where you would look for fixture require
 Use the correct titles and editions during preparation. Different editions may change page numbers, chapter organization, section numbers, tables, and technical content.
 
 The reference books are not identified as included with this online exam prep course. Candidates should obtain the listed editions separately unless the product offer specifically states otherwise.
-
-## Test Information and Study Materials
-
-Effective preparation combines plumbing trade review, fuel-gas study, code navigation, technical terminology, and repeated use of all three references. Passive reading is less useful than locating information, applying it to questions, and reviewing mistakes.
-
-Begin with plumbing fundamentals. Review fixtures, water supply, drainage, venting, traps, piping materials, joining methods, testing, inspections, and common installation practices. A strong trade foundation makes it easier to understand formal code provisions.
-
-Use Plumbing Basics for Contractors to organize major topics and identify areas requiring additional attention. After reviewing a subject through the online course, locate the corresponding material in the trade guide.
-
-For plumbing-code preparation, become familiar with the organization of the International Plumbing Code. Review the table of contents, chapter structure, definitions, sections, tables, exceptions, and cross-references.
-
-For fuel-gas preparation, use the International Fuel Gas Code to review gas piping, appliance connections, combustion air, venting, materials, testing, and related installation requirements.
-
-Definitions deserve careful attention because plumbing and fuel-gas terms can have precise meanings. A question may depend on the exact use of a defined term, so candidates should review definitions together with the sections where those terms apply.
-
-Organize study sessions by topic. One session may focus on water distribution, while another covers sanitary drainage, venting, fixtures, gas piping, combustion air, appliance venting, testing, or inspections.
-
-After reviewing each subject, complete related practice questions and locate the supporting information in the books. When a question is missed, determine whether the error came from weak trade knowledge, poor reference selection, misunderstanding a code provision, or misreading the question.
-
-Pay close attention to words such as “minimum,” “maximum,” “required,” “permitted,” “except,” and “not.” These terms can change the correct response. Read every answer choice before making a selection.
-
-Practice switching among all three references. A practical plumbing question may be answered in Plumbing Basics for Contractors, a formal plumbing requirement may belong in the International Plumbing Code, and a fuel-gas question may need to be confirmed in the International Fuel Gas Code.
-
-## Test Information and Study Materials (continued)
-
-During final preparation, complete mixed-topic practice involving fixtures, water supply, drainage, venting, gas piping, appliance installation, combustion air, testing, and inspection requirements. This helps identify weak areas and strengthens reference-selection skills.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps West Virginia Plumbing Contractor candidates build a structured study routine around the listed references. The course organizes preparation into plumbing trade review, fuel-gas study, code navigation, terminology development, and practice-oriented learning.
-
-The course is especially useful for candidates who have practical plumbing experience but limited experience taking formal contractor examinations. It helps connect field knowledge with technical wording, code structure, reference selection, and exam-style questions.
-
-Reference navigation is an important part of open-book preparation. The course encourages candidates to use Plumbing Basics for Contractors, the International Plumbing Code, and the International Fuel Gas Code throughout the study process rather than waiting until exam day.
-
-By repeatedly locating chapters, sections, tables, definitions, illustrations, and trade topics, candidates can become more familiar with where information is found. This familiarity can reduce unnecessary searching and support more efficient exam preparation.
-
-The online format allows candidates to study around service calls, active projects, supervisory responsibilities, and business commitments. Difficult topics can be revisited, while familiar subjects can be reviewed more quickly.
-
-Pass Your Plumbing Exam also supports confidence through organization and repetition. Confidence develops when candidates review major subjects, practice using the references, identify weak areas, and follow a consistent study schedule.
-
-The course does not guarantee a passing score, licensing approval, or a specific examination result. Outcomes depend on the candidate’s knowledge, experience, effort, preparation, and performance on the examination.
-
-### Who Is This Course Designed For?
-
-This course is designed for new plumbing contractors, experienced plumbers preparing for a contractor examination, supervisors, business owners, and qualifying individuals studying for the West Virginia Plumbing Contractor exam administered through Prov.
-
-### Is the West Virginia Plumbing Contractor Exam Open Book?
-
-Yes. The West Virginia Plumbing Contractor examination is open book. Candidates must follow current Prov rules concerning approved references and exam-room materials.
-
-### Which References Are Used With the Course?
-
-The course is structured around the International Plumbing Code, 2018; International Fuel Gas Code, 2018; and Plumbing Basics for Contractors, 4th Edition.
 
 ## Are the Books Included With the Online Course?
 
@@ -245,13 +119,6 @@ No. This is an exam-preparation course. Completing the course does not issue a c
 ### Does the Course Guarantee That I Will Pass?
 
 No. The course provides structured preparation and study support. Examination results depend on the candidate’s knowledge, experience, preparation, effort, and performance.
-
-## How does the Plumbing Contractor exam work?
-
-The Plumbing Contractor license comes from the West Virginia State Fire Marshal. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The West Virginia State Fire Marshal licenses plumbers; plumbing contractors also hold a West Virginia contractor license.
-- West Virginia also certifies plumbing inspectors and plans examiners using ICC P1, P2 and P3 exams.
 
 ## Other Plumbing Contractor options
 

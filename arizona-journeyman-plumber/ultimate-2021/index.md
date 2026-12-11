@@ -93,14 +93,6 @@ Our Arizona Journeyman Plumber Ultimate Exam Prep Package includes:
 
 **For Questions Please Call 1-877-775-9400**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the Arizona Registrar of Contractors (ROC). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Arizona Registrar of Contractors licenses plumbing contractors in commercial (C-37), dual (CR-37) and residential (R-37R) classes, plus solar plumbing classes.
-- Arizona has no statewide journeyman plumber license; cities that license journeymen set their own exams.
-- Exam-room book packages hold only the references the testing center lets you bring in.
-
 ## Other Journeyman Plumber options
 
 [**Exam Prep Study Guide** 2026 Arizona Journeyman Plumber Exam Prep Study Guide (Based… $59.99](https://passyourplumbingexam.com/arizona-journeyman-plumber/study-guide/) · [**Study Guide and Online Course** 2026 Arizona Journeyman Plumber Exam Prep Study Guide & Onli… $119.99](https://passyourplumbingexam.com/arizona-journeyman-plumber/study-guide-course/) · [**Exam Prep Package (2021 IPC)** Arizona Journeyman Plumber Exam Prep Package [2021 IPC] $175](https://passyourplumbingexam.com/arizona-journeyman-plumber/exam-prep-2021/) · [**Complete Books, Tabs and Course** 2026 Arizona Journeyman Plumber Exam Complete Books, Tabs & … $354.99](https://passyourplumbingexam.com/arizona-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/arizona-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

@@ -51,13 +51,6 @@ Our permanent quick reference tabs will help you navigate quickly through the bo
 
 *NOTE: TABS ONLY. NO HIGHLIGHTS FOR THE BOOKS ARE INCLUDED*
 
-## How does the Master Plumber exam work?
-
-The Master Plumber license comes from the Virginia Board for Contractors (DPOR). PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Virginia licenses journeyman, master and residential plumbing tradesmen through DPOR; PSI gives the exams.
-- Virginia also certifies plumbing inspectors and plans examiners using ICC P1, P2 and P3 exams.
-
 ## Other Master Plumber options
 
 [**Online Exam Prep Course** Virginia Master Plumber Exam - Online Exam Prep Course $295](https://passyourplumbingexam.com/virginia-master-plumber/online-course/) · [**Live Virtual Training** Virginia Master Plumber Exam Prep - Live Virtual + Self Stud… $495](https://passyourplumbingexam.com/virginia-master-plumber/live-training/) · [**Complete Book Package** Virginia Master Plumber Exam Complete Book Package $195](https://passyourplumbingexam.com/virginia-master-plumber/book-package/) · [**Highlighted and Tabbed Books** Virginia Master Plumber Exam Complete Highlighted & Tabbed B… $295](https://passyourplumbingexam.com/virginia-master-plumber/highlighted-tabbed/) · [**Books and Courses Rental** Virginia Master Plumber Exam - Book & Courses Rental Package $885](https://passyourplumbingexam.com/virginia-master-plumber/rental-package/) · [**Ultimate Exam Prep Package** Virginia Master Plumber Ultimate Exam Prep Rental Package $1,310](https://passyourplumbingexam.com/virginia-master-plumber/ultimate-rental/) [Compare every Master Plumber package →](https://passyourplumbingexam.com/virginia-master-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

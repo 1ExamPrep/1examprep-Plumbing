@@ -57,66 +57,6 @@ Whether you’re entering the inspection field, adding the plumbing category to 
 **Refundable Deposit:** $300
 **Total Due Today:** $1925
 
-## Exam Details
-
-The ICC Residential Plumbing Inspector exam is identified as **P1** (Florida ICC 1P). The published outline for the P1 exam indicates:
-
-- **Exam name:** Residential Plumbing Inspector
-- **Exam ID:** P1 (Florida ICC 1P)
-- **Format:** 60 multiple-choice questions
-- **Time limit:** 2 hours
-
-The exam outline is organized around real inspection responsibilities. In other words: it’s not just “what does the code say,” but “can you inspect and verify compliance” across common residential plumbing systems. A major part of your score comes from your ability to locate the right answer quickly, confirm details accurately (including notes and exceptions), and move on without losing time.
-
-The content areas published for the P1 exam emphasize the following topics and relative weights:
-
-- **General Requirements (13%)** — permits, installation considerations, testing expectations, protection requirements, and preventing building component damage
-- **Fixtures (8%)** — required fixtures and locations, approved materials, installation requirements, and flow/temperature controls
-- **Water Heaters (12%)** — installation and approval, service and distribution, discharge piping and thermal expansion, and related combustion air/venting and fuel gas considerations
-- **Water Supply and Distribution (22%)** — materials, joints, connections, installation, identification, sizing, pressure/volume, potable water protection, and related requirements
-- **Sanitary Drainage (23%)** — drains, sewers, branches, stacks, traps, cleanouts, backwater valves, sumps/ejectors, and indirect waste systems
-- **Vents (22%)** — materials and grades, sizing, and minimum venting requirements, methods, and installation
-
-This package supports a study plan that matches those weights so your time goes where it counts most. If you’re putting in serious study hours, you want the highest-impact topics—drainage, venting, and water supply—to become your strongest areas, not the sections you “hope” you can find during the exam.
-
-## Open Book Test
-
-The ICC P1 Residential Plumbing Inspector exam is an **open book** exam. Open book rewards organization and repetition. The candidates who perform best typically don’t “memorize the whole code.” They build a dependable navigation system and practice it until code lookups feel automatic.
-
-To make open-book testing work for you, your preparation should focus on three skill sets:
-
-- **Navigation speed:** You should be able to reach high-traffic chapters, tables, and definitions quickly without scanning every page.
-- **Interpretation accuracy:** You must confirm you’re using the correct requirement (and not missing table notes, exceptions, or special conditions).
-- **Scenario discipline:** Many questions include extra wording. Your job is to find the actual issue being tested and match it to the correct code path.
-
-When you practice the right way, you start recognizing patterns. Questions about venting often lead to the same lookup process. Drainage and fixture questions frequently rely on similar tables, definitions, and installation rules. That pattern recognition is what makes open-book exams manageable under a time limit.
-
-## Licensing Steps
-
-Florida’s building code administrators and inspectors credentials operate within Florida’s professional regulation environment. Candidates commonly complete a process that includes both technical competency testing and Florida-specific laws and rules expectations applicable to the inspector category.
-
-While processes can vary by category and background, most candidates move through a preparation and testing path similar to the outline below:
-
-1. **Confirm the category and exam:** Verify you’re pursuing the Residential Plumbing Inspector category and aligning to the ICC P1 (Florida ICC 1P) technical examination.
-2. **Prepare for technical testing:** Build code navigation skill and learn how to apply requirements to inspection scenarios (water supply, drainage, venting, water heaters, and fixtures).
-3. **Prepare for Florida laws and rules expectations:** Study the Florida statutes and administrative rules included in your reference set so Florida-specific requirements are not an afterthought.
-4. **Schedule and complete required examinations:** Plan your timeline so exam prep stays consistent and you avoid last-minute cramming.
-5. **Complete remaining state steps:** After exams and any other requirements, complete the remaining administrative steps for your credential pathway.
-
-This package is designed to support you in the preparation phase by giving you a structured study experience and the included references you listed, so you can focus on mastering the material rather than chasing down resources.
-
-## State Requirements
-
-Florida inspector credentials exist inside a broader framework of statutes and administrative rules. Residential plumbing inspectors benefit from understanding not only technical code requirements, but also the Florida regulatory context connected to professional conduct, oversight, and compliance expectations.
-
-The reference set included in this package (as provided) includes Florida statutes and administrative rules commonly associated with Florida’s regulated construction environment and inspection pathway, including:
-
-- **Florida Statutes** (including Florida State Statute 553; Chapter 468, Part XII, F.S.; Chapter 455, F.S.; and other statutes listed in the reference set)
-- **Florida Administrative Code** rules listed in your package (including 61G19, F.A.C. and additional rules provided)
-- **Related professional and built-environment references** that support broader regulatory awareness
-
-Studying the Florida laws and rules references alongside your technical plumbing content helps you develop a complete preparation approach—one that supports both exam readiness and professional responsibility expectations.
-
 ## Reference Books
 
 Listed here are the references included with this Ultimate Exam Prep Rental Package. These are the materials you’ll use to build navigation speed, improve accuracy, and prepare for the kinds of residential plumbing inspection scenarios the exam is designed to evaluate. Please allow up to 15 business days for ultimate book package orders.
@@ -150,53 +90,6 @@ Listed here are the references included with this Ultimate Exam Prep Rental Pack
 - **Worker’s Compensation, Chapter 440, F.S.Included Book:** Florida workers’ compensation statutes included in the package set.
 - **Construction Liens, Chapter 713, Part I, F.S.Included Book:** Florida construction lien laws included in the package set.
 
-## Test Information and Study Materials
-
-The most effective way to prepare for a residential plumbing inspector exam is to study in an inspection-first way. Instead of reading straight through, you practice the tasks an inspector performs and use the code to confirm requirements. Your goal is to become fast and consistent at code lookups in high-weight areas.
-
-Here are the practical study buckets most candidates use to build exam-ready skill:
-
-- **Drainage systems:** Build confidence in the way drainage questions are written. Learn where to confirm sizing and installation rules, identify what the scenario is describing, and verify requirements without overthinking. Practice with traps, cleanouts, indirect wastes, and the kinds of system components that show up repeatedly.
-- **Venting:** Venting questions are common and can feel detailed. The winning approach is a clean navigation routine: locate the correct vent category, confirm sizing and method requirements, and check notes and exceptions.
-- **Water supply and distribution:** This is a major exam area. Practice finding material requirements, joint and connection rules, sizing expectations, identification, and protection against contamination. Repetition here pays off because many questions follow similar patterns.
-- **Fixtures:** Focus on required fixtures, location considerations, approvals, installation expectations, and any flow or temperature control requirements referenced in scenarios.
-- **Water heaters and related items:** Practice confirming installation requirements, discharge piping expectations, and the kinds of safety items the exam expects you to recognize.
-- **General requirements:** Get comfortable with questions tied to permits, testing, protection, and preventing building component damage—these can be quick points when you know exactly where to go.
-
-A smart open-book study habit is to practice with a timer. Even 15–20 minutes of timed lookups per session builds the pace you’ll need on exam day. You’re training your ability to stay calm, locate the right section quickly, confirm the requirement, and move forward.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps you prepare with structure—so your study time turns into measurable progress instead of scattered reading. The goal is to build the skills that matter most for an open-book inspection exam: fast navigation, accurate interpretation, and confidence applying code requirements to real scenarios.
-
-- **Organized study guidance:** A clear approach that helps you prioritize high-weight topics and keep your study plan consistent.
-- **Inspection-focused preparation:** Study support built around how residential plumbing systems are evaluated in the field—what to look for, what to confirm, and how to verify compliance.
-- **Practice-oriented learning:** Reinforcement that supports recall, speed, and accuracy so you’re not relying on luck when the clock is running.
-- **Reference navigation support:** Preparation that encourages practical code lookup habits—finding the right place quickly and confirming details correctly.
-- **Confidence-building structure:** A realistic study experience that helps you show up prepared, focused, and ready to perform your best.
-
-This Ultimate Exam Prep Rental Package is built for candidates who want to prepare like professionals: study intentionally, practice lookups, and build a dependable routine that carries into both exam day and real inspection work.
-
-### What exam is this package designed for?
-
-This package is designed for the Florida Residential Plumbing Inspector pathway aligned with the ICC Residential Plumbing Inspector exam (P1 / Florida ICC 1P).
-
-### Is the ICC P1 (Florida ICC 1P) exam open book?
-
-Yes. The P1 Residential Plumbing Inspector exam is an open-book exam with a 2-hour time limit.
-
-### How many questions are on the ICC P1 Residential Plumbing Inspector exam?
-
-The P1 exam is published as a 60-question multiple-choice exam.
-
-### What’s included in this Ultimate Exam Prep Rental Package?
-
-This package includes the listed references as included books, 1 year of course access, and Application Service included with the package.
-
-### What do I pay today, and what is the deposit?
-
-Total due today is $1925, which includes the $1625 package price plus a $300 refundable deposit.
-
 ## Do you guarantee I’ll pass?
 
 No prep program can guarantee an exam result. This package is designed to support effective preparation through structured study guidance, code navigation practice, and practice-oriented learning so you can prepare confidently.
@@ -204,14 +97,6 @@ No prep program can guarantee an exam result. This package is designed to suppor
 ### Who is this package best for?
 
 This package is a strong fit for candidates who want a complete, structured prep experience for the ICC P1 / Florida ICC 1P exam and who want their study time built around open-book navigation, accuracy, and inspection-style application.
-
-## How does the Residential Plumbing Inspector (ICC P1) exam work?
-
-The Residential Plumbing Inspector (ICC P1) license comes from the Florida Construction Industry Licensing Board (CILB). Pearson VUE gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Florida Construction Industry Licensing Board certifies plumbing contractors statewide; Pearson VUE gives the state trade exam.
-- Florida journeyman and master plumber cards are issued by counties, which use Prov or GITS exams.
-- Florida also certifies plumbing inspectors and plans examiners using ICC exams (1P, 2P and 3P).
 
 ## Other Residential Plumbing Inspector (ICC P1) options
 

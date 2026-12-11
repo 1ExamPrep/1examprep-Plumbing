@@ -57,84 +57,6 @@ The course focuses on five important study references: the **Oklahoma Plumbing L
 
 Whether you are preparing to establish a plumbing contracting business or advance your professional qualifications, this course supports focused preparation for the business and law responsibilities associated with Oklahoma plumbing contractor licensing.
 
-## Exam Details
-
-The **Oklahoma Plumbing Business and Law examination** evaluates knowledge of contractor business operations, legal responsibilities, project management, financial administration, and Oklahoma plumbing licensing requirements.
-
-The Oklahoma Construction Industries Board oversees plumbing contractor licensing, while PSI administers the examination.
-
-- **Examination:** Oklahoma Plumbing Business and Law
-- **Licensing Authority:** Oklahoma Construction Industries Board
-- **Testing Provider:** PSI
-- **Number of Scored Questions:** 50
-- **Time Allowed:** 120 minutes
-- **Passing Standard:** 75%
-- **Examination Format:** Open book
-- **Examination Focus:** Contractor business operations, management, regulations, and legal responsibilities
-
-The examination covers eight major business and law subjects:
-
-- **Bidding and Estimating:** Project estimates, labor, materials, overhead, pricing, and bidding procedures.
-- **Project Management and Supervision:** Scheduling, budgets, quality control, materials management, safety, and project oversight.
-- **Contracts:** Contract terminology, agreements, change orders, warranties, and contractual obligations.
-- **Financial Management:** Accounting, cash flow, financial statements, business organization, and financing.
-- **Labor and Personnel:** Employment practices, personnel records, workplace requirements, and employee responsibilities.
-- **Risk Management:** Insurance, surety bonds, and business risk.
-- **Payroll and Payroll Taxes:** Payroll administration, tax obligations, reporting forms, and recordkeeping.
-- **Licensing Requirements:** Oklahoma plumbing contractor regulations, insurance, bonding, and license maintenance.
-
-With 120 minutes available for 50 questions, candidates have approximately two minutes and 24 seconds per question. Familiarity with the references and their organization helps make preparation more effective.
-
-The Business and Law examination is separate from the technical plumbing trade examination required for contractor licensing.
-
-## Open Book Test
-
-The Oklahoma Plumbing Business and Law examination is an **open-book test**. Candidates may consult approved examination references according to PSI testing requirements.
-
-Open-book testing requires more than access to legal and business publications. Candidates must recognize the subject of a question, identify the appropriate reference, locate relevant information, and apply the correct business or regulatory principle.
-
-Questions involving plumbing licensing may require knowledge of the Oklahoma Plumbing License Law or Plumbing Industry Regulations. Questions involving estimating, accounting, contracts, and project management may draw on the NASCLA Contractors Guide.
-
-Approved reference materials may be highlighted, underlined, and indexed before testing. Permanent tabs are permitted, while unauthorized handwritten notes, loose papers, and temporary removable tabs are prohibited.
-
-Learning where different subjects appear within the references helps candidates develop more efficient research habits.
-
-The online course emphasizes organized reference review, practical business understanding, and preparation strategies suited to an open-book examination.
-
-## Licensing Steps
-
-Oklahoma plumbing contractor licensing is administered by the Oklahoma Construction Industries Board. Applicants must meet the qualifications for their plumbing contractor classification and complete the required examinations.
-
-1. **Review the Contractor Classification:** Understand the residential or unlimited plumbing contractor credential associated with your professional goals.
-2. **Meet Experience Requirements:** Complete the qualifying plumbing experience required for contractor eligibility.
-3. **Prepare for Business and Law:** Study estimating, contracts, financial management, project supervision, regulations, and licensing responsibilities.
-4. **Prepare for the Trade Examination:** Review the technical plumbing subjects associated with the applicable contractor classification.
-5. **Study the References:** Become familiar with the five listed business and regulatory materials.
-6. **Submit the Application:** Complete the plumbing contractor licensing application through the Oklahoma Construction Industries Board.
-7. **Receive Examination Authorization:** Complete the required eligibility review.
-8. **Complete the Examinations:** Pass the applicable plumbing trade and Business and Law examinations.
-9. **Finalize Contractor Licensing:** Complete the remaining licensing requirements before operating under the contractor credential.
-
-Oklahoma plumbing contractor applicants must satisfy the applicable journeyman qualifications plus additional qualifying plumbing experience.
-
-Contractor licensing involves additional responsibilities concerning business operations, financial requirements, and professional compliance.
-
-## State Requirements
-
-Plumbing contracting in Oklahoma is regulated through the **Oklahoma Plumbing License Law of 1955**, Oklahoma Plumbing Industry Regulations, and applicable Construction Industries Board rules.
-
-The Oklahoma Construction Industries Board establishes licensing qualifications and professional responsibilities for plumbing contractors.
-
-Plumbing contractors must understand the requirements associated with authorized contracting activities, business operations, license maintenance, insurance, bonding, and applicable employee supervision.
-
-Contractor licensing is separate from journeyman licensing. A contractor credential involves authority and responsibilities associated with operating a regulated plumbing contracting business.
-
-Oklahoma plumbing contractors must maintain applicable contractor bond and insurance requirements. Compliance with these obligations is an important part of maintaining an active contractor license.
-
-Plumbing contractors must also satisfy applicable continuing education and license renewal requirements.
-
-Understanding the relevant state laws and regulations helps candidates recognize professional responsibilities and develop familiarity with the legal framework governing plumbing contracting.
-
 ## Reference Books
 
 The Oklahoma Plumbing Business and Law Online Exam Prep Course focuses on five important legal, regulatory, and business study references:
@@ -153,32 +75,6 @@ A comprehensive contractor business reference addressing estimating, bidding, pr
 These five references connect Oklahoma plumbing licensing laws and regulations with broader contractor business and management principles.
 
 **Physical copies of the five listed study references are not included with the online course.** The preparation focuses on their business, legal, and regulatory content.
-
-## Test Information and Study Materials
-
-Effective Business and Law examination preparation involves understanding contractor operations, financial concepts, project management, regulatory requirements, and legal terminology.
-
-**Bidding and Estimating:** Review labor costs, materials, equipment expenses, overhead, profit, and bid preparation.
-
-**Project Management:** Study scheduling, budgets, supervision, materials control, quality management, and jobsite responsibilities.
-
-**Contracts:** Review agreements, contract terminology, change orders, warranties, and contractual obligations.
-
-**Financial Management:** Study accounting methods, financial statements, cash flow, financing, and business organization.
-
-**Business Administration:** Review company operations, recordkeeping, financial planning, and management responsibilities.
-
-**Labor and Personnel:** Study employment requirements, employee records, workplace responsibilities, and personnel management.
-
-**Risk Management:** Review insurance, surety bonds, liability, and methods of managing business risks.
-
-**Payroll and Taxes:** Study payroll administration, tax reporting, and employer recordkeeping obligations.
-
-**Construction Liens:** Review lien terminology, contractor payment rights, and related legal requirements.
-
-**Oklahoma Plumbing Licensing:** Study contractor classifications, administrative regulations, licensing requirements, and professional compliance.
-
-**Reference Navigation:** Practice locating information within statutes, administrative regulations, business textbook chapters, and indexes.
 
 ## Benefits of Online Plumbing Business and Law Exam Preparation
 
@@ -246,47 +142,6 @@ Effective preparation includes learning which reference applies to each major su
 
 Repeated reference-navigation practice supports more efficient technical research and a systematic approach to examination questions.
 
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-**Pass Your Plumbing Exam** supports Oklahoma Plumbing Business and Law candidates through organized online examination preparation centered on contractor business knowledge, state regulations, and practical study strategies.
-
-The preparation approach emphasizes:
-
-- **Organized Study Guidance:** Structured review of important Business and Law examination subjects.
-- **Contractor-Focused Preparation:** Study involving estimating, bidding, contracts, financial management, and project supervision.
-- **Oklahoma Regulatory Knowledge:** Reviewing plumbing licensing laws, industry regulations, and compliance responsibilities.
-- **Financial Understanding:** Strengthening familiarity with accounting, cash flow, business organization, and payroll.
-- **Risk Management:** Reviewing insurance, bonds, contractor liability, and related business responsibilities.
-- **Reference Navigation:** Practicing searches within statutes, regulations, and business reference materials.
-- **Practice-Oriented Learning:** Connecting legal and management concepts with contractor business situations.
-- **Confidence-Building Preparation:** Encouraging consistent study and greater familiarity with examination topics.
-
-This approach supports plumbing professionals as they develop stronger understanding of the business and legal subjects associated with Oklahoma contractor licensing.
-
-### What Does the Oklahoma Plumbing Business and Law Online Exam Prep Course Cover?
-
-The course focuses on bidding, estimating, contracts, project management, financial administration, labor, risk management, payroll, Oklahoma plumbing licensing laws, and contractor compliance.
-
-### Are Physical Reference Books Included with the Online Course?
-
-No. Physical copies of the five listed study references are not included. The course provides structured online preparation centered on their business and legal subjects.
-
-### Is the Oklahoma Plumbing Business and Law Examination Open Book?
-
-Yes. The examination is open book, with approved reference materials permitted according to PSI requirements.
-
-### How Many Questions Are on the Plumbing Business and Law Examination?
-
-The examination contains 50 scored questions, allows 120 minutes, and has a published passing standard of 75%.
-
-### Which Reference Covers General Contractor Business Management?
-
-The NASCLA Contractors Guide to Business, Law and Project Management, 14th Edition, covers estimating, contracts, accounting, project management, personnel, insurance, and related business responsibilities.
-
-### Does the Course Cover Oklahoma Plumbing Licensing Regulations?
-
-Yes. Preparation includes the Oklahoma Plumbing License Law of 1955, Plumbing Industry Regulations, Construction Industries Board Fine Schedule, and related compliance subjects.
-
 ## Why Is Oklahoma Lien Law Important for Plumbing Contractors?
 
 Lien law addresses construction payment rights and legal procedures relevant to payment disputes involving qualifying construction work.
@@ -304,13 +159,6 @@ Trade preparation focuses on plumbing installations, codes, systems, and technic
 No. The course provides examination preparation. Applicants must pass the required examinations and satisfy the Oklahoma Construction Industries Board's licensing requirements.
 
 **Prepare for the Oklahoma Plumbing Business and Law examination through structured online study.** Strengthen contractor management knowledge, improve understanding of Oklahoma plumbing regulations, develop financial and contractual knowledge, and build effective open-book examination preparation habits.
-
-## How does the Plumbing Business and Law exam work?
-
-The Plumbing Business and Law license comes from the Oklahoma Construction Industries Board (CIB). PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Oklahoma Construction Industries Board licenses plumbing and natural gas contractors and journeymen, including residential classes.
-- PSI gives the Oklahoma plumbing exams, and contractors also take a plumbing business and law exam.
 
 ## Other Plumbing Business and Law options
 

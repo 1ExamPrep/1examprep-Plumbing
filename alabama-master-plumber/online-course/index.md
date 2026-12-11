@@ -52,87 +52,6 @@ For busy plumbing professionals balancing work, family, and other responsibiliti
 
 Whether you are an Alabama Journeyman Plumber preparing to advance your certification or an experienced professional reviewing plumbing codes and construction practices, Pass Your Plumbing Exam provides trade-focused preparation to support your licensing goals.
 
-## Exam Details
-
-The Alabama Master Plumber examination is administered by **Prov** on behalf of the **Alabama Plumbers and Gas Fitters Examining Board**. The examination evaluates advanced plumbing knowledge, practical installation principles, mathematical calculations, and familiarity with applicable plumbing regulations.
-
-Understanding the examination format and subject areas helps candidates establish a productive study strategy.
-
-- **Exam Name:** Alabama Master Plumber Examination
-- **Licensing Authority:** Alabama Plumbers and Gas Fitters Examining Board
-- **Testing Provider:** Prov
-- **Exam Format:** Computerized, open book
-- **Number of Questions:** 100
-- **Time Allowed:** 4.17 hours, approximately 250 minutes
-- **Primary Subjects:** General plumbing knowledge, installation, sizing, design, trade mathematics, fixtures, drainage, venting, water heaters, and safety
-
-The Alabama Master Plumber trade examination covers eleven subject areas. The examination content includes:
-
-- **General Knowledge:** 15 questions
-- **Drawings and Plan Reading:** 9 questions
-- **Sizing and Design:** 16 questions
-- **System Installation:** 16 questions
-- **Trade Mathematics:** 7 questions
-- **Tools:** 5 questions
-- **Water Heaters:** 9 questions
-- **Roof Drain Systems:** 6 questions
-- **Fixtures and Fittings:** 6 questions
-- **Drain, Waste, and Vents:** 6 questions
-- **Safety:** 5 questions
-
-Sizing and design, system installation, and general plumbing knowledge represent 47 questions, making these important areas for focused review. However, candidates should study the complete examination outline, including mathematics, plan reading, water heaters, and other technical subjects.
-
-**2026 Examination Requirement:** Effective January 1, 2026, applicants seeking Alabama master-level certification must also pass a separate Business Law examination. This requirement applies in addition to the Master Plumber trade examination.
-
-The Business Law examination contains 40 questions and allows 2 hours for completion. It addresses business organization, contracts, estimating, financial management, licensing laws, project management, and related professional responsibilities.
-
-## Open Book Test
-
-The Alabama Master Plumber examination is an **Open Book Test**. Candidates may use authorized reference materials during testing, subject to the rules established by Prov.
-
-Although reference materials are allowed, an open-book examination requires strong preparation. Candidates must understand plumbing principles and know how to locate technical information efficiently within the available examination time.
-
-The Alabama Master Plumber Online Exam Prep course emphasizes the importance of understanding examination subjects and developing familiarity with relevant plumbing references.
-
-Practice using the International Plumbing Code, Alabama plumbing regulations, and other applicable reference materials while reviewing technical questions. Become comfortable navigating indexes, chapter headings, tables, definitions, and construction provisions.
-
-Prov permits appropriately highlighted and permanently tabbed reference books under its examination rules. Candidates must follow restrictions concerning removable tabs, loose papers, unauthorized materials, and book markings.
-
-Online study preparation can help reinforce technical knowledge while encouraging a consistent approach to finding information in examination references.
-
-Developing strong reference navigation habits before test day allows you to spend more time interpreting questions and less time searching through unfamiliar technical material.
-
-## Licensing Steps
-
-Obtaining Alabama Master Plumber certification requires meeting the state's eligibility requirements, completing the examination process, and receiving certification through the Alabama Plumbers and Gas Fitters Examining Board.
-
-1. **Meet the Journeyman Experience Requirement:** Applicants seeking Master Plumber certification must have at least one year of qualifying current experience as an Alabama-certified Journeyman Plumber.
-2. **Review the Master Plumber Requirements:** Become familiar with the certification rules established by the Alabama Plumbers and Gas Fitters Examining Board.
-3. **Submit the Examination Application:** Complete the required Master Plumber examination application and provide the applicable supporting documentation.
-4. **Receive Examination Eligibility:** The Board reviews the application and provides examination scheduling authorization to eligible candidates.
-5. **Prepare for the Trade Examination:** Use organized study resources to review plumbing codes, system design, technical calculations, and installation requirements.
-6. **Complete the Business Law Requirement:** Prepare for and pass the additional Business Law examination required for master-level certification.
-7. **Schedule Testing Through Prov:** After receiving authorization, schedule the required examinations through the designated testing provider.
-8. **Complete the Certification Process:** Following successful completion of both examinations, obtain certification from the Board within the applicable 90-calendar-day period.
-
-Following a consistent study routine can help candidates prepare for the technical portions of the examination while managing the administrative requirements associated with certification.
-
-## State Requirements
-
-Alabama regulates plumbing professionals through the **Alabama Plumbers and Gas Fitters Examining Board**. The Board establishes certification requirements for individuals performing plumbing and gas fitting activities within the state.
-
-To qualify for the Alabama Master Plumber examination through the standard in-state progression, applicants must hold Journeyman Plumber certification for at least one year and meet the applicable current work experience requirement.
-
-The Master Plumber certification represents a higher level of professional responsibility and is associated with advanced plumbing work, supervision, contracting, and business operations.
-
-Effective January 1, 2026, the state requires master-level applicants to complete both the appropriate trade examination and a Business Law examination.
-
-Alabama also requires companies performing plumbing work to register with the Board. Registered businesses must designate an appropriately certified Principal Master responsible for the plumbing operations of the company.
-
-This distinction between individual certification and business registration is important for professionals planning to operate their own plumbing contracting business.
-
-Developing knowledge of both technical plumbing requirements and professional business responsibilities can support long-term career development.
-
 ## Reference Books
 
 The Alabama Master Plumber trade examination uses several reference materials addressing plumbing codes, technical calculations, installation methods, and Alabama regulatory requirements.
@@ -156,42 +75,6 @@ Students should become familiar with the organization of these references and th
 
 The separate Business Law examination also uses additional references, including the NASCLA Contractors Guide to Business, Law and Project Management, 14th Edition, and the applicable Alabama supplement.
 
-## Test Information and Study Materials
-
-Effective Alabama Master Plumber exam preparation involves more than reading plumbing codes. Candidates should understand how plumbing systems function, how technical requirements apply to installations, and how to interpret questions involving construction drawings and mathematical calculations.
-
-### General Plumbing Knowledge
-
-Review the fundamentals of plumbing systems, materials, installation practices, and professional terminology. Understanding basic principles provides a foundation for more advanced examination topics.
-
-### Plumbing System Sizing and Design
-
-Study water supply systems, drainage sizing, venting requirements, pipe dimensions, and the factors affecting system performance. Become familiar with applicable code tables and methods used when planning plumbing installations.
-
-### System Installation
-
-Review installation techniques, plumbing materials, piping connections, and construction requirements. Develop an understanding of how installation practices relate to code provisions and properly functioning plumbing systems.
-
-### Trade Mathematics
-
-Practice measurements, dimensional calculations, geometric principles, and mathematical applications involving plumbing installations. Technical calculations are an important component of professional plumbing knowledge.
-
-### Drawings and Plan Reading
-
-Develop familiarity with plumbing drawings, construction plans, diagrams, and symbols. Practice interpreting dimensions and understanding how plumbing system information is represented in construction documents.
-
-### Water Heaters and Fixtures
-
-Study water heater installations, equipment connections, fixture requirements, and the technical considerations associated with water distribution and fixture placement.
-
-### Drainage, Waste, and Venting
-
-Review sanitary drainage systems, traps, vents, piping arrangements, and applicable installation principles. Understanding the relationship between drainage and venting components is essential for professional plumbing practice.
-
-### Plumbing Safety and Tools
-
-Become familiar with common plumbing tools, equipment, safe installation techniques, and workplace safety principles. Review the importance of safe practices during installation, maintenance, and repair activities.
-
 ## Study Strategies for the Alabama Master Plumber Exam
 
 A structured study schedule helps divide large technical subjects into manageable learning sessions. Begin with subjects that represent a significant portion of the examination, then dedicate time to smaller categories.
@@ -199,28 +82,6 @@ A structured study schedule helps divide large technical subjects into manageabl
 Alternate between reviewing technical concepts and practicing reference navigation. Focus on understanding why a particular code requirement applies rather than relying only on memorization.
 
 Revisit challenging subjects regularly, especially calculations, plumbing system design, and code interpretation. Consistent review can improve familiarity with technical material and support more confident examination preparation.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-At **Pass Your Plumbing Exam**, we help skilled tradespeople prepare for licensing examinations through organized study guidance, trade-focused educational resources, and practical examination preparation strategies.
-
-The Alabama Master Plumber Contractor Online Exam Prep course is designed to support professionals who want a structured approach to reviewing plumbing knowledge and preparing for the Alabama Master Plumber trade examination.
-
-**Organized Study Guidance:** Learn to approach examination subjects systematically, making it easier to identify important topics and establish a consistent preparation routine.
-
-**Trade-Focused Review:** Strengthen familiarity with plumbing codes, installation principles, system design, trade mathematics, and technical terminology relevant to the examination.
-
-**Practice-Oriented Preparation:** Develop habits that support technical problem solving, careful question interpretation, and efficient examination time management.
-
-**Reference Navigation:** Improve familiarity with the structure of authorized plumbing references and practice locating important technical information.
-
-**Confidence Through Preparation:** Consistent study, technical review, and familiarity with examination subjects can help reduce uncertainty when approaching exam day.
-
-**Online Learning Convenience:** Online exam preparation provides a practical option for working plumbing professionals who want to incorporate focused study into their existing schedules.
-
-Pass Your Plumbing Exam supports students pursuing Alabama Master Plumber certification by encouraging organized preparation, stronger trade knowledge, and effective study habits.
-
-Whether you are preparing to advance from Journeyman to Master Plumber or strengthening your understanding of professional plumbing practices, a structured preparation approach can help you work toward your certification goals.
 
 ## What is the Alabama Master Plumber Contractor Online Exam Prep course?
 
@@ -267,13 +128,6 @@ No. Master Plumber certification is issued by the Alabama Plumbers and Gas Fitte
 Pass Your Plumbing Exam supports plumbing professionals through organized educational guidance, trade-focused review, reference navigation strategies, and practical study methods. The goal is to help candidates build knowledge and approach their examination with greater confidence.
 
 **Take the next step toward Alabama Master Plumber certification with 1 Exam Prep.** Build your preparation around plumbing codes, technical calculations, professional installation practices, and organized online exam study resources designed to support your licensing goals.
-
-## How does the Master Plumber exam work?
-
-The Master Plumber license comes from the Alabama Plumbers and Gas Fitters Examining Board. Prov gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Alabama Plumbers and Gas Fitters Examining Board certifies journeyman and master plumbers statewide.
-- Prov gives several of the Alabama plumber exams, and Alabama also has a plumbing business and law exam.
 
 ## Other Master Plumber options
 

@@ -84,13 +84,6 @@ Whether you’re preparing for the Journeyman Plumber Exam, brushing up on the l
 
 Don’t let exam anxiety hold you back! Scroll up and click "Add to Cart" to master the 2021 Uniform Plumbing Code, ace your exam, and achieve your plumbing goals today!
 
-## How does the Journeyman Plumber (any state, 2024 UPC) exam work?
-
-The Journeyman Plumber (any state, 2024 UPC) license comes from the International Code Council (ICC), for the city or state that accepts the exam. Pearson VUE gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- ICC national standard plumber exams (G24, G25, G27, G28 and the F series) are used by many cities and counties that license plumbers.
-- ICC inspector and plans examiner certifications (P1, P2, P3) are open book on the code editions listed in the exam bulletin.
-
 ## Other Journeyman Plumber (any state, 2024 UPC) options
 
 [**Exam Prep Study Guide** Journeyman Plumber Exam Study Guide [Based on 2021 Internati… $59.95](https://passyourplumbingexam.com/icc-journeyman-plumber-any-state-2024-upc/study-guide-2/) · [**Exam Prep Study Guide** Journeyman Plumber Exam Study Guide [Based on the 2021 Unifo… $59.95](https://passyourplumbingexam.com/icc-journeyman-plumber-any-state-2024-upc/study-guide-3/) · [**Exam Prep Study Guide** The 2025 Journeyman Plumber Exam Study Guide: Based on the 2… $59.95](https://passyourplumbingexam.com/icc-journeyman-plumber-any-state-2024-upc/study-guide-4/) [Compare every Journeyman Plumber (any state, 2024 UPC) package →](https://passyourplumbingexam.com/icc-journeyman-plumber-any-state-2024-upc/) [Choose a different license →](https://passyourplumbingexam.com/)

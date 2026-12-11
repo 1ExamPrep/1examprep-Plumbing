@@ -53,13 +53,6 @@ ISBN-13: 978-1-948558-09-9
 
 *All products and company names are trademarksTM or registered ® trademarks and/or copyrights of their respective holders. Use of them does not imply any affiliation with or endorsement by the respective holders.*
 
-## How does the Master Plumber and Natural Gas exam work?
-
-The Master Plumber and Natural Gas license comes from the State Plumbing Board of Louisiana. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The State Plumbing Board of Louisiana licenses journeyman and master plumbers.
-- Louisiana master plumber candidates study the NASCLA business and law guide written for the board.
-
 ## Other Master Plumber and Natural Gas options
 
 [**Flash Cards** Louisiana Master Plumber & Natural Gas NASCLA Highlighted & … $309.99](https://passyourplumbingexam.com/louisiana-master-plumber-and-natural-gas/flash-cards/) · [**Reference Book** Louisiana Master Plumber & Natural Gas NASCLA Contractor's G… $124.99](https://passyourplumbingexam.com/louisiana-master-plumber-and-natural-gas/reference-book/) · [**Reference Book** Louisiana Master Plumber & Natural Gas NASCLA Contractor's G… $149.99](https://passyourplumbingexam.com/louisiana-master-plumber-and-natural-gas/reference-book-2/) · [**Highlighted and Tabbed Books** Louisiana Master Plumber & Natural Gas NASCLA Highlighted & … $264.99](https://passyourplumbingexam.com/louisiana-master-plumber-and-natural-gas/highlighted-tabbed/) [Compare every Master Plumber and Natural Gas package →](https://passyourplumbingexam.com/louisiana-master-plumber-and-natural-gas/) [Choose a different license →](https://passyourplumbingexam.com/)

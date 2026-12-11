@@ -61,50 +61,6 @@ The refundable deposit is collected with your order and is separate from the pac
 - **Exam-Focused Study Structure:** An organized path designed to help you study consistently across high-impact plumbing code areas.
 - **Practice-Oriented Preparation:** Review routines that support pacing, accuracy, and confidence for open-book multiple-choice testing.
 
-## Exam Details
-
-The **ICC W24_MO_S Master Plumber Contractor** exam is a code-based, multiple-choice test that evaluates your ability to apply the IPC to real plumbing scenarios. Master-level exams typically emphasize professional-level responsibility: understanding code intent, correctly interpreting requirements, and selecting compliant solutions that hold up under inspection conditions.
-
-Because this is a code-driven exam, your best preparation strategy is not to “read the book once” and hope it sticks. It’s to develop a reliable process you can repeat under pressure:
-
-- **Read the question for scope** (what system is being referenced, what information is actually being asked).
-- **Identify the controlling IPC location** (chapter, section pathway, or definition).
-- **Confirm using exact code language** (notes, exceptions, and table footnotes are often the difference between correct and incorrect).
-- **Maintain pace** by moving forward and returning later if a question is taking too long.
-
-This package supports those habits by keeping your study aligned to IPC 2018 and reinforcing reference skills that matter on open-book exams.
-
-## Open Book Test
-
-The exam is an **open book** test. Open book means you can use the IPC during testing, but it also means the exam rewards candidates who can work inside the code quickly and accurately. Strong open-book performance is built on:
-
-- **Knowing the IPC layout** so you can find relevant chapters and subsections without guessing.
-- **Using definitions correctly** because many “trick” questions rely on what the code means by a specific term.
-- **Reading tables with care** including units, notes, and footnotes.
-- **Spotting exceptions** that modify the base rule and change the correct answer.
-
-The goal is to make the IPC feel familiar enough that code lookup becomes routine. When you practice consistently, you reduce test-day stress and improve accuracy.
-
-## Licensing Steps
-
-Springfield’s trade certification typically includes an application review and exam authorization process before testing. While individual circumstances vary, candidates commonly follow a sequence like this:
-
-1. **Submit the City application** for Master Plumber (Contractor) certification.
-2. **Provide experience documentation** using the required verification form(s), completed fully and submitted properly.
-3. **Board review** occurs through Springfield’s Building Trades Examination and Certification process.
-4. **Receive authorization to test** after approval.
-5. **Schedule the ICC exam** through the authorized testing process.
-6. **Take the exam and obtain your score notification.**
-7. **After passing, complete the City’s post-exam steps** to receive your certification card.
-
-This package supports your exam preparation step by providing rental access to the required IPC edition plus structured course guidance to help you prepare efficiently.
-
-## State Requirements
-
-Master Plumber (Contractor) certification is tied to meeting Springfield’s documentation standards and achieving a passing exam score. Since master-level licensing often carries increased responsibility, candidates benefit from approaching the process with a professional, organized plan: gather employment history early, ensure your experience verification forms are complete, and avoid delays caused by missing information or incomplete paperwork.
-
-Once you’ve completed the exam requirements, you’ll follow Springfield’s steps to finalize your certification and obtain your credential.
-
 ## Reference Books
 
 Your rental reference in this package matches the edition you provided. The IPC is the backbone of your open-book strategy, and your score will be strongly influenced by how quickly and accurately you can locate the controlling section for each question.
@@ -114,86 +70,9 @@ Your rental reference in this package matches the edition you provided. The IPC 
 - **Included Rental Book:** International Plumbing Code, 2018
 The primary reference for plumbing installation and compliance requirements. Focus your study on becoming comfortable with its chapter structure, definitions, key sections, and tables that drive sizing, installation rules, and inspection-ready decisions.
 
-## Test Information and Study Materials
-
-Master-level prep works best when you train like you’ll test. Rather than reading passively, build a routine that forces you to interpret questions, locate code language, and confirm details quickly. A practical approach is to rotate between three study modes each week: familiarity, navigation, and performance.
-
-**1) Familiarity: understand the IPC “map.”**
-Start by learning where plumbing topics generally live inside the IPC. When you recognize the correct chapter area quickly, you waste less time searching. This matters on master exams because questions often include extra information that can distract you. Knowing the layout helps you filter out noise and focus on the controlling requirement.
-
-**2) Navigation: practice finding answers efficiently.**
-This is the advantage open-book exams give prepared candidates. Your navigation practice should include:
-
-- **Index drills** to locate topics quickly even when questions use unfamiliar wording.
-- **Definition checks** because the code’s definition can change how a rule applies.
-- **Table practice** to ensure you read units, notes, and footnotes correctly.
-- **Exception awareness** so you can catch the conditions that change the default rule.
-
-**3) Performance: train timed decision-making.**
-Multiple-choice code exams are about pace as much as knowledge. Build the habit of categorizing each question quickly:
-
-- **Answer now:** you know it confidently and can move forward.
-- **Confirm quickly:** the question depends on exact code wording or a table value.
-- **Mark and return:** the lookup is taking too long—protect your pace and come back if time allows.
-
-**High-impact IPC skills for master-level testing:**
-
-- **Interpreting scope and applicability** (knowing whether a section applies to the scenario at all).
-- **Spotting exceptions and notes** that modify the default requirement.
-- **Working through tables carefully** without skipping footnotes or misreading units.
-- **Using precise definitions** when two answers look similar.
-- **Confirming code intent** by locating the exact controlling language before selecting an answer.
-
-This package is designed to help you practice these skills consistently so you feel more confident, more organized, and better prepared to perform under exam conditions.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam supports Master Plumber (Contractor) candidates with a trade-focused, organized approach to preparing for an IPC-based open-book exam. The course structure is designed to help you study efficiently and build the skills that actually influence exam performance—reference navigation, accurate interpretation, and steady pacing.
-
-With this Books & Courses Rental Package, Pass Your Plumbing Exam helps you:
-
-- **Stay on a clear study path** so your prep remains consistent and focused instead of scattered.
-- **Develop stronger IPC navigation** through practice finding the right sections, definitions, and tables quickly.
-- **Prepare in a practice-oriented way** that supports accuracy and time management under multiple-choice conditions.
-- **Connect code language to field experience** so exam scenarios feel more familiar and easier to interpret.
-- **Build confidence through structure** by reinforcing a repeatable study routine week after week.
-
-This is realistic support designed to help you prepare responsibly, strengthen your code-based decision-making, and approach the exam process with more control.
-
-### What is the total price for this Books &amp; Courses Rental Package?
-
-The package price is **$494** plus a **$100 refundable deposit**, for a **total of $594** due today.
-
-### Which book is included as a rental in this package?
-
-This package includes rental access to the **International Plumbing Code, 2018**.
-
-### How long do I get course access?
-
-You receive **6 months of course access** with this Books & Courses Rental Package.
-
-### Is the W24_MO_S Master Plumber Contractor exam open book?
-
-Yes. This package is designed for open-book preparation and emphasizes IPC navigation, accurate interpretation, and timed practice habits.
-
-### Do I need to memorize the IPC to do well?
-
-You don’t need to memorize the entire IPC, but you do need to become familiar with how it’s organized and how to locate requirements quickly. Strong table reading and exception awareness are key in open-book testing.
-
-### What’s the best way to use the IPC while studying?
-
-Use it actively: practice finding topics in the index, confirm definitions, work through tables carefully, and get comfortable locating key sections quickly. The goal is to make code lookup feel routine before exam day.
-
 ## What are common mistakes on open-book plumbing code exams?
 
 Common mistakes include missing an exception, misreading a table, skipping a footnote, or spending too long searching for a section. Timed navigation practice and careful table work help reduce these issues.
-
-## How does the Springfield Master Plumber (ICC W24) exam work?
-
-The Springfield Master Plumber (ICC W24) license comes from the city or county where you work. ICC gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Missouri has no statewide plumber license; cities such as Springfield and Kansas City license plumbers.
-- Springfield and Kansas City use ICC exams written for their codes.
 
 ## Other Springfield Master Plumber (ICC W24) options
 

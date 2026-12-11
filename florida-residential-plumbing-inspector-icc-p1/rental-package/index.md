@@ -62,54 +62,6 @@ Because this is a **rental** package, your total due today includes a **refundab
 
 This is a **Books & Courses Rental Package**. The refundable deposit is tied to the rental portion of the materials and is returned according to the rental return terms provided with your order.
 
-## Exam Details
-
-The Books & Courses Rental Package is intended to support preparation for the **Florida Residential Plumbing Inspector (ICC 1P)** examination. Exam outlines, allowed reference editions, administrative policies, and testing procedures can change over time. Follow the most current candidate information provided at the time you apply and register.
-
-Residential plumbing inspector questions are commonly scenario-based. They test whether you can:
-
-- **Recognize what’s being tested** before you open any book.
-- **Select the correct reference first** rather than searching in the wrong place.
-- **Confirm applicability** by checking the detail that changes the outcome (definitions, notes, conditions, part/subpart language).
-- **Maintain pace** by confirming what matters and moving forward without over-searching.
-
-This package supports that approach by combining your core residential code reference with Florida-focused code and authority materials and structured course support. The goal is to help you build a consistent process you can rely on, question after question.
-
-## Open Book Test
-
-Unless “Closed Book” is specifically stated for a product, this page is written for an **open book** testing format.
-
-Open-book does not mean open-easy. The advantage is being able to confirm details—only if you can find them quickly and apply them correctly. Most candidates lose time in open-book exams for two reasons:
-
-- They start searching without first deciding what the question is testing, which leads to random flipping.
-- They keep searching after finding the controlling section, trying to “prove” the answer beyond what the question needs.
-
-A practical open-book workflow for ICC 1P preparation looks like this:
-
-- **Step 1 — Identify the topic:** What decision is the question asking you to make?
-- **Step 2 — Choose the correct reference first:** IRC for core residential code questions, Florida code volumes for accessibility/energy scenarios, and Florida Statutes/F.A.C. for authority and regulated practice topics.
-- **Step 3 — Confirm the “changer”:** Look for definitions, scope language, notes, table conditions, or part/subpart structure that determines what applies.
-- **Step 4 — Answer and move on:** Confirm what matters, then keep momentum.
-
-When you practice this method consistently, open-book becomes an advantage: controlled confirmation instead of uncertain searching.
-
-## Licensing Steps
-
-Credentialing pathways and administrative steps can vary by jurisdiction, role, and employer expectations. Many candidates preparing for a residential plumbing inspector exam follow a similar preparation sequence:
-
-1. **Confirm the exam designation.** Ensure you’re preparing for Florida Residential Plumbing Inspector (ICC 1P).
-2. **Study with consistent editions.** Reliable navigation depends on stable references throughout your prep.
-3. **Build a structured study rhythm.** Combine IRC navigation practice with Florida authority awareness sessions.
-4. **Practice open-book navigation intentionally.** Use time-boxed lookups to build calm, reliable pace.
-5. **Take the exam.** Approach each question like an inspection decision: identify scope, confirm controlling language, apply conditions, answer.
-6. **Complete any remaining steps after passing.** Follow the administrative process required for your credentialing path.
-
-## State Requirements
-
-Florida inspection and compliance topics can involve adopted codes, Florida Statutes, and Florida Administrative Code rules. Requirements and administrative expectations can vary depending on your credential track, jurisdiction, and role.
-
-This package supports your preparation by providing the references you listed and a study structure designed to improve navigation, authority recognition, and scenario-based decision-making. Results depend on your preparation consistency, understanding, and test-day performance.
-
 ## Reference Books
 
 The rental package includes the references you provided. Each one supports a different part of readiness—core residential code navigation plus Florida authority and professional responsibility awareness. Included rentals are marked below.
@@ -141,60 +93,6 @@ The rental package includes the references you provided. Each one supports a dif
 - **Worker's Compensation, Chapter 440, F.S.Included Rental Book:** Florida workers’ compensation statutory reference supporting business/legal compliance scenarios.
 - **Construction Liens, Chapter 713, Part I, F.S.Included Rental Book:** Florida construction lien statutory reference supporting business/legal responsibility scenarios.
 
-## Test Information and Study Materials
-
-The most effective way to prepare for a residential plumbing inspector exam in open-book conditions is to practice like an inspector: identify what the question is testing, choose the controlling reference, confirm the governing language, and apply it consistently. With this package, you can train both core code navigation (IRC) and Florida authority recognition (statutes and F.A.C.) through structured study.
-
-**1) Build a weekly study rhythm.** A practical schedule keeps your prep balanced and prevents “one-book comfort” from slowing you down on mixed questions:
-
-- **IRC navigation sessions:** practice finding controlling sections using index/chapter/table pathways and confirming notes and definitions.
-- **Florida code awareness sessions:** practice recognizing when Accessibility or Energy references are the best starting point.
-- **Florida authority sessions:** practice identifying statute vs administrative rule scope and locating the controlling part quickly.
-- **Mixed scenario sessions:** practice deciding “right reference first” under a short timer, then confirming applicability efficiently.
-
-**2) Train “right reference first” habits.** The biggest time savings in open-book exams comes from choosing the correct reference before you search:
-
-- **IRC first** for core residential inspection questions and scenario-driven code lookups.
-- **FBC Accessibility / FBC Energy first** when the scenario clearly points to those topics.
-- **Florida Statutes / F.A.C. first** when the question is about authority, regulated practice, ethics, administrative requirements, or business/legal responsibilities.
-
-**3) Use the “scope → requirement → condition” loop.** Many questions test applicability more than memory:
-
-- **Scope:** Which reference controls the scenario?
-- **Requirement:** What is the controlling section or rule?
-- **Condition:** What detail in the scenario changes what applies?
-
-**4) Practice time-boxed lookups.** Set short timers while studying. If a lookup takes too long, reset and repeat with a better pathway. Calm repetition builds reliable pace and reduces panic on test day.
-
-**5) Build active recall into every session.** After studying:
-
-- Write a short summary from memory.
-- Do a “find it again” drill with three keywords from your session.
-- Keep a list of scenario “trigger words” that tell you which reference to open first.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam supports your Florida Residential Plumbing Inspector (ICC 1P) goal by helping you prepare with structure and purpose. Residential inspector exams measure a specific skill set: recognizing topics quickly, navigating the correct reference efficiently, and applying requirements consistently under time pressure.
-
-With Pass Your Plumbing Exam, you’re supported through organized study guidance, trade-focused structure, and practice-oriented preparation habits that help you:
-
-- Build “right reference first” habits across the IRC and Florida authority materials
-- Strengthen scenario interpretation and applicability thinking
-- Improve navigation speed through repeatable drills and structured review
-- Build steadier pacing and stronger confidence for open-book testing
-
-This support is designed to strengthen preparation quality and consistency—without guaranteeing any specific exam outcome.
-
-### What is included in this Florida ICC 1P Books &amp; Courses Rental Package?
-
-This package includes the rental references listed on this page, **6 months of course access**, and business and trade course included.
-
-### What is the price breakdown for this rental package?
-
-**Package Price:** $925
-**Refundable Deposit:** $300
-**Total Due Today:** $1,225
-
 ## How does the refundable deposit work?
 
 The refundable deposit is tied to the rental portion of the package and is returned according to the rental return terms provided with your order. Follow the provided return instructions and keep materials in good condition to help the return process go smoothly.
@@ -210,14 +108,6 @@ Study by category and train “right reference first” habits. Use the IRC for 
 ### Does this package guarantee I’ll pass the exam?
 
 No. Study materials and course support can help you prepare more effectively, but they do not guarantee an exam outcome. Results depend on your preparation consistency, understanding, and test-day performance.
-
-## How does the Residential Plumbing Inspector (ICC P1) exam work?
-
-The Residential Plumbing Inspector (ICC P1) license comes from the Florida Construction Industry Licensing Board (CILB). Pearson VUE gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Florida Construction Industry Licensing Board certifies plumbing contractors statewide; Pearson VUE gives the state trade exam.
-- Florida journeyman and master plumber cards are issued by counties, which use Prov or GITS exams.
-- Florida also certifies plumbing inspectors and plans examiners using ICC exams (1P, 2P and 3P).
 
 ## Other Residential Plumbing Inspector (ICC P1) options
 

@@ -116,13 +116,6 @@ With the right preparation, passing your exam isn’t a guessing game—it’s a
 
 👉 **Start studying today and take the next step toward earning your Oregon Journeyman Plumber License.**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the Oregon Building Codes Division (BCD). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Oregon Building Codes Division licenses journeyman plumbers.
-- The 2026 Oregon journeyman packages are built on the 2024 Uniform Plumbing Code.
-
 ## Other Journeyman Plumber options
 
 [**Exam Prep Study Guide** 2026 Oregon Journeyman Plumber Exam Prep Study Guide (Based … $59.99](https://passyourplumbingexam.com/oregon-journeyman-plumber/study-guide/) · [**Complete Books, Tabs and Course** 2026 Oregon Journeyman Plumber Exam Complete Books, Tabs & C… $354.99](https://passyourplumbingexam.com/oregon-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/oregon-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

@@ -67,53 +67,6 @@ Because this is a **rental** package, your total due today includes a **refundab
 
 This is a **Books & Courses Rental Package**. The refundable deposit is tied to the rental portion of the materials and is returned according to the rental return terms provided with your order.
 
-## Exam Details
-
-The Books & Courses Rental Package is intended to support preparation for the **Florida Commercial Plumbing Inspector (ICC 2P)** examination. Exam outlines, allowed reference editions, administrative policies, and testing procedures can change over time. Follow the most current candidate information provided at the time you apply and register.
-
-ICC 2P questions commonly reward candidates who can:
-
-- **Recognize the scope quickly** (plumbing system scope vs fuel gas scope vs accessibility/usability vs Florida authority/compliance).
-- **Choose the correct reference first** instead of bouncing between books.
-- **Confirm applicability** by checking definitions, notes, conditions, and scenario triggers.
-- **Maintain pace** by confirming what matters and avoiding over-searching.
-
-This package supports those habits by giving you the references you listed and course structure to practice navigation and scenario interpretation consistently.
-
-## Open Book Test
-
-The product is written for an **open book** testing format.
-
-Open book does not mean open easy. The advantage is being able to confirm details—but only if you can find them quickly and apply them correctly. The most common time losses in open-book testing are:
-
-- **Starting in the wrong reference** (IPC vs IFGC vs A117.1 vs Florida authority materials).
-- **Missing the “changer”** (definitions, notes, conditions, and exception-style language that shifts what applies).
-- **Over-searching** after the controlling language is already found.
-
-A practical open-book workflow for ICC 2P preparation looks like this:
-
-- **Step 1 — Identify the scope:** plumbing (IPC), fuel gas (IFGC), accessibility/usability (A117.1), or Florida authority/compliance?
-- **Step 2 — Right reference first:** commit to IPC vs IFGC vs A117.1 vs Florida references before searching.
-- **Step 3 — Confirm the “changer”:** check definitions, notes, and condition language that determines applicability.
-- **Step 4 — Answer and move on:** confirm what matters and keep momentum.
-
-## Licensing Steps
-
-Credentialing pathways and administrative steps can vary based on role, employer requirements, and jurisdiction. Many candidates preparing for a commercial plumbing inspector exam follow a similar preparation sequence:
-
-1. **Confirm the exam designation.** Ensure you’re preparing for Florida Commercial Plumbing Inspector (ICC 2P).
-2. **Study with consistent editions.** Consistency improves navigation speed and reduces confusion.
-3. **Build a structured study rhythm.** Rotate IPC practice, IFGC practice, A117.1 practice, and mixed scenario drills.
-4. **Practice open-book navigation intentionally.** Train “right reference first” habits with time-boxed lookups.
-5. **Take the exam.** Treat each question like an inspection decision: identify scope, confirm controlling language, apply conditions, answer.
-6. **Complete remaining steps after passing.** Follow the process required for your credentialing track.
-
-## State Requirements
-
-Commercial plumbing inspection expectations can vary depending on jurisdiction and credentialing pathway. Florida compliance topics can also involve adopted code volumes, Florida Statutes, and Florida Administrative Code rules depending on the role and scenario context.
-
-This package is a preparation resource designed to support your exam readiness through organized study structure and reference-based navigation practice. Your results depend on your preparation consistency, understanding, and test-day performance.
-
 ## Reference Books
 
 The rental package includes the references you provided. Included rentals are marked below. Please allow up to 15 business days for book & course rental package orders
@@ -147,62 +100,6 @@ The rental package includes the references you provided. Included rentals are ma
 - **Worker's Compensation, Chapter 440, F.S.Included Rental Book:** Florida workers’ compensation statutory reference supporting business/legal compliance scenarios.
 - **Construction Liens, Chapter 713, Part I, F.S.Included Rental Book:** Florida construction lien statutory reference supporting business/legal responsibility scenarios.
 
-## Test Information and Study Materials
-
-The most effective way to prepare for ICC 2P is to study like an inspector: identify scope, locate controlling language, confirm conditions, and make a clear decision. With this package, you can train IPC/IFGC navigation, strengthen your ability to recognize when accessibility/usability standards affect the decision, and build Florida authority recognition when it appears in scenario context.
-
-**1) Build a weekly rhythm that keeps key skills active.** Keep your prep balanced with repeating blocks:
-
-- **IPC navigation sessions:** practice locating controlling sections using index/chapter/table pathways.
-- **IFGC sessions:** practice fuel gas scenarios with careful condition checks and safety-minded interpretation.
-- **A117.1 sessions:** practice scenarios where usability/accessibility conditions change what applies.
-- **Florida authority sessions:** practice identifying statute vs administrative rule scope and locating the controlling part quickly.
-- **Mixed scenario sessions:** practice deciding “right reference first” quickly, confirming the “changer,” then moving on.
-
-**2) Train “right reference first” habits.** The first move is where time is won or lost:
-
-- **IPC first** when the scenario is plumbing systems, fixtures, piping, materials, or plumbing installation requirements.
-- **IFGC first** when the scenario is fuel gas installation, fuel gas safety logic, or fuel-gas-specific conditions.
-- **A117.1 first** when the scenario clearly hinges on accessibility/usability standards.
-- **Florida references** when the question is clearly about authority, regulated practice, ethics, or business/legal responsibilities.
-
-**3) Use the “scope → requirement → condition” loop.** Many questions test applicability more than memory:
-
-- **Scope:** which reference controls the scenario?
-- **Requirement:** what section answers the question?
-- **Condition:** what scenario detail changes what applies?
-
-**4) Practice time-boxed lookups.** Speed comes from repetition, not rushing. Set a short timer and locate the controlling section. If you miss, reset and repeat using a better pathway.
-
-**5) Build active recall into every session.** After each study block:
-
-- Write a short summary from memory of what you practiced.
-- Do a “find it again” drill using three keywords from your practice questions.
-- Keep a running list of trigger words and what reference they point to.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam supports your Florida Commercial Plumbing Inspector (ICC 2P) goal by helping you prepare with structure and purpose. Commercial plumbing inspector exams measure a specific skill set: recognizing scope quickly, navigating the correct reference efficiently, and applying requirements consistently under time pressure.
-
-With Pass Your Plumbing Exam, you’re supported through organized study guidance, practice-oriented preparation structure, and realistic inspection-focused habits that help you:
-
-- Build “right reference first” habits across IPC, IFGC, A117.1, and Florida authority materials
-- Strengthen scenario interpretation and applicability thinking
-- Improve navigation speed through repeatable drills and time-boxed practice
-- Build steadier pacing and stronger confidence for open-book testing
-
-This support strengthens preparation quality and consistency—without guaranteeing any specific exam outcome.
-
-### What is included in the Florida ICC 2P Books &amp; Courses Rental Package?
-
-This package includes the rental references listed on this page, **6 months of course access**, and business and trade course included.
-
-### What is the price breakdown for this rental package?
-
-**Package Price:** $975
-**Refundable Deposit:** $350
-**Total Due Today:** $1,325
-
 ## How does the refundable deposit work?
 
 The refundable deposit is tied to the rental portion of the package and is returned according to the rental return terms provided with your order. Follow the provided return instructions and keep materials in good condition to help the return process go smoothly.
@@ -218,14 +115,6 @@ Commercial plumbing inspection scenarios can intersect with accessibility/usabil
 ### Does this package guarantee I’ll pass the exam?
 
 No. Study materials and course support can help you prepare more effectively, but they do not guarantee an exam outcome. Results depend on your preparation consistency, understanding, and test-day performance.
-
-## How does the Commercial Plumbing Inspector (ICC P2) exam work?
-
-The Commercial Plumbing Inspector (ICC P2) license comes from the Florida Construction Industry Licensing Board (CILB). Pearson VUE gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Florida Construction Industry Licensing Board certifies plumbing contractors statewide; Pearson VUE gives the state trade exam.
-- Florida journeyman and master plumber cards are issued by counties, which use Prov or GITS exams.
-- Florida also certifies plumbing inspectors and plans examiners using ICC exams (1P, 2P and 3P).
 
 ## Other Commercial Plumbing Inspector (ICC P2) options
 

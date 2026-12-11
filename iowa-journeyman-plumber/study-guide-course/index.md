@@ -119,13 +119,6 @@ This Study Guide & Online Course gives you the knowledge, structure, and confide
 
 👉 **Start studying today and take the next step toward earning your Iowa Journeyman Plumber License.**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the Iowa Plumbing and Mechanical Systems Board. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Iowa Plumbing and Mechanical Systems Board licenses journeyman and master plumbers, including licenses that add gas.
-- The 2026 Iowa journeyman packages are built on the 2024 Uniform Plumbing Code.
-
 ## Other Journeyman Plumber options
 
 [**Exam Prep Study Guide** 2026 Iowa Journeyman Plumber Exam Prep Study Guide (Based on… $59.99](https://passyourplumbingexam.com/iowa-journeyman-plumber/study-guide/) · [**Complete Books, Tabs and Course** 2026 Iowa Journeyman Plumber Exam Complete Books, Tabs & Cou… $354.99](https://passyourplumbingexam.com/iowa-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/iowa-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

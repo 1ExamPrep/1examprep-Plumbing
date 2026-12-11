@@ -43,13 +43,6 @@ The Exam Prep Package (2021 IPC) costs $175 and is written for the Journeyman Pl
 The Ohio Journeyman Plumber Exam Prep Package from Pass Your Plumbing Exam is designed to prepare candidates for the state plumbing examination administered under the authority of the Ohio Construction Industry Licensing Board (OCILB). This course aligns with the 2021 International Plumbing Code (IPC) and covers essential topics including sanitary drainage, water supply systems, venting, fixtures, gas piping, and plumbing math. Participants gain access to reference materials and practice exams based on the most current IPC standards required for journeyman plumber certification. The prep materials reinforce understanding of code compliance and installation practices, ensuring readiness for the OCILB journeyman plumber test through structured study modules and exam-style questions. This package provides an effective pathway for candidates pursuing state licensing within Ohio’s regulated plumbing trade.
 br>
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the Ohio Construction Industry Licensing Board (OCILB). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Ohio Construction Industry Licensing Board licenses plumbing contractors; journeyman plumbers are licensed by some cities.
-- Plumbing plans examiners in Ohio and Cleveland use the ICC P3 exam.
-
 ## Other Journeyman Plumber options
 
 [**Exam Prep Study Guide** 2026 Ohio Journeyman Plumber Exam Prep Study Guide (Based on… $59.99](https://passyourplumbingexam.com/ohio-journeyman-plumber/study-guide/) · [**Study Guide and Online Course** 2026 Ohio Journeyman Plumber Exam Prep Study Guide & Online … $119.99](https://passyourplumbingexam.com/ohio-journeyman-plumber/study-guide-course/) · [**Complete Books, Tabs and Course** 2026 Ohio Journeyman Plumber Exam Complete Books, Tabs & Cou… $354.99](https://passyourplumbingexam.com/ohio-journeyman-plumber/complete-books-tabs-course/) · [**Ultimate Exam Prep Package (2021 IPC)** Ohio Journeyman Plumber Ultimate Exam Prep Package [2021 IPC… $325](https://passyourplumbingexam.com/ohio-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/ohio-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

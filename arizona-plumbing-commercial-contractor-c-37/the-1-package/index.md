@@ -83,66 +83,6 @@ The $1,100 book deposit is refundable when the books are returned within one yea
 
 **Book Order Processing:** Please allow up to 15 business days for The 1 Package book orders.
 
-## Exam Details
-
-Preparation for the Arizona Plumbing Commercial Contractor (C-37) examination should focus on commercial plumbing and the related systems represented in the reference set. Candidates should develop familiarity with plumbing-code requirements, fuel-gas installations, mechanical systems, sprinkler standards, wastewater provisions, trade mathematics, pipe-trade information, boiler systems, hydronic heating, construction safety, and underground utility awareness.
-
-The **International Plumbing Code, 2018** should be a major part of preparation. Candidates should practice locating requirements involving water distribution, sanitary drainage, venting, fixtures, traps, indirect waste, storm drainage, and related plumbing-system components.
-
-The **International Fuel Gas Code, 2018** supports study involving fuel-gas piping, materials, sizing, appliances, combustion air, venting, testing, and related installation requirements. Candidates should become comfortable identifying when a question belongs in the fuel-gas code rather than the plumbing or mechanical code.
-
-The **International Mechanical Code, 2018** provides additional material involving mechanical systems, equipment, ventilation, and related construction requirements. Commercial plumbing can overlap with mechanical work, making familiarity with this code useful during preparation.
-
-Fire-sprinkler preparation is represented through NFPA 13, NFPA 13D, and NFPA 13R. These standards apply to different sprinkler-system situations, so candidates should learn the purpose of each reference and practice selecting the correct book before looking for detailed information.
-
-Mathematics should also receive regular attention. Plumbing and pipefitting work can involve measurements, pipe dimensions, slopes, offsets, areas, volumes, and other calculations. Mathematics for Plumbers and Pipefitters provides focused material for strengthening these trade skills.
-
-IPT’s Pipe Trades Handbook adds practical information involving pipe materials, fittings, dimensions, formulas, and field-reference data. Boiler Operator’s Guide and Modern Hydronic Heating provide additional preparation involving boiler systems, hydronic circulation, piping arrangements, system components, and controls.
-
-## Open Book Test
-
-The Arizona Plumbing Commercial Contractor (C-37) exam should be prepared for as an **open book test**. Open-book testing requires both technical understanding and strong reference-navigation skills.
-
-Having the books available does not eliminate the need to study. The reference set includes plumbing codes, mechanical codes, NFPA standards, wastewater provisions, safety regulations, mathematics books, and technical manuals. Candidates who are unfamiliar with the organization of the books may spend too much time searching for information.
-
-The highlighted and tabbed books included with The 1 Package support a more organized study process. Tabs can make major sections easier to locate, while highlighting can draw attention to important material during repeated review.
-
-For plumbing-system questions, the International Plumbing Code should be an important starting point. Fuel-gas subjects may lead to the International Fuel Gas Code, while mechanical-system topics may require the International Mechanical Code.
-
-Sprinkler questions should be matched carefully with NFPA 13, NFPA 13D, or NFPA 13R. Wastewater subjects can be studied through the Arizona Administrative Code material. Safety questions can be reviewed through OSHA 29 CFR Part 1926, while underground utility awareness can be reinforced through the Arizona 811 - Arizona Blue Stake Brochure.
-
-Mathematics for Plumbers and Pipefitters and IPT’s Pipe Trades Handbook support calculations and practical pipe-trade subjects. Boiler Operator’s Guide and Modern Hydronic Heating support boiler and hydronic-system preparation.
-
-During practice sessions, identify the subject before opening a reference. Choose the book most likely to contain the answer, then use the index, table of contents, tabs, chapter headings, definitions, formulas, and technical tables to locate supporting information.
-
-## Licensing Steps
-
-Preparing for the C-37 trade exam is one part of pursuing an Arizona contractor license. Candidates should also organize the administrative, business, and qualification responsibilities associated with the licensing process.
-
-1. **Determine the license applicant.** Decide whether the contractor license will be pursued by an individual or through an eligible business entity.
-2. **Establish the business entity when applicable.** Organize the LLC or corporation and keep the legal business information consistent throughout the licensing process.
-3. **Select the appropriate classification.** Identify the commercial plumbing classification associated with the work the business intends to perform.
-4. **Complete the contractor license application.** Provide the legal applicant name, business details, contact information, and requested classification.
-5. **Identify the qualifying individual.** Make sure the person responsible for satisfying the trade qualification is properly associated with the applicant.
-6. **Complete applicable examination requirements.** The qualifying individual completes the testing associated with the contractor licensing process.
-7. **Provide required business documentation.** Organize entity documents and other records requested as part of the application.
-8. **Complete applicable financial or bonding requirements.** Prepare the documentation required through the contractor licensing process.
-9. **Resolve remaining application items.** Submit missing documentation and address outstanding requirements before license issuance.
-
-**Application Service is included** with The 1 Package to support the Arizona contractor licensing application process while the candidate continues preparing for the C-37 examination.
-
-## State Requirements
-
-Arizona Plumbing Commercial Contractor candidates should prepare for both technical testing and the administrative requirements associated with contractor licensing.
-
-The applicant's legal name should remain consistent throughout the licensing process. When an LLC, corporation, partnership, or other eligible entity applies, the information used for licensing should correspond with the entity seeking the contractor license.
-
-The licensing process may involve a qualifying individual, examination requirements, business-entity documents, bonding, and other application responsibilities. Candidates should organize these items while preparing for the C-37 exam.
-
-Arizona-specific material is also represented in the reference set. The On-site Wastewater Treatment Facility Provisions in Unified Water Quality Permit Rule supports wastewater-related preparation, while Arizona 811 material supports underground utility awareness and excavation coordination.
-
-The 1 Package supports both the exam-preparation and business-organization sides of the contractor goal by combining reference materials, course access, Application Service, Business Formation, EIN Filing with the IRS, and Contractor Compliance Guidance.
-
 ## Reference Books
 
 - **Included Book: Code of Federal Regulations - 29 CFR Part 1926 (OSHA)**
@@ -181,48 +121,6 @@ The package includes a **$1,100 refundable book deposit**. The deposit is refund
 
 Please allow up to **15 business days** for The 1 Package book orders. Include this processing period when planning your exam-preparation schedule.
 
-## Test Information and Study Materials
-
-A productive Arizona Plumbing Commercial Contractor study plan should combine course lessons, direct reference review, code navigation, trade calculations, and practice-oriented questions. Begin by learning the purpose of each reference before focusing on detailed information.
-
-Use the International Plumbing Code as a foundation for plumbing-system study. Practice locating water-supply, drainage, venting, fixture, trap, sanitary-system, and storm-drainage requirements through the code's organization.
-
-Review the International Fuel Gas Code and International Mechanical Code alongside the plumbing code. Practice determining which code applies when questions involve overlapping plumbing, fuel-gas, and mechanical responsibilities.
-
-Study NFPA 13, NFPA 13D, and NFPA 13R together so you understand the different sprinkler applications represented by each standard. Learning which reference applies can make technical searching more efficient.
-
-Use Mathematics for Plumbers and Pipefitters for regular calculation practice. Work through measurements, slopes, offsets, dimensions, areas, and volumes. IPT’s Pipe Trades Handbook can support practical pipe data, formulas, terminology, and field-reference information.
-
-Review Boiler Operator’s Guide and Modern Hydronic Heating for boiler systems, hydronic circulation, equipment, piping layouts, controls, and related mechanical concepts.
-
-Use the Arizona Administrative Code material for wastewater study and Arizona 811 for underground utility awareness. OSHA 29 CFR Part 1926 should remain part of the study rotation for construction-safety preparation.
-
-If a practice question is answered incorrectly, return to the applicable reference and review the surrounding section. Understanding why an answer applies can strengthen technical knowledge more effectively than memorizing isolated responses.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps Arizona Plumbing Commercial Contractor candidates organize a large technical reference set into a more manageable preparation process. Instead of working through plumbing codes, NFPA standards, wastewater rules, mechanical references, safety regulations, and trade manuals without direction, candidates can use structured study guidance to focus on relevant material.
-
-The highlighted and tabbed books support more efficient reference navigation. Candidates can use tabs, indexes, chapter headings, highlighted passages, formulas, and technical tables to locate information while reinforcing the material covered through the course.
-
-Trade-focused review helps connect plumbing systems, fuel gas, mechanical systems, sprinkler installations, wastewater treatment, trade mathematics, pipe systems, boilers, hydronic heating, construction safety, and underground utility awareness.
-
-Practice-oriented preparation helps candidates move beyond passive reading. Working through questions, reviewing incorrect responses, returning to the correct reference, and studying related sections can strengthen both technical understanding and book-navigation skills.
-
-The package includes **1 year of course access**, giving candidates time to revisit difficult subjects, reinforce weaker areas, and build greater familiarity with the included reference set.
-
-The 1 Package also supports customers beyond exam preparation. **Application Service is included** to assist with the Arizona contractor licensing application. Business Formation helps establish an LLC or corporation, while EIN Filing with the IRS supports obtaining the Employer Identification Number used to open business bank accounts, manage taxes properly, hire employees when applicable, and operate the contracting business professionally.
-
-Contractor Compliance Guidance provides additional support for understanding contractor compliance responsibilities. Together, these services create an all-inclusive solution for candidates working toward Arizona C-37 exam preparation, contractor licensing, and business setup without promising a particular examination or licensing outcome.
-
-### What is included in The 1 Package?
-
-The package includes 13 highlighted and tabbed reference books, **1 year of course access**, Application Service, Business Formation assistance for an LLC or corporation, EIN Filing with the IRS, and Contractor Compliance Guidance.
-
-### Is the Arizona Plumbing Commercial Contractor (C-37) exam open book?
-
-Yes. The Arizona Plumbing Commercial Contractor (C-37) exam should be prepared for as an **open book test**. Candidates should combine technical knowledge with consistent reference-navigation practice.
-
 ## Are the books highlighted and tabbed?
 
 Yes. All included books are highlighted and tabbed to support organized study and more efficient reference navigation.
@@ -254,14 +152,6 @@ Yes. The reference set includes NFPA 13, NFPA 13D, and NFPA 13R to support prepa
 ### How long should I allow for The 1 Package book order?
 
 Please allow up to **15 business days** for The 1 Package book orders. Include this processing period when planning your Arizona Plumbing Commercial Contractor exam preparation.
-
-## How does the Plumbing Commercial Contractor (C-37) exam work?
-
-The Plumbing Commercial Contractor (C-37) license comes from the Arizona Registrar of Contractors (ROC). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Arizona Registrar of Contractors licenses plumbing contractors in commercial (C-37), dual (CR-37) and residential (R-37R) classes, plus solar plumbing classes.
-- Arizona has no statewide journeyman plumber license; cities that license journeymen set their own exams.
-- Exam-room book packages hold only the references the testing center lets you bring in.
 
 ## Other Plumbing Commercial Contractor (C-37) options
 

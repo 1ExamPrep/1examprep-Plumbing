@@ -65,12 +65,6 @@ Use the online course structure to tailor your prep to your individual learning 
 **Wyoming: **Casper, Cheyenne
 **Examination Outline **- This examination is OPEN BOOK
 
-## How does the National Standard Journeyman Plumber (ICC F25-N) exam work?
-The National Standard Journeyman Plumber (ICC F25-N) license comes from the International Code Council (ICC), for the city or state that accepts the exam. Pearson VUE gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-    - ICC national standard plumber exams (G24, G25, G27, G28 and the F series) are used by many cities and counties that license plumbers.
-    - ICC inspector and plans examiner certifications (P1, P2, P3) are open book on the code editions listed in the exam bulletin.
-
 ## Other National Standard Journeyman Plumber (ICC F25-N) options
 No other option is listed for this license yet.
 [Compare every National Standard Journeyman Plumber (ICC F25-N) package →](https://passyourplumbingexam.com/icc-national-standard-journeyman-plumber-icc-f25-n/) [Choose a different license →](https://passyourplumbingexam.com/)

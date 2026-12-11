@@ -67,52 +67,6 @@ The technical side of preparation may include plumbing systems, fixtures, draina
 - **Structured study guidance** to help students organize preparation time across plumbing, residential, administrative, licensing, and business law topics.
 - **Practice-oriented preparation** to help candidates build familiarity with the references and improve study confidence before exam day.
 
-## Exam Details
-
-The North Carolina Restricted Limited Plumbing Contractor examination is part of the licensing process administered by the North Carolina State Board of Examiners of Plumbing, Heating & Fire Sprinkler Contractors. Candidates preparing for this contractor license path should study plumbing code material, residential code applications, administrative code topics, Board laws and rules, and business law and project management concepts.
-
-The North Carolina Plumbing Code is a central reference for this exam preparation path. Candidates should become familiar with plumbing system requirements, fixtures, drainage systems, venting, traps, cleanouts, water supply and distribution, indirect waste, materials, joints, connections, installation standards, and code definitions. Plumbing contractor work requires technical knowledge and careful code compliance, so candidates should study both where requirements are located and how those requirements apply to practical jobsite conditions.
-
-The North Carolina Residential Code supports review of plumbing applications in residential construction settings. Residential applications are important because restricted limited plumbing work may involve homes and residential structures where code requirements may depend on structure type, fixture location, system design, equipment placement, drainage, venting, water supply, and installation conditions. Candidates should become comfortable using the residential reference alongside the plumbing code reference.
-
-The North Carolina Administration Code and Policies reference supports study of code administration, inspections, enforcement procedures, administrative responsibilities, and policy-related information. This material helps candidates understand how codes are applied and how inspection and enforcement processes affect plumbing work. The NC Board's Laws & Rules - 2026 Edition supports review of licensing rules, Board requirements, contractor responsibilities, regulatory obligations, and professional conduct.
-
-The NASCLA Business, Law, and Project Management, 7th Edition reference supports preparation for the business side of contracting. Candidates should review business organization, contracts, estimating, scheduling, project management, financial controls, insurance, risk management, employment topics, safety, and professional business operations. Licensed contractors need to understand both the trade work and the management responsibilities that come with operating a contracting business.
-
-## Exam Details (continued)
-
-Effective preparation should include repeated review of each reference. Candidates should practice locating definitions, reviewing tables, identifying important sections, understanding chapter organization, and connecting code language to practical plumbing situations. A strong study routine helps students become more comfortable with the references and improves their ability to work through exam-style questions with better focus.
-
-## Open Book Test
-
-The North Carolina Restricted Limited Plumbing Contractor examination uses approved reference materials. Candidates are responsible for preparing with the required references and following the exam rules for any books or materials used during the testing process. Open book preparation requires more than simply owning the books. Candidates need to know how the references are organized, where important information appears, and how to locate material efficiently.
-
-Students should use the listed references throughout the preparation process. The North Carolina Plumbing Code, North Carolina Residential Code, North Carolina Administration Code and Policies, NC Board's Laws & Rules, and NASCLA Business, Law, and Project Management reference each support a different part of the study plan. Becoming familiar with these books before exam day can help reduce confusion and make study sessions more productive.
-
-Candidates should keep reference materials clean, organized, and compliant with applicable exam rules. Books used for exam preparation should not be filled with unauthorized notes, loose pages, copied materials, or noncompliant inserts. Students should focus on learning how to use the references correctly and practicing the process of finding information quickly and accurately.
-
-Open book exams still require serious preparation. Candidates who have not practiced using the references may spend too much time searching for answers or may struggle to connect the question to the correct section. A better approach is to use the books consistently during study, practice finding information, and become familiar with how each reference is arranged.
-
-## Licensing Steps
-
-The North Carolina Restricted Limited Plumbing Contractor licensing process is administered by the North Carolina State Board of Examiners of Plumbing, Heating & Fire Sprinkler Contractors. Candidates pursuing this license path must follow the Board’s application and examination process for the proper contractor classification. The process generally includes reviewing the Board’s requirements, gathering required documentation, submitting the appropriate application, receiving approval to test, preparing with the required references, and completing the examination process.
-
-Preparation should begin before the exam date is scheduled. Restricted Limited Plumbing Contractor exam preparation covers multiple references, and candidates need enough time to review technical code requirements, residential applications, administrative provisions, Board laws and rules, and business law concepts. A rushed study plan can make it harder to become familiar with the books and understand how the topics connect.
-
-A practical preparation plan may include reviewing one reference at a time, practicing reference navigation, working through course lessons, revisiting difficult topics, and studying business and licensing material consistently. Candidates should spend time with the Board rules and business law content because contractor exams often include professional responsibility concepts, not just technical trade questions.
-
-After completing the examination process, applicants must follow any remaining Board requirements for licensure. This may include administrative steps, compliance with Board rules, and maintaining the responsibilities connected to licensed plumbing contracting. Candidates should treat the exam as one part of a larger professional licensing process that includes safety, compliance, technical competence, business responsibility, and public protection.
-
-## State Requirements
-
-North Carolina plumbing contractor licensing is regulated by the North Carolina State Board of Examiners of Plumbing, Heating & Fire Sprinkler Contractors. The Board establishes standards for applicants and licensees, administers examinations, maintains licensing rules, and regulates plumbing, heating, and fire sprinkler contractor licensing within its authority.
-
-Candidates preparing for the Restricted Limited Plumbing Contractor license should understand that state requirements are tied to safe installation practices, responsible business operation, and professional accountability. Plumbing systems must be installed, maintained, serviced, and repaired with careful attention to code requirements, safety standards, inspection expectations, and Board rules. Licensed contractors are expected to understand the work itself and the rules that govern professional practice.
-
-The state licensing process makes it important for candidates to study the correct references. Technical books support plumbing and residential code knowledge, while administrative, legal, and business references support the responsibilities that come with licensed contracting. The Board’s Laws & Rules reference is especially important because it helps candidates understand the regulatory framework for applicants, qualifiers, licensees, and contracting businesses.
-
-Contractor preparation should include review of plumbing code provisions, residential applications, administrative procedures, licensing obligations, business management, contracts, estimating, safety, risk control, and Board responsibilities. These areas work together because a plumbing contractor must be able to perform work properly, manage projects responsibly, and operate within the rules established by the state.
-
 ## Reference Books
 
 - **North Carolina Administration Code and Policies, 2018 Edition**
@@ -125,40 +79,6 @@ This codebook supports preparation for residential construction provisions, resi
 This reference supports study of North Carolina Board rules, licensing responsibilities, contractor conduct, regulatory requirements, and legal obligations for licensed plumbing contractors.
 - **NASCLA Business, Law, and Project Management, 7th Edition**
 This business and law reference supports preparation for project management, business organization, contracts, estimating, financial management, risk, safety, employment topics, and contractor operations.
-
-## Test Information and Study Materials
-
-The online exam prep course supports a study method based on organization, reference familiarity, and repeated review. Candidates should use the course alongside the listed references so they can connect lesson topics to the books used for preparation. The goal is to develop both subject knowledge and the ability to locate information efficiently.
-
-For plumbing code preparation, candidates should review fixtures, drainage systems, venting, traps, cleanouts, water supply and distribution, indirect waste, materials, joints, connections, installation requirements, definitions, tables, and general code provisions. Candidates should become comfortable using the Plumbing Code to locate requirements and understand how code language applies to real plumbing work.
-
-For residential code preparation, candidates should review provisions that affect plumbing installations, fixtures, water heaters, drainage and venting, water supply, equipment placement, and related construction requirements in residential settings. The Residential Code helps candidates understand how plumbing work fits within the broader residential construction environment.
-
-For administrative and licensing preparation, candidates should study code administration, inspection procedures, enforcement concepts, Board authority, licensing responsibilities, contractor conduct, qualifying responsibilities, and professional obligations. This part of preparation helps candidates understand how the state regulates licensed plumbing work and how contractors are expected to operate.
-
-For business and project management preparation, candidates should review business planning, contracts, estimating, bidding, scheduling, accounting basics, taxes, insurance, employment responsibilities, safety, risk management, lien concepts, and customer communication. Plumbing contractors need both technical skill and business knowledge because licensed contracting involves managing work, people, money, risk, and compliance.
-
-A practical study routine should divide preparation into smaller sections. Students may spend one session reviewing plumbing drainage and venting, another reviewing water supply, another reviewing residential applications, another reviewing Board laws and rules, and another studying contracts or estimating. Breaking study into smaller categories makes the material easier to manage and helps candidates return to difficult topics more effectively.
-
-## Test Information and Study Materials (continued)
-
-Practice questions and review exercises should be used as learning tools. When a candidate misses a question, the next step should be to return to the reference and locate the related section. This builds stronger retention and helps students understand why the correct answer makes sense. Repeated review is especially important for topics that involve tables, definitions, safety requirements, code language, and contractor responsibilities.
-
-Candidates should also practice reference navigation. Knowing how to use an index, locate a chapter, find a definition, and move between related sections can make study sessions more productive. The more comfortable a student becomes with the references, the easier it is to review material and approach exam-style questions with a clear method.
-
-Because plumbing contractor work involves public health, sanitation, safety, and code compliance, candidates should approach preparation with a serious professional mindset. The goal is not only to prepare for an exam, but also to understand the responsibilities of performing plumbing work in a regulated environment. A well-organized online exam prep course helps candidates study those responsibilities in a clearer, more focused way.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps contractor candidates prepare with organized study guidance, trade-focused review, practice-oriented preparation, reference navigation support, and confidence-building structure. For the North Carolina Restricted Limited Plumbing Contractor exam, candidates need to understand plumbing code requirements, residential applications, administrative rules, Board requirements, licensing responsibilities, and business law concepts.
-
-This online exam prep course gives students a more structured way to study the required references. Instead of trying to decide what to review without direction, candidates can follow a guided approach that supports repeated exposure to important topics. The course helps organize the preparation process so students can spend more time learning the material and less time feeling overwhelmed by multiple books.
-
-Pass Your Plumbing Exam supports students by helping them connect reference material to exam preparation. Candidates can review plumbing concepts, revisit code sections, review residential applications, study Board rules, work through business law topics, and build a clearer understanding of how the references apply to contractor responsibilities. This is especially helpful for students who have field experience but need stronger support with code navigation, licensing law, or business management concepts.
-
-The goal is realistic preparation. No course can guarantee passing, licensing approval, or a specific exam result. This online exam prep course is designed to support candidates by helping them study with more structure, improve reference familiarity, review important subject areas, and build confidence through consistent preparation.
-
-For Restricted Limited Plumbing Contractor candidates, a strong preparation plan should include regular study, repeated reference review, attention to safety and code requirements, and serious review of contractor responsibility. Pass Your Plumbing Exam helps candidates approach that process with clearer direction and a more organized study path.
 
 ## What is included in this North Carolina Restricted Limited Plumbing Contractor online exam prep?
 
@@ -195,13 +115,6 @@ No. No exam prep course can guarantee an exam result. This course is designed to
 ### Who should take this online exam prep course?
 
 This course is a good fit for candidates preparing for the North Carolina Restricted Limited Plumbing Contractor examination who want structured online support for studying the required technical, administrative, licensing, residential, business law, and Board rules references.
-
-## How does the Restricted Limited Plumbing Contractor exam work?
-
-The Restricted Limited Plumbing Contractor license comes from the North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- North Carolina licenses plumbing contractors in Class I and Class II, plus plumbing technicians and restricted limited and special restricted classes.
-- Each North Carolina class has its own exam, and the SP-PH exam has exam-room book packages.
 
 ## Other Restricted Limited Plumbing Contractor options
 

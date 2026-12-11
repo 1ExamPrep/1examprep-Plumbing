@@ -131,12 +131,6 @@ With the right tools, passing your exam isn’t about luck—it’s about prepar
 This complete package gives you the **knowledge, strategy, and confidence** to walk into your exam ready to succeed.
 👉 **Get started today and take the next step toward earning your Maryland Journeyman Plumber License**
 
-## How does the Journeyman Plumber exam work?
-The Journeyman Plumber license comes from the Maryland State Board of Plumbing (Maryland Department of Labor). PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-    - The Maryland State Board of Plumbing licenses journeyman and master plumbers and gas fitters.
-    - PSI gives the Maryland plumbing and gas fitting exams, with content outlines for each.
-
 ## Other Journeyman Plumber options
 [**Exam Prep Study Guide** 2026 Maryland Journeyman Plumber Exam Prep Study Guide (Base… $59.99](https://passyourplumbingexam.com/maryland-journeyman-plumber/study-guide/) · [**Study Guide and Online Course** 2026 Maryland Journeyman Plumber Exam Prep Study Guide & Onl… $119.99](https://passyourplumbingexam.com/maryland-journeyman-plumber/study-guide-course/) · [**Exam Prep Package (2021 IPC)** Maryland Journeyman Plumber Exam Prep Package [2021 IPC] $175](https://passyourplumbingexam.com/maryland-journeyman-plumber/exam-prep-2021/) · [**Ultimate Exam Prep Package (2021 IPC)** Maryland Journeyman Plumber Ultimate Exam Prep Package [2021… $325](https://passyourplumbingexam.com/maryland-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/maryland-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
 

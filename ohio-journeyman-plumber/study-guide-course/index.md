@@ -114,12 +114,6 @@ This package covers all major areas tested on the Ohio Journeyman Plumber Exam:
 With the right preparation, passing your exam isn’t a guessing game—it’s a system. This Study Guide & Online Course gives you the knowledge, structure, and confidence to succeed.
 👉 **Start studying today and take the next step toward earning your Ohio Journeyman Plumber License.**
 
-## How does the Journeyman Plumber exam work?
-The Journeyman Plumber license comes from the Ohio Construction Industry Licensing Board (OCILB). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-  - The Ohio Construction Industry Licensing Board licenses plumbing contractors; journeyman plumbers are licensed by some cities.
-  - Plumbing plans examiners in Ohio and Cleveland use the ICC P3 exam.
-
 ## Other Journeyman Plumber options
 [**Exam Prep Study Guide** 2026 Ohio Journeyman Plumber Exam Prep Study Guide (Based on… $59.99](https://passyourplumbingexam.com/ohio-journeyman-plumber/study-guide/) · [**Exam Prep Package (2021 IPC)** Ohio Journeyman Plumber Exam Prep Package [2021 IPC] $175](https://passyourplumbingexam.com/ohio-journeyman-plumber/exam-prep-2021/) · [**Complete Books, Tabs and Course** 2026 Ohio Journeyman Plumber Exam Complete Books, Tabs & Cou… $354.99](https://passyourplumbingexam.com/ohio-journeyman-plumber/complete-books-tabs-course/) · [**Ultimate Exam Prep Package (2021 IPC)** Ohio Journeyman Plumber Ultimate Exam Prep Package [2021 IPC… $325](https://passyourplumbingexam.com/ohio-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/ohio-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
 

@@ -134,13 +134,6 @@ This complete package gives you the knowledge, strategy, and confidence to walk 
 
 👉 **Get started today and take the next step toward earning your Wisconsin Journeyman Plumber License.**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the Wisconsin Department of Safety and Professional Services (DSPS). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Wisconsin DSPS licenses journeyman and master plumbers.
-- The 2026 Wisconsin journeyman packages are built on the 2024 Uniform Plumbing Code.
-
 ## Other Journeyman Plumber options
 
 [**Exam Prep Study Guide** 2026 Wisconsin Journeyman Plumber Exam Prep Study Guide (Bas… $59.99](https://passyourplumbingexam.com/wisconsin-journeyman-plumber/study-guide/) · [**Study Guide and Online Course** 2026 Wisconsin Journeyman Plumber Exam Prep Study Guide & On… $119.99](https://passyourplumbingexam.com/wisconsin-journeyman-plumber/study-guide-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/wisconsin-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

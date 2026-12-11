@@ -66,63 +66,6 @@ Because the books must be professionally highlighted, tabbed, assembled, and rev
 
 This package includes course access and rental use of the listed books. The books remain rental materials and must be returned within the stated rental period for the deposit to qualify for a refund. Exam registration, testing fees, contractor application fees, licensing fees, application services, and licensing approval are not included.
 
-## Exam Details
-
-South Carolina commercial contractor applicants qualifying through examination must complete the applicable technical examination before applying for qualifying-party certification. Individuals must also pass the South Carolina Business Management and Law for Commercial Contractors exam before requesting qualifying-party certification from the South Carolina Contractor’s Licensing Board.
-
-This package supports preparation for both exam areas. The business course and NASCLA contractor guide address the knowledge involved in establishing, managing, and operating a commercial contracting business. The trade course and plumbing references focus on the technical knowledge used in commercial plumbing work.
-
-Business exam preparation may include business planning, contractor licensing, insurance, estimating, contracts, project management, scheduling, financial management, employment responsibilities, safety, environmental responsibilities, tax fundamentals, and South Carolina-specific contractor requirements.
-
-Commercial plumber exam preparation may include plumbing-code navigation, fixtures, water distribution, sanitary drainage, venting, traps, cleanouts, indirect waste, storm drainage, fuel gas piping, appliance installation, combustion air, venting, trade calculations, and excavation safety.
-
-The courses help students connect these subjects with the books where the answers can be found. Candidates should use the rental books while taking the courses so they can practice locating information, reading tables, reviewing definitions, and applying code provisions under timed conditions.
-
-Purchasing this package does not register the student for either examination. Candidates remain responsible for completing the current examination registration and licensing procedures established for South Carolina commercial contractors.
-
-## Open Book Test
-
-The South Carolina Business Management and Law and Commercial Plumber Contractor examinations use an open-book testing format. Candidates may consult permitted references during the examination, subject to the current testing provider’s rules.
-
-Open-book does not mean that candidates can begin learning the books during the test. The available testing time makes efficient navigation essential. Candidates should understand which reference applies to each subject, where major chapters are located, how the index is organized, and how to interpret definitions, tables, notes, exceptions, and cross-references.
-
-The highlighted and tabbed rental books are prepared to support this process. Highlighting makes important material easier to identify, while tabs create visible navigation points throughout the references. These features are most effective when candidates study with the books before the exam and understand the subjects represented by each tab.
-
-The online courses provide an organized way to practice book navigation. Students can work through a topic, open the related reference, locate the controlling information, and confirm the answer directly in the book. Repeating this process helps build familiarity with the complete reference set.
-
-Candidates are responsible for reviewing and following current examination-site rules. The testing provider determines which books, tabs, notes, and attachments may be admitted. Books should be maintained carefully during the rental period and returned in similar condition.
-
-## Licensing Steps
-
-1. **Confirm the commercial plumbing classification.**
-Review the South Carolina mechanical contractor classifications and confirm that the commercial Plumbing classification matches the work the business plans to perform.
-2. **Prepare for the business examination.**
-Use the included business course and highlighted and tabbed NASCLA contractor guide to prepare for the South Carolina Business Management and Law for Commercial Contractors exam.
-3. **Prepare for the technical examination.**
-Use the included trade course and five plumbing-related references to prepare for the South Carolina Commercial Plumber Contractor exam.
-4. **Register for the required exams.**
-Follow the current scheduling procedures for the South Carolina commercial contractor examinations.
-5. **Complete the experience requirement.**
-Applicants qualifying through examination must document the experience required by the South Carolina Contractor’s Licensing Board for the requested classification.
-6. **Apply for qualifying-party certification.**
-After completing the applicable examinations, submit the current qualifying-party application and required supporting documents.
-7. **Submit the contractor business application.**
-The contracting business must complete the applicable commercial contractor licensing application and provide the required organizational and financial information.
-8. **Receive approval before contracting.**
-Passing the exams does not automatically issue a license. The licensing process must be completed and approved before regulated commercial plumbing work is offered or performed.
-
-## State Requirements
-
-The South Carolina Contractor’s Licensing Board regulates general and mechanical contractors performing commercial construction. Commercial plumbing is regulated within the mechanical contractor licensing structure.
-
-All individuals seeking qualifying-party certification must pass the South Carolina Business Management and Law for Commercial Contractors exam. Applicants using the examination pathway must also pass the appropriate technical examination before submitting the qualifying-party application.
-
-The current qualifying-party instructions require examination applicants to document at least two years of full-time work experience performed within the previous five years in the classification requested. Experience should primarily reflect commercial work and must be documented using the Board’s current requirements.
-
-The qualifying party demonstrates the technical qualifications associated with the contractor classification. The contractor business must separately satisfy the applicable business, financial, organizational, and licensing requirements.
-
-Commercial and residential plumbing licensing pathways are different. This package is developed for the South Carolina commercial contractor process and the Commercial Plumber Contractor technical exam.
-
 ## Reference Books
 
 - **Included Rental Book: South Carolina - NASCLA Contractors Guide to Business, Law and Project Management, South Carolina Commercial Contractors, 9th Edition**
@@ -135,34 +78,6 @@ This code covers fuel gas piping, pipe sizing, system testing, appliance install
 This trade mathematics resource supports review of arithmetic, fractions, decimals, percentages, measurement, geometry, formulas, pipe calculations, offsets, elevations, and practical plumbing problem-solving.
 - **Included Rental Book: South Carolina 811 Excavator Manual**
 This manual addresses excavation responsibilities, utility-location procedures, underground facility markings, tolerance zones, safe digging practices, damage prevention, and incident response.
-
-## Test Information and Study Materials
-
-The package combines two types of preparation: guided online instruction and direct reference-book practice. Students should avoid treating these as separate resources. The strongest approach is to keep the highlighted and tabbed books open while completing the related course sections.
-
-For business exam preparation, learn how the NASCLA contractor guide is organized. Review the major sections covering business startup, contractor operations, project management, and administrative responsibilities. Practice using the index and tabs to locate topics rather than attempting to memorize the entire book.
-
-For commercial plumbing preparation, begin with the definitions and organization of the International Plumbing Code. Review the principal chapters for fixtures, water systems, drainage, venting, and related system requirements. Pay careful attention to tables, exceptions, and notes.
-
-Use the International Fuel Gas Code to study fuel gas piping, appliance requirements, combustion air, and venting. Practice identifying the information needed before selecting a sizing table or code provision.
-
-Work through the mathematics reference with a calculator and paper. Show each step, label units, and review mistakes to determine whether the problem involved arithmetic, measurement conversion, formula selection, or question interpretation.
-
-Study the South Carolina 811 Excavator Manual as a sequence of responsibilities. Understand what happens before excavation, how markings are interpreted, what precautions apply near underground facilities, and which actions are required if a facility is disturbed or damaged.
-
-Course access is available for six months. Students should create a study schedule that allows enough time to complete both courses, review the rental books, complete practice activities, and revisit weak subjects before the exam.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps students organize preparation for both the South Carolina business exam and the Commercial Plumber Contractor technical exam. Instead of studying six references without direction, candidates receive structured business and trade courses that connect exam subjects with the appropriate books.
-
-The highlighted and tabbed references support faster navigation, while the courses provide trade-focused review and practice-oriented preparation. Students can learn a topic, locate it in the book, review the controlling information, and practice applying it to exam-style questions.
-
-The business course helps candidates review the responsibilities involved in operating a commercial contracting business. The trade course supports plumbing-code research, fuel gas review, mathematical problem-solving, and excavation-safety preparation.
-
-Reference navigation is especially important for open-book exams. The package helps candidates practice identifying the correct book, locating the relevant section, and reading the complete requirement before selecting an answer.
-
-Confidence develops through consistent study and repeated practice. The six-month access period gives candidates time to build a study routine, work through both courses, use the rental references, and strengthen weaker areas. No course or book package can guarantee a passing score, licensing approval, or a specific exam result.
 
 ## What is included in this rental package?
 
@@ -203,13 +118,6 @@ No. Exam registration, testing fees, licensing fees, application filing, and con
 ### Does completing the courses guarantee that I will pass?
 
 No. The courses and prepared references support exam preparation, but they do not guarantee a passing score, license issuance, application approval, or any specific testing outcome.
-
-## How does the Commercial Plumber Contractor exam work?
-
-The Commercial Plumber Contractor license comes from the South Carolina Contractor's Licensing Board and Residential Builders Commission (LLR). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- South Carolina licenses commercial plumbing contractors through the Contractor's Licensing Board and residential plumbers through the Residential Builders Commission.
-- Both boards sit within the Department of Labor, Licensing and Regulation.
 
 ## Other Commercial Plumber Contractor options
 

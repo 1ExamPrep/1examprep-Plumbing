@@ -103,13 +103,6 @@ With the right preparation, passing your exam isn’t a guessing game—it’s a
 
 👉 **Start studying today and take the next step toward earning your California Journeyman Plumber License.**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the Contractors State License Board (CSLB). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The CSLB licenses C-36 plumbing contractors; applicants take the Law and Business exam as well as the trade exam.
-- California has no statewide journeyman plumber license, so the journeyman packages suit local and union exams built on the UPC.
-
 ## Other Journeyman Plumber options
 
 [**Study Guide and Online Course** 2026 California Journeyman Plumber Exam Prep Study Guide & O… $119.99](https://passyourplumbingexam.com/california-journeyman-plumber/study-guide-course/) · [**Complete Books, Tabs and Course** 2026 California Journeyman Plumber Exam Complete Books, Tabs… $354.99](https://passyourplumbingexam.com/california-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/california-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

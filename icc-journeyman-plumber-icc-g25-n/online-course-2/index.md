@@ -58,54 +58,6 @@ The G25-N exam is an open book exam, but open book does not mean simple. Candida
 
 This online exam prep course helps organize your study efforts around the areas that matter most for the exam. Instead of reading the code book randomly, candidates can focus on the plumbing systems, code concepts, and plan-reading skills that are commonly tested. The course supports a more organized approach to exam readiness and helps reduce the uncertainty that often comes with self-study.
 
-## Exam Details
-
-The ICC G25-N National Standard Journeyman Plumber exam evaluates journeyman-level plumbing knowledge based on the International Plumbing Code, 2018. Candidates should be prepared for code-based questions involving general regulations, plumbing fixtures, water heaters, water supply and distribution, sanitary drainage, vents, traps, interceptors, separators, storm drainage, and plan reading.
-
-The G25-N exam consists of 70 multiple-choice questions and has a 3-hour time limit. Candidates should prepare for both accuracy and speed. While 3 hours gives candidates time to work through the exam carefully, it is still important to know how to locate information in the code book without wasting time.
-
-The reference provided for this product is:
-
-- International Plumbing Code, 2018
-
-The exam includes a strong plan-reading component. Candidates should be comfortable interpreting plumbing drawings, identifying fixture layouts, understanding drainage and venting arrangements, reading symbols and notes, and connecting plan information to code requirements. Plan reading can be challenging because it may require both visual interpretation and code lookup.
-
-Important subject areas for the G25-N exam include general regulations, fixtures, water heaters, water distribution, sanitary drainage, vent systems, traps, interceptors, separators, storm drainage, and plan reading. Candidates should also study plumbing definitions because code terms often control the meaning of a question. Terms related to developed length, fixture units, trap seals, venting, drainage systems, backflow, indirect waste, and plumbing fixtures can affect how the correct answer is selected.
-
-Using the correct code edition is important. Exam questions are tied to specific references, and code language, section numbers, tables, definitions, and requirements may change between editions. Candidates preparing for this product should study with the International Plumbing Code, 2018.
-
-## Open Book Test
-
-The ICC Journeyman Plumber G25-N exam is an open book test. Candidates are allowed to use the approved reference during the exam, but they still need to prepare carefully. Open book exams reward candidates who know how to use the book efficiently and understand where information is located.
-
-For this exam, candidates should become familiar with the International Plumbing Code, 2018 before exam day. You should know how to use the table of contents, index, chapter organization, definitions, tables, footnotes, exceptions, and illustrations. A large part of open book preparation is learning how to find the answer quickly once you understand what the question is asking.
-
-Open book plumbing exams often require careful reading. A question may include a fixture type, pipe size, drainage condition, venting arrangement, developed length, water heater issue, backflow condition, or plan detail. One word or measurement can change the answer. Candidates should practice reading each question completely before searching the code book.
-
-A strong open book strategy begins with identifying the topic. If the question involves fixtures, move toward the fixture provisions. If it involves water distribution, locate the water supply chapter and related tables. If it involves drainage or venting, identify whether the question is asking about sanitary drainage, vent size, vent location, cleanouts, fixture units, or traps. If it involves a drawing, read the plan carefully before selecting the code section that applies.
-
-Because the exam is timed, candidates should also practice pacing. Do not spend too long on one question during the first pass. Mark difficult questions and return to them after answering the questions you can solve more quickly. This habit can help protect your time and reduce exam-day pressure.
-
-## Licensing Steps
-
-The ICC G25-N exam may be used by licensing jurisdictions as part of a journeyman plumber licensing process. Licensing requirements are controlled by the state, county, city, or local authority where the candidate plans to work. Passing the exam may satisfy a testing requirement in some locations, but it does not automatically create a plumbing license by itself.
-
-A typical licensing path may include identifying the correct license classification, confirming that the G25-N exam is accepted for that license, reviewing experience requirements, preparing for the exam, registering through the approved testing process, taking the exam, and submitting the required score report or documentation to the licensing authority.
-
-Some jurisdictions may require proof of plumbing experience, apprenticeship completion, supervisor verification, employment documentation, application approval, insurance, bonding, background checks, continuing education, or additional exams. Requirements vary, so candidates should follow the rules of the licensing authority responsible for their specific license.
-
-This online course focuses on exam preparation for the ICC Journeyman Plumber G25-N exam. Candidates should confirm that the G25-N exam matches the plumbing license classification they are pursuing before registering for the test.
-
-## State Requirements
-
-Plumbing licensing requirements vary by state and local jurisdiction. Some agencies use ICC National Standard exams as part of the licensing process, while others may use state-specific exams, board-administered exams, local exams, or additional qualification requirements. The G25-N exam may be accepted in one jurisdiction and not accepted in another.
-
-Candidates should confirm the accepted exam ID, application process, experience requirements, required documentation, passing score rules, renewal requirements, continuing education obligations, and any additional exams required by the licensing authority. This is especially important for candidates who work near state lines or plan to perform plumbing work in more than one jurisdiction.
-
-Licensing rules can also affect the scope of work allowed under the license. A journeyman plumbing license may have different supervision, permitting, business ownership, or work-scope rules depending on the jurisdiction. Candidates should understand how the license will apply to the work they plan to perform.
-
-The purpose of this course is to help candidates prepare for the ICC G25-N exam. It does not replace the application, experience, or approval process required by any licensing agency.
-
 ## Reference Books
 
 - **International Plumbing Code, 2018**
@@ -120,56 +72,6 @@ The approved exam reference for this open book exam prep product is:
 Candidates should bring only approved references in the condition allowed by current testing rules. Before exam day, review the testing policies for book condition, tabs, highlighting, handwritten notes, loose papers, inserted pages, and other materials. Even when an exam is open book, the testing rules control what materials may be used during the exam.
 
 Reference preparation should be part of your study routine. Candidates should know where major chapters are located, how the index is organized, and how to move between definitions, tables, and code sections. Familiarity with the book can help reduce stress and save time during the exam.
-
-## Test Information and Study Materials
-
-The G25-N exam requires a practical understanding of plumbing systems and the ability to apply the International Plumbing Code, 2018. Candidates should study the code with attention to how plumbing requirements are organized. General regulations establish the foundation for code compliance, while later chapters address fixtures, water heaters, water distribution, drainage, venting, traps, interceptors, separators, and storm drainage.
-
-For general regulations, candidates should review code administration concepts, definitions, materials, installation requirements, inspections, and basic compliance language. These topics help build the foundation for understanding how the rest of the code applies.
-
-For plumbing fixtures, candidates should study fixture requirements, installation provisions, clearances, connections, fixture types, and related accessibility or service requirements when applicable. Fixture questions may require careful reading because the correct answer can depend on the type of fixture, its location, or the system it connects to.
-
-For water heaters, candidates should review installation requirements, safety provisions, temperature and pressure relief requirements, drainage provisions, and related system connections. Water heater questions may include details that affect safety, discharge, location, or installation method.
-
-For water supply and distribution, candidates should study pipe sizing concepts, fixture supply requirements, backflow protection, materials, valves, pressure considerations, and distribution system layout. Tables and sizing rules can be especially important in this area.
-
-For sanitary drainage, candidates should review drainage fixture units, pipe sizing, slope, cleanouts, connections, offsets, horizontal and vertical drainage concepts, and system layout. Drainage questions often require attention to measurements, fixture units, pipe arrangement, and specific code tables.
-
-For vents, candidates should study vent types, vent sizing, vent connections, vent terminals, wet venting concepts, distance limitations, and venting arrangements. Venting is a major part of plumbing exam preparation because small layout differences can change the correct requirement.
-
-For traps, interceptors, and separators, candidates should review trap seal requirements, prohibited trap arrangements, grease interceptors, oil separators, indirect waste, and special fixture or system conditions. These topics often involve both code definitions and installation rules.
-
-## Test Information and Study Materials (continued)
-
-Plan reading is also a major study area for the G25-N exam. Candidates should practice reading plumbing drawings, identifying fixtures, following drainage and vent lines, understanding riser diagrams, reviewing pipe sizes, and connecting drawing information to code requirements. Plan-reading questions may require candidates to interpret a layout before using the code book.
-
-Good preparation includes repeated practice with the actual reference book. Use the table of contents to understand the structure of the International Plumbing Code. Use the index to find terms quickly. Review definitions often. Practice using tables carefully and reading all notes and exceptions. Build the habit of checking the full requirement before selecting an answer.
-
-Timed practice is important. Since the exam includes 70 questions in 3 hours, candidates should practice moving steadily through questions. Some questions may be answered quickly, while others may require code lookup or plan interpretation. Practicing under timed conditions helps candidates learn when to keep moving and when to return to a difficult question later.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps candidates prepare for the ICC Journeyman Plumber G25-N exam with organized study guidance, plumbing-focused review, practice-oriented preparation, and reference-navigation support. The course is designed to help you approach the International Plumbing Code, 2018 with a clearer study plan.
-
-For many plumbing candidates, the most difficult part of preparation is knowing where to focus. The code book contains a large amount of information, and reading without structure can be overwhelming. Pass Your Plumbing Exam helps organize review around the major exam areas, including general regulations, fixtures, water heaters, water distribution, sanitary drainage, vents, traps, interceptors, separators, storm drainage, and plan reading.
-
-Because the G25-N exam is open book, the ability to navigate the reference is essential. Pass Your Plumbing Exam supports candidates by helping them become more comfortable locating information, recognizing code terms, working with tables, and applying code requirements to exam-style questions. This kind of preparation can help reduce confusion and build confidence before test day.
-
-The course also helps candidates connect field experience with code-based testing. A plumber may understand how systems are installed, but the exam requires the answer supported by the approved code reference. Pass Your Plumbing Exam helps reinforce that connection through structured review and practical exam preparation.
-
-Pass Your Plumbing Exam does not guarantee passing, licensing approval, state approval, or exam outcomes. Candidates still need to study, practice, register properly, and follow the licensing requirements of their jurisdiction. The value of the course is in giving candidates a more organized path toward exam readiness.
-
-### What is the ICC Journeyman Plumber G25-N exam?
-
-The ICC G25-N exam is a National Standard Journeyman Plumber exam that evaluates plumbing code knowledge, including general regulations, fixtures, water heaters, water supply, sanitary drainage, venting, traps, storm drainage, and plan reading.
-
-### Is the G25-N exam open book?
-
-Yes. The G25-N exam is an open book exam. Candidates should prepare by learning how to use the International Plumbing Code, 2018 quickly and accurately during the timed test.
-
-### How many questions are on the G25-N exam?
-
-The G25-N exam consists of 70 multiple-choice questions.
 
 ## How long is the G25-N exam?
 
@@ -202,13 +104,6 @@ Study the approved reference, learn the book layout, practice using the table of
 ### Why choose Pass Your Plumbing Exam for G25-N exam preparation?
 
 Pass Your Plumbing Exam provides organized online study support for candidates preparing for the ICC Journeyman Plumber G25-N exam. The course helps reinforce plumbing code knowledge, reference navigation, plan-reading preparation, and confidence-building exam study.
-
-## How does the Journeyman Plumber (ICC G25-N) exam work?
-
-The Journeyman Plumber (ICC G25-N) license comes from the International Code Council (ICC), for the city or state that accepts the exam. Pearson VUE gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- ICC national standard plumber exams (G24, G25, G27, G28 and the F series) are used by many cities and counties that license plumbers.
-- ICC inspector and plans examiner certifications (P1, P2, P3) are open book on the code editions listed in the exam bulletin.
 
 ## Other Journeyman Plumber (ICC G25-N) options
 

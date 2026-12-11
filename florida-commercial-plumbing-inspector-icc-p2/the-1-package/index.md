@@ -58,50 +58,6 @@ The 1 Package supports that exam-ready approach through structured preparation, 
 **Refundable Deposit:** $350
 **Total Due Today:** $2025
 
-## Exam Details
-
-The ICC Commercial Plumbing Inspector exam evaluates your ability to apply plumbing and fuel gas code requirements to commercial inspection scenarios using approved references. Questions are designed to confirm that you can interpret code requirements correctly and locate the best answer efficiently—often with table values, footnotes, exception language, and defined terms that can change outcomes.
-
-- **Exam focus:** Commercial plumbing inspection and IPC/IFGC application
-- **Primary references:** International Plumbing Code (IPC) 2021 and International Fuel Gas Code (IFGC) 2021
-- **Accessibility reference:** ICC A117.1-2017 (as included)
-- **Question type:** Multiple-choice
-
-Because plumbing compliance often hinges on details—especially in sizing tables, installation conditions, and system layout requirements—your preparation should focus on building fast navigation habits in the IPC and IFGC and practicing how to confirm the correct rule under time pressure.
-
-## Open Book Test
-
-The ICC Commercial Plumbing Inspector exam is an **open book** exam. Open book is an advantage when you train the skill it rewards: fast, accurate code navigation. The goal is to move quickly to the correct chapter and section, confirm the governing rule, check tables/notes and exceptions, and answer confidently.
-
-High-impact open-book habits include:
-
-- **IPC/IFGC “map” familiarity:** Know where major system topics live so you can jump directly to the right chapter and section.
-- **Table and note discipline:** Many answers depend on table values, footnotes, and notes that are easy to miss under stress.
-- **Exception awareness:** Exceptions can change the correct answer—build the habit of checking them every time.
-- **Timed practice sets:** Train pacing so exam day feels familiar and you don’t rush late questions.
-
-Because this package includes ICC A117.1-2017, it also supports accessibility-related compliance awareness that can intersect with plumbing fixtures and layout considerations in commercial scenarios.
-
-## Licensing Steps
-
-Florida building code administrators and inspectors credentials operate within Florida’s professional regulation framework. Candidates pursuing the Commercial Plumbing Inspector category typically align technical exam preparation with ICC inspector testing and complete the related application steps for their category.
-
-While individual pathways can vary, many candidates follow a practical progression like this:
-
-1. **Confirm your credential goal:** Ensure you are pursuing the Commercial Plumbing Inspector category and aligning to the ICC 2P exam requirement.
-2. **Organize your references:** Prepare your IPC 2021, IFGC 2021, and ICC A117.1-2017 so your study process is efficient and consistent.
-3. **Build inspection-first prep:** Practice scenario-based code lookups that train speed, accuracy, and consistency under time pressure.
-4. **Complete application tasks:** Submit required application items for your credential pathway according to Florida’s process.
-5. **Schedule and complete required exams:** Complete the ICC technical exam and any Florida-required examinations applicable to your pathway.
-
-The 1 Package supports this journey by combining exam preparation structure with Application Service and business setup support, helping you move forward with a single organized plan.
-
-## State Requirements
-
-Commercial plumbing inspection in Florida exists within a broader framework of statutes, administrative rules, and professional expectations. In addition to technical competency, inspectors benefit from understanding Florida’s regulatory environment tied to building standards, professional regulation, and ethical responsibilities.
-
-The reference set you provided includes Florida State Statute 553; Chapter 468, Part XII, F.S.; 61G19, F.A.C.; Chapter 455, F.S., DBPR; and additional Florida statutes and Florida Administrative Code rules listed in your package. Reviewing these materials alongside your technical preparation supports a more complete foundation for Florida credential progress and professional practice.
-
 ## Reference Books
 
 Listed here are the references included in The 1 Package. Included books are marked so it’s clear what is part of your package. Please allow up to 15 business days for The 1 Package book orders.
@@ -135,53 +91,6 @@ Listed here are the references included in The 1 Package. Included books are mar
 - **Worker’s Compensation, Chapter 440, F.S.Included Book:** Florida workers’ compensation statutes included in the reference set.
 - **Construction Liens, Chapter 713, Part I, F.S.Included Book:** Florida construction lien laws included in the reference set.
 
-## Test Information and Study Materials
-
-The most effective way to prepare for a commercial plumbing inspector exam is to study the way plumbing inspectors work: verify compliance by finding the correct IPC/IFGC requirement, confirming the details, and applying it consistently. Because the exam is open book and paced, your strategy should be built around a repeatable workflow rather than passive reading.
-
-Many candidates improve faster when they organize study into high-impact commercial plumbing buckets and practice timed lookups within each bucket:
-
-- **Sanitary drainage:** Practice locating requirements tied to drainage components, installation concepts, and the details that change outcomes in exam scenarios.
-- **Venting:** Build a repeatable workflow for finding vent requirements, confirming sizing/method rules, and checking exceptions and table notes.
-- **Water supply and distribution:** Strengthen navigation for materials, joints and connections, and potable water protection requirements.
-- **Fixtures and accessibility awareness:** Use ICC A117.1-2017 and Florida accessibility references to reinforce accessibility-related considerations that intersect with fixture placement and commercial layouts.
-- **Fuel gas crossover topics:** Use IFGC 2021 to build confidence with piping, appliance connections, combustion air, and venting provisions that appear in commercial installations.
-- **Definitions and trigger terms:** Learn when to check defined terms early to avoid wrong assumptions and wasted time.
-
-Timed practice matters. Even short, consistent timed sessions build pacing and reduce second-guessing. The goal is to arrive on exam day with a process you trust: identify, locate, confirm, answer.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps you prepare with structure, organization, and a practice-oriented approach built for code and construction professionals. Instead of studying randomly, you prepare with a clear system for navigating your references and applying requirements accurately.
-
-- **Organized study guidance:** A structured approach that helps you stay consistent and focused on high-impact areas.
-- **Trade-focused preparation:** Study support aligned with how commercial plumbing inspectors verify installations and confirm compliance in real conditions.
-- **Practice-oriented structure:** Routines that reinforce learning and help you perform under time pressure.
-- **Reference navigation support:** Guidance built around efficient IPC/IFGC lookups—finding the right section, checking exceptions, and confirming tables and notes.
-- **Confidence-building progression:** A realistic approach that helps you build dependable habits you can use on exam day and in inspection work.
-
-The 1 Package goes further by combining your exam prep with Application Service and business setup support, giving you a single path from preparation to professional readiness.
-
-### What is The 1 Package designed for?
-
-The 1 Package is designed for candidates pursuing Florida Commercial Plumbing Inspector progress aligned with the ICC 2P exam requirement who want an all-in-one solution that combines exam preparation, Application Service, and business setup support.
-
-### Is the ICC 2P Commercial Plumbing Inspector exam open book?
-
-Yes. The ICC Commercial Plumbing Inspector exam is an open-book exam, and success depends heavily on efficient IPC/IFGC navigation and accurate interpretation under time pressure.
-
-### What business setup services are included?
-
-This package includes Business Formation (LLC or Corporation), EIN Filing with the IRS, and Contractor Compliance Guidance to help you get legally structured and positioned for long-term success.
-
-### What’s included with the exam prep side of the package?
-
-This package includes the listed reference books, 1 year of course access, and Application Service included with the package.
-
-### What is the total due today?
-
-Total due today is $2025, which includes the $1675 package price plus a $350 refundable deposit.
-
 ## Do you guarantee I will pass the exam or be approved for licensing?
 
 No. Exam results and licensing decisions depend on individual performance and applicable requirements. This package is designed to support strong preparation through organized study guidance, practice-oriented structure, and professional support services.
@@ -189,14 +98,6 @@ No. Exam results and licensing decisions depend on individual performance and ap
 ### Who should choose The 1 Package instead of a standard exam prep package?
 
 The 1 Package is a strong fit for candidates who want a single, guided path—exam prep plus Application Service and business setup support—rather than managing separate steps and services on their own.
-
-## How does the Commercial Plumbing Inspector (ICC P2) exam work?
-
-The Commercial Plumbing Inspector (ICC P2) license comes from the Florida Construction Industry Licensing Board (CILB). Pearson VUE gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Florida Construction Industry Licensing Board certifies plumbing contractors statewide; Pearson VUE gives the state trade exam.
-- Florida journeyman and master plumber cards are issued by counties, which use Prov or GITS exams.
-- Florida also certifies plumbing inspectors and plans examiners using ICC exams (1P, 2P and 3P).
 
 ## Other Commercial Plumbing Inspector (ICC P2) options
 

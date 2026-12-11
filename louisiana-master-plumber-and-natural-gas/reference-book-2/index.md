@@ -72,14 +72,6 @@ Professional highlighting, flash cards, online preparation courses, digital prac
 
 **Important Tab Notice:Please note that the Testing Facility Proctor is the deciding factor on whether or not tabs will be accepted and allowed into the exam. If the tabs do not adhere properly, they will not be accepted.**
 
-## Exam Details
-
-The **State Plumbing Board of Louisiana** administers the Master Plumber and Master Natural Gas Fitter examinations.
-
-Both examinations evaluate technical knowledge associated with the trade and business responsibilities involved in operating a professional contracting company.
-
-The Louisiana NASCLA Contractor's Guide, 2nd Edition, is the designated reference for the business and law sections of both master-level examinations.
-
 ## Louisiana Master Plumber Examination
 
 The Louisiana Master Plumber examination consists of three written parts:
@@ -111,65 +103,6 @@ This NASCLA publication serves as the business and law reference for **Part II o
 - **Licensing and Testing Authority:** State Plumbing Board of Louisiana
 - **Examination Format:** Open book
 - **Product Format:** Physical reference book with matching adhesive tabs
-
-## Open Book Test
-
-The **Louisiana Master Plumber and Master Natural Gas Fitter written examinations are open book**.
-
-The State Plumbing Board of Louisiana identifies specific reference publications that candidates may use during testing, including the **NASCLA Contractor's Guide to Business, Law and Project Management, Louisiana Master Plumbers and Master Natural Gas Fitters, 2nd Edition**.
-
-The Board permits approved reference materials in hardback, softback, or bound loose-leaf form. Its examination instructions allow highlighting and tabs but prohibit handwritten notes in reference materials.
-
-Open-book testing requires more than possessing the correct publication. Candidates must recognize the subject of a question, locate the relevant section, and apply the information appropriately.
-
-For example, a business and law question may involve contract terms, construction estimating, licensing responsibilities, insurance, financial management, or workplace safety.
-
-Using matching reference tabs during preparation helps candidates develop familiarity with the guide and practice locating relevant subjects.
-
-The tabs included in this bundle are supplied separately for installation. Careful placement helps create a convenient navigation system for repeated review.
-
-Practice finding important subjects using the table of contents and your installed tabs. Reviewing chapters regularly can strengthen your familiarity with the material and improve your preparation for the timed examination sections.
-
-## Licensing Steps
-
-Louisiana Master Plumber and Master Natural Gas Fitter licensing is administered through the **State Plumbing Board of Louisiana**.
-
-The licensing process depends on the credential being pursued and the applicant's existing qualifications.
-
-1. **Identify Your License:** Determine whether you are pursuing a Louisiana Master Plumber or Master Natural Gas Fitter credential.
-2. **Review Qualification Requirements:** Understand the current licensing or professional credentials accepted for the examination.
-3. **Prepare the Application:** Complete the appropriate State Plumbing Board application and organize required supporting documents.
-4. **Submit Application Materials:** Follow the Board's examination application procedures.
-5. **Receive Examination Approval:** Complete the application review process before scheduling.
-6. **Prepare Technical References:** Study the plumbing, sewage disposal, or natural gas code publications associated with the examination.
-7. **Prepare for Business and Law:** Study the Louisiana Master Plumbers and Master Natural Gas Fitters NASCLA Guide, 2nd Edition.
-8. **Organize Your Reference:** Install the matching chapter tabs and practice locating important information.
-9. **Complete the Examination:** Take the written examination parts administered by the State Plumbing Board.
-10. **Complete Remaining Licensing Requirements:** Follow the Board's procedures after satisfying the applicable examination requirements.
-
-The NASCLA guide supports the business and law component by introducing management principles relevant to professional plumbing and natural gas contracting.
-
-## State Requirements
-
-The **State Plumbing Board of Louisiana** regulates plumbing and natural gas fitting licensing.
-
-The Board administers examinations and licensing classifications for qualified professionals, including master-level plumbing and natural gas fitting credentials.
-
-Master-level responsibilities extend beyond technical work. They also involve business organization, employee supervision, project management, and professional administration.
-
-The NASCLA reference addresses important contracting responsibilities such as:
-
-- Business planning and company organization.
-- Licensing and insurance fundamentals.
-- Estimating, bidding, and construction pricing.
-- Contract administration and project documentation.
-- Scheduling and project management.
-- Employee and subcontractor coordination.
-- Workplace safety and environmental responsibilities.
-- Financial management and tax concepts.
-- Construction lien laws and payment procedures.
-
-Understanding these subjects helps candidates recognize important administrative responsibilities associated with operating a professional plumbing or natural gas contracting business.
 
 ## Reference Books
 
@@ -338,46 +271,6 @@ Candidates benefit from studying the major chapters, understanding relevant term
 
 Consistent reading and reference navigation practice help candidates strengthen their understanding of contractor business and law principles.
 
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam supports Louisiana Master Plumber and Master Natural Gas Fitter licensing candidates through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and confidence-building study structure.
-
-The **Louisiana Master Plumber & Natural Gas NASCLA Contractor's Guide, 2nd Edition + Tabs Bundle** combines an authorized business and law reference with matching chapter navigation tools.
-
-The guide provides structured study content, while the included tabs help readers organize chapters and practice locating important information.
-
-Benefits of this bundle include:
-
-- **Louisiana-Specific Reference:** Study the designated NASCLA business and law publication for Master Plumber and Master Natural Gas Fitter examinations.
-- **Matching Reference Tabs:** Organize important chapters for convenient study and navigation.
-- **Open-Book Preparation:** Practice locating business and law concepts within the reference.
-- **Contract Management Review:** Study agreements, estimating, bidding, and documentation.
-- **Project Management Knowledge:** Review scheduling, supervision, and construction coordination.
-- **Financial Administration:** Strengthen understanding of accounting, taxes, and lien laws.
-- **Organized Study Structure:** Combine focused reading with repeated reference navigation practice.
-
-This bundle provides practical study materials for candidates preparing to demonstrate the business and management knowledge associated with Louisiana master-level plumbing and natural gas fitting.
-
-### What is included in the Louisiana Master Plumber &amp; Natural Gas NASCLA Guide + Tabs Bundle?
-
-The bundle includes the physical NASCLA Contractor's Guide to Business, Law and Project Management, Louisiana Master Plumbers and Master Natural Gas Fitters, 2nd Edition, and matching adhesive reference tabs.
-
-### Are the reference tabs already installed?
-
-No. The matching adhesive tabs are supplied separately for customer installation.
-
-### Is this book approved for the Louisiana Master Plumber examination?
-
-Yes. It is an authorized reference for Part III, the business and law portion of the Master Plumber examination.
-
-### Is this book approved for the Louisiana Master Natural Gas Fitter examination?
-
-Yes. It is the designated business and law reference for Part II of the Master Natural Gas Fitter examination.
-
-### Are the Louisiana Master Plumber and Master Natural Gas Fitter examinations open book?
-
-Yes. The State Plumbing Board of Louisiana administers open-book written examinations using designated reference materials.
-
 ## Can reference tabs be used during the examination?
 
 The State Plumbing Board permits tabs in approved reference materials. Tabs must comply with examination instructions, and the testing facility proctor determines whether they will be accepted.
@@ -429,13 +322,6 @@ The bundle combines an authorized business and law examination reference with ma
 **Prepare for the Louisiana Master Plumber or Master Natural Gas Fitter business and law examination with the NASCLA Contractor's Guide to Business, Law and Project Management, 2nd Edition + Tabs Bundle from 1 Exam Prep.**
 
 All products and company names are trademarks™ or registered ® trademarks and/or copyrights of their respective holders. Use of them does not imply any affiliation with or endorsement by the respective holders.
-
-## How does the Master Plumber and Natural Gas exam work?
-
-The Master Plumber and Natural Gas license comes from the State Plumbing Board of Louisiana. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The State Plumbing Board of Louisiana licenses journeyman and master plumbers.
-- Louisiana master plumber candidates study the NASCLA business and law guide written for the board.
 
 ## Other Master Plumber and Natural Gas options
 

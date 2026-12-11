@@ -51,34 +51,6 @@ The NASCLA store identifies this title as the **Georgia Construction Industry Li
 - **Included Book:** NASCLA Contractors Guide to Business, Law and Project Management — Georgia Construction Industry Licensing Board (5th Edition)
 - **Pre-Printed Tabs:** A tab set intended to help you mark and locate important sections quickly (permanent tabs are allowed on many GA CILB reference-permitted exams)
 
-## Exam Details
-
-The Georgia CILB NASCLA 5th Edition title appears on Georgia Secretary of State (Professional Licensing Boards Division) suggested reference lists for multiple Georgia Construction Industry Licensing Board divisions, including:
-
-- **Conditioned Air Contractors** (listed as a reference that may be used during the examination)
-- **Electrical Contractors** (listed as a reference that may be used during the examination)
-- **Low Voltage Contractors** (listed as a reference that may be used during the examination)
-- **Utility Managers** (listed as a reference that may be used during the examination)
-- **Plumbing:** The Georgia reference list states the **Journeyman Plumber** exam is open-book; for **all other plumbing exams**, the listed references may **not** be used during the examination
-
-## Open Book Test
-
-For several Georgia Construction Industry Licensing Board exams, the official reference lists state that **only the listed references may be used during the examination**. Those same lists include a candidate notice that references may be **highlighted, underlined, or tabbed with permanent tabs**, and warn candidates not to bring **photocopied materials or handwritten notes** (even if pasted into the book).
-
-**Plumbing exception (important):** Georgia’s plumbing reference list specifically states the **Journeyman Plumber** exam is open-book format, and that for **all other plumbing exams** the listed references may **not** be used during the examination. Always follow the current reference list for your exact exam and license class.
-
-## Licensing Steps
-
-1. **Select your division and license class:** Plumbing, Conditioned Air, Low Voltage, Electrical, or Utility (each has its own application and exam pathway).
-2. **Apply through the Georgia Professional Licensing Boards Division:** Submit the correct application for your division and classification.
-3. **Receive exam eligibility/authorization:** Follow your division’s instructions for scheduling with the testing provider.
-4. **Use the current exam reference list:** Confirm the exact references and editions required for your exam (and whether references are allowed in the testing room).
-5. **Bring approved materials only:** If your exam permits references, bring only what the list allows and keep the book compliant with the candidate notice.
-
-## State Requirements
-
-Georgia Construction Industry Licensing Board requirements vary by division and license class. Use the Georgia Secretary of State (Professional Licensing Boards Division) application checklist for your specific division to confirm what you must submit (and what you need to do before and after testing).
-
 ## Reference Books
 
 - **NASCLA Contractors Guide to Business, Law and Project Management — Georgia Construction Industry Licensing Board (5th Edition)Included Book:** The NASCLA store lists this Georgia CILB 5th Edition title for Plumbers, Conditioned Air, Low Voltage, Electrical and Utility Contractors and identifies the ISBN as **978-1-934234-44-0**.
@@ -86,29 +58,6 @@ Georgia Construction Industry Licensing Board requirements vary by division and 
 ## Exam Room Approved Books
 
 Exam-room approved references depend on your specific Georgia CILB division and exam. Official Georgia reference lists commonly state that **only** the references on the list may be used during the examination (when references are permitted). For Plumbing exams, the reference list specifies that only the **Journeyman Plumber** exam is open-book and that references may not be used during other plumbing exams.
-
-## Test Information and Study Materials
-
-- **Use tabs to build speed:** Pre-printed tabs help you practice “find-and-confirm” lookups so you spend less time searching and more time answering.
-- **Permanent tabs only (when references are permitted):** Georgia reference lists for several divisions state references may be tabbed with **permanent tabs** and may be **highlighted** or **underlined**.
-- **Keep your book clean:** Candidate notices warn against bringing photocopied material or handwritten notes (even if pasted into a reference) and state unapproved materials can be removed and may result in removal from the exam.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps Georgia contractor candidates prepare with an organized, trade-aware approach that supports both knowledge-building and efficient reference use when allowed. We focus on structured study guidance, practice-oriented preparation, and confidence-building routines so you can stay consistent and ready for exam day.
-
-- **Organized study guidance:** Keep your prep focused on the business, law, and project-management concepts covered in your reference materials.
-- **Practice-oriented preparation:** Reinforce learning through repetition and application so you’re not relying on last-minute cramming.
-- **Reference navigation habits:** When your exam permits books, knowing where information is located can protect your pacing and reduce second-guessing.
-- **Confidence-building structure:** A clear study plan helps reduce overwhelm and supports steady progress toward testing.
-
-### What is included in the Tabs Bundle Pak?
-
-This bundle includes the **Georgia Construction Industry Licensing Board (CILB) NASCLA Contractors Guide to Business, Law and Project Management (5th Edition)** plus **pre-printed tabs** to help you organize the book for faster navigation.
-
-### Which Georgia trades is this 5th Edition book labeled for?
-
-The NASCLA listing identifies the Georgia CILB 5th Edition title for **Plumbers, Conditioned Air, Low Voltage, Electrical and Utility Contractors**.
 
 ## Is this book listed on Georgia exam reference lists?
 
@@ -125,13 +74,6 @@ Georgia reference lists for several divisions include a candidate notice stating
 ### What ISBN is the Georgia CILB 5th Edition NASCLA book?
 
 The NASCLA store listing for the Georgia Construction Industry Licensing Board 5th Edition shows ISBN **978-1-934234-44-0**.
-
-## How does the Business and Law (NASCLA) exam work?
-
-The Business and Law (NASCLA) license comes from the Georgia State Construction Industry Licensing Board, Division of Master Plumbers and Journeyman Plumbers. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Georgia licenses master plumbers in Class I (Restricted) and Class II (Unrestricted), plus journeyman plumbers.
-- Georgia candidates also study the NASCLA business and law guide written for the Georgia board.
 
 ## Other Business and Law (NASCLA) options
 

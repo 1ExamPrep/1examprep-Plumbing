@@ -57,114 +57,11 @@ DOPL’s Plumbing Exam Bulletin explains that all plumbing license exams are ope
 - **Course Access:** 6 months of course access.
 - **Structured Prep Support:** A course experience designed to help you follow a step-by-step study plan, practice exam-style questions, and build faster open-book navigation habits using the approved reference.
 
-## Exam Details
-
-DOPL publishes an official **Plumbing Exam Bulletin** that outlines exam procedures, rules, and approved references. For the Idaho **Plumbing Specialty Contractor** exam, DOPL provides the following key exam details:
-
-- **Type of Exam:** Idaho Plumbing Contractor and Specialty (Appliance/Water Pump Contractor Exam)
-- **Time Allowed:** 4 hours
-- **Minimum Passing Score:** 75% (Plumbing Contractor / Specialty Contractor)
-- **Exam Fee:** $75 (non-refundable)
-- **Question Format:** Four-option multiple-choice; the bulletin also states there are True/False questions
-- **Testing Results:** DOPL states you receive your exam results upon test completion (pass/fail reporting)
-
-**Where the exam is taken:** DOPL’s bulletin describes computer-based testing at one of three regional office locations (Boise, Coeur d’Alene, and Blackfoot), during posted office hours. DOPL also states that if you arrive late and the exam has already begun, you will be turned away and your exam fee will be forfeited—so scheduling, travel planning, and on-time arrival matter.
-
-## Open Book Test
-
-DOPL states that **all plumbing license exams are open book**. For the Plumbing Specialty Contractor exam, DOPL lists approved references at the end of the bulletin and makes it clear that you must bring your own copy of the approved reference materials—books are not provided at the testing location.
-
-DOPL also outlines exactly how you may prepare your reference for the exam:
-
-- You **may highlight** your book.
-- You **may tab different sections**.
-- You **may leave notes** in your reference material.
-- **Loose paper** in your reference material **will not be allowed**.
-
-Open-book success comes from preparing the right way. The goal is not to slowly search for every answer. The goal is to build a repeatable process that keeps you moving:
-
-- **Recognize the question type:** definition, requirement, responsibility, procedure, exception, or scenario-based judgment.
-- **Locate the right section:** use tabs and your familiarity with the manual’s structure to navigate quickly.
-- **Confirm the key detail:** verify the exact wording, requirement, or exception.
-- **Answer and move on:** protect your pace so you don’t lose time searching too long.
-
-This rental package supports that open-book strategy by putting the correct approved reference manual in your hands and pairing it with course structure that encourages consistent, exam-aligned practice.
-
-## Licensing Steps
-
-DOPL’s Plumbing Exam Bulletin describes an application-first process for Idaho plumbing exams. While licensing requirements can vary by credential type and candidate background, the bulletin outlines a clear testing workflow:
-
-1. **Submit your application and application fee to DOPL.** DOPL states that prior to scheduling a test, you must first submit an application and application fee.
-2. **Receive your approval letter to take the exam.** Once approved, DOPL provides instructions to proceed with scheduling.
-3. **Schedule and pay for the exam.** DOPL directs candidates to call the scheduling number listed in the bulletin to schedule and pay. DOPL notes there are limited seats available and you may not receive your first choice of date/time.
-4. **Prepare your exam-day materials.** Bring government-issued photo ID and your approved reference materials. DOPL states code books are not provided and you must bring your own approved books.
-5. **Take the exam and receive results upon completion.** DOPL states you receive results at the end of your exam session.
-6. **If needed, reapply for reexamination.** DOPL states an applicant receiving a failing grade may apply for reexamination upon payment of exam fees.
-
-**How this package fits your timeline:** Once you receive approval to test, your best move is consistent, structured prep. This package is designed to help you use your time efficiently by pairing the approved manual with course support that keeps your study focused on the way the exam is administered.
-
-## State Requirements
-
-The product supports the **exam preparation** portion of the Idaho Plumbing Specialty Contractor licensing process by providing the approved reference manual listed in DOPL’s bulletin and course support that aligns with open-book test rules.
-
-**Key state-controlled requirements that affect your preparation:**
-
-- **Apply before scheduling:** DOPL states you must submit an application and application fee prior to scheduling a test.
-- **Open-book rules:** DOPL permits highlighting, tabs, and notes in references, but **prohibits loose paper**.
-- **Bring your own references:** DOPL states approved references are required and books are not provided at the exam site.
-- **Non-refundable exam fee and no-show policy:** DOPL states the exam fee is non-refundable and that late arrival/no-shows can forfeit the fee.
-- **Approved materials only:** DOPL states no other materials will be allowed, including versions such as commentaries, illustrated versions, and handbooks.
-
-If you’re preparing for a different plumbing credential (for example, Plumbing Contractor rather than Specialty Contractor), DOPL’s approved references can be different. This package is specifically aligned to the **Plumbing Specialty Contractor** approved reference list shown in the plumbing bulletin.
-
 ## Reference Books
 
 Please allow up to 15 business days for book & course rental package orders. Plan your study schedule accordingly so you have your materials in hand before scheduling your exam date.
 
 - **Division of Occupational & Professional Licenses Contractor’s Business and Law Reference ManualIncluded Rental Book:** DOPL’s Plumbing Exam Bulletin lists this manual as the approved reference for the Idaho Plumbing Specialty Contractor exam. Use it to study contractor-focused business and law topics and practice open-book navigation under timed conditions.
-
-## Test Information and Study Materials
-
-Your goal is to study in a way that matches the exam environment: open book, timed, and based on the approved reference manual. Here are practical study methods that work especially well for contractor-level business and law exams:
-
-- **Study in “lookup mode.”** Instead of reading the manual like a textbook, practice locating answers. Read a question, identify the topic, find the section quickly, confirm the detail, and answer. This trains the exact skill you’ll use on test day.
-- **Build a clean tab system.** DOPL allows tabs, but too many tabs can slow you down. Prioritize major sections and high-use topics so your tabs remain helpful instead of cluttered.
-- **Highlight for speed.** Highlight keywords, exceptions, and thresholds that you need to spot quickly. Avoid highlighting entire paragraphs—heavy highlighting can make scanning harder.
-- **Practice with a timer.** A 4-hour exam requires pacing. Use timed sets to learn how long is “too long” to search before you make a best-choice decision and move forward.
-- **Review missed questions by learning the location.** Don’t just memorize the right answer. Learn where that rule lives in the manual so you can find it faster next time.
-- **Stay exam-compliant as you study.** Since loose paper is not allowed, build your organization directly into the manual with permitted tabs, highlighting, and notes.
-
-**How to use your course time effectively:** The course is most helpful when it gives your week structure—scheduled study blocks, focused review of common question types, and repeated practice that builds both accuracy and navigation speed. Consistency matters more than cramming, especially for open-book exams where confidence comes from repetition and familiarity.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps you pursue your Idaho Plumbing Specialty Contractor goal with a structured, practice-oriented approach that matches an open-book exam environment. Instead of guessing what to study next or relying on scattered notes, you follow organized study guidance designed to help you build steady progress and stronger exam-day habits.
-
-Because DOPL’s exam is open book and time-limited, Pass Your Plumbing Exam emphasizes the skills that matter most: recognizing what each question is testing, navigating the Contractor’s Business and Law Reference Manual efficiently, confirming details quickly, and maintaining a strong pace. The goal is to help you prepare with clearer direction and stronger confidence—without making unrealistic promises about passing results or licensing outcomes.
-
-### FAQ: What is included in this Books &amp; Courses Rental Package?
-
-This package includes a rental copy of the **DOPL Contractor’s Business and Law Reference Manual** plus an included course with **6 months of course access**.
-
-### FAQ: What is the total package price and what portion is refundable?
-
-The total package price is **$490**, which includes a **$440** rental cost and a **$50** refundable book deposit.
-
-### FAQ: Is the Idaho Plumbing Specialty Contractor exam open book?
-
-Yes. DOPL’s Plumbing Exam Bulletin states that all plumbing license exams are **open book**.
-
-### FAQ: Are highlighting and tabs allowed during the exam?
-
-Yes. DOPL states you may highlight your book, tab different sections, and leave notes in your reference material; however, **loose paper is not allowed** in your reference materials.
-
-### FAQ: How long is the Specialty Contractor exam and what score is required to pass?
-
-DOPL lists the Idaho Plumbing Contractor and Specialty (Appliance/Water Pump Contractor) exam as a **4-hour** exam and states the minimum passing score for Plumbing Contractor/Specialty Contractor exams is **75%**.
-
-### FAQ: What reference does DOPL approve for the Plumbing Specialty Contractor exam?
-
-DOPL’s Plumbing Exam Bulletin lists the **Division of Occupational & Professional Licenses Contractor’s Business and Law Reference Manual** as the approved reference for the Plumbing Specialty Contractor exam.
 
 ## FAQ: Do I schedule the exam before I apply?
 
@@ -173,13 +70,6 @@ No. DOPL states that prior to scheduling a test, you must first submit an applic
 ## FAQ: Does the exam site provide the reference book?
 
 No. DOPL states that code books for the exam are not provided and that you must bring your own approved references to the testing site. For the Specialty Contractor exam, DOPL lists the Contractor’s Business and Law Reference Manual as the approved reference.
-
-## How does the Plumbing Specialty Contractor exam work?
-
-The Plumbing Specialty Contractor license comes from the Idaho Division of Occupational and Professional Licenses (DOPL), Plumbing Board. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Idaho licenses journeyman, contractor and specialty plumbers through the Plumbing Board at DOPL.
-- Specialty licenses cover narrower work, such as appliance or water pump installation, with their own exams.
 
 ## Other Plumbing Specialty Contractor options
 

@@ -82,41 +82,6 @@ The examination is administered through PSI and evaluates knowledge of plumbing 
 
 Candidates should develop a study plan that includes both technical plumbing knowledge and familiarity with the reference materials associated with their examination.
 
-## Open Book Test
-
-The **Georgia Journeyman Plumber licensing examination is an open book test**. Candidates may use approved reference materials during the examination, subject to PSI testing rules and the Georgia Board's reference policies.
-
-Open-book testing requires more than having books available. Candidates must understand how to locate information efficiently, interpret code provisions, and apply technical requirements to specific plumbing situations.
-
-Important reference-navigation skills include:
-
-- Finding information using plumbing code chapter headings and indexes.
-- Locating pipe-sizing tables and installation requirements.
-- Understanding drainage, venting, and water supply provisions.
-- Identifying applicable fuel gas requirements.
-- Using plumbing mathematics references to solve technical problems.
-- Interpreting Georgia amendments to national and international model codes.
-
-The Georgia Board permits approved examination references to be tabbed and highlighted. Reference materials containing handwritten notes or comments are not permitted.
-
-Practicing reference navigation before test day can help candidates develop a systematic approach to technical questions rather than spending unnecessary time searching through unfamiliar books.
-
-## Licensing Steps
-
-Obtaining a Georgia Journeyman Plumber license involves meeting the state's qualifications, completing the licensing application process, receiving examination approval, and passing the required examination.
-
-1. **Review Georgia licensing requirements.** Understand the qualifications established by the Georgia State Construction Industry Licensing Board for journeyman plumber applicants.
-2. **Document qualifying plumbing experience.** Gather information demonstrating experience in plumbing work involving systems and activities covered by Georgia plumbing requirements.
-3. **Gather application documents.** Prepare the required identity information, employment and experience records, professional references, background check information, and additional supporting documentation.
-4. **Submit your licensing application.** Complete the appropriate application through Georgia's licensing process and provide the required documentation and applicable fees.
-5. **Receive examination approval.** The licensing authority reviews applications and determines eligibility to take the journeyman plumber examination.
-6. **Schedule your examination.** Once approved, follow the instructions provided for registering and scheduling the examination through PSI.
-7. **Prepare for the test.** Study plumbing codes, installation practices, technical references, and practical examination subjects using an organized preparation schedule.
-8. **Complete the licensing examination.** Take the required examination and satisfy the passing-score requirement.
-9. **Complete any remaining licensing requirements.** Follow the Board's instructions for obtaining your journeyman plumber license.
-
-Keeping your application materials organized and preparing consistently can help you move through the examination and licensing process more effectively.
-
 ## Georgia State Requirements
 
 Georgia regulates journeyman plumber licensing through state law and the State Construction Industry Licensing Board.
@@ -164,67 +129,6 @@ Georgia-specific amendments to the 2024 International Plumbing Code that establi
 
 Students should become familiar with the organization and technical content of these reference materials as part of their examination preparation.
 
-## Test Information and Study Materials
-
-The Georgia Journeyman Plumber examination evaluates practical trade knowledge and the application of plumbing regulations. Successful preparation involves reviewing how plumbing systems are installed, tested, maintained, and repaired.
-
-**Important plumbing examination topics include:**
-
-- **Water Supply Systems:** Water distribution, pipe sizing, pressure, materials, valves, and installation methods.
-- **Drainage and Venting:** Drainage systems, traps, vents, drainage fixture units, and code requirements.
-- **Plumbing Fixtures:** Fixture installation, connections, clearances, and accessibility requirements.
-- **Fuel Gas Systems:** Gas piping, system sizing, appliance connections, and applicable safety requirements.
-- **Plumbing Mathematics:** Area, volume, measurements, offsets, slopes, pipe dimensions, and mathematical calculations.
-- **Testing and Inspection:** Plumbing system testing procedures, identifying defects, and evaluating installation compliance.
-- **Safety Practices:** Jobsite safety, excavation awareness, hazard prevention, and safe work practices.
-- **Applicable Regulations:** Plumbing code provisions, Georgia amendments, and relevant professional responsibilities.
-
-A productive study routine combines reading with practical application. Candidates should regularly review reference tables, work through plumbing calculations, identify relevant code sections, and reinforce installation principles.
-
-Georgia's adoption of the 2024 International Plumbing Code and International Fuel Gas Code, together with the state's amendments, makes these code materials particularly important to preparation.
-
-### Live Class Schedule
-
-The live training schedule is organized around the books and technical references used on the exam.
-
-[Click Here to View the Current Live Class Schedule
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-At Pass Your Plumbing Exam, we understand that preparing for a professional plumbing licensing examination requires commitment, organized study, and a clear understanding of technical material.
-
-Our Georgia Journeyman Plumber Exam Prep - Live Virtual + Self Study Training combines guided instruction with independent learning to support students preparing for the statewide journeyman plumber examination.
-
-**Organized Study Guidance:** A structured approach helps students focus on plumbing topics, technical references, calculations, and code requirements without becoming overwhelmed by the amount of material.
-
-**Trade-Focused Review:** Training emphasizes plumbing knowledge relevant to professional installation, maintenance, testing, and regulatory requirements.
-
-**Reference Navigation:** Understanding where information appears within plumbing and fuel gas references helps students develop stronger open-book examination skills.
-
-**Practice-Oriented Learning:** Reviewing calculations, interpreting plumbing code tables, and applying installation requirements can strengthen technical understanding.
-
-**Flexible Learning:** Combining live virtual instruction with self-study gives working plumbing professionals an opportunity to organize preparation around their responsibilities.
-
-**Confidence-Building Structure:** Consistent preparation and repeated exposure to plumbing references can help students approach examination questions with greater familiarity and a more systematic problem-solving method.
-
-Whether you are preparing to qualify for your first statewide plumbing license or advancing your professional credentials, Pass Your Plumbing Exam offers a practical training approach focused on your licensing preparation goals.
-
-### Is the Georgia Journeyman Plumber exam open book?
-
-Yes. The Georgia Journeyman Plumber examination is open book. Candidates may consult approved reference materials during the examination, subject to PSI and Georgia Board testing rules.
-
-### Who administers the Georgia Journeyman Plumber exam?
-
-The examination is administered by PSI under the authority of the Georgia State Construction Industry Licensing Board, Division of Master and Journeyman Plumbers.
-
-### What score do I need to pass?
-
-Georgia requires a minimum examination score of 70 to satisfy the journeyman plumber licensing examination requirement.
-
-### What experience is required to become a Georgia Journeyman Plumber?
-
-Georgia law effective July 1, 2026, requires at least one year of qualifying full-time plumbing experience under licensed master plumber supervision, along with the other applicable licensing requirements.
-
 ## Does this program include live virtual training?
 
 Yes. This training program combines live virtual instruction with self-study preparation, supporting both guided learning and independent review of plumbing examination subjects.
@@ -242,13 +146,6 @@ Visit the [Live Class Schedule to review current class information and upcoming 
 Pass Your Plumbing Exam combines organized preparation, trade-focused review, reference-navigation guidance, and flexible training to help Georgia journeyman plumber candidates develop a consistent and practical study approach.
 
 **Prepare for your Georgia Journeyman Plumber licensing examination with Pass Your Plumbing Exam and build the technical knowledge, reference skills, and study habits that support your professional licensing goals.**
-
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the Georgia State Construction Industry Licensing Board, Division of Master Plumbers and Journeyman Plumbers. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Georgia licenses master plumbers in Class I (Restricted) and Class II (Unrestricted), plus journeyman plumbers.
-- Georgia candidates also study the NASCLA business and law guide written for the Georgia board.
 
 ## Other Journeyman Plumber options
 

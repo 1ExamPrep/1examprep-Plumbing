@@ -45,13 +45,6 @@ Prepare for a career in the commercial or residential plumbing fields with this 
 
 9781418050917
 
-## How does the Plumbing Code Books and References exam work?
-
-The Plumbing Code Books and References license comes from the board for the license you are testing for. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- These code books and references show up on many plumbing exam reference lists.
-- Check the candidate bulletin for your exam to see which editions it allows.
-
 ## Other Plumbing Code Books and References options
 
 [**Pre-Printed Tabs** International Plumbing Code, 2012; Pre-Printed Tabs $19.95](https://passyourplumbingexam.com/plumbing-code-books/international-plumbing-code-2012-pre-printed-tabs/) · [**Pre-Printed Tabs** International Plumbing Code, 2018; Pre-Printed Tabs $19.95](https://passyourplumbingexam.com/plumbing-code-books/international-plumbing-code-2018-pre-printed-tabs/) · [**Pre-Printed Tabs** Plumbing Basics for Contractors 4th Edition; Pre-Printed Tab… $29.95](https://passyourplumbingexam.com/plumbing-code-books/plumbing-basics-for-contractors-4th-edition-pre-printed-tabs/) · [**Pre-Printed Tabs** Plumbing Basics for Contractors 3rd Edition; Pre-Printed Tab… $29.99](https://passyourplumbingexam.com/plumbing-code-books/plumbing-basics-for-contractors-3rd-edition-pre-printed-tabs/) · [**Flash Cards** Journeyman Plumber Exam Digital Flash Cards Based on Interna… $45](https://passyourplumbingexam.com/plumbing-code-books/journeyman-plumber-exam-digital-flash-cards-based-on-interna/) · [**Flash Cards** Journeyman Plumber Exam Digital Flash Cards Based on Uniform… $45](https://passyourplumbingexam.com/plumbing-code-books/journeyman-plumber-exam-digital-flash-cards-based-on-uniform/) · [**Flash Cards** Journeyman Plumber Based on the IPC Exam Study Flash Cards +… $95](https://passyourplumbingexam.com/plumbing-code-books/journeyman-plumber-based-on-the-ipc-exam-study-flash-cards-c/) · [**Flash Cards** Journeyman Plumber Based on the UPC Exam Study Flash Cards +… $95](https://passyourplumbingexam.com/plumbing-code-books/journeyman-plumber-based-on-the-upc-exam-study-flash-cards-c/) [Compare every Plumbing Code Books and References package →](https://passyourplumbingexam.com/plumbing-code-books/) [Choose a different license →](https://passyourplumbingexam.com/)

@@ -87,84 +87,6 @@ The Alabama statutory code and Administrative Code Chapter 720 serve as referenc
 
 **Order Processing:** Please allow up to 15 business days for The 1 Package book orders.
 
-## Exam Details
-
-Alabama Master Plumber certification requires successful completion of the applicable trade examination and, for applicants subject to the requirements effective January 1, 2026, the Business Law examination.
-
-Both examinations are administered by **Prov** for the **Alabama Plumbers and Gas Fitters Examining Board**.
-
-**Alabama Master Plumber Trade Examination**
-
-- **Exam Name:** Alabama Master Plumber Examination
-- **Testing Provider:** Prov
-- **Exam Format:** Computerized, open book
-- **Number of Questions:** 100
-- **Time Allowed:** 4.17 hours, approximately 250 minutes
-- **Passing Score:** 70%
-
-The trade examination covers general plumbing knowledge, drawings and plan reading, sizing and design, system installation, trade mathematics, tools, water heaters, roof drainage systems, fixtures and fittings, drainage and venting, and safety.
-
-Sizing and design and system installation account for 32 examination questions combined. General knowledge contributes another 15 questions, making these important areas for focused preparation.
-
-**Alabama Plumbing Business and Law Examination**
-
-- **Exam Name:** Alabama Plumbing Business and Law Examination
-- **Testing Provider:** Prov
-- **Exam Format:** Computerized, open book
-- **Number of Questions:** 40
-- **Time Allowed:** 2 hours
-- **Passing Score:** 70%
-
-The Business and Law examination covers business organization, contracts, estimating, financial management, labor laws, licensing laws, lien laws, project management, risk management, safety and environmental responsibilities, Board rules, and payroll and employment taxes.
-
-The 1 Package includes the listed reference materials for both examinations, allowing students to prepare for the technical and business knowledge associated with Alabama Master Plumber certification.
-
-## Open Book Test
-
-The Alabama Master Plumber trade examination and Plumbing Business and Law examination are **open book tests**. Candidates may use authorized reference materials during testing according to Prov's examination rules.
-
-Open-book testing requires preparation and efficient reference navigation. Candidates must understand technical subjects while knowing where to find relevant information within the permitted books.
-
-The 1 Package includes highlighted and tabbed rental reference materials to support organized studying. Highlighted sections make important provisions easier to identify, while permanent tabs help students navigate technical chapters and regulatory information.
-
-Prov permits appropriately highlighted reference materials and permanent tabs. Examination rules restrict removable tabs, unauthorized loose papers, and other prohibited materials.
-
-Students should practice locating plumbing code provisions, mathematical information, Alabama regulatory requirements, and business management topics throughout their preparation.
-
-Familiarity with your references can help you approach both examinations with stronger organizational skills and more confidence in finding technical information.
-
-## Licensing Steps
-
-Becoming an Alabama Master Plumber involves professional experience, examination requirements, certification, and applicable business registration responsibilities.
-
-1. **Meet the Experience Requirements:** Applicants pursuing the standard Alabama Master Plumber certification pathway must have at least one year of current qualifying work experience as a Journeyman Plumber.
-2. **Prepare Your Application:** Complete the required Master Plumber examination application and supporting documentation. The 1 Package includes Application Service assistance.
-3. **Submit Your Application:** The Alabama Plumbers and Gas Fitters Examining Board reviews applications and determines examination eligibility.
-4. **Prepare for Both Examinations:** Study technical plumbing subjects and the Business and Law examination material using the included references.
-5. **Schedule Testing:** After receiving authorization, schedule the required examinations through Prov.
-6. **Complete Certification Requirements:** Pass the required examinations and obtain certification through the Board within the applicable 90-calendar-day period.
-7. **Establish Your Business:** Use the included Business Formation assistance to establish an LLC or corporation for your plumbing contracting operation.
-8. **Obtain Your EIN:** Complete the included EIN filing process to support professional business operations.
-9. **Address Business Registration and Compliance:** Follow Alabama requirements for plumbing business registration and professional responsibilities using the included compliance guidance.
-
-By combining exam preparation, application assistance, and business formation services, The 1 Package supports several important stages of your professional development.
-
-## State Requirements
-
-Alabama plumbing certification is regulated by the **Alabama Plumbers and Gas Fitters Examining Board**.
-
-Applicants seeking Master Plumber certification must satisfy the applicable professional experience requirements and complete the examinations established by the Board.
-
-Under the standard certification pathway, candidates must hold Journeyman Plumber certification and demonstrate at least one year of current qualifying experience.
-
-Effective January 1, 2026, new master-level applicants must successfully complete both the applicable trade examination and the Business Law examination.
-
-Alabama also requires businesses performing regulated plumbing activities to register with the Board. Plumbing businesses must maintain an appropriately certified Principal Master responsible for their professional plumbing operations.
-
-Establishing an LLC or corporation and obtaining professional plumbing certification are separate processes. Business formation creates a legal entity, while certification and registration address the professional authorization required for regulated plumbing activities.
-
-The 1 Package supports these responsibilities through examination preparation, licensing application assistance, business formation services, EIN filing, and compliance guidance.
-
 ## Reference Books
 
 The 1 Package includes highlighted and tabbed rental reference materials for both the Master Plumber trade examination and Plumbing Business and Law examination.
@@ -189,30 +111,6 @@ The 1 Package includes highlighted and tabbed rental reference materials for bot
 
 **Book Preparation:** All included rental reference books are highlighted and tabbed for exam preparation. The Alabama statutory code and administrative rules are shared references across the two examination lists.
 
-## Test Information and Study Materials
-
-Preparing for Alabama Master Plumber certification requires reviewing both technical plumbing principles and contractor business responsibilities.
-
-**Plumbing Codes:** Study the International Plumbing Code and related technical references to understand water distribution, drainage, venting, fixture installation, and plumbing system requirements.
-
-**System Design and Sizing:** Review methods for interpreting pipe sizing requirements, water supply information, drainage provisions, and plumbing system layouts.
-
-**Trade Mathematics:** Practice calculations involving measurements, dimensions, plumbing materials, and system installations. Strengthen familiarity with mathematical applications relevant to construction work.
-
-**Installation Practices:** Review plumbing materials, piping connections, tools, equipment, water heaters, and professional installation principles.
-
-**Business and Law:** Prepare for questions involving business organization, contracts, financial management, employment regulations, licensing laws, Board rules, and project administration.
-
-**Reference Navigation:** Use the highlighted and tabbed books to practice locating technical information. Become familiar with indexes, tables, chapter headings, and important regulatory provisions.
-
-**Study Planning:** Organize preparation into manageable sessions covering both examinations. Alternate between technical review and business-related subjects to develop balanced knowledge.
-
-With **1 year of course access**, students have an extended opportunity to build familiarity with examination topics, reinforce important concepts, and develop consistent preparation habits.
-
-### Business Formation, EIN Filing &amp; Contractor Compliance
-
-The 1 Package extends beyond traditional exam preparation by including services designed to support the establishment of a professional Alabama plumbing contracting business.
-
 ## Business Formation – LLC or Corporation
 
 The included Business Formation service assists with establishing an LLC or corporation in Alabama. Creating a formal business entity provides an organized legal structure for operating your plumbing contracting company.
@@ -232,42 +130,6 @@ The included Contractor Compliance Guidance supports your understanding of Alaba
 This guidance helps customers develop awareness of the administrative obligations associated with operating a plumbing contracting company, including the relationship between individual certification and business registration.
 
 Together, these services support the transition from experienced plumbing professional to organized contracting business owner.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-At **Pass Your Plumbing Exam**, we help skilled tradespeople prepare for professional licensing examinations through organized educational resources, practical study guidance, and trade-focused preparation.
-
-The 1 Package provides a comprehensive approach to Alabama Master Plumber certification by combining examination preparation resources with licensing and business setup assistance.
-
-**Complete Exam Preparation:** Study both the Master Plumber trade examination and Business and Law examination using the listed technical and regulatory references.
-
-**Highlighted and Tabbed Books:** Prepared rental materials make important sections easier to locate and support efficient reference navigation.
-
-**Extended Course Access:** With 1 year of course access, students can establish a consistent study routine while managing their professional responsibilities.
-
-**Application Assistance:** Included Application Service supports the administrative preparation involved in pursuing Alabama Master Plumber certification.
-
-**Business Setup Support:** LLC or corporation formation assistance and EIN filing help establish a formal structure for your plumbing contracting business.
-
-**Contractor Compliance Guidance:** Develop familiarity with important Alabama plumbing business requirements and ongoing professional responsibilities.
-
-By combining organized study materials, application support, and business formation services, Pass Your Plumbing Exam helps aspiring Master Plumbers prepare for the next stage of their professional careers.
-
-### What is included in The 1 Package for Alabama Master Plumbers?
-
-The package includes highlighted and tabbed rental reference books for the Master Plumber trade and Business and Law examinations, 1 year of course access, Application Service, LLC or corporation formation assistance, EIN filing, and contractor compliance guidance.
-
-### How much does The 1 Package cost?
-
-The package price is $2,410, plus a refundable $450 book deposit. The **total due today is $2,860**, representing the stated all-inclusive package total with no hidden package charges.
-
-### Is the $450 book deposit refundable?
-
-Yes. The $450 deposit is refundable when the rental books are returned in similar condition within 1 year from receipt, in accordance with the rental return terms.
-
-### Does the package include Business and Law examination materials?
-
-Yes. The package includes the NASCLA Contractors Guide to Business, Law and Project Management, 14th Edition, the 2014 Alabama supplement, and the applicable Alabama statutory and administrative references.
 
 ## Are the Alabama Master Plumber examinations open book?
 
@@ -308,13 +170,6 @@ The 1 Package is designed for experienced plumbing professionals and qualifying 
 **Take the next step toward your Alabama Master Plumber certification and business ownership goals with 1 Exam Prep.** The 1 Package combines exam preparation, highlighted and tabbed books, business and law resources, 1 year of course access, application assistance, business formation, EIN filing, and contractor compliance guidance.
 
 **Package Price: $2,410 | Refundable Book Deposit: $450 | Total Due Today: $2,860All-Inclusive Package – No Hidden Package Charges!Please allow up to 15 business days for The 1 Package book orders.**
-
-## How does the Master Plumber exam work?
-
-The Master Plumber license comes from the Alabama Plumbers and Gas Fitters Examining Board. Prov gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Alabama Plumbers and Gas Fitters Examining Board certifies journeyman and master plumbers statewide.
-- Prov gives several of the Alabama plumber exams, and Alabama also has a plumbing business and law exam.
 
 ## Other Master Plumber options
 

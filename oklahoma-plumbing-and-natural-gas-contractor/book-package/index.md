@@ -53,78 +53,6 @@ Because the Oklahoma Plumbing Contractor and Natural Gas examination is open boo
 
 A productive study plan combines plumbing trade knowledge with repeated code navigation. Candidates should become comfortable determining which reference applies to a question before beginning a lookup. Plumbing questions may require the International Plumbing Code, fuel gas questions may require the International Fuel Gas Code, mathematical problems may benefit from the plumbing mathematics reference, and construction safety questions may require 29 CFR Part 1926.
 
-## Exam Details
-
-The Oklahoma **Plumbing Contractor and Natural Gas** examination tests knowledge related to plumbing systems and natural gas piping within the scope of Oklahoma plumbing contractor licensing.
-
-The technical examination contains **85 questions**. Candidates are allowed **180 minutes** to complete the test. The required passing score is **75%**.
-
-The examination covers the following major content areas:
-
-- **General Plumbing Knowledge and Regulations:** 10 questions
-- **Piping, Valves, and Control Valves:** 8 questions
-- **Fixtures and Equipment:** 8 questions
-- **Water Supply:** 10 questions
-- **Drains and Sewers:** 10 questions
-- **Vents:** 13 questions
-- **Traps, Interceptors, Indirect, and Special Waste:** 5 questions
-- **Isometric Analysis:** 7 questions
-- **Fuel Gas:** 10 questions
-- **Safety:** 4 questions
-
-Venting represents the largest individual portion of the examination, with 13 questions. Candidates should devote substantial preparation time to vent-system requirements while also studying the other major categories thoroughly.
-
-General plumbing knowledge includes subjects such as plumbing calculations, pipe joints, permits and inspections, system testing, structural considerations, excavation, backfill, and other fundamental plumbing requirements.
-
-Piping questions can involve the characteristics and installation requirements of multiple piping materials. Candidates should understand how different piping materials are used, joined, supported, and protected within plumbing systems.
-
-Water supply, drains, and sewers each represent significant portions of the examination. Candidates should prepare for questions involving water distribution, potable water protection, backflow prevention, sanitary drainage, building drains, building sewers, cleanouts, waste piping, and other applicable plumbing requirements.
-
-Fuel gas accounts for 10 questions and requires candidates to understand natural gas piping systems, sizing, materials, regulators, supports, joints, valves, outlets, combustion air, appliances, venting, testing, and inspection.
-
-## Open Book Test
-
-The Oklahoma Plumbing Contractor and Natural Gas examination is an **open-book test**. Candidates may use approved reference materials during the examination in accordance with testing-center requirements.
-
-Approved references may be highlighted, underlined, and indexed before the examination session. Permanent tabs may be used to organize references. Temporary tabs such as Post-it notes are not permitted.
-
-Reference materials may not contain written notes added before or during the examination. Candidates should prepare their books according to the applicable testing rules before arriving at the examination center.
-
-The open-book format makes reference familiarity especially valuable. Candidates have 180 minutes to answer 85 questions, so searching through unfamiliar books for every question can consume valuable testing time.
-
-During preparation, practice identifying the subject first. If a question involves sanitary drainage, water distribution, vents, or plumbing fixtures, the International Plumbing Code may be the appropriate reference. Questions involving natural gas piping, regulators, combustion air, or gas appliance venting may direct you toward the International Fuel Gas Code.
-
-Mathematical questions may require calculations involving measurements, area, volume, piping, or other plumbing applications. Construction safety questions may require information contained in OSHA 29 CFR Part 1926.
-
-Repeated practice using all four references can help candidates develop a more efficient lookup process and become comfortable moving between different types of technical information.
-
-## Licensing Steps
-
-1. **Gain qualifying plumbing experience.** Oklahoma plumbing contractor applicants must satisfy the applicable plumbing trade experience requirements.
-2. **Meet journeyman-level qualifications.** Contractor applicants must meet the qualification requirements applicable to an Oklahoma plumbing journeyman.
-3. **Complete additional contractor experience.** Contractor-level applicants must obtain the additional plumbing trade experience required by Oklahoma.
-4. **Apply for the plumbing contractor license.** Plumbing contractor licensing is administered through the Oklahoma Construction Industries Board.
-5. **Receive approval to test.** The application must be reviewed and approved before the candidate proceeds with examination scheduling.
-6. **Prepare for the required examinations.** Contractor candidates should prepare for the technical Plumbing Contractor and Natural Gas examination as well as the required Business and Law examination.
-7. **Complete the required testing.** Candidates must satisfy Oklahoma's examination requirements for plumbing contractor licensing.
-8. **Complete active contractor requirements.** After satisfying examination requirements, contractors must meet the applicable bond, insurance, and licensing requirements for active status.
-
-## State Requirements
-
-Oklahoma plumbing contractor applicants must meet the qualification requirements applicable to a plumbing journeyman and complete an additional **one year of plumbing trade experience** for contractor-level licensing.
-
-The state regulates plumbing contractors through the Oklahoma Construction Industries Board. Contractor candidates must complete the required application and examination process before qualifying for active contractor status.
-
-Oklahoma plumbing contractor applicants are required to pass both the applicable plumbing examination and the Plumbing Business and Law examination. The technical examination focuses on plumbing and natural gas knowledge, while the Business and Law examination addresses contractor responsibilities and business-related requirements.
-
-After successful completion of the required examinations, a contractor license remains inactive until the required bond and insurance documentation is received by the Oklahoma Construction Industries Board.
-
-An active Oklahoma plumbing contractor must maintain a **$5,000 corporate surety bond** payable to the Oklahoma Construction Industries Board. The bond must meet applicable state requirements and remain current while the contractor maintains active status.
-
-An active plumbing contractor must also provide evidence of at least **$50,000 in commercial general liability insurance**. Contractors are responsible for maintaining current insurance coverage to keep their license active.
-
-Contractor licensing involves responsibilities beyond technical plumbing work. Licensed contractors must comply with applicable Oklahoma requirements related to supervision, licensing, insurance, contracts, advertising, and other regulated activities associated with operating a plumbing business.
-
 ## Reference Books
 
 - **International Plumbing Code, 2024**
@@ -137,64 +65,6 @@ This mathematics reference supports calculations encountered in plumbing and pip
 This federal construction safety reference contains OSHA standards for construction work. It supports preparation for questions involving jobsite safety, personal protective equipment, excavation, ladders, scaffolds, fall protection, tools, material handling, hazardous conditions, and other construction safety requirements.
 
 Candidates should use these references regularly while studying rather than waiting until shortly before the examination. Repeated use can help build familiarity with chapter locations, indexes, tables, formulas, and code terminology.
-
-## Test Information and Study Materials
-
-A strong Oklahoma Plumbing and Natural Gas Contractor exam study plan should divide preparation across the major examination topics while including frequent reference-navigation practice.
-
-**General plumbing knowledge** should include plumbing terminology, calculations, testing, pipe joints, structural considerations, permits and inspections, and other fundamental requirements. Candidates should understand both basic trade concepts and where supporting information is located in the references.
-
-**Piping, valves, and control valves** require familiarity with common plumbing materials. Review installation and connection requirements for materials such as PVC, CPVC, copper, galvanized piping, polyethylene, PEX, cast iron, and steel where applicable.
-
-**Fixtures and equipment** should be studied with attention to installation requirements and applicable code provisions. Candidates should know how to locate requirements affecting common plumbing fixtures and equipment.
-
-**Water supply** accounts for 10 questions. Study water distribution, potable water protection, cross-connection control, backflow prevention, piping requirements, and related provisions. Practice finding applicable tables and code sections efficiently.
-
-**Drains and sewers** also account for 10 questions. Candidates should review building drains, building sewers, waste piping, cleanouts, sewage ejectors, sump pumps, storm drainage, and other drainage-system requirements.
-
-**Vents** represent the largest individual exam category. Review vent installation, sizing, developed length, connections, termination requirements, and other applicable provisions. Because venting accounts for 13 questions, this area deserves substantial study time.
-
-**Traps, interceptors, indirect waste, and special waste** should also be reviewed. Candidates should understand the function of these components and know how to locate applicable code requirements.
-
-**Isometric analysis** involves interpreting plumbing system layouts and applying technical knowledge to drawings. Mathematical skills can be useful when working through measurements, dimensions, offsets, and other information presented in isometric problems.
-
-**Fuel gas** requires focused preparation using the International Fuel Gas Code. Review gas distribution pipe sizing, regulators, supports, direction changes, concealed piping, joints and connections, valves, outlets, drip legs, sediment traps, appliances, combustion air, chimneys, vents, testing, inspection, and piping materials.
-
-Pipe sizing should be practiced directly from the code. Instead of memorizing every table, learn how to recognize which table applies, identify the required variables, and use the information accurately.
-
-## Test Information and Study Materials (continued)
-
-**Safety** preparation should include OSHA 29 CFR Part 1926. Review construction hazards involving excavation, personal protective equipment, fall protection, ladders, scaffolds, tools, material handling, workplace conditions, and other safety topics relevant to plumbing work.
-
-Timed practice is useful because candidates have 180 minutes to complete 85 questions. Some questions can be answered quickly, while code searches, mathematics, sizing problems, and isometric analysis may require additional time.
-
-Develop a repeatable process for reference-based questions. Identify the topic, choose the correct book, locate the relevant chapter or table, and confirm the answer. Practicing this process can help reduce unnecessary searching.
-
-Technical knowledge and reference navigation should work together. Candidates who understand the plumbing principle behind a question are usually better prepared to determine where supporting information is located and how the code requirement should be applied.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam supports Oklahoma Plumbing and Natural Gas Contractor candidates with organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and a structured approach to contractor exam preparation.
-
-This exam book package gives candidates access to the primary technical references needed to build preparation around plumbing code requirements, natural gas systems, mathematical applications, and construction safety.
-
-Pass Your Plumbing Exam encourages students to work directly with the references throughout their preparation. Regular practice with the International Plumbing Code can help candidates become more familiar with water supply, drainage, vents, fixtures, piping, traps, and other plumbing requirements.
-
-The International Fuel Gas Code supports preparation for natural gas piping, sizing, materials, regulators, appliances, combustion air, testing, and venting. Mathematics for Plumbers and Pipefitters provides additional support for calculations, while OSHA 29 CFR Part 1926 helps candidates review construction safety topics.
-
-Practice-oriented preparation helps candidates identify areas that need additional attention. Someone who struggles with vent questions can dedicate more study time to vent-system provisions. Candidates who need additional practice with fuel gas sizing can focus on tables and sample problems.
-
-Reference navigation is also an important part of preparation. Candidates should become comfortable moving between the four references and recognizing which book applies to a particular question. The goal is to reduce unnecessary searching and use available exam time more efficiently.
-
-A structured study routine that combines trade knowledge, calculations, code research, and practice questions can help candidates approach the Oklahoma Plumbing Contractor and Natural Gas examination with stronger familiarity and greater confidence in their preparation.
-
-### What books are included in the Oklahoma Plumbing and Natural Gas Contractor Exam Book Package?
-
-The package includes the International Plumbing Code, 2024; International Fuel Gas Code, 2024; Mathematics for Plumbers and Pipefitters, 8th Edition; and Code of Federal Regulations - 29 CFR Part 1926 covering OSHA construction safety standards.
-
-### Is the Oklahoma Plumbing Contractor and Natural Gas exam open book?
-
-Yes. The examination is open book and allows approved reference materials in accordance with testing-center rules.
 
 ## How many questions are on the examination?
 
@@ -239,13 +109,6 @@ Yes. Oklahoma plumbing contractor applicants are required to complete the applic
 ### Why should I study directly from the exam books?
 
 Studying directly from the references helps candidates become familiar with the location of code sections, tables, formulas, definitions, and safety requirements that may need to be located during the open-book examination.
-
-## How does the Plumbing and Natural Gas Contractor exam work?
-
-The Plumbing and Natural Gas Contractor license comes from the Oklahoma Construction Industries Board (CIB). PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Oklahoma Construction Industries Board licenses plumbing and natural gas contractors and journeymen, including residential classes.
-- PSI gives the Oklahoma plumbing exams, and contractors also take a plumbing business and law exam.
 
 ## Other Plumbing and Natural Gas Contractor options
 

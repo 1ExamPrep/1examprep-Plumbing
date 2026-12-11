@@ -54,53 +54,6 @@ In an **open book** testing environment, speed and accuracy go together. You sti
 
 If you’re aiming to pass on the first attempt, your best approach is structured prep—not scattered reading. You’ll use the IPC to master code language and layout, then reinforce it with practice questions, exam-topic review, and test-taking techniques that help you stay calm and consistent. The goal is simple: improve comprehension, improve navigation speed, and improve decision-making on exam-day questions.
 
-## Exam Details
-
-Georgia plumbing licensure examinations are administered through PSI for the Georgia Construction Industry Licensing Board, Division of Master and Journeyman Plumbers. The Candidate Information Bulletin outlines a computer-based exam with multiple-choice questions and emphasizes that some questions draw on field experience and trade practices—not only book lookups.
-
-For Georgia **Journeyman Plumber** candidates, the bulletin describes a two-part examination format with a total testing window of **five (5) hours**:
-
-- **Part 1:** Two and one-half (2.5) hours
-- **Break**
-- **Part 2:** Two and one-half (2.5) hours
-
-The bulletin also explains that the exam includes scored questions plus additional pretest questions (used to evaluate future exam content). You’ll see more questions than are counted toward your score, which is another reason a steady, repeatable pace matters.
-
-Scoring is reported as a final scaled score, and Georgia’s bulletin explains that the minimum passing standard is converted to a common scaled score of **70** across exam forms. That’s why it’s important to build both knowledge and execution—because even when the exam form changes, the passing standard remains consistent.
-
-## Open Book Test
-
-You confirmed the exam is **open book**, and Georgia’s bulletin and reference guidance emphasize reference use for the Journeyman Plumber examination. Open book is not “easy mode.” It’s a different skill set: being able to find the right answer quickly, interpret it correctly, and avoid being thrown off by exceptions, definitions, and table-driven requirements.
-
-Open-book success comes from a three-part strategy:
-
-- **Identify the topic fast:** drainage, venting, water supply, fixtures, gas piping concepts, safety, math, or administrative requirements.
-- **Navigate with purpose:** use tabs to jump into the right chapter area and use the index to locate specific terms when questions are phrased in trade language.
-- **Confirm the exact requirement:** read the code language carefully and check for exceptions, notes, and table footnotes before locking in your answer.
-
-That’s exactly why this package includes **permanent Quick Reference Tabs**. They help you navigate quickly through the Code book during your exam and make it easier to stay organized while you practice. When you use the tabs consistently during study, your hands and eyes learn the code layout—so lookups feel faster and less stressful on test day.
-
-## Licensing Steps
-
-Georgia plumbing licensure is regulated through the Georgia Construction Industry Licensing Board, Division of Master and Journeyman Plumbers. While individual eligibility details depend on your background and application status, the general exam pathway includes:
-
-1. **Choose your license level:** Journeyman Plumber vs. Master classifications.
-2. **Apply for licensure by examination:** Complete the required application process for the Journeyman Plumber exam.
-3. **Receive approval and scheduling instructions:** Once eligible, schedule your exam through PSI within the available testing windows.
-4. **Prepare with a code-based study plan:** Build code comprehension, navigation speed, and timed practice performance.
-5. **Take the exam:** Complete both exam parts within the time limits and meet the passing score standard.
-6. **Complete any post-exam licensing steps:** Follow the Board’s process for license issuance after passing.
-
-Many candidates improve fastest by training in stages: first learning how the code is organized, then practicing focused topics, then running timed sets that simulate exam pressure. The Ultimate package supports all three stages.
-
-## State Requirements
-
-Georgia’s **Exam Suggested Reference List** for Master and Journeyman Plumbers is published by the Georgia Secretary of State’s office and applies to exams administered through specific effective dates. The reference list emphasizes that the Journeyman Plumber exam is open-book and that some questions may be based on field experience and trade practices.
-
-The state’s published reference list for the period shown on the document includes the **2018 Georgia Plumbing Code (2018 International Plumbing Code) with Georgia amendments** as the listed plumbing code reference for that exam cycle. This Ultimate package is labeled **[2021 IPC]** and is built around IPC-based code comprehension and navigation skills using the 2021 IPC edition as the primary code book in this package.
-
-Code editions can affect section numbering and specific requirements, but the skills that drive performance on open-book plumbing exams remain the same: understanding the code’s structure, interpreting code language correctly, finding exceptions, and using the index efficiently. This package is designed to strengthen those skills through a clear study structure and a high volume of realistic practice.
-
 ## Reference Books
 
 - **Included Book: 2021 International Plumbing Code (Softbound)ISBN:** 978-1609839628
@@ -110,50 +63,6 @@ Code editions can affect section numbering and specific requirements, but the sk
  A journeyman-focused study guide designed to keep your preparation practical and exam-oriented. It includes **750 practice questions with answer keys** and highlights **exam topics from the actual exam**. It also includes **exclusive test-taking techniques**, a **proven study plan**, and targeted review sections such as **OSHA review**, **International Plumbing Code review**, **International Fuel Gas Code review**, **isometrics analysis**, **plumber math review**, and **Georgia licensing and testing requirements**.
 - **Included Book: Quick Reference Tabs for the 2021 International Plumbing Code**
  Permanent quick reference tabs designed to help you navigate quickly through the Code book during your exam. Tabs help you jump to the right chapter area faster, reduce page-flipping, and make timed practice sessions more efficient.
-
-## Test Information and Study Materials
-
-The Georgia Journeyman Plumber exam is built around applied trade knowledge and code-driven decision-making. That means you need to prepare in a way that mirrors how the exam asks questions: scenario-based prompts, practical installation situations, and code interpretation details where one exception or definition can change the correct answer.
-
-This Ultimate package supports a complete prep workflow:
-
-- **Code comprehension training:** Learn how to read code language precisely—what is required, what is permitted, and what is prohibited. Many candidates lose points not because they can’t find the section, but because they misread the rule or overlook a key sentence.
-- **Navigation speed:** Train your hands and eyes to move through the IPC quickly. Use the tabs for chapter-level navigation and the index for term-based searching. The goal is to reduce “search time” so you can spend time answering questions.
-- **Practice questions and answer verification:** Use the study guide’s 750-question set to build familiarity with how questions are phrased. Then confirm each answer in the IPC to build the habit of verification—the same habit that wins points in open-book exams.
-- **Exam simulation and technique:** The package includes test-taking techniques and a study plan that emphasizes steady improvement, timed practice, and confidence-building repetition.
-
-**High-value topic areas to drill for journeyman plumbing exams:**
-
-- **Drainage systems:** understanding how code requirements support flow, prevent clogging and siphonage, and maintain system function.
-- **Venting rules:** venting logic, vent system requirements, and how venting supports trap seals and system performance.
-- **Water supply and distribution:** interpreting requirements tied to supply systems and installation considerations.
-- **Fixtures and connections:** knowing common fixture requirements, installation rules, and scenario-based code application.
-- **Gas piping concepts:** reinforcement of fuel gas topics that commonly overlap with plumbing work and exam content.
-- **Math and layout questions:** measurement and calculation questions where accuracy matters and pacing is critical.
-- **Isometrics analysis:** strengthening your ability to interpret system layouts and apply rules to diagram-driven questions.
-- **Safety fundamentals:** OSHA awareness and jobsite safety principles that support compliant, professional practice.
-
-**How to use this package as a proven weekly plan:**
-
-## Test Information and Study Materials (continued)
-
-- **Week 1–2 (Foundation):** Learn the IPC layout. Practice using the table of contents and index. Start light practice sets and confirm every answer in the code.
-- **Week 3–4 (Accuracy):** Focus on your most-tested topics (drainage, venting, water supply, fixtures). Use the study guide’s reviews and increase practice volume.
-- **Week 5+ (Speed + Simulation):** Run timed practice sessions. Track where you lose time: tables, exceptions, index searches, or similar-looking sections. Drill those weak areas until your lookup time drops.
-
-**Why permanent tabs matter:** Temporary marking methods can slow you down because they shift over time or don’t match how you naturally search. Permanent quick reference tabs create consistent navigation points. That consistency is what builds speed—and speed is what makes open-book feel manageable instead of overwhelming.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam supports Georgia journeyman plumber candidates by keeping preparation organized, practice-driven, and code-focused. Instead of studying in circles, you prepare with a structure that reflects real exam demands: understanding the rule, finding it quickly, and applying it correctly.
-
-- **Organized study guidance:** A clear study structure that helps you cover high-value topics first and stay consistent.
-- **Trade-focused review:** Reinforces practical plumbing knowledge so questions make sense faster and you recognize the topic immediately.
-- **Practice-oriented preparation:** 750 practice questions with answer keys, plus exam-style topics and techniques designed to strengthen accuracy and pacing.
-- **Reference navigation support:** Permanent Quick Reference Tabs help you move quickly through the IPC during study and the exam.
-- **Confidence-building structure:** A repeatable process—identify the topic, locate the rule, confirm details, answer confidently—reduces second-guessing and improves performance.
-
-The Ultimate goal is not to overwhelm you with materials. It’s to give you the right tools and a practical system so you can study efficiently, improve steadily, and walk into exam day prepared.
 
 ## What’s included in the Georgia Journeyman Plumber Ultimate Exam Prep Package [2021 IPC]?
 
@@ -190,13 +99,6 @@ This package is built for IPC 2021-based journeyman preparation. The core benefi
 ### What edition of plumbing code does Georgia list on its suggested reference list?
 
 Georgia’s published suggested reference list for the effective dates shown on the document includes the 2018 Georgia Plumbing Code (2018 International Plumbing Code) with Georgia amendments as the listed plumbing code reference for that exam cycle.
-
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the Georgia State Construction Industry Licensing Board, Division of Master Plumbers and Journeyman Plumbers. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Georgia licenses master plumbers in Class I (Restricted) and Class II (Unrestricted), plus journeyman plumbers.
-- Georgia candidates also study the NASCLA business and law guide written for the Georgia board.
 
 ## Other Journeyman Plumber options
 

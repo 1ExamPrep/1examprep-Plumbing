@@ -131,12 +131,6 @@ With the right tools, passing your exam isn’t about luck—it’s about prepar
 This complete package gives you the **knowledge, strategy, and confidence** to walk into your exam ready to succeed.
 👉 **Get started today and take the next step toward earning your Delaware Journeyman Plumber License.**
 
-## How does the Journeyman Plumber exam work?
-The Journeyman Plumber license comes from the Delaware Board of Plumbing, Heating, Ventilation, Air Conditioning and Refrigeration Examiners. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-    - Delaware licenses master and journeyman plumbers through one board that also covers HVACR.
-    - The 2026 Delaware journeyman packages are built on the 2024 International Plumbing Code.
-
 ## Other Journeyman Plumber options
 [**Exam Prep Study Guide** 2026 Delaware Journeyman Plumber Exam Prep Study Guide (Base… $59.99](https://passyourplumbingexam.com/delaware-journeyman-plumber/study-guide/) · [**Study Guide and Online Course** 2026 Delaware Journeyman Plumber Exam Prep Study Guide & Onl… $119.99](https://passyourplumbingexam.com/delaware-journeyman-plumber/study-guide-course/) · [**Exam Prep Package (2021 IPC)** Delaware Journeyman Plumber Exam Prep Package [2021 IPC] $175](https://passyourplumbingexam.com/delaware-journeyman-plumber/exam-prep-2021/) · [**Ultimate Exam Prep Package (2021 IPC)** Delaware Journeyman Plumber Ultimate Exam Prep Package [2021… $325](https://passyourplumbingexam.com/delaware-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/delaware-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
 

@@ -54,82 +54,6 @@ Whether you are preparing for Master Plumber certification, pursuing Master Gas 
 
 **Strengthen your knowledge of Alabama plumbing business and law with a coordinated reference collection from 1 Exam Prep.**
 
-## Exam Details
-
-The **Alabama Plumbing Business and Law Examination** is associated with master-level certification administered through the Alabama Plumbers and Gas Fitters Examining Board.
-
-Beginning January 1, 2026, applicants seeking new Master Plumber or Master Gas Fitter certification must satisfy an additional Business and Law examination requirement alongside the applicable master-level trade examination.
-
-The examination evaluates business management, contracts, Alabama licensing laws, administrative rules, financial responsibilities, and the professional obligations associated with plumbing and gas fitting businesses.
-
-- **Exam Name:** Alabama Plumbing Business and Law Examination
-- **Licensing Authority:** Alabama Plumbers and Gas Fitters Examining Board
-- **Examination Provider:** Prov
-- **Examination Format:** Open book
-- **Number of Questions:** 40
-- **Time Allowed:** 2 hours
-- **Passing Score:** 70%, equivalent to 28 correct answers
-
-The examination focuses on contractor business and legal knowledge rather than technical plumbing installations. Candidates should study business organization, contracts, estimating, financial management, employment responsibilities, licensing regulations, and project management.
-
-Alabama-specific subjects are especially important because the examination evaluates the laws and administrative requirements governing plumbing and gas fitting professionals in the state.
-
-The included NASCLA guide supports general business preparation, while the Alabama statutory and administrative references address state licensing obligations and regulatory practices.
-
-Understanding how these subjects relate to one another can help candidates develop a more complete preparation strategy.
-
-## Open Book Test
-
-The Alabama Plumbing Business and Law Examination is an **open book test**. Candidates may consult authorized reference materials during the examination according to the testing provider's rules.
-
-Open-book testing requires familiarity with the relevant books and the ability to find information efficiently. Candidates must interpret questions involving business practices, licensing statutes, and administrative regulations within the available examination time.
-
-The four publications in this package provide study material covering the major business and legal subjects associated with the examination.
-
-The NASCLA Contractors Guide addresses contractor administration and business management. The Code of Alabama covers state plumbing and gas fitting laws. Administrative Code Chapter 720 addresses Board regulations, while the Alabama supplement provides additional state-oriented business and law material.
-
-Before testing, become familiar with each publication's organization. Study chapter headings, indexes, definitions, statutory sections, and administrative rule categories.
-
-Practice identifying which publication contains information related to a particular question. A question involving general financial management may be addressed by the NASCLA guide, while a question about Alabama certification requirements may involve state law or Board regulations.
-
-With two hours available for 40 questions, candidates have an average of three minutes per question. Practicing reference navigation can help make better use of examination time.
-
-This standard book package provides the four listed references for study. Highlighting and tabbing services are not included among this product's listed features.
-
-## Licensing Steps
-
-Pursuing Master Plumber or Master Gas Fitter certification in Alabama involves meeting the qualifications established by the Alabama Plumbers and Gas Fitters Examining Board.
-
-1. **Identify Your Certification Goal:** Determine whether you are pursuing Master Plumber or Master Gas Fitter certification.
-2. **Review Eligibility Requirements:** Become familiar with the Board's requirements for journeyman experience, examination applications, and master-level certification.
-3. **Prepare Supporting Documentation:** Gather information demonstrating your qualifying experience and professional credentials.
-4. **Complete the Examination Application:** Submit the applicable forms and documentation required by the Board.
-5. **Study Business and Law:** Review business organization, contracts, estimating, financial management, Alabama licensing laws, and Board rules.
-6. **Prepare for the Trade Examination:** Study the technical plumbing or gas fitting subjects required for the appropriate master-level credential.
-7. **Schedule Your Examinations:** Follow the examination registration and scheduling procedures after receiving the required authorization.
-8. **Complete Required Testing:** Meet the applicable passing requirements for the master-level trade examination and Business and Law examination.
-9. **Finalize Certification:** Complete the remaining Board requirements for obtaining the appropriate certificate.
-
-The Alabama Plumbing Business and Law Examination Book Package supports the business and regulatory study portion of this process. Technical plumbing and gas fitting examination resources are separate from the four references included here.
-
-## State Requirements
-
-The **Alabama Plumbers and Gas Fitters Examining Board** regulates plumbing and gas fitting certification and establishes requirements governing covered professional work throughout Alabama.
-
-Effective January 1, 2026, applicants pursuing new Master Plumber or Master Gas Fitter certification must successfully complete the applicable master-level trade examination and the Business and Law examination.
-
-The Board's requirements recognize that a master-level professional must understand both technical trade responsibilities and the business and legal obligations associated with contracting.
-
-Applicants generally qualify for the Master Plumber examination after holding journeyman plumber certification for at least one year. The corresponding master-level experience requirement applies to qualifying journeyman gas fitters.
-
-Alabama plumbing and gas fitting laws are contained in Title 34, Chapter 37 of the Code of Alabama. Administrative Code Chapter 720 addresses regulations established by the Board.
-
-These laws and rules govern professional certification, Board authority, regulated activities, and responsibilities associated with plumbing and gas fitting work.
-
-Businesses performing plumbing or gas fitting work in Alabama must also comply with applicable Board registration requirements and the rules governing responsible master-level professionals.
-
-The included Alabama law and administrative references help candidates understand the state-specific responsibilities that accompany professional certification and business operations.
-
 ## Reference Books
 
 The Alabama Plumbing Business and Law Examination Book Package contains four references focused on contractor business management and Alabama regulatory requirements.
@@ -146,58 +70,6 @@ The Alabama Plumbing Business and Law Examination Book Package contains four ref
 Studying these four books together provides a combination of general business management guidance and Alabama-specific legal information.
 
 The standard book package is designed for students who want the reference publications themselves, including those who prefer to organize their own notes and develop their own reference-navigation system.
-
-## Test Information and Study Materials
-
-Effective preparation for the Alabama Plumbing Business and Law Examination involves understanding business operations, legal obligations, and the administrative responsibilities associated with plumbing and gas fitting work.
-
-**Business Organization:** Study business structures, management responsibilities, operational planning, and the fundamentals of organizing a professional contracting company.
-
-**Construction Contracts:** Review contract terminology, project agreements, contractor responsibilities, documentation, and methods for managing contractual obligations.
-
-**Estimating:** Become familiar with labor costs, material expenses, overhead, project pricing, and general principles used to prepare construction estimates.
-
-**Financial Management:** Study budgeting, accounting concepts, cash flow, financial records, and the importance of maintaining organized business information.
-
-**Employment Responsibilities:** Review labor-related obligations, workforce administration, payroll considerations, and responsibilities associated with hiring and managing employees.
-
-**Alabama Licensing Laws:** Study Title 34, Chapter 37 and become familiar with the legal framework governing plumber and gas fitter certification.
-
-**Administrative Regulations:** Review Alabama Administrative Code Chapter 720 and the responsibilities established by the Plumbers and Gas Fitters Examining Board.
-
-**Project Management:** Study construction scheduling, project coordination, documentation, communication, and administrative responsibilities.
-
-**Risk Management:** Review general business risks, insurance concepts, contract responsibilities, and practical methods for managing construction-related exposure.
-
-**Professional Compliance:** Understand the importance of following Alabama certification rules, business registration requirements, and applicable Board regulations.
-
-**Reference Navigation:** Practice locating definitions, legal requirements, business concepts, and administrative rules within the four included publications.
-
-**Study Planning:** Divide preparation into manageable sessions. Review Alabama laws and administrative rules regularly while also studying contracts, estimating, financial management, and project administration.
-
-A useful study routine involves reading a subject, identifying the publication that addresses it, and practicing locating supporting information. Repetition builds familiarity with the references and helps reinforce essential business and legal concepts.
-
-Candidates can also improve their preparation by connecting examination subjects to common business situations, such as preparing estimates, managing construction agreements, organizing financial records, or understanding certification obligations.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-At **Pass Your Plumbing Exam**, we help tradespeople and contractor licensing applicants prepare through organized educational materials, trade-focused review, and practical study guidance.
-
-The Alabama Plumbing Business and Law Examination Book Package brings together four publications covering the business and regulatory responsibilities associated with master-level plumbing and gas fitting work.
-
-**Focused Reference Collection:** Study Alabama licensing statutes, administrative regulations, contractor business management, and state-specific legal concepts.
-
-**Organized Study Guidance:** Build a preparation routine centered on the main Business and Law examination subjects.
-
-**Practical Business Review:** Strengthen familiarity with estimating, contracts, financial management, project administration, and regulatory responsibilities.
-
-**Reference Navigation:** Practice using indexes, chapter headings, statutory sections, and administrative rule organization to locate useful information.
-
-**Confidence-Building Preparation:** Develop stronger familiarity with the publications and concepts associated with the examination.
-
-**Study Flexibility:** Use the reference collection to organize preparation around your professional schedule and individual learning needs.
-
-By bringing together general contractor business guidance and Alabama-specific legal materials, Pass Your Plumbing Exam supports students working toward their Plumbing Business and Law examination goals.
 
 ## What is included in the Alabama Plumbing Business and Law Examination Book Package?
 
@@ -256,13 +128,6 @@ No. Master-level certification is issued by the Alabama Plumbers and Gas Fitters
 The package is designed for Master Plumber and Master Gas Fitter applicants preparing for the Alabama Plumbing Business and Law Examination and professionals studying contractor business and regulatory responsibilities.
 
 **Prepare for the Alabama Plumbing Business and Law Examination with 1 Exam Prep.** Build familiarity with business management, construction contracts, financial responsibilities, Alabama plumbing laws, and administrative rules through a focused collection of four reference books.
-
-## How does the Plumbing Business and Law exam work?
-
-The Plumbing Business and Law license comes from the Alabama Plumbers and Gas Fitters Examining Board. Prov gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Alabama Plumbers and Gas Fitters Examining Board certifies journeyman and master plumbers statewide.
-- Prov gives several of the Alabama plumber exams, and Alabama also has a plumbing business and law exam.
 
 ## Other Plumbing Business and Law options
 

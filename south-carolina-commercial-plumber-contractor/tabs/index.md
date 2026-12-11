@@ -52,13 +52,6 @@ Includes tabs for:
 
 *NOTE: TABS ONLY. NO HIGHLIGHTS FOR THE BOOKS ARE INCLUDED*
 
-## How does the Commercial Plumber Contractor exam work?
-
-The Commercial Plumber Contractor license comes from the South Carolina Contractor's Licensing Board and Residential Builders Commission (LLR). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- South Carolina licenses commercial plumbing contractors through the Contractor's Licensing Board and residential plumbers through the Residential Builders Commission.
-- Both boards sit within the Department of Labor, Licensing and Regulation.
-
 ## Other Commercial Plumber Contractor options
 
 [**Online Exam Prep Course** South Carolina Commercial Plumber - Online Exam Prep Course $295](https://passyourplumbingexam.com/south-carolina-commercial-plumber-contractor/online-course/) · [**Live Virtual Training** South Carolina Commercial Plumbing Contractor Exam Prep - Li… $595](https://passyourplumbingexam.com/south-carolina-commercial-plumber-contractor/live-training/) · [**Complete Book Package** South Carolina Commercial Plumber Exam Complete Book Package $450](https://passyourplumbingexam.com/south-carolina-commercial-plumber-contractor/book-package/) · [**Highlighted and Tabbed Books** South Carolina Commercial Plumber Contractor Exam Complete H… $690](https://passyourplumbingexam.com/south-carolina-commercial-plumber-contractor/highlighted-tabbed/) · [**Books and Courses Rental** South Carolina Commercial Plumber Exam - Books & Courses Ren… $1,180](https://passyourplumbingexam.com/south-carolina-commercial-plumber-contractor/rental-package/) · [**Ultimate Exam Prep Package** South Carolina Commercial Plumber Contractor Ultimate Exam P… $1,795](https://passyourplumbingexam.com/south-carolina-commercial-plumber-contractor/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive South Carolina Commercial Plumb… $2,745](https://passyourplumbingexam.com/south-carolina-commercial-plumber-contractor/the-1-package/) [Compare every Commercial Plumber Contractor package →](https://passyourplumbingexam.com/south-carolina-commercial-plumber-contractor/) [Choose a different license →](https://passyourplumbingexam.com/)

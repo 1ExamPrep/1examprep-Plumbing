@@ -94,13 +94,6 @@ br>
 
 **For Questions Please Call 1-877-775-9400**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the Connecticut Department of Consumer Protection, Occupational and Professional Licensing. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Connecticut licenses plumbing contractors and journeypersons through the Department of Consumer Protection.
-- The 2026 Connecticut journeyman packages are built on the 2024 International Plumbing Code.
-
 ## Other Journeyman Plumber options
 
 [**Exam Prep Study Guide** 2026 Connecticut Journeyman Plumber Exam Prep Study Guide (B… $59.99](https://passyourplumbingexam.com/connecticut-journeyman-plumber/study-guide/) · [**Study Guide and Online Course** 2026 Connecticut Journeyman Plumber Exam Prep Study Guide & … $119.99](https://passyourplumbingexam.com/connecticut-journeyman-plumber/study-guide-course/) · [**Exam Prep Package (2021 IPC)** Connecticut Journeyman Plumber Exam Prep Package [2021 IPC] $175](https://passyourplumbingexam.com/connecticut-journeyman-plumber/exam-prep-2021/) · [**Complete Books, Tabs and Course** 2026 Connecticut Journeyman Plumber Exam Complete Books, Tab… $354.99](https://passyourplumbingexam.com/connecticut-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/connecticut-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

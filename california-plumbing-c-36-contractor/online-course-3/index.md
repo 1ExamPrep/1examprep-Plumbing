@@ -74,24 +74,6 @@ Once you’ve worked through every subject, the final phase pulls it all togethe
 
 Consistent practice helps students connect plumbing principles with practical installation decisions while becoming more familiar with the style of questions used in contractor examinations.
 
-## Exam Details
-
-The California Plumbing (C-36) Contractor Examination evaluates knowledge of plumbing project planning, estimating, underground installations, rough systems, finish plumbing, service, repair, remodeling, and safety.
-
-The official CSLB C-36 examination study guide, applicable to examinations scheduled on or after **March 1, 2025**, identifies five major examination categories:
-
-- **Planning and Estimating — 22%:** Understanding project scope, code compliance, pipe sizing, venting requirements, shop drawings, specifications, job site inspections, water conservation, and estimating materials, equipment, labor, and overhead.
-- **Underground and Rough Systems — 22%:** Excavation, underground installations, piping layout, fuel gas piping, insulation, and system testing.
-- **Finish Plumbing Installations — 20%:** Plumbing fixtures, appliances, water heaters, shut-off valves, specialty installations, and industrial or commercial piping systems.
-- **Service, Repair, and Remodel Plumbing Systems — 19%:** Diagnosing plumbing problems, isolating leaks, repairing piping, retrofitting systems, and disposing of plumbing materials.
-- **Safety — 17%:** Personnel protection, job site safety, and environmental safety practices.
-
-These percentages represent approximate examination content distribution. **Planning and Estimating and Underground and Rough Systems are the two largest categories, each accounting for approximately 22%.**
-
-The examination uses multiple-choice questions with four answer choices and one best answer. Some questions require mathematical calculations, and a calculator is provided during testing. There is no penalty for guessing.
-
-Our California C-36 Plumbing Exam Prep Online Course organizes preparation around these official categories to help students focus on the plumbing knowledge relevant to testing.
-
 ## Closed Book Test
 
 **The California Plumbing (C-36) Contractor Examination is closed book.** Candidates cannot use plumbing codebooks, reference manuals, notes, or other study materials during testing.
@@ -103,32 +85,6 @@ Students should understand how water supply, drainage, venting, and fuel gas sys
 Our four-layer study method reinforces these principles through videos, reading chapters, cram sheets, and practice questions. Full-length final examinations provide opportunities to evaluate understanding without consulting reference materials.
 
 Repeated practice can help students recognize difficult subjects, strengthen their technical reasoning, and develop confidence in the closed-book testing environment.
-
-## Licensing Steps
-
-California plumbing contractors must obtain the appropriate C-36 specialty contractor license through the Contractors State License Board.
-
-1. **Confirm Your Classification:** Determine whether C-36 covers the plumbing installation, service, repair, and related work you intend to perform.
-2. **Review Experience Requirements:** Evaluate qualifying plumbing construction experience and applicable CSLB licensing qualifications.
-3. **Prepare Your Application:** Complete the appropriate contractor license application and organize supporting documentation.
-4. **Submit Application Materials:** Provide required experience information, supporting documents, and applicable state application fees.
-5. **Prepare for Examinations:** Study the C-36 Plumbing Trade Examination and California Law and Business Examination when required.
-6. **Complete Required Testing:** Follow CSLB scheduling instructions and satisfy applicable examination requirements.
-7. **Meet License Issuance Requirements:** Complete applicable bonding, insurance, fee, and other licensing obligations.
-
-**This product includes California C-36 Plumbing Trade Exam preparation only.** California Law and Business Exam preparation, Application Service, state licensing fees, business setup, and contractor bond services are not included.
-
-## State Requirements
-
-The California Contractors State License Board regulates plumbing contractors under the C-36 specialty contractor classification.
-
-California Code of Regulations, Title 16, Section 832.36 describes plumbing work involving the supply of safe water, proper disposal of fluid waste, and the installation, maintenance, and replacement of associated piping and equipment.
-
-The classification includes water supply systems, drainage and waste systems, fuel gas piping, water heaters, certain gas appliances, backflow prevention devices, pressure-regulating valves, and other qualifying plumbing equipment.
-
-Applicants must satisfy applicable CSLB experience, application, examination, and license issuance requirements. Licensed plumbing contractors must also follow relevant California building, plumbing, mechanical, environmental, and workplace safety regulations.
-
-Plumbing projects can involve excavation, underground utilities, water quality, sanitary systems, and potentially hazardous working conditions. Understanding appropriate installation methods and safety practices is an important part of professional plumbing work.
 
 ## Reference Books
 
@@ -152,24 +108,6 @@ California workplace safety regulations addressing electrical hazards, equipment
 Construction safety regulations addressing excavation, trenching, electrical precautions, confined spaces, protective equipment, and job site hazards.
 
 **Reference books are not included with this online course.** The course provides organized examination preparation based on the relevant plumbing trade topics and official CSLB examination outline.
-
-## Test Information and Study Materials
-
-Effective C-36 examination preparation requires understanding plumbing design, pipe sizing, drainage and venting, fuel gas piping, fixture installation, system testing, troubleshooting, and safety.
-
-**Planning and Estimating:** Review plumbing drawings, code requirements, pipe sizing, project measurements, water conservation, material quantities, and cost calculations.
-
-**Underground and Rough Plumbing:** Study excavations, underground piping, drainage and water supply layouts, fuel gas systems, insulation, and testing.
-
-**Finish Plumbing:** Understand plumbing fixtures, water heaters, valves, appliances, and specialty installations.
-
-**Service and Repair:** Review leak detection, diagnosing plumbing problems, replacing components, system retrofits, and remodeling procedures.
-
-**Safety:** Focus on personal protection, excavation hazards, underground utilities, environmental safety, and proper equipment handling.
-
-Instructor-led videos introduce these subjects, reading chapters reinforce terminology, and cram sheets summarize important information.
-
-Practice questions encourage students to apply plumbing knowledge, while full-length final examinations provide comprehensive review across the five major C-36 examination categories.
 
 ## Plumbing Project Planning and Estimating
 
@@ -221,44 +159,6 @@ Contractors must understand personal protective equipment, job site precautions,
 
 The C-36 examination includes both Service, Repair, and Remodel Plumbing Systems and Safety as separate categories. Our study materials reinforce these subjects through focused lessons and practice questions.
 
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-At Pass Your Plumbing Exam, we understand that preparing for the California Plumbing Contractor Examination requires more than memorizing plumbing terminology.
-
-Students must understand pipe sizing, installation methods, water supply systems, drainage and venting, fuel gas piping, fixture installation, troubleshooting, and safety.
-
-Our online course organizes these subjects around the official CSLB examination outline, providing a structured path through important plumbing trade knowledge.
-
-Instructor-led videos explain technical concepts. Reading chapters reinforce understanding, while cram sheets condense essential details into convenient review materials.
-
-Practice questions with detailed explanations help students apply knowledge, recognize correct responses, and identify subjects requiring additional attention.
-
-Master cram sheets and full-length final examinations provide opportunities to evaluate preparation across all five major examination categories.
-
-Because the California C-36 examination is closed book, our learning method emphasizes understanding, information retention, and independent problem-solving.
-
-**Strengthen your plumbing knowledge, develop consistent study habits, and prepare for your California C-36 Contractor Examination with 1 Exam Prep.**
-
-### What is the California C-36 Plumbing Contractor License?
-
-The California C-36 license is a CSLB specialty contractor classification covering qualifying plumbing work involving water supply, drainage, waste disposal, piping, water heaters, fuel gas systems, and associated equipment.
-
-### Is the California C-36 Contractor Examination closed book?
-
-Yes. The California Plumbing (C-36) Contractor Examination is closed book. Candidates cannot use plumbing codebooks, reference manuals, notes, or other study materials during testing.
-
-### Are plumbing reference books included with this course?
-
-No. The eight reference books listed above are not included. The online course provides organized preparation based on the official C-36 examination subjects and relevant plumbing knowledge.
-
-### What subjects are covered on the California C-36 examination?
-
-The examination covers Planning and Estimating, Underground and Rough Systems, Finish Plumbing Installations, Service, Repair, and Remodel Plumbing Systems, and Safety.
-
-### What are the largest categories on the California C-36 examination?
-
-Planning and Estimating and Underground and Rough Systems each represent approximately 22% of the examination, making them the two largest categories.
-
 ## Does the C-36 examination include plumbing calculations?
 
 Yes. Planning and Estimating includes pipe sizing, material quantities, cost calculations, and related computations. A calculator is provided during testing.
@@ -304,13 +204,6 @@ No. Completing examination preparation does not grant a contractor license. Appl
 Pass Your Plumbing Exam combines organized plumbing trade instruction, focused reading chapters, targeted cram sheets, examination-style practice questions, and comprehensive final examinations. The four-layer learning method supports preparation for the closed-book C-36 examination through consistent technical review.
 
 **Start preparing for your California Plumbing (C-36) Contractor License Examination with 1 Exam Prep. Master the tested plumbing subjects, strengthen your technical knowledge, and approach examination day with confidence.**
-
-## How does the Plumbing (C-36) Contractor exam work?
-
-The Plumbing (C-36) Contractor license comes from the Contractors State License Board (CSLB). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The CSLB licenses C-36 plumbing contractors; applicants take the Law and Business exam as well as the trade exam.
-- California has no statewide journeyman plumber license, so the journeyman packages suit local and union exams built on the UPC.
 
 ## Other Plumbing (C-36) Contractor options
 

@@ -84,13 +84,6 @@ Our District of Columbia Journeyman Plumber Exam Prep Package includes:
 
 **For Questions Please Call 1-877-775-9400**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the DC Department of Licensing and Consumer Protection (DLCP). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Washington DC licenses journeyman and master plumbers, with separate licenses that add gas fitting.
-- Book packages come plain or highlighted and tabbed for the DC exams.
-
 ## Other Journeyman Plumber options
 
 [**Complete Book Package** Washington DC Journeyman Plumber Book Package $105](https://passyourplumbingexam.com/washington-dc-journeyman-plumber/book-package/) · [**Highlighted and Tabbed Books** Washington DC Journeyman Plumber - Highlighted and Tabbed Bo… $195](https://passyourplumbingexam.com/washington-dc-journeyman-plumber/highlighted-tabbed/) · [**Ultimate Exam Prep Package (2021 IPC)** District of Columbia Journeyman Plumber Ultimate Exam Prep P… $325](https://passyourplumbingexam.com/washington-dc-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/washington-dc-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

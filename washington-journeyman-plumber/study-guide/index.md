@@ -101,13 +101,6 @@ With the right preparation, passing your exam isn’t a guessing game—it’s a
 
 👉 **Start studying today and take the next step toward earning your Washington Journeyman Plumber License.**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the Washington Department of Labor and Industries (L&I). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Washington L&I certifies journeyman and specialty plumbers, such as domestic pump and irrigation plumbers.
-- The 2026 Washington journeyman packages are built on the 2024 Uniform Plumbing Code.
-
 ## Other Journeyman Plumber options
 
 [**Study Guide and Online Course** 2026 Washington Journeyman Plumber Exam Prep Study Guide & O… $119.99](https://passyourplumbingexam.com/washington-journeyman-plumber/study-guide-course/) · [**Complete Books, Tabs and Course** 2026 Washington Journeyman Plumber Exam Complete Books, Tabs… $354.99](https://passyourplumbingexam.com/washington-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/washington-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

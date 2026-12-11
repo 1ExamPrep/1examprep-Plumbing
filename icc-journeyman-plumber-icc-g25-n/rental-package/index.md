@@ -64,57 +64,6 @@ The package is built to help students study in a focused way. Instead of trying 
 
 The rental format gives students access to the listed reference for preparation while keeping the study process organized. A highlighted and tabbed book can make it easier to practice finding chapters, definitions, fixture tables, drainage provisions, venting rules, water distribution requirements, traps, interceptors, storm drainage requirements, and inspection sections during study. The online course provides additional structure so students can review journeyman plumbing topics in a focused sequence instead of trying to study the code book without a plan.
 
-## Exam Details
-
-The ICC Journeyman Plumber exam code **G25-N** is associated with journeyman-level plumbing knowledge and the application of plumbing code requirements to plumbing system installation and related work. Students preparing with this rental package should study with the **International Plumbing Code, 2018** as the primary reference.
-
-- **Exam Name:** Journeyman Plumber
-- **Exam Code:** G25-N
-- **Primary Reference:** International Plumbing Code, 2018
-- **Exam Focus:** Plumbing code application, fixtures, water distribution, sanitary drainage, venting, traps, interceptors, storm drainage, indirect waste, materials, installation requirements, testing, inspections, and trade knowledge.
-
-Journeyman plumber exam questions may cover a wide range of plumbing installation conditions. Students should prepare for questions involving plumbing fixtures, fixture unit concepts, minimum fixture requirements, water supply and distribution, pipe materials, pipe sizing, valves, protection of potable water, backflow prevention concepts, sanitary drainage, drainage fixture units, slope, cleanouts, traps, trap arms, venting methods, vent sizing, stack vents, branch vents, wet venting concepts, interceptors, separators, indirect waste, storm drainage, roof drainage, testing, inspections, and code administration.
-
-Because this is a code-based exam, the correct answer depends on the approved reference material and the facts stated in the question. A student may recognize a plumbing condition from field experience, but the exam answer should still be confirmed through the proper code reference. Strong preparation includes learning how to identify the topic quickly, locate the correct code section, and apply the rule without losing time.
-
-Students should also be prepared for questions that require careful use of tables, definitions, exceptions, and code scope. Plumbing questions can involve technical details such as fixture count, pipe size, drainage load, venting method, trap requirements, slope, developed length, cleanout location, or testing conditions. Knowing how to move through the International Plumbing Code efficiently is an important part of exam readiness.
-
-## Open Book Test
-
-The ICC Journeyman Plumber G25-N exam is an open book test. The approved reference for this rental package is the **International Plumbing Code, 2018**. Open book testing allows candidates to use approved reference material during the exam, but it still requires serious preparation and strong reference-navigation skills.
-
-Open book does not mean the exam is easy. The plumbing code contains definitions, technical requirements, tables, exceptions, chapter organization, installation provisions, testing rules, fixture requirements, and safety requirements. Students who are not familiar with the layout of the book may spend too much time searching for answers. The highlighted and tabbed rental book supports faster navigation, but students still need to practice using the book repeatedly during preparation.
-
-A strong open book strategy begins with reading the question carefully. Students should identify whether the question involves fixtures, water supply, sanitary drainage, venting, traps, interceptors, cleanouts, storm drainage, indirect waste, testing, materials, inspections, or another plumbing topic. After identifying the topic, the student should use the International Plumbing Code to confirm the exact requirement and select the answer that best matches the code language.
-
-Students should become comfortable using the table of contents, index, chapter structure, definitions, tables, notes, and exceptions in the International Plumbing Code. Practicing with the same highlighted and tabbed book included in the rental package helps students build confidence and improve reference speed before exam day.
-
-Students should follow current testing rules for books, tabs, highlighting, notes, and reference material condition. The rental book is highlighted and tabbed for study support, and students should use it consistently throughout the course access period so the reference layout becomes familiar before testing.
-
-## Licensing Steps
-
-The ICC Journeyman Plumber G25-N exam may be used by a jurisdiction, municipality, employer, or licensing authority as part of a journeyman plumbing qualification process. Plumbing licensing and qualification rules vary by location, so students should understand how the exam fits into the requirements for the state, city, county, or local authority where they plan to work.
-
-A practical preparation path for this exam may include the following steps:
-
-- Confirm that the ICC Journeyman Plumber G25-N exam is the correct exam for your licensing, employment, or professional goal.
-- Use the International Plumbing Code, 2018 as the primary reference for study.
-- Work through the online course during the 6 months of course access.
-- Practice locating answers in the highlighted and tabbed rental book.
-- Review fixtures, water distribution, sanitary drainage, venting, traps, interceptors, storm drainage, indirect waste, materials, testing, and inspection topics.
-- Practice answering questions under timed conditions to improve speed and accuracy.
-- Review current exam-day rules for approved references, identification, scheduling, and testing procedures.
-
-Some licensing authorities may require additional steps before a journeyman plumber license or qualification is issued. These may include an application, documented experience, apprenticeship completion, fees, insurance, bonding, business registration, local registration, continuing education, or other requirements. Passing an exam may be one part of the licensing process, but it may not be the only requirement.
-
-## State Requirements
-
-Journeyman plumber requirements vary by state, county, city, municipality, and local authority having jurisdiction. Some locations may use an ICC plumbing exam as part of their licensing or qualification process, while others may require a state-specific exam, local board approval, documented work experience, apprenticeship completion, continuing education, contractor registration, or separate approval.
-
-For exam preparation, students using this rental package should focus on the reference provided: the **International Plumbing Code, 2018**. For actual field work, students should also understand that adopted code editions and local amendments may vary. A jurisdiction may enforce the 2018 IPC, a newer edition, an older edition, or local amendments that affect plumbing work.
-
-The G25-N rental package supports exam preparation, reference navigation, and journeyman plumber topic review. Licensing approval, employment authorization, contractor status, and journeyman recognition are controlled by the applicable licensing authority. Students should follow the requirements of the authority that governs the license or credential they are pursuing.
-
 ## Reference Books
 
 - **International Plumbing Code, 2018Included Rental Book:** A primary code reference for this package. The 2018 IPC contains plumbing code provisions related to fixtures, water supply and distribution, sanitary drainage, venting, traps, interceptors, indirect waste, storm drainage, materials, testing, inspections, installation requirements, definitions, and plumbing system safety.
@@ -122,60 +71,6 @@ The G25-N rental package supports exam preparation, reference navigation, and jo
 The included rental book is highlighted and tabbed. This helps students begin studying with an organized reference and supports faster code navigation during practice. Students should still spend time learning the tab locations, highlighted sections, chapter structure, index, tables, and definitions so the book becomes familiar before the exam.
 
 The International Plumbing Code should be treated as the main reference for preparation. Students should practice locating fixture requirements, drainage provisions, venting rules, water distribution requirements, trap provisions, indirect waste requirements, and testing rules in the IPC. Repeated use of the reference during the 6 months of course access helps students improve speed and confidence.
-
-## Test Information and Study Materials
-
-Journeyman Plumber exam preparation should focus on applying the 2018 International Plumbing Code to plumbing installation scenarios. Students should study definitions, general regulations, plumbing fixtures, water supply and distribution, sanitary drainage, venting, traps, interceptors, indirect waste, storm drainage, materials, joints, supports, testing, inspections, and safety provisions.
-
-Fixture requirements are a major part of plumbing code study. Students should review fixture types, minimum fixture requirements, fixture unit concepts, fixture installation rules, clearances, accessibility-related fixture concepts where applicable, and requirements for public and private plumbing facilities. Questions may depend on the type of occupancy or the specific fixture arrangement described in the problem.
-
-Water supply and distribution should also receive careful attention. Students should review potable water protection, pipe sizing concepts, supply fixture units, pressure concerns, valves, backflow prevention concepts, cross-connection control, water hammer arrestors, hot water distribution, water heaters where applicable, and installation requirements. Water distribution questions often involve tables, system conditions, or material limitations.
-
-Sanitary drainage is one of the most important journeyman plumber study areas. Students should review drainage fixture units, horizontal drainage piping, vertical stacks, slope, cleanouts, branch intervals, pipe sizing, materials, fittings, changes in direction, and connection rules. These questions may require careful table use and attention to the details given in the exam question.
-
-Venting is another key topic. Students should study trap arms, vent connections, vent sizing, stack vents, vent stacks, branch vents, circuit venting concepts, wet venting concepts, air admittance concepts where applicable, relief vents, and vent termination. Venting questions can be challenging because the answer often depends on distance, pipe size, fixture type, drainage arrangement, or the specific venting method allowed by code.
-
-Traps, interceptors, and separators should be reviewed in detail. Students should understand trap requirements, prohibited traps, trap seals, trap protection, grease interceptors, oil separators, and installation conditions. These topics connect directly to plumbing system performance, sanitary protection, and code compliance.
-
-## Test Information and Study Materials (continued)
-
-Indirect waste and special waste topics may appear in plumbing exam preparation. Students should review indirect waste receptors, air gaps, air breaks, food service equipment connections, condensate disposal concepts, clear waste, and special piping conditions. These topics often require students to know where the code places requirements and how to apply them to specific equipment or fixture scenarios.
-
-Storm drainage and roof drainage should not be overlooked. Students should review storm drainage piping, roof drains, secondary drainage, scuppers, gutters, conductors, leaders, sizing concepts, and related requirements. Even when plumbing candidates are more familiar with sanitary systems, storm drainage is an important part of the plumbing code.
-
-Testing and inspection requirements are also important. Students should understand drainage system testing, water supply testing, inspection requirements, material approval, system support, protection from damage, and code compliance procedures. These topics help connect classroom preparation with practical field expectations.
-
-Because the package includes 6 months of course access, students can build a steady study schedule instead of cramming. A strong routine may include reviewing one topic at a time, practicing reference lookup, completing practice questions, reviewing missed answers, and returning to weak areas. Repetition helps students remember where information is located and improves confidence with the book.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps students prepare for the ICC Journeyman Plumber G25-N exam with a rental package that combines an organized reference book and online course access. The package supports students who want a structured approach to studying the 2018 International Plumbing Code, reviewing journeyman plumbing topics, and practicing open book reference navigation.
-
-The highlighted and tabbed rental book helps students move through the reference more efficiently during study. The online course supports the process by guiding students through important plumbing topics, helping them build a study routine, and reinforcing the skills needed for code-based exam questions. Students can use the 6 months of course access to review lessons, revisit difficult subjects, and practice at a steady pace.
-
-For students with plumbing trade experience, this package helps connect hands-on knowledge to exam-style code questions. For students newer to exam preparation, the package provides structure so the IPC feels more manageable. The goal is to help students become more organized, more confident, and more comfortable using the reference.
-
-Pass Your Plumbing Exam supports students through trade-focused review, practice-oriented preparation, reference navigation, and confidence-building study structure. This package does not guarantee a passing score, licensing approval, employment, or exam outcome, but it gives students a more organized way to prepare for the ICC Journeyman Plumber G25-N exam.
-
-### What is included in the ICC Journeyman Plumber G25-N Books &amp; Courses Rental Package?
-
-This package includes rental access to the International Plumbing Code, 2018, along with 6 months of course access. The rental book is highlighted and tabbed.
-
-### What is the package price?
-
-The package price is $440.
-
-### Is there a refundable deposit?
-
-Yes. The refundable deposit is $100.
-
-### How much is due today?
-
-The total due today is $540, which includes the $440 package price and the $100 refundable deposit.
-
-### How long does it take to receive the rental package?
-
-Please allow up to 15 business days for book & course rental package orders.
 
 ## Is the rental book highlighted and tabbed?
 
@@ -196,13 +91,6 @@ This rental package is useful for journeyman plumber candidates, plumbing appren
 ### Does this package guarantee that I will pass the exam?
 
 No. This package supports exam preparation through a rental book, course access, organized study guidance, and reference-navigation practice, but it does not guarantee a passing score, licensing approval, employment, or any specific exam outcome.
-
-## How does the Journeyman Plumber (ICC G25-N) exam work?
-
-The Journeyman Plumber (ICC G25-N) license comes from the International Code Council (ICC), for the city or state that accepts the exam. Pearson VUE gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- ICC national standard plumber exams (G24, G25, G27, G28 and the F series) are used by many cities and counties that license plumbers.
-- ICC inspector and plans examiner certifications (P1, P2, P3) are open book on the code editions listed in the exam bulletin.
 
 ## Other Journeyman Plumber (ICC G25-N) options
 

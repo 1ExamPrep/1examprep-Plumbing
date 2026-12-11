@@ -54,53 +54,6 @@ Whether you’re strengthening your approach to sanitary drainage and venting, i
 - **Course Access:** 1 year of course access.
 - **Application Service:** Included with this package.
 
-## Exam Details
-
-Journeyman plumber exams are designed to evaluate a candidate’s ability to work safely and compliantly under an adopted plumbing code. In an IPC-based test environment, questions commonly focus on how to interpret code language correctly and apply it to jobsite scenarios. You’ll typically see questions that require you to identify the correct code rule, confirm key details (including exceptions), and choose the best answer based on the code’s intent.
-
-This package is built around the **2021 IPC** and is intended for candidates preparing for journeyman-level testing that references IPC 2021 standards. The strongest prep approach is to combine concept learning with open-book practice, because many questions require more than finding a section—they require knowing which topic you’re in, what the code is trying to prevent, and how the rule applies to the scenario described.
-
-Common journeyman-level focus areas when studying the IPC include:
-
-- **General regulations and definitions:** learning how code terms change the meaning of requirements.
-- **Fixtures and fixture fittings:** installation rules, connections, and fixture-related requirements.
-- **Water supply and distribution:** practical compliance questions that relate to supply systems and installation standards.
-- **Sanitary drainage:** how drainage systems are installed, protected, and kept functional.
-- **Vents and venting principles:** vent system logic, required provisions, and scenario-based application.
-- **Tables and sizing references:** learning to read and apply table-driven requirements without mistakes.
-
-## Open Book Test
-
-You confirmed the exam is **open book**. That changes how you should study.
-
-Open book rewards candidates who have a system. The goal is not to flip through pages hoping you land in the right spot. The goal is to build a repeatable process:
-
-- **Identify the topic:** determine whether the question is about drainage, venting, fixtures, water supply, definitions, or a table-driven requirement.
-- **Choose the correct search method:** go to the tabbed chapter area when you know the chapter, or go straight to the index when the question is phrased in trade language.
-- **Confirm the exact requirement:** read the rule carefully, then scan for exceptions, footnotes, and related provisions that change the answer.
-- **Answer confidently and move on:** avoid overthinking once you have confirmed the code requirement.
-
-The included quick reference tabs support that workflow by helping you navigate quickly through the code book during your exam. They’re permanent, which means you can use them consistently while studying so your hands, eyes, and memory develop familiarity with the code layout over time.
-
-## Licensing Steps
-
-Journeyman plumber licensing is handled at the state level and typically requires an application process, eligibility review, and passing the licensing exam. In Georgia, plumbing licensure falls under the state construction licensing structure.
-
-1. **Confirm the license level:** Make sure you’re applying for the Journeyman Plumber credential (not a master-level classification).
-2. **Complete the application process:** Submit the required application for examination through the state’s licensing process.
-3. **Receive approval to test:** Once approved, you can schedule your exam according to the testing instructions provided.
-4. **Prepare with the correct code and exam strategy:** Build code comprehension, practice open-book navigation, and train for speed.
-5. **Take the exam:** Follow the exam-day rules for reference use, identification, and testing procedures.
-6. **Finalize licensure steps after passing:** Follow the state’s instructions for license issuance and any additional requirements.
-
-A strong timeline is to begin study early enough to complete multiple rounds of practice: first learning the content, then building speed, then polishing accuracy on the chapters where you lose time.
-
-## State Requirements
-
-In Georgia, plumbing is regulated through the state’s construction licensing framework. Journeyman licensing is connected to the **Georgia Construction Industry Licensing Board** and its plumbing division structure. Candidates are expected to meet the state’s licensing standards and demonstrate code-based competence through the examination process.
-
-Because adopted codes and amendment sets can affect what is tested, Georgia candidates should ensure the code edition used for their scheduled exam matches the reference requirements provided by the state or testing administrator. This package is labeled **[2021 IPC]** and supports IPC-based preparation, code comprehension, and open-book navigation skills that are central to journeyman-level testing.
-
 ## Reference Books
 
 - **Included Book: 2021 International Plumbing Code**
@@ -109,56 +62,6 @@ Because adopted codes and amendment sets can affect what is tested, Georgia cand
  A structured study companion designed to support journeyman candidates by reinforcing code comprehension, common topic areas, and test-day habits. Use it to strengthen your ability to interpret code language and apply requirements to scenario-based questions.
 - **Included Book: Quick Reference Tabs for the 2021 International Plumbing Code**
  Permanent quick reference tabs designed to help you navigate quickly through the Code book during your exam. They’re also ideal for daily practice because they help build consistent navigation speed while you study.
-
-## Test Information and Study Materials
-
-Most journeyman plumber candidates improve fastest when they stop studying “random pages” and start training like they’ll test. That means combining comprehension with navigation. Here’s how to use this package effectively in a real study plan:
-
-- **Start with structure:** Spend time learning the IPC layout—how chapters are organized, how sections are numbered, where tables are located, and how to use the index efficiently.
-- **Build your topic map:** Create a simple “where to look” map for yourself. For example, if a question mentions vents, you already know which IPC chapter area you’ll start in; if it’s a terminology question, you go straight to definitions and the index.
-- **Practice code reading:** Train yourself to read code language carefully. Pay attention to words like “shall,” “shall not,” “permitted,” and “prohibited.” Small words change answers.
-- **Train exceptions and notes:** Many candidates miss points not because they can’t find the rule, but because they stop reading before the exception, footnote, or note that changes the correct answer.
-- **Get comfortable with tables:** Table-based questions can be high-value on code exams because they test accuracy. Practice locating the right table and reading it correctly without rushing.
-
-Use the **Journeyman Plumber Exam Study Guide** to reinforce concepts and build exam readiness. A good method is to do study-guide practice first (to learn how questions are framed), then immediately confirm every answer in the IPC. That “answer + verify” habit is what builds confidence for an open-book exam.
-
-The **Quick Reference Tabs** become most valuable when you use them consistently from day one. They help reduce wasted motion and keep your study sessions focused on solving problems rather than searching for pages.
-
-Simple practice routine that works well for open-book code exams:
-
-## Test Information and Study Materials (continued)
-
-- **Daily (10–20 minutes):** Do navigation drills. Pick 10 terms or topics and locate the code section using the index, then confirm the rule by reading the section. Record the section numbers.
-- **3 times per week:** Complete timed sets using your study guide. After each set, verify answers in the IPC and note which chapters cost you the most time.
-- **Weekly review:** Revisit your “slow chapters” and run dedicated drills until your lookups improve and your confidence increases.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam supports journeyman plumber candidates with an organized, practice-driven preparation approach that builds real exam readiness. Instead of relying on scattered resources, you prepare with a consistent set of tools: the code you’ll reference, navigation aids that support open-book speed, and a study guide that reinforces the way questions are framed.
-
-- **Organized study guidance:** A structured way to focus on high-value code areas and avoid getting lost in low-impact reading.
-- **Trade-focused review:** Reinforces practical plumbing understanding so you interpret questions faster and recognize the code topic immediately.
-- **Practice-oriented preparation:** Helps build test habits like careful reading, time management, and verifying requirements in the code.
-- **Reference navigation support:** Permanent tabs support faster lookups, smoother chapter transitions, and more consistent performance in an open-book setting.
-- **Confidence-building structure:** When your process is repeatable—identify the topic, locate the rule, confirm details—you reduce second-guessing and improve accuracy.
-
-This Ultimate package is designed to help you walk into exam day with a reliable system and the confidence that comes from repetition and organized study.
-
-### Is the Journeyman Plumber exam open book?
-
-You indicated the exam is open book. Open-book exams reward candidates who can locate answers quickly and confirm details accurately in the code.
-
-### What’s included in the Journeyman Plumber Ultimate Exam Prep Package [2021 IPC]?
-
-This package includes the 2021 International Plumbing Code, Quick Reference Tabs for the 2021 IPC, and the Journeyman Plumber Exam Study Guide (softbound book). The Ultimate package also includes 1 year of course access and Application Service.
-
-### How do the Quick Reference Tabs help on exam day?
-
-Our permanent quick reference tabs will help you navigate quickly through the Code book during your exam. They reduce wasted time flipping pages and make it easier to move to the correct chapter area under pressure.
-
-### Do tabs replace using the IPC index?
-
-No. Tabs help you jump to the right “neighborhood” of the code, while the index is often the fastest way to find a specific term or topic. The best strategy uses both.
 
 ## What’s the best way to study with an open-book code?
 
@@ -179,13 +82,6 @@ This package is built for IPC 2021-based journeyman preparation. Georgia candida
 ### What makes the Ultimate package different from a basic book set?
 
 The Ultimate package pairs the code book with permanent tabs and a structured study guide, then adds 1 year of course access and Application Service—so you’re supported with both materials and a more complete preparation experience.
-
-## How does the Plumbing Code Books and References exam work?
-
-The Plumbing Code Books and References license comes from the board for the license you are testing for. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- These code books and references show up on many plumbing exam reference lists.
-- Check the candidate bulletin for your exam to see which editions it allows.
 
 ## Other Plumbing Code Books and References options
 

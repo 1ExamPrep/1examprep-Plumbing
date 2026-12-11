@@ -53,44 +53,6 @@ Commercial plumbing inspector questions often shift across categories. Some scen
 - **Multi-Reference Navigation Focus:** A study foundation designed to help you practice “right book first” habits across plumbing, fuel gas, and accessibility topics.
 - **Business and Trade Course Included:** Included alongside your technical preparation.
 
-## Exam Details
-
-The exam book package is intended to support preparation for the **Florida ICC Commercial Plumbing Inspector (ICC 2P)** exam. Exam outlines, allowed reference editions, administrative policies, and testing procedures can change over time. Follow the most current candidate information provided at the time you apply and register.
-
-This product page focuses on what you can control as a candidate: building strong navigation skill in the IPC, IFGC, and A117.1 references, practicing scenario-style thinking, and learning to confirm the key condition that changes the outcome. Commercial inspector exams commonly reward candidates who can read carefully, identify the topic, locate the controlling requirement efficiently, and apply it consistently.
-
-## Open Book Test
-
-Unless “Closed Book” is specifically stated for a product, this page is written for an **open book** testing format.
-
-Open-book testing still rewards strong understanding. The advantage comes from being able to confirm details—but only if you can navigate efficiently. Candidates typically lose time in open-book conditions for two reasons: they open the wrong reference first, or they over-search after they find the correct area.
-
-A practical open-book workflow for IPC/IFGC/A117.1-based exam prep looks like this:
-
-- **Identify the topic first:** is the scenario plumbing (IPC), fuel gas (IFGC), or accessibility/usability (A117.1)?
-- **Choose the best reference first:** commit to the correct book before you begin searching.
-- **Confirm the condition that changes the outcome:** definitions, scope language, and scenario conditions often determine the correct answer.
-- **Answer and move forward:** confirm what matters, then keep momentum.
-
-Open-book success is controlled verification—fast, accurate confirmation without getting stuck.
-
-## Licensing Steps
-
-Credentialing pathways can vary based on your background and the credential you are pursuing, but many candidates preparing for a commercial plumbing inspector exam follow a similar sequence:
-
-1. **Confirm the exact exam designation.** Make sure you are preparing for the Florida ICC Commercial Plumbing Inspector (ICC 2P) exam and scope.
-2. **Gather your references and study with consistent editions.** Consistency improves navigation speed and reduces confusion.
-3. **Build a structured study rhythm.** Rotate between IPC, IFGC, and A117.1-focused sessions so you stay balanced across topics.
-4. **Practice open-book navigation intentionally.** Train yourself to locate controlling sections quickly and confirm conditions efficiently.
-5. **Take the exam.** Approach questions like inspection decisions: identify scope, locate the controlling requirement, confirm conditions, answer.
-6. **Complete any remaining steps after passing.** Finish administrative requirements tied to your credential process.
-
-## State Requirements
-
-Florida commercial plumbing inspection work is tied to adopted codes and can involve different administrative requirements depending on the credential, jurisdiction, and role. Requirements and steps can vary based on the credential you are pursuing and your background.
-
-This book package supports your preparation by providing the references you listed so you can build consistent navigation habits and inspection-focused decision-making. It does not guarantee exam outcomes or credential approval.
-
 ## Reference Books
 
 The package includes the references you provided. Together, they support commercial plumbing inspector readiness by strengthening code navigation, scenario interpretation, and code-based decision-making across plumbing, fuel gas, and accessibility topics.
@@ -101,68 +63,6 @@ The primary reference for commercial plumbing inspection topics. Use it to build
 A fuel gas code reference supporting safety-minded installation reasoning and code-driven decision-making. Use it to build hazard-awareness habits and stronger condition-thinking for fuel gas scenarios that can appear in commercial plumbing inspector questions.
 - **ICC A117.1-2017 Standard for Accessible and Usable Buildings and Facilities**
 An accessibility and usability standard supporting accessibility-related requirements that can intersect with commercial building and plumbing inspection scope. Use it to strengthen your ability to confirm applicable usability requirements efficiently and apply conditions correctly.
-
-## Test Information and Study Materials
-
-The most effective way to study for a commercial plumbing inspector exam is to practice like an inspector: read the scenario carefully, identify which reference controls the question, locate the controlling language, confirm conditions, then make a clear decision. This package supports that approach by keeping your preparation tied to the references you listed and by encouraging a repeatable method you can rely on under exam pressure.
-
-**1) Train “right book first” habits.** The biggest time loss in open-book exams is starting in the wrong reference. Build a simple rule you repeat every practice question:
-
-- **IPC first** for plumbing systems, installation expectations, and plumbing code requirements.
-- **IFGC first** for fuel gas installation, fuel gas safety logic, and fuel-gas-specific scenario conditions.
-- **A117.1 first** for accessibility/usability requirements when the scenario is clearly about access, usability, or compliance tied to accessible design standards.
-
-**2) Practice the “scope → requirement → condition” loop.** Many questions are written to test applicability. Train this loop until it becomes automatic:
-
-- **Scope:** which reference controls this scenario?
-- **Requirement:** what is the controlling section or rule?
-- **Condition:** what detail in the question changes how the rule applies?
-
-**3) Build a weekly topic rhythm.** Rotate topics so your navigation becomes faster and more reliable. A practical rhythm often includes:
-
-- **IPC sessions:** learn organization, practice locating topics quickly, and confirm applicability conditions.
-- **IFGC sessions:** build fuel-gas safety logic and train careful condition checks in installation scenarios.
-- **A117.1 sessions:** practice identifying usability requirements and confirming applicable conditions efficiently.
-- **Mixed scenario sessions:** mix questions and train yourself to pick the correct reference first.
-
-**4) Build controlled verification habits.** Open-book testing can tempt candidates into endless searching. Train yourself to confirm what the question needs—then stop. If you find the controlling requirement and the scenario condition matches, make the decision and move forward.
-
-**5) Use active recall so information sticks.** After each study session:
-
-- Write a short summary from memory.
-- Explain the concept out loud as if documenting an inspection decision.
-- Do a quick “find it again” drill to reinforce navigation pathways.
-
-## Test Information and Study Materials (continued)
-
-**6) Use spaced review for long-term retention.** Short, repeated sessions often outperform occasional long study days because your navigation and recall stay usable under exam pressure.
-
-**Business and trade course included** to support professional readiness alongside technical preparation. Use it to reinforce process thinking, communication discipline, and consistent decision-making—skills that support both inspection work and a steady exam approach.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam supports your Florida ICC Commercial Plumbing Inspector (ICC 2P) goal by helping you prepare with structure and purpose. Many candidates have real-world experience, but exam preparation requires a specific skill set: organizing knowledge, building confidence under test conditions, and practicing a repeatable method for reference navigation.
-
-With Pass Your Plumbing Exam, you’re supported through organized study guidance, trade-focused review structure, and practice-oriented preparation habits. The goal is to help you build a process you can rely on:
-
-- Recognize scope quickly and choose the correct reference first (IPC vs IFGC vs A117.1)
-- Confirm controlling requirements and scenario conditions efficiently
-- Strengthen safety-minded reasoning for fuel gas scenarios
-- Build confidence through consistent, inspection-style practice
-
-This is the type of preparation that supports real inspection work too—steady code application, clear reasoning, and consistent decision-making—without promising any specific exam outcome.
-
-### What is included in the Florida ICC Commercial Plumbing Inspector (ICC 2P) Exam Book Package?
-
-This package includes the references listed on this page: International Plumbing Code (IPC), 2021; International Fuel Gas Code (IFGC), 2021; and ICC A117.1-2017. Business and trade course included.
-
-### Is this written for an open-book exam?
-
-Yes. Unless “Closed Book” is specifically stated for a product, this page is written using the **Open Book Test** format.
-
-### How do I avoid wasting time during open-book questions?
-
-Use a “topic first, right book first” habit. Decide IPC vs IFGC vs A117.1 before you start searching, confirm the key condition that changes the outcome, then move on without over-searching.
 
 ## How should I study with three references?
 
@@ -179,14 +79,6 @@ Yes. Business and trade course included.
 ### Do these materials guarantee I’ll pass the exam?
 
 No. Study materials and course support can help you prepare more effectively, but they do not guarantee an exam outcome. Results depend on your preparation consistency, understanding, and test-day performance.
-
-## How does the Commercial Plumbing Inspector (ICC P2) exam work?
-
-The Commercial Plumbing Inspector (ICC P2) license comes from the Florida Construction Industry Licensing Board (CILB). Pearson VUE gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Florida Construction Industry Licensing Board certifies plumbing contractors statewide; Pearson VUE gives the state trade exam.
-- Florida journeyman and master plumber cards are issued by counties, which use Prov or GITS exams.
-- Florida also certifies plumbing inspectors and plans examiners using ICC exams (1P, 2P and 3P).
 
 ## Other Commercial Plumbing Inspector (ICC P2) options
 

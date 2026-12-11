@@ -101,13 +101,6 @@ With the right preparation, passing your exam isn’t a guessing game—it’s a
 
 👉 **Start studying today and take the next step toward earning your Nevada Journeyman Plumber License.**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the Nevada State Contractors Board (NSCB). PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Nevada State Contractors Board licenses C-1 plumbing and heating contractors; every applicant also takes the business and law exam.
-- Nevada journeyman plumber cards are local; Reno and Clark County set their own exams.
-
 ## Other Journeyman Plumber options
 
 [**Study Guide and Online Course** 2026 Nevada Journeyman Plumber Exam Prep Study Guide & Onlin… $119.99](https://passyourplumbingexam.com/nevada-journeyman-plumber/study-guide-course/) · [**Complete Books, Tabs and Course** 2026 Nevada Journeyman Plumber Exam Complete Books, Tabs & C… $354.99](https://passyourplumbingexam.com/nevada-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/nevada-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

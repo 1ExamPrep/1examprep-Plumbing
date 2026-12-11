@@ -47,13 +47,6 @@ br>
 
 - Virginia Board for Contractors, Individual License and Certification Regulations
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the Virginia Board for Contractors (DPOR). PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Virginia licenses journeyman, master and residential plumbing tradesmen through DPOR; PSI gives the exams.
-- Virginia also certifies plumbing inspectors and plans examiners using ICC P1, P2 and P3 exams.
-
 ## Other Journeyman Plumber options
 
 [**Pre-Printed Tabs** Virginia Journeyman Plumber Exam; Pre-Printed Tabs $29.99](https://passyourplumbingexam.com/virginia-journeyman-plumber/tabs/) · [**Exam Prep Study Guide** 2026 Virginia Journeyman Plumber Exam Prep Study Guide (Base… $59.99](https://passyourplumbingexam.com/virginia-journeyman-plumber/study-guide/) · [**Online Exam Prep Course** Virginia Journeyman Plumber - Online Exam Prep Course $295](https://passyourplumbingexam.com/virginia-journeyman-plumber/online-course/) · [**Study Guide and Online Course** 2026 Virginia Journeyman Plumber Exam Prep Study Guide & Onl… $119.99](https://passyourplumbingexam.com/virginia-journeyman-plumber/study-guide-course/) · [**Live Virtual Training** Virginia Journeyman Plumber Exam Prep - Live Virtual + Self … $495](https://passyourplumbingexam.com/virginia-journeyman-plumber/live-training/) · [**Highlighted and Tabbed Books** Virginia Journeyman Plumber Book Package - Highlighted and T… $225](https://passyourplumbingexam.com/virginia-journeyman-plumber/highlighted-tabbed/) · [**Exam Prep Package (2021 IPC)** Virginia Journeyman Plumber Exam Prep Package [2021 IPC] $175](https://passyourplumbingexam.com/virginia-journeyman-plumber/exam-prep-2021/) · [**Complete Books, Tabs and Course** 2026 Virginia Journeyman Plumber Exam Complete Books, Tabs &… $354.99](https://passyourplumbingexam.com/virginia-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/virginia-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

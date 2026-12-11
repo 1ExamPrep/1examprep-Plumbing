@@ -74,18 +74,6 @@ The ICC G25 Journeyman Plumber examination covers seven major plumbing knowledge
 
 General plumbing regulations, fixtures, water distribution, and sanitary drainage collectively represent a substantial portion of the ICC G25 examination. Candidates should develop a balanced understanding of plumbing systems while dedicating additional preparation time to unfamiliar subjects.
 
-## Open Book Test
-
-The ICC G25 Journeyman Plumber examination is an **open-book examination**. Candidates may consult authorized reference materials according to the applicable examination rules.
-
-Although approved plumbing code books are permitted during open-book examinations, effective preparation requires more than bringing reference materials into the testing room. Candidates should understand plumbing terminology, recognize relevant code provisions, and develop efficient reference navigation skills.
-
-The included 150 Journeyman Plumber IPC flash cards encourage active recall, while the cram sheet provides another resource for concentrated plumbing knowledge review before your scheduled examination.
-
-Developing familiarity with plumbing concepts can help you recognize which sections of the International Plumbing Code are relevant to individual technical questions. This is particularly useful when working under examination time limits.
-
-The flash cards and cram sheet are supplemental preparation materials intended for studying before your examination. Examination-room reference permissions are established by the applicable testing authority.
-
 ## Journeyman Plumber Licensing Steps
 
 Becoming a licensed Journeyman Plumber involves meeting the professional qualifications and licensing requirements established by the applicable state or local jurisdiction.
@@ -212,42 +200,6 @@ The Journeyman Plumber Based on the IPC Exam Study Flash Cards + Cram Sheet Comb
 
 Whether you are beginning your Journeyman Plumber examination preparation or approaching your scheduled test date, these study materials offer a practical addition to your existing plumbing education resources.
 
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-At Pass Your Plumbing Exam, we understand that preparing for a Journeyman Plumber licensing examination requires commitment, technical knowledge, and effective study resources. Our plumbing exam preparation materials are designed to support individuals pursuing professional licensing and career advancement opportunities.
-
-Our approach encourages organized study guidance, trade-focused review, practice-oriented preparation, plumbing code navigation, and consistent reinforcement of important technical concepts.
-
-The Journeyman Plumber Based on the IPC Exam Study Flash Cards + Cram Sheet Combo supports this approach by providing two complementary resources for plumbing examination preparation.
-
-Use your 150 Journeyman Plumber flash cards to challenge your knowledge and identify technical subjects requiring additional attention. Incorporate your cram sheet into focused review sessions and supplement your preparation with applicable plumbing code materials and practice questions.
-
-Explore additional plumbing exam preparation courses, reference books, and study resources at [Pass Your Plumbing Exam to develop a comprehensive study plan that supports your professional licensing goals.
-
-### What is included in the Journeyman Plumber Based on the IPC Exam Study Flash Cards + Cram Sheet Combo?
-
-This study package includes 150 Journeyman Plumber IPC exam study flash cards and one cram sheet designed to supplement your plumbing licensing examination preparation.
-
-### How many Journeyman Plumber IPC flash cards are included?
-
-The combo includes 150 plumbing exam study flash cards for active recall, technical knowledge review, and focused examination preparation.
-
-### What does IPC stand for?
-
-IPC stands for International Plumbing Code, a model plumbing code published by the International Code Council that establishes technical requirements for plumbing systems and installations.
-
-### Is the ICC Journeyman Plumber exam open book?
-
-Yes. The ICC G25 Journeyman Plumber examination is open book and permits authorized reference materials.
-
-### How many questions are on the ICC G25 Journeyman Plumber exam?
-
-The ICC G25 Journeyman Plumber examination contains 70 multiple-choice questions with an allotted examination time of four hours.
-
-### Is this study combo based on the IPC or UPC?
-
-This study combo is based on the International Plumbing Code (IPC). Candidates preparing for Uniform Plumbing Code examinations should select UPC-based study materials.
-
 ## Does this package include the International Plumbing Code book?
 
 No. This package includes 150 Journeyman Plumber exam study flash cards and one cram sheet. The International Plumbing Code book is a separate study resource.
@@ -269,13 +221,6 @@ Regular review is recommended. Short, consistent study sessions can help reinfor
 The combo combines 150 Journeyman Plumber exam study flash cards and a cram sheet, providing complementary resources for active recall, concentrated technical review, information retention, and organized IPC-based plumbing examination preparation.
 
 **Invest in your plumbing career with the Journeyman Plumber Based on the IPC Exam Study Flash Cards + Cram Sheet Combo from 1 Exam Prep. Get 150 plumbing exam study flash cards and a cram sheet to reinforce your technical knowledge, strengthen your study routine, and prepare with greater confidence for your IPC-based Journeyman Plumber licensing examination.**
-
-## How does the Plumbing Code Books and References exam work?
-
-The Plumbing Code Books and References license comes from the board for the license you are testing for. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- These code books and references show up on many plumbing exam reference lists.
-- Check the candidate bulletin for your exam to see which editions it allows.
 
 ## Other Plumbing Code Books and References options
 

@@ -65,56 +65,6 @@ A highlighted and tabbed copy of the 2021 International Plumbing Code for studyi
 - **International Fuel Gas Code, 2021**
 A highlighted and tabbed copy of the 2021 International Fuel Gas Code for studying fuel gas provisions that may support plumbing plan review, including fuel gas piping, appliance connections, combustion air, venting, and related plan-review considerations.
 
-## Exam Details
-
-The ICC P3 Plumbing Plans Examiner exam is a national certification exam offered by the International Code Council. The certification is associated with plumbing plan review and is used to evaluate a candidate’s ability to review plumbing construction documents for compliance with applicable plumbing code provisions.
-
-The ICC P3 exam is listed as a 60-question multiple-choice exam with a 2 1/2-hour time limit. Candidates should expect questions that require code lookup, code interpretation, plan-review judgment, and calculation-based application. The exam is built around the way plumbing plans examiners review submitted documents before permit approval or correction comments are issued.
-
-Major study areas for the P3 Plumbing Plans Examiner exam include general regulations and administration, plumbing fixtures and fixture counts, water heaters, water supply and distribution, sanitary drainage, vents, traps, interceptors, special waste, indirect waste, storm drainage, and plan-review procedures. Candidates should be prepared for questions that involve both direct code provisions and table-based calculations.
-
-Plumbing plans examiner questions may ask a candidate to evaluate whether a plan includes the required information, determine the number of fixtures required for a building, size water distribution piping, calculate drainage fixture units, evaluate sanitary drainage design, review venting methods, determine storm drainage requirements, or apply provisions related to interceptors and special waste systems. Some questions may require more than one step, especially when calculations or plan-review conditions are involved.
-
-The 2021 International Plumbing Code is a central reference for the exam. Candidates should study the layout of the book carefully, including the table of contents, definitions, fixture requirements, water supply provisions, sanitary drainage chapters, venting chapters, indirect waste provisions, storm drainage requirements, and related tables. The 2021 International Fuel Gas Code and ICC A117.1-2017 can also support study for fuel gas and accessibility-related topics included in this package.
-
-## Exam Details (continued)
-
-A strong P3 candidate should be comfortable working with code tables. Plans examiner questions often involve fixture count tables, water supply fixture unit information, pipe sizing tables, drainage fixture unit tables, vent sizing provisions, and storm drainage data. The ability to locate and apply the correct table is one of the most important skills to build before exam day.
-
-## Open Book Test
-
-The ICC P3 Plumbing Plans Examiner exam is an open book test. That makes the reference books a major part of your exam preparation. Open book testing does not remove the need to study. It increases the importance of knowing exactly where to find information and how to use the code books under time pressure.
-
-Candidates should become familiar with the structure of each reference. In the International Plumbing Code, study the chapter layout, definitions, general regulations, fixtures, water heaters, water supply and distribution, sanitary drainage, indirect waste, vents, traps, interceptors, special piping, and storm drainage. In the International Fuel Gas Code, focus on the structure of the fuel gas provisions and how fuel gas requirements are organized. In ICC A117.1-2017, become familiar with accessible fixture requirements, dimensional criteria, clearances, heights, and approach spaces.
-
-Tabs help create a visual roadmap through each book. When you are working on fixture counts, water supply sizing, drainage design, venting, storm drainage, accessibility, or fuel gas topics, tabs can help you reach the correct section more quickly. Highlighting can also make repeated study more focused by drawing attention to provisions that are commonly reviewed during preparation.
-
-For open book preparation, timed practice is essential. Read the full question, identify the subject being tested, choose the correct reference, locate the applicable section, and confirm the answer from the code language. Practicing this process helps build speed and accuracy. It also helps reduce the stress of flipping through several references during the exam.
-
-Because the P3 exam includes plan-review and calculation topics, candidates should practice more than basic lookups. Work through fixture count scenarios, water supply sizing examples, drainage fixture unit calculations, vent sizing problems, storm drainage requirements, and accessibility layout questions. The goal is to build practical familiarity with how the code applies to submitted plumbing plans.
-
-## Licensing Steps
-
-Virginia code official certification is administered through the Virginia Department of Housing and Community Development and the Virginia Building Code Academy process. Candidates pursuing Plumbing Plans Examiner certification should follow the state certification path for the applicable code enforcement role.
-
-The general Virginia certification process includes establishing a profile through the VBCA online registration system, completing required Virginia Building Code Academy training, achieving a passing score on the required exam through a recognized exam provider, and submitting the required certification application through the state process. Candidates pursuing the ICC route for plumbing plan review use the ICC P3 Plumbing Plans Examiner exam as the exam component for this certification path.
-
-Virginia recognizes the ICC P3 Plumbing Plans Examiner certification for plumbing plans examiner work within its code official certification framework. Candidates should treat the exam as one part of the full certification process. Training, application submission, certification timelines, and continuing education responsibilities are also part of maintaining a Virginia code official credential.
-
-Plumbing plans examiner certification is especially important for individuals responsible for reviewing construction documents before permit issuance. The plans examiner must be able to identify code compliance issues before installation begins, communicate corrections clearly, and apply the applicable plumbing code consistently. The ICC P3 exam preparation process helps candidates build the code-navigation and plan-review skills needed for this type of work.
-
-This highlighted and tabbed book package supports the exam-preparation portion of the process. It provides organized copies of the listed references so candidates can study plan-review topics, calculations, tables, accessibility provisions, and fuel gas-related requirements in a structured way.
-
-## State Requirements
-
-Virginia Plumbing Plans Examiner certification is tied to the state’s code official certification structure. The Virginia Building Code Academy provides required training for code enforcement disciplines, including inspection and plan review. Candidates should complete the required VBCA training for their certification category, pass the accepted exam, and submit the completed certification application as required by the state.
-
-Plumbing plans examiners in Virginia review construction documents to determine whether submitted plumbing designs comply with the applicable plumbing code and related requirements. This work can include reviewing minimum plumbing fixture counts, water distribution design, sanitary drainage design, venting systems, storm drainage, special waste, indirect waste, interceptors, accessible fixture layouts, and fuel gas information when included with the project documents.
-
-Unlike a field inspector, a plans examiner often evaluates the design before construction begins. That makes document review skills important. Candidates should understand how to read plan notes, schedules, riser diagrams, details, fixture calculations, and plumbing system layouts. The exam preparation process should connect code requirements to the way those requirements appear on drawings and specifications.
-
-Virginia candidates using the ICC P3 route should prepare for the exam while also keeping the state certification process organized. Exam preparation helps build the technical side of readiness, while VBCA and DHCD requirements govern the certification process. This package is intended to help candidates study the code references used for plumbing plan review and approach the ICC P3 exam with a clearer plan.
-
 ## Reference Books
 
 - **ICC A117.1-2017 Standard for Accessible and Usable Buildings and Facilities**
@@ -123,38 +73,6 @@ The accessibility standard used to study accessible plumbing fixture requirement
 The primary plumbing code reference for studying plan review requirements related to plumbing fixtures, water heaters, water supply and distribution, sanitary drainage, vents, traps, interceptors, indirect waste, special piping, and storm drainage.
 - **International Fuel Gas Code, 2021**
 The fuel gas reference used to study fuel gas piping, appliance connections, combustion air, venting, and related provisions that may support plumbing plan review preparation.
-
-## Test Information and Study Materials
-
-The best preparation for the ICC P3 Plumbing Plans Examiner exam begins with direct use of the code books. Candidates should study from the 2021 International Plumbing Code, the 2021 International Fuel Gas Code, and ICC A117.1-2017 throughout preparation so the references become familiar working tools.
-
-Start with the International Plumbing Code. Review the table of contents, definitions, general regulations, fixture requirements, water heater provisions, water supply and distribution, sanitary drainage, indirect waste, vents, traps, interceptors, special piping, and storm drainage. Pay close attention to tables, since many plan-review questions require calculations or sizing decisions.
-
-Fixture count preparation should include practice with occupancy-based fixture requirements, fixture schedules, and minimum fixture calculations. Water supply preparation should include water supply fixture units, demand, pipe sizing, pressure considerations, backflow protection, and related distribution provisions. Sanitary drainage preparation should include drainage fixture units, pipe sizing, slope, cleanouts, building drains, branches, stacks, and backwater protection.
-
-Venting is another important study area. Candidates should review vent sizing, vent terminals, wet venting, circuit venting, island fixture venting, air admittance valves, and trap-to-vent relationships. Plan-review questions may require a candidate to identify whether a proposed venting method is acceptable or whether additional information is needed on the submitted documents.
-
-Storm drainage study should include roof drainage, secondary drainage, sizing, rainfall rates, leaders, conductors, and overflow requirements. Plans examiner candidates should be comfortable reviewing both the code provisions and the design information that would appear on plans.
-
-Accessibility preparation should include fixture clearances, mounting heights, turning space, approach requirements, drinking fountains, toilet compartments, lavatories, sinks, and related accessibility provisions. ICC A117.1-2017 can be especially useful when a plumbing plan review question involves the layout or usability of accessible plumbing fixtures.
-
-Use the highlighted and tabbed books actively during study. Practice locating sections by topic, using the index, checking definitions, and reading surrounding code language before choosing an answer. A highlighted and tabbed reference works best when it becomes part of daily study practice, not just something used on exam day.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps candidates prepare for the Virginia Plumbing Plans Examiner (ICC - P3) exam with organized study support, trade-focused review, and practical reference navigation tools. For an open book code exam, one of the most valuable skills a candidate can build is confidence using the required references. This highlighted and tabbed book package is built to support that goal.
-
-The 2021 International Plumbing Code, 2021 International Fuel Gas Code, and ICC A117.1-2017 can feel overwhelming when candidates first begin studying. Tabs and highlighting help create structure, making it easier to return to important areas during review. This can be especially helpful for candidates balancing exam preparation with full-time work, plan review responsibilities, inspection duties, or Virginia certification training.
-
-Pass Your Plumbing Exam’s approach focuses on realistic preparation. Candidates are encouraged to learn the layout of each reference, review plumbing plan-review topics, practice calculations, work through table-based questions, and build confidence through repetition. The goal is to help you become more comfortable with the books and the type of code application expected on the ICC P3 exam.
-
-For plumbing plans examiner candidates, preparation should include both technical understanding and document-review thinking. You need to understand plumbing systems, but you also need to know how code requirements appear on plans, schedules, diagrams, and calculations. Pass Your Plumbing Exam supports that process by providing study materials that help you work through the references in a more organized way.
-
-This package does not guarantee an exam result, licensing approval, or certification outcome. It is a preparation tool designed to help you study more effectively, use the required references with greater confidence, and approach the ICC P3 Plumbing Plans Examiner exam with a clearer plan.
-
-### What books are included in this Virginia Plumbing Plans Examiner package?
-
-This package includes ICC A117.1-2017 Standard for Accessible and Usable Buildings and Facilities, the 2021 International Plumbing Code, and the 2021 International Fuel Gas Code in highlighted and tabbed format.
 
 ## Is the ICC P3 Plumbing Plans Examiner exam open book?
 
@@ -193,13 +111,6 @@ This package is useful for Virginia Plumbing Plans Examiner candidates, code enf
 Study directly from the listed references, learn the book layouts, practice fixture counts, water supply sizing, drainage fixture unit calculations, venting provisions, storm drainage requirements, accessibility requirements, and timed code lookup exercises.
 
 **Please allow up to 15 business days for tabbed and highlighted book package orders.**
-
-## How does the Plumbing Plans Examiner (ICC P3) exam work?
-
-The Plumbing Plans Examiner (ICC P3) license comes from the Virginia Board for Contractors (DPOR). PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Virginia licenses journeyman, master and residential plumbing tradesmen through DPOR; PSI gives the exams.
-- Virginia also certifies plumbing inspectors and plans examiners using ICC P1, P2 and P3 exams.
 
 ## Other Plumbing Plans Examiner (ICC P3) options
 

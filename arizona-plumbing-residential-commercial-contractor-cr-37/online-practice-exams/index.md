@@ -60,46 +60,6 @@ Plumbing work can include piping, fixtures, appliances, water supply systems, sa
 - **Fire Sprinkler and Hydronic Study Support:** Practice helps candidates review NFPA sprinkler standards, hydronic heating concepts, pipe trades information, boiler topics, and field calculations.
 - **Self-Paced Study Format:** Work through questions on your own schedule and return to subjects that need additional review.
 
-## Exam Details
-
-The Arizona CR-37 Plumbing Residential/Commercial Contractor trade exam follows the plumbing trade exam structure. The exam includes 100 questions, allows 240 minutes, and requires a minimum passing score of 70%. The exam measures knowledge related to drain-waste-vent systems, indirect waste, water supply, backflow, roof drains and storm drainage, plumbing fixtures, water heaters, accessibility, general plumbing knowledge, specialty plumbing, fuel gas, septic and sewer, hydronics, fire sprinklers, and excavation.
-
-The exam content outline includes DWV systems with 15 items, indirect waste with 4 items, water supply with 12 items, backflow with 5 items, roof drains and storm drainage with 5 items, plumbing fixtures including water heaters and accessibility with 6 items, general knowledge with 8 items, specialty plumbing including interceptors and traps with 5 items, fuel gas with 11 items, septic and sewer with 11 items, hydronics with 6 items, fire sprinklers with 6 items, and excavation with 6 items.
-
-DWV systems, water supply, fuel gas, and septic and sewer are major areas of the exam outline. Candidates should give these subjects consistent study time and become comfortable using the International Plumbing Code, International Fuel Gas Code, and other references. Hydronics and fire sprinklers are also important because the reference list includes Modern Hydronic Heating and NFPA sprinkler standards.
-
-Because the exam has 100 questions and a 240-minute time limit, candidates should prepare for both accuracy and pacing. Some questions may be answered from field knowledge, while others may require quick reference navigation. Online practice questions can help you build a rhythm for reading the question, identifying the subject, choosing the correct reference when needed, and answering efficiently.
-
-## Open Book Test
-
-The Arizona Plumbing Residential/Commercial Contractor (CR-37) trade exam is an open-book exam. Candidates are responsible for bringing their own approved references to the examination center. The approved exam-room references include Code of Federal Regulations - 29 CFR Part 1926 (OSHA), International Fuel Gas Code, 2018, International Mechanical Code, 2018, International Plumbing Code, 2018, NFPA 13: Installation of Sprinkler Systems, 2019, NFPA 13D - Installation of Sprinkler Systems in One- and Two-Family Dwellings and Manufactured Homes, 2019, NFPA 13R - Sprinkler Systems for Residential Occupancies up to and Including Four Stories in Height, 2019, and On-site Wastewater Treatment Facility Provisions in Unified Water Quality Permit Rule, Arizona Administrative Code Title 18, Chapter 9, 2006.
-
-The study references used for preparation include Mathematics for Plumbers and Pipefitters, 8th edition; IPT’s Pipe Trades Handbook, Robert A. Lee, 2016; Boiler Operator’s Guide, 5th Edition; Arizona 811 - Arizona Blue Stake Brochure; and Modern Hydronic Heating for Residential and Light Commercial Buildings, John Siegenthaler, P.E., 2022. These references support math, pipe trades knowledge, boiler concepts, excavation notification awareness, and hydronic heating preparation, but they are not listed here as exam-room-approved materials.
-
-Open-book testing can help prepared candidates, but it does not replace study. The exam time limit does not allow unlimited searching. Candidates should know where to find plumbing code provisions, fuel gas requirements, mechanical code topics, sprinkler standards, wastewater rules, OSHA safety information, and core plumbing concepts before test day.
-
-Reference materials may be highlighted, underlined, annotated, and indexed before the examination session. References may not be written in during the exam. Additional loose or attached papers are not permitted with approved references. Permanent tabs are allowed. Temporary removable tabs are not allowed. Candidates may use a silent, nonprinting, non-programmable calculator in the examination center.
-
-## Licensing Steps
-
-Arizona contractor licensing is handled through the Arizona Registrar of Contractors. Applicants should begin by selecting the correct license classification for the work they plan to perform. For plumbing work in both residential and commercial settings, the relevant classification is CR-37 Plumbing Residential/Commercial.
-
-After selecting the correct classification, candidates should review the examination requirements tied to that license. The CR-37 trade exam is one part of the licensing process. Contractor applicants may also need to complete the Arizona business management or statutes and rules requirement, application requirements, qualifying party requirements, bonding requirements, experience requirements, and other items required by the Arizona Registrar of Contractors.
-
-A practical licensing plan separates exam preparation from application preparation. Exam preparation focuses on plumbing code, fuel gas code, mechanical code, DWV systems, water supply, fixtures, backflow, storm drainage, septic and sewer, hydronics, fire sprinklers, excavation, pipe trades math, and OSHA safety. Application preparation focuses on state forms, business structure, qualifying party information, bond requirements, fees, and supporting documents.
-
-Using online practice questions during the exam preparation phase gives structure to your study time. Questions help reveal which subjects are already familiar and which ones need more review. This makes it easier to use the 3-month access period productively and keeps preparation focused on the subjects most closely tied to the CR-37 plumbing exam outline.
-
-## State Requirements
-
-The Arizona Registrar of Contractors issues contractor licenses by classification. Commercial classifications apply to commercial work, residential classifications apply to residential work, and dual classifications may apply when a contractor qualifies for both commercial and residential work. The CR-37 classification is the residential/commercial plumbing contractor classification.
-
-The plumbing classification includes installation, alteration, and repair of plumbing within property lines. This may include piping, fixtures, appliances, water supply systems, pressure vessels and tanks excluding municipal systems, venting and sanitary drainage systems, septic tanks, leaching lines, roof leaders, lawn sprinkler systems, water conditioning equipment, and piping and equipment for swimming pools.
-
-The classification may also include piping for gas, compressed air, vacuum, petroleum, fuel oil, non-potable liquids, hot water heating systems, steam systems within classification limits, water cooling systems excluding refrigerant piping and equipment, and testing and balancing of hydronic systems. Plumbing work may also involve sewer, gas, and water lines to the nearest public supply or disposal system when performed within the limits allowed by the classification.
-
-Residential/commercial plumbing contractors should understand where the classification begins and ends. Work outside the license classification may require another properly licensed contractor. Passing the trade exam is not the same as receiving a license. Applicants are responsible for meeting the full Arizona licensing requirements that apply to the classification, qualifying party, business entity, bond, application, and related state requirements.
-
 ## Reference Books
 
 - **Code of Federal Regulations - 29 CFR Part 1926 (OSHA)**
@@ -151,46 +111,6 @@ Approved for use during the exam and used for sprinkler systems serving resident
 - **On-site Wastewater Treatment Facility Provisions in Unified Water Quality Permit Rule, Arizona Administrative Code Title 18, Chapter 9, 2006**
 Approved for use during the exam and used for Arizona on-site wastewater treatment facility provisions, septic-related requirements, and wastewater system topics.
 
-## Test Information and Study Materials
-
-The Arizona CR-37 exam requires preparation across plumbing code, fuel gas, mechanical code, sprinkler standards, wastewater provisions, hydronic systems, excavation, math, and field practices. Candidates should study the full reference list because the exam includes both code-based questions and practical trade knowledge.
-
-Drain-waste-vent preparation should include pipe sizing, vents, traps, cleanouts, horizontal and vertical drainage, fixture connections, slope, drainage fittings, sanitary system layout, and code requirements. DWV is one of the largest exam areas and should be reviewed carefully in the International Plumbing Code.
-
-Water supply and backflow preparation should include potable water distribution, pipe sizing, fixture supply, pressure considerations, protection of the potable water system, backflow prevention devices, cross-connection control, water heaters, valves, and system testing. Candidates should understand both code requirements and practical installation conditions.
-
-Fuel gas preparation should include gas piping, sizing, appliance connections, combustion air, venting, regulators, pressure, shutoff valves, equipment installation, and safety. The International Fuel Gas Code is a key reference for this subject, and candidates should become familiar with its organization before test day.
-
-Fire sprinkler preparation should include the differences between NFPA 13, NFPA 13D, and NFPA 13R applications, sprinkler piping, system components, residential sprinkler concepts, installation conditions, and system protection requirements. Hydronic preparation should include boilers, pumps, piping layouts, heat transfer, controls, expansion tanks, balancing, and system operation.
-
-Septic, sewer, wastewater, and excavation preparation should include sewer connections, on-site wastewater provisions, trenching, backfill, pipe support, safety, Arizona Blue Stake awareness, underground utility protection, and OSHA excavation requirements. Plumbing contractors often perform or coordinate underground work, making excavation safety and utility awareness important.
-
-Online practice questions help candidates move from passive reading to active recall. When you miss a question, use it as a signal for what to review next. Return to the related code book, safety reference, sprinkler standard, wastewater rule, hydronic reference, or pipe trades study material, then practice again until the material becomes more familiar.
-
-## Test Information and Study Materials (continued)
-
-For open-book preparation, organize approved references before test day. Highlight important sections, use approved permanent tabs, and practice locating information while answering questions. The goal is not to search every answer from scratch. The goal is to understand the plumbing topics well enough to answer efficiently and use the references when they are most helpful.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps Arizona contractor candidates prepare with organized study guidance, trade-focused review, and practice-oriented exam preparation. For the Arizona Plumbing Residential/Commercial Contractor (CR-37) exam, that means supporting your study routine with questions connected to DWV systems, water supply, backflow, fixtures, fuel gas, mechanical code, sprinkler systems, wastewater provisions, septic and sewer, hydronics, excavation, pipe trades math, and OSHA safety.
-
-Many experienced plumbers understand field work but still need support with the testing format. Contractor exams require careful reading, time management, code navigation, and the ability to connect each question to the correct trade concept or approved reference. Online practice questions help you become more comfortable with that process before exam day.
-
-Pass Your Plumbing Exam helps candidates study with structure instead of guessing what to review next. Practice questions can reveal weak areas, guide reference review, and reinforce the subjects most closely connected to the exam outline. This helps you use your 3-month access period effectively and keeps preparation focused.
-
-For open-book exams, Pass Your Plumbing Exam also supports better reference navigation. Approved books are valuable, but they are most helpful when you know how to use them quickly. Practice-based study can help you learn when to use the International Plumbing Code, when to check the International Fuel Gas Code, when to review NFPA sprinkler standards, when to use OSHA, and when to study hydronic or pipe trades topics during preparation.
-
-This product is designed to support confidence through preparation. It does not guarantee a passing score, license approval, or any state outcome. It gives you a practical way to study, review, and strengthen your understanding before taking the Arizona CR-37 Plumbing Residential/Commercial Contractor exam.
-
-### Who is this product for?
-
-This product is for candidates preparing for the Arizona Plumbing Residential/Commercial Contractor (CR-37) trade exam who want online practice questions and 3 months of access for self-paced study.
-
-### How long do I get access?
-
-This product includes 3 months of access. During that period, you can work through online practice questions, review missed topics, and continue studying at your own pace.
-
 ## Is the Arizona CR-37 exam open book?
 
 Yes. The Arizona CR-37 Plumbing Residential/Commercial Contractor trade exam is open book and allows approved references into the examination center.
@@ -230,14 +150,6 @@ This product is for online practice questions and includes 3 months of access. P
 ### Can online practice questions help with an open-book plumbing exam?
 
 Yes. Practice questions can help improve topic recognition, code navigation, timing, reference use, and comfort with plumbing contractor exam wording before test day.
-
-## How does the Plumbing Residential / Commercial Contractor (CR-37) exam work?
-
-The Plumbing Residential / Commercial Contractor (CR-37) license comes from the Arizona Registrar of Contractors (ROC). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Arizona Registrar of Contractors licenses plumbing contractors in commercial (C-37), dual (CR-37) and residential (R-37R) classes, plus solar plumbing classes.
-- Arizona has no statewide journeyman plumber license; cities that license journeymen set their own exams.
-- Exam-room book packages hold only the references the testing center lets you bring in.
 
 ## Other Plumbing Residential / Commercial Contractor (CR-37) options
 

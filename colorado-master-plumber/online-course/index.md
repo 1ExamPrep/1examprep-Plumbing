@@ -52,13 +52,6 @@ Use the online course structure to tailor your prep to your individual learning 
 
 **Android and iOS Compatible - Complete the course on your phone, anytime or anywhere.**
 
-## How does the Master Plumber exam work?
-
-The Master Plumber license comes from the Colorado State Plumbing Board (Division of Professions and Occupations). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Colorado State Plumbing Board licenses residential, journeyman and master plumbers statewide.
-- Some cities, such as Commerce City, also license plumbers with ICC exams.
-
 ## Other Master Plumber options
 
 [**Complete Book Package** Colorado Master Plumber Contractor Book Package $395](https://passyourplumbingexam.com/colorado-master-plumber/book-package/) [Compare every Master Plumber package →](https://passyourplumbingexam.com/colorado-master-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

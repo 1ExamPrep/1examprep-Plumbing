@@ -97,31 +97,6 @@ Sanitary drainage, venting, and water supply are particularly important examinat
 
 The Colorado Master Plumber Contractor Book Package helps candidates explore these technical subjects using professional plumbing code references and develop a more structured approach to examination preparation.
 
-## Open Book Test
-
-The Colorado Master Plumber exam is an open-book examination. PSI provides the designated International Plumbing Code and International Residential Code references at the testing center.
-
-**The books included in this package are intended for personal study, examination preparation, and professional reference. Candidates use the reference books supplied by the testing center rather than bringing their personal copies into the examination room.**
-
-Candidates are not permitted to mark or modify the supplied references. Outside reference materials and personal formula sheets are also prohibited.
-
-Although the Colorado Master Plumber examination is open book, developing a strong understanding of plumbing principles remains essential. Candidates must be able to identify relevant code provisions, interpret technical requirements, and apply plumbing knowledge within the allotted examination time.
-
-The Colorado Master Plumber Contractor Book Package allows you to become familiar with both designated publications before examination day. Regular reference navigation practice can help you develop greater confidence when searching for technical information.
-
-Consider incorporating the following techniques into your preparation:
-
-- Review the organization and contents of both reference books.
-- Practice locating specific plumbing code requirements.
-- Develop familiarity with plumbing terminology and technical definitions.
-- Review code exceptions and associated installation conditions.
-- Practice interpreting pipe sizing information and technical charts.
-- Strengthen your understanding of common plumbing formulas.
-- Complete timed code navigation exercises.
-- Practice using unmarked plumbing reference books.
-
-Consistent preparation with the 2024 IPC and IRC can help you become more comfortable interpreting plumbing code provisions and applying technical requirements to different installation scenarios.
-
 ## Colorado Master Plumber Licensing Steps
 
 Obtaining a Colorado Master Plumber license involves developing extensive qualifying plumbing experience, demonstrating technical competency through examination, and completing the applicable state licensing requirements.
@@ -164,40 +139,6 @@ Studying both publications allows candidates to explore general plumbing system 
 
 With the Colorado Master Plumber Contractor Book Package, you can build a professional reference library that supports both examination preparation and continued development within the plumbing industry.
 
-## Test Information and Study Materials
-
-Effective Colorado Master Plumber exam preparation begins with a structured approach to reviewing technical plumbing subjects. Use the included reference books to strengthen your understanding of individual plumbing systems, installation requirements, and technical calculations.
-
-**Sanitary Drainage Systems:** Review drainage fixture units, pipe sizing, drainage slopes, cleanouts, fittings, building drains, and sanitary drainage configurations. Develop familiarity with the requirements governing wastewater removal and drainage system performance.
-
-**Plumbing Venting Systems:** Study vent sizing, vent configurations, trap protection, and the relationship between drainage and venting systems. Review the technical conditions associated with different venting methods.
-
-**Water Supply Systems:** Develop familiarity with potable water distribution, pressure considerations, pipe sizing, backflow protection, cross-connection prevention, and water supply installation requirements.
-
-**Plumbing Fixtures and Equipment:** Review fixture installation requirements, connections, clearances, equipment provisions, and technical requirements associated with plumbing system components.
-
-**General Plumbing Regulations:** Study plumbing materials, general installation provisions, technical definitions, and requirements associated with plumbing system construction.
-
-**Storm Drainage Systems:** Become familiar with roof drainage, stormwater piping, drainage capacity, and technical requirements for storm drainage installations.
-
-**Traps, Interceptors, and Separators:** Review the purpose, operation, and installation requirements associated with these plumbing components. Understand their relationship to drainage systems and plumbing equipment.
-
-**Indirect and Special Waste Piping:** Study requirements associated with indirect waste connections, special waste systems, and protection against contamination.
-
-**Water Heaters:** Review equipment installation provisions, temperature and pressure relief requirements, discharge piping, safety considerations, and water heater connections.
-
-**Isometric Analysis:** Practice interpreting plumbing diagrams, identifying system components, and understanding the relationship between water supply, drainage, and vent piping.
-
-**Plumbing Calculations:** Strengthen your understanding of plumbing mathematics, pipe measurements, slope calculations, fixture units, system sizing, and common plumbing formulas. Candidates should practice using basic plumbing formulas from memory because formula sheets are not supplied during the examination.
-
-**Residential Plumbing Systems:** Use the 2024 International Residential Code to review residential installation provisions and develop familiarity with plumbing requirements associated with residential construction.
-
-## Test Information and Study Materials (continued)
-
-When preparing with the Colorado Master Plumber Contractor Book Package, begin by identifying technical subjects that require additional attention. Establish a regular study schedule, review applicable code provisions, and practice locating information within a predetermined period.
-
-Combining practical plumbing experience with structured technical review can help develop a stronger understanding of examination subjects and professional installation requirements.
-
 ## Benefits of the Colorado Master Plumber Contractor Book Package
 
 Investing in professional plumbing reference books can support your examination preparation and provide valuable resources for continued career development.
@@ -213,36 +154,6 @@ Investing in professional plumbing reference books can support your examination 
 - Supports preparation for advanced plumbing licensing qualifications.
 
 The Colorado Master Plumber Contractor Book Package is a convenient resource for experienced plumbing professionals seeking to strengthen their technical knowledge and prepare for their next career milestone.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-At Pass Your Plumbing Exam, we understand that preparing for an advanced professional licensing examination requires dedication, practical experience, and access to appropriate study materials. Our approach emphasizes organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and confidence-building study techniques.
-
-The Colorado Master Plumber Contractor Book Package provides two updated professional code references that support your technical examination preparation and help you become more comfortable interpreting detailed plumbing requirements.
-
-Pass Your Plumbing Exam encourages plumbing professionals to combine their practical field experience with consistent technical review. Studying plumbing systems individually and practicing code navigation can help candidates identify challenging subjects and establish a more productive preparation routine.
-
-Whether you are advancing your plumbing qualifications or preparing for the technical responsibilities associated with Master Plumber licensure, having the appropriate reference materials provides an important foundation for your professional goals.
-
-Our goal is to help aspiring licensed professionals approach their examinations with greater familiarity, technical knowledge, and confidence.
-
-**Order your Colorado Master Plumber Contractor Book Package from Pass Your Plumbing Exam today and take the next step toward your Colorado plumbing licensing and contracting goals.**
-
-### What books are included in the Colorado Master Plumber Contractor Book Package?
-
-The package includes the 2024 International Plumbing Code (IPC) and the 2024 International Residential Code (IRC). Both publications provide important technical reference information for Colorado Master Plumber examination preparation.
-
-### Is the Colorado Master Plumber exam open book?
-
-Yes. Candidates can consult the designated IPC and IRC reference books supplied by PSI during the examination.
-
-### Can I bring my own plumbing code books into the examination room?
-
-No. PSI supplies the designated reference books at the testing center. The publications included in this package are intended for personal study, examination preparation, and professional reference.
-
-### How many questions are on the Colorado Master Plumber exam?
-
-The examination contains 120 scored questions and may include up to 10 additional unscored questions used for examination development.
 
 ## How long is the Colorado Master Plumber examination?
 
@@ -279,13 +190,6 @@ Yes. Both publications provide valuable professional reference information for p
 ### Why purchase the Colorado Master Plumber Contractor Book Package from Pass Your Plumbing Exam?
 
 This package conveniently combines both updated examination reference books in one purchase. It supports structured technical study, plumbing code navigation, professional development, and examination preparation for individuals pursuing Colorado Master Plumber licensure.
-
-## How does the Master Plumber exam work?
-
-The Master Plumber license comes from the Colorado State Plumbing Board (Division of Professions and Occupations). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Colorado State Plumbing Board licenses residential, journeyman and master plumbers statewide.
-- Some cities, such as Commerce City, also license plumbers with ICC exams.
 
 ## Other Master Plumber options
 

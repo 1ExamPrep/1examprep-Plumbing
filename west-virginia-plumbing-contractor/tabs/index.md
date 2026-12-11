@@ -53,13 +53,6 @@ Our permanent quick reference tabs will help you navigate quickly through the bo
 
 All products and company names are trademarks™ or registered® trademarks and/or copyrights of their respective holders. Use of them does not imply any affiliation with or endorsement by the respective holders.
 
-## How does the Plumbing Contractor exam work?
-
-The Plumbing Contractor license comes from the West Virginia State Fire Marshal. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The West Virginia State Fire Marshal licenses plumbers; plumbing contractors also hold a West Virginia contractor license.
-- West Virginia also certifies plumbing inspectors and plans examiners using ICC P1, P2 and P3 exams.
-
 ## Other Plumbing Contractor options
 
 [**Online Exam Prep Course** West Virginia Plumbing Contractor - Online Exam Prep Course … $295](https://passyourplumbingexam.com/west-virginia-plumbing-contractor/online-course-prov/) · [**Live Virtual Training** West Virginia Plumbing Contractor Exam Prep - Live Virtual +… $495](https://passyourplumbingexam.com/west-virginia-plumbing-contractor/live-training/) · [**Complete Book Package** West Virginia Plumbing Contractor Exam Book Package (Prov) $499](https://passyourplumbingexam.com/west-virginia-plumbing-contractor/book-package/) · [**Highlighted and Tabbed Books** West Virginia Plumbing Contractor Exam Book Package - Highli… $749](https://passyourplumbingexam.com/west-virginia-plumbing-contractor/highlighted-tabbed/) · [**Books and Courses Rental** West Virginia Plumbing Contractor Exam - Books & Courses Ren… $1,099](https://passyourplumbingexam.com/west-virginia-plumbing-contractor/rental-package/) · [**Books and Courses Rental** West Virginia Plumbing Contractor Ultimate Exam Prep Book Re… $1,495](https://passyourplumbingexam.com/west-virginia-plumbing-contractor/rental-package-2/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive West Virginia Plumbing Contract… $1,995](https://passyourplumbingexam.com/west-virginia-plumbing-contractor/the-1-package/) [Compare every Plumbing Contractor package →](https://passyourplumbingexam.com/west-virginia-plumbing-contractor/) [Choose a different license →](https://passyourplumbingexam.com/)

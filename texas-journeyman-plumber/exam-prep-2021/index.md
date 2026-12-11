@@ -85,13 +85,6 @@ Our Texas Journeyman Plumber Exam Prep Package includes:
 
 **For Questions Please Call 1-877-775-9400**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the Texas State Board of Plumbing Examiners (TSBPE). Pearson VUE gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Texas plumbing licenses come from the Texas State Board of Plumbing Examiners; Pearson VUE gives the written exams.
-- Texas licenses tradesman limited, journeyman and master plumbers, plus plumbing inspectors.
-
 ## Other Journeyman Plumber options
 
 [**Exam Prep Study Guide** 2026 Texas Journeyman Plumber Exam Prep Study Guide (Based o… $59.99](https://passyourplumbingexam.com/texas-journeyman-plumber/study-guide/) · [**Study Guide and Online Course** 2026 Texas Journeyman Plumber Exam Prep Study Guide & Online… $119.99](https://passyourplumbingexam.com/texas-journeyman-plumber/study-guide-course/) · [**Complete Book Package** Texas Journeyman Plumber Book Package $545](https://passyourplumbingexam.com/texas-journeyman-plumber/book-package/) · [**Complete Books, Tabs and Course** 2026 Texas Journeyman Plumber Exam Complete Books, Tabs & Co… $354.99](https://passyourplumbingexam.com/texas-journeyman-plumber/complete-books-tabs-course/) · [**Ultimate Exam Prep Package (2021 IPC)** Texas Journeyman Plumber Ultimate Exam Prep Package [2021 IP… $325](https://passyourplumbingexam.com/texas-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/texas-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

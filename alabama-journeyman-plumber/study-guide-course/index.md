@@ -101,12 +101,6 @@ The focused package is designed for students who want a **powerful, efficient st
 Passing the Alabama Journeyman Plumber Exam doesn’t have to be overwhelming. With the right strategy, focused practice, and expert instruction, you can walk into your exam confident and ready.
 👉 Start your exam prep today and take the next step toward becoming a licensed Alabama Journeyman Plumber.
 
-## How does the Journeyman Plumber exam work?
-The Journeyman Plumber license comes from the Alabama Plumbers and Gas Fitters Examining Board. Prov gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-  - The Alabama Plumbers and Gas Fitters Examining Board certifies journeyman and master plumbers statewide.
-  - Prov gives several of the Alabama plumber exams, and Alabama also has a plumbing business and law exam.
-
 ## Other Journeyman Plumber options
 [**Exam Prep Study Guide** 2026 Alabama Journeyman Plumber Exam Prep Study Guide (Based… $59.99](https://passyourplumbingexam.com/alabama-journeyman-plumber/study-guide/) · [**Complete Book Package** Alabama Prov Journeyman Plumber Book Package $745](https://passyourplumbingexam.com/alabama-journeyman-plumber/book-package/) · [**Reference Book** Alabama Journeyman Plumber Contractor Books & Application Ac… $1,145](https://passyourplumbingexam.com/alabama-journeyman-plumber/reference-book/) · [**Exam Prep Package (2021 IPC)** Alabama Journeyman Plumber Exam Prep Package [2021 IPC] $175](https://passyourplumbingexam.com/alabama-journeyman-plumber/exam-prep-2021/) · [**Complete Books, Tabs and Course** 2026 Alabama Journeyman Plumber Exam Complete Books, Tabs & … $354.99](https://passyourplumbingexam.com/alabama-journeyman-plumber/complete-books-tabs-course/) · [**Ultimate Exam Prep Package (2021 IPC)** Alabama Journeyman Plumber Ultimate Exam Prep Package [2021 … $325](https://passyourplumbingexam.com/alabama-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/alabama-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
 

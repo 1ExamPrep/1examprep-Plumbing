@@ -116,13 +116,6 @@ With the right preparation, passing your exam isn’t a guessing game—it’s a
 
 👉 **Start studying today and take the next step toward earning your Utah Journeyman Plumber License.**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the Utah Division of Professional Licensing (DOPL). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Utah DOPL licenses journeyman, residential journeyman and master plumbers, and master plumbers take a law and rule exam.
-- Utah apprentices can test out of training levels 1A to 2B with their own exams.
-
 ## Other Journeyman Plumber options
 
 [**Exam Prep Study Guide** 2026 Utah Journeyman Plumber Exam Prep Study Guide (Based on… $59.99](https://passyourplumbingexam.com/utah-journeyman-plumber/study-guide/) · [**Exam Prep Package (2021 IPC)** Utah Journeyman Plumber Exam Prep Package [2021 IPC] $175](https://passyourplumbingexam.com/utah-journeyman-plumber/exam-prep-2021/) · [**Complete Books, Tabs and Course** 2026 Utah Journeyman Plumber Exam Complete Books, Tabs & Cou… $354.99](https://passyourplumbingexam.com/utah-journeyman-plumber/complete-books-tabs-course/) · [**Ultimate Exam Prep Package (2021 IPC)** Utah Journeyman Plumber Ultimate Exam Prep Package [2021 IPC… $325](https://passyourplumbingexam.com/utah-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/utah-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

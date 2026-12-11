@@ -64,70 +64,6 @@ The approved fuel-gas reference identified for the Washington DC Master Plumber 
 
 The books are intended to work together throughout preparation. Candidates should practice identifying which code applies before beginning a lookup. Developing this habit can reduce unnecessary searching and make open book testing more manageable.
 
-## Exam Details
-
-The official examination is identified as the **304 Washington DC Master Plumber with Gas** exam. It is an open book examination using both the 2012 International Plumbing Code and 2012 International Fuel Gas Code.
-
-- **Exam:** 304 Washington DC Master Plumber with Gas
-- **Number of Questions:** 100 multiple-choice questions
-- **Time Allowed:** 4 hours
-- **Exam Type:** Open book
-- **Approved Plumbing Reference:** 2012 International Plumbing Code
-- **Approved Fuel Gas Reference:** 2012 International Fuel Gas Code
-
-The published examination outline divides the test among the following content areas:
-
-- **Plumbing Fixtures and Terminology:** 7%
-- **Plumbing Fundamentals:** 13%
-- **Traps, Cleanouts, and Interceptors:** 7%
-- **Special Requirements:** 6%
-- **Drainage Requirements:** 8%
-- **Vent Requirements:** 9%
-- **Water Distribution:** 7%
-- **Plan and Analysis:** 23%
-- **Gas:** 20%
-
-**Plan and Analysis** is the largest individual category at 23%, followed by **Gas** at 20%. Plumbing Fundamentals represents another 13%, while the remaining plumbing categories collectively make up a substantial portion of the examination.
-
-This distribution makes balanced preparation important. Candidates should be comfortable with ordinary plumbing code requirements while also giving significant attention to fuel-gas systems and plan-analysis problems.
-
-## Open Book Test
-
-The Washington DC Master Plumber with Gas examination is an **open book test**. Both the **2012 International Plumbing Code** and **2012 International Fuel Gas Code** are identified as approved examination references.
-
-Open book access is most useful when candidates already understand the organization of each code. With 100 questions and four hours available, there is limited time for lengthy searches. Candidates should practice recognizing which reference applies, moving directly to the relevant chapter, and locating the controlling section, table, definition, or exception.
-
-The highlighted and tabbed books support this process. Tabs help identify major subjects at a glance, while highlighting can make important language easier to recognize during study and review.
-
-Practice switching between the two references. If a question concerns sanitary drainage, plumbing fixtures, water distribution, or plumbing vents, begin with the International Plumbing Code. If the question involves gas-piping installation, appliance connections, combustion air, gas vents, or fuel-gas sizing, the International Fuel Gas Code may provide the applicable requirement.
-
-Candidates should also practice reading enough surrounding language to understand the complete rule. Code questions often depend on an exception, table note, limitation, or condition that changes the answer.
-
-## Licensing Steps
-
-Washington DC plumbing and gasfitting licenses are regulated through the **District of Columbia Board of Industrial Trades**. Candidates pursuing a Master Plumber with Gas credential must complete the applicable licensing and examination process.
-
-1. **Review the Master Plumber with Gas classification.** Become familiar with the scope of plumbing and gasfitting work associated with the credential.
-2. **Prepare required application documentation.** Gather the supporting employment, experience, and other documentation required for the applicable licensing pathway.
-3. **Submit the licensing application.** Complete the District's occupational and professional licensing process for the appropriate plumbing and gasfitting classification.
-4. **Complete examination eligibility requirements.** Applicants must satisfy applicable qualification requirements before completing the examination process.
-5. **Schedule the examination.** Washington DC industrial trades examinations are administered through PSI.
-6. **Prepare with both approved references.** Study the 2012 International Plumbing Code and 2012 International Fuel Gas Code while practicing code navigation and plan-analysis problems.
-7. **Take the Master Plumber with Gas examination.** Complete the 100-question open book exam within the 4-hour testing period.
-8. **Complete remaining licensing requirements.** Follow the District's instructions after satisfying the applicable examination and application requirements.
-
-The examination is only one component of the licensing process. Candidates should complete all required licensing documentation and qualification steps associated with the Master Plumber with Gas credential.
-
-## State Requirements
-
-Washington DC regulates plumbing and gasfitting through the **District of Columbia Board of Industrial Trades**. The District maintains licensing classifications covering plumbing, gasfitting, and combined plumbing-with-gas work.
-
-The Master Plumber with Gas examination combines plumbing and fuel-gas content into a single 100-question test. Candidates are therefore expected to demonstrate knowledge across both disciplines rather than preparing solely from the plumbing code.
-
-Applicants seeking the credential must follow the District's occupational and professional licensing process and satisfy the applicable experience, documentation, application, and examination requirements established for the classification.
-
-Because plumbing and gasfitting involve separate but related technical areas, candidates should prepare specifically for the combined Master Plumber with Gas examination. A Master Plumber study plan that does not include fuel-gas code preparation would leave a significant portion of the published examination outline uncovered.
-
 ## Reference Books
 
 - **2012 International Plumbing Code**
@@ -145,72 +81,6 @@ The 2012 International Plumbing Code is identified as an approved reference for 
 The 2012 International Fuel Gas Code is identified as an approved reference for the Washington DC Master Plumber with Gas open book examination.
 
 These are the specific approved references included in this highlighted and tabbed package. Candidates should work with both prepared books throughout their study period so their layout, tabs, highlighted provisions, and major tables become familiar before exam day.
-
-## Test Information and Study Materials
-
-**Plumbing Fixtures and Terminology:** Review plumbing fixture requirements, fixture connections, installation rules, and commonly used code terminology. Definitions are particularly important because code questions may depend on the precise meaning assigned to a term.
-
-**Plumbing Fundamentals:** This area represents 13% of the examination. Review general plumbing principles, materials, installation requirements, protection of piping, code organization, and the foundational rules that apply throughout plumbing systems.
-
-**Traps, Cleanouts, and Interceptors:** Study trap requirements, trap seals, cleanout placement, access, interceptors, separators, and related code provisions. Understand both the purpose of these components and the requirements governing their installation.
-
-**Special Requirements:** Review systems and installations subject to requirements beyond ordinary drainage, venting, fixture, and water-distribution provisions. Recognizing specialized conditions can help direct candidates to the correct code section.
-
-**Drainage Requirements:** Study sanitary drainage, fixture units, pipe sizing, slope, horizontal and vertical drainage piping, fittings, cleanouts, and related installation requirements. Practice using the applicable code tables instead of relying only on memorized pipe sizes.
-
-**Vent Requirements:** Review vent sizing, vent connections, terminals, individual vents, common vents, wet venting, circuit venting, and other permitted arrangements. Candidates should understand why venting is necessary and how different vent methods are applied.
-
-**Water Distribution:** Study water-supply and distribution piping, sizing, pressure considerations, valves, materials, backflow-related requirements, and connections. Water-distribution questions can require both code lookup and calculations.
-
-**Plan and Analysis:** At 23%, this is the largest content area. Candidates should practice interpreting plans, system diagrams, isometric information, fixture arrangements, piping layouts, and code-related calculations. Plan-analysis questions often require several pieces of information to be combined before the correct answer can be selected.
-
-**Gas:** Fuel-gas material represents 20% of the examination. Candidates should give substantial preparation time to the 2012 International Fuel Gas Code. Review gas-piping installations, sizing methods, appliance connections, combustion and ventilation air, chimneys, vents, and applicable installation requirements.
-
-Gas-piping sizing is an especially useful area for table-navigation practice. Candidates should understand how to identify the applicable system conditions, select the correct sizing table, and use the information provided in the problem to determine an appropriate answer.
-
-## Test Information and Study Materials (continued)
-
-Candidates should also understand the distinction between plumbing vent systems and fuel-gas venting. The same word can appear in both trades, but the applicable requirements and code locations differ significantly.
-
-A practical study method is to create separate plumbing and gas review sessions, then combine the subjects during timed practice. This helps candidates develop strong knowledge in each code while also practicing the process of choosing the correct reference quickly.
-
-Timed practice can reveal where navigation needs improvement. Track whether missed questions result from technical misunderstanding, choosing the wrong code, difficulty locating a section, or mistakes using a table. Then return to those areas for additional review.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps Washington DC Master Plumber with Gas candidates organize preparation around the two approved references and the major subject areas included in the examination.
-
-This highlighted and tabbed package gives candidates prepared copies of the **2012 International Plumbing Code** and **2012 International Fuel Gas Code**. Tabs create visual navigation points, while highlighting helps important provisions stand out during repeated study.
-
-Pass Your Plumbing Exam encourages candidates to study by examination topic rather than reading the codes without a clear structure. Start with the published outline, divide the material into plumbing, plan-analysis, and fuel-gas categories, and work through the corresponding code sections systematically.
-
-Reference navigation is an important part of open book preparation. Practice determining which code applies before starting a search, then locate the relevant chapter, section, table, or definition as efficiently as possible.
-
-Practice-oriented preparation can also help candidates improve plan analysis, drainage sizing, venting, water distribution, gas-piping sizing, appliance requirements, and code interpretation. These subjects require candidates to apply information rather than simply recognize terminology.
-
-The highlighted and tabbed books provide an organized foundation for that process, helping candidates become more familiar with two substantial references while building a repeatable approach to exam questions.
-
-**Please allow up to 15 business days for tabbed and highlighted book package orders.**
-
-### Is the Washington DC Master Plumber with Gas exam open book?
-
-Yes. The Washington DC Master Plumber with Gas examination is an **open book exam**.
-
-### What books are included in this package?
-
-The package includes the **2012 International Plumbing Code** and the **2012 International Fuel Gas Code**. Both references are highlighted and tabbed for organized exam preparation.
-
-### How long does a highlighted and tabbed book package order take?
-
-Please allow up to **15 business days** for tabbed and highlighted book package orders.
-
-### How many questions are on the Washington DC Master Plumber with Gas exam?
-
-The examination contains **100 multiple-choice questions**.
-
-### How much time is allowed for the examination?
-
-Candidates have **4 hours** to complete the Washington DC Master Plumber with Gas examination.
 
 ## Which books are approved for the exam?
 
@@ -255,13 +125,6 @@ No. The Master Plumber with Gas examination includes a dedicated gas component a
 ## Who regulates plumbing and gasfitting licenses in Washington DC?
 
 Washington DC plumbing and gasfitting licenses are regulated through the **District of Columbia Board of Industrial Trades**.
-
-## How does the Master Plumber with Gas exam work?
-
-The Master Plumber with Gas license comes from the DC Department of Licensing and Consumer Protection (DLCP). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Washington DC licenses journeyman and master plumbers, with separate licenses that add gas fitting.
-- Book packages come plain or highlighted and tabbed for the DC exams.
 
 ## Other Master Plumber with Gas options
 

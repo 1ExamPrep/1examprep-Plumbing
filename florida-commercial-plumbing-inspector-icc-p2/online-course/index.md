@@ -51,14 +51,6 @@ This online exam prep course is designed to prepare you for the Florida 2P Comme
 - Tab and Highlight Locations (to locate answers quickly on exam day)
 - Practice Questions
 
-## How does the Commercial Plumbing Inspector (ICC P2) exam work?
-
-The Commercial Plumbing Inspector (ICC P2) license comes from the Florida Construction Industry Licensing Board (CILB). Pearson VUE gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Florida Construction Industry Licensing Board certifies plumbing contractors statewide; Pearson VUE gives the state trade exam.
-- Florida journeyman and master plumber cards are issued by counties, which use Prov or GITS exams.
-- Florida also certifies plumbing inspectors and plans examiners using ICC exams (1P, 2P and 3P).
-
 ## Other Commercial Plumbing Inspector (ICC P2) options
 
 [**Online Practice Questions** Florida Commercial Plumbing Inspector (ICC 2P) Exam - Online… $79.99](https://passyourplumbingexam.com/florida-commercial-plumbing-inspector-icc-p2/online-practice-exams/) · [**Online Exam Prep Course** Florida Commercial Plumbing Inspector (ICC 2P) Exam - Online… $295](https://passyourplumbingexam.com/florida-commercial-plumbing-inspector-icc-p2/online-course-2/) · [**Live Virtual Training** Florida Commercial Plumbing Inspector (ICC - 2P) Exam Prep -… $595](https://passyourplumbingexam.com/florida-commercial-plumbing-inspector-icc-p2/live-training/) · [**Complete Book Package** Florida Commercial Plumbing Inspector (ICC 2P) Exam Book Pac… $395](https://passyourplumbingexam.com/florida-commercial-plumbing-inspector-icc-p2/book-package/) · [**Highlighted and Tabbed Books** Florida Commercial Plumbing Inspector (ICC 2P) Highlighted &… $495](https://passyourplumbingexam.com/florida-commercial-plumbing-inspector-icc-p2/highlighted-tabbed/) · [**Books and Courses Rental** Florida Commercial Plumbing Inspector (ICC 2P) - Books & Cou… $1,325](https://passyourplumbingexam.com/florida-commercial-plumbing-inspector-icc-p2/rental-package/) · [**Ultimate Exam Prep Package** Florida Commercial Plumbing Inspector (ICC 2P) Ultimate Exam… $2,025](https://passyourplumbingexam.com/florida-commercial-plumbing-inspector-icc-p2/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Florida Commercial Plumbing Ins… $3,025](https://passyourplumbingexam.com/florida-commercial-plumbing-inspector-icc-p2/the-1-package/) [Compare every Commercial Plumbing Inspector (ICC P2) package →](https://passyourplumbingexam.com/florida-commercial-plumbing-inspector-icc-p2/) [Choose a different license →](https://passyourplumbingexam.com/)

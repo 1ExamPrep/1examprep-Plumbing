@@ -71,82 +71,6 @@ The package price is $1,595, plus the $400 refundable book deposit, for a total 
 
 **Rental Return Terms:** The $400 deposit is refundable when all rental books are returned in similar condition within 1 year from the time they are received.
 
-## Exam Details
-
-The 1 Package supports preparation for the West Virginia contractor business examination and the Plumbing Contractor trade examination administered through Prov. These examinations cover different areas of knowledge, so candidates should prepare for each portion with a separate but coordinated study plan.
-
-The business preparation portion uses the West Virginia Contractor Licensing Act Study Guide and the included business course. This material supports review of contractor licensing concepts, business responsibilities, and subjects connected with operating within West Virginia’s contractor framework.
-
-The Plumbing Contractor trade portion uses the International Plumbing Code, 2018; International Fuel Gas Code, 2018; and Plumbing Basics for Contractors, 4th Edition. These references support preparation across plumbing systems, fuel-gas work, trade terminology, installation methods, code interpretation, and contractor-level technical knowledge.
-
-Plumbing contractor exam preparation may involve fixtures, water distribution, sanitary drainage, vent systems, storm drainage, traps, interceptors, piping materials, joining methods, testing, inspections, gas piping, appliance connections, combustion air, venting systems, and general installation practices.
-
-The International Plumbing Code contains formal plumbing requirements organized through chapters, sections, definitions, tables, exceptions, and cross-references. Candidates should become familiar with how the code addresses fixtures, water supply, drainage, venting, storm systems, materials, testing, and inspections.
-
-The International Fuel Gas Code supports preparation related to gas piping, appliance installation, combustion air, venting, testing, materials, and related safety provisions. Candidates should practice moving between definitions, chapters, tables, and connected sections.
-
-Plumbing Basics for Contractors supports broad trade review. It helps candidates organize practical plumbing subjects, reinforce terminology, and identify areas that require additional attention before exam day.
-
-The highlighted and tabbed format helps candidates identify major subjects and return to important sections more efficiently. Candidates should still review complete passages, surrounding definitions, related tables, exceptions, and cross-references before selecting an answer.
-
-The online courses and live classes provide structure for working through the material. Candidates can study a topic, locate the related information in the appropriate reference, complete practice-oriented review, and revisit difficult subjects throughout the 1-year access period.
-
-## Open Book Test
-
-The West Virginia Plumbing Contractor examination is an open-book test. Candidates may use approved references in accordance with current Prov rules. Open book does not mean that the examination is simple or that every answer can be located quickly without preparation.
-
-Technical plumbing and fuel-gas books contain detailed definitions, chapters, tables, illustrations, exceptions, indexes, and cross-references. Candidates who are unfamiliar with the references may spend too much time searching or may locate related information without finding the complete requirement.
-
-The highlighted and tabbed rental books provide visible navigation points. Tabs help divide the books into recognizable subjects, while highlighting emphasizes selected material for review. These features work best when candidates practice with the books consistently before exam day.
-
-Begin by learning the structure of every reference. Review how the contractor licensing study guide organizes business subjects, how the International Plumbing Code organizes plumbing systems, how the International Fuel Gas Code presents gas-piping and appliance requirements, and how Plumbing Basics for Contractors presents practical trade material.
-
-Practice identifying the type of question before opening a book. Determine whether the question is about contractor business, fixtures, water supply, drainage, venting, gas piping, appliances, combustion air, testing, inspections, or practical plumbing knowledge. Then select the reference most likely to contain the answer.
-
-Do not rely only on highlighted text. A correct answer may depend on surrounding language, a table note, a definition, an exception, an illustration, or a related section. Read enough of the material to understand the complete requirement or trade principle.
-
-The International Plumbing Code often requires candidates to move among definitions, fixture requirements, drainage provisions, venting chapters, water-distribution sections, tables, and exceptions. Repeated navigation practice can improve speed and accuracy.
-
-The International Fuel Gas Code may require candidates to review sizing information, material provisions, appliance requirements, combustion-air rules, venting sections, or testing requirements. Candidates should practice identifying which part of the code applies to the question.
-
-## Open Book Test (continued)
-
-Any additional tabs, notes, highlighting, markings, or modifications must comply with current Prov testing requirements and the rental return terms. Because the books must be returned in similar condition, candidates should avoid permanent writing, excessive markings, torn pages, broken bindings, or other damage.
-
-## Licensing Steps
-
-Preparing for the business and trade examinations is one part of pursuing a West Virginia Plumbing Contractor license. Applicants must also complete the official licensing process and satisfy all requirements connected with the classification, business structure, submitted information, and intended scope of work.
-
-Application Service is included with The 1 Package. This service supports organization and preparation of the contractor application process. Applicants remain responsible for providing accurate information, supplying requested documents, completing required examinations, and satisfying all official licensing requirements.
-
-Begin by reviewing the current application materials for the Plumbing Contractor classification. Confirm which examinations apply and identify the forms, supporting documents, and business records required for your situation.
-
-Use consistent legal names, business names, addresses, and contact information throughout examination registration, licensing applications, business formation records, insurance documents, tax filings, and other business records.
-
-Create a checklist that separates exam preparation from licensing administration. Study tasks may include completing business and trade course lessons, attending live classes, reviewing highlighted books, practicing reference navigation, and answering practice questions.
-
-Administrative tasks may include gathering documents, completing application forms, confirming business information, organizing supporting records, and responding to requests for additional information.
-
-Order the package early enough to allow for the stated 15-business-day processing period. Once the rental books arrive, record the delivery date because the 1-year rental period and refundable-deposit deadline begin when the books are received.
-
-After completing the required examinations, continue with the remaining licensing steps. Passing an examination does not automatically issue a contractor license. Applicants must complete the official process and receive approval through the applicable authority.
-
-Return all rental books in similar condition within 1 year from the date they are received to qualify for the $400 refundable deposit. Keep return shipping and delivery records for your files.
-
-## State Requirements
-
-West Virginia Plumbing Contractor requirements should be reviewed through current state licensing and application materials. The selected classification should match the plumbing work the business intends to perform.
-
-The 1 Package supports exam preparation, application organization, business setup, and compliance planning. Licensing approval still depends on satisfying all applicable requirements and receiving approval through the official process.
-
-Contractors may also need to address business registration, insurance, taxes, permits, inspections, renewals, and local compliance responsibilities. These responsibilities may depend on the business structure, project location, scope of work, and services offered.
-
-A contractor license does not replace the responsibility to obtain required permits, follow approved plans, coordinate inspections, comply with applicable codes, and perform work within the authorized scope of the business.
-
-Plumbing contractors should maintain accurate project documentation, including plans, specifications, material records, testing documentation, inspection reports, contracts, change orders, and permit information.
-
-Maintain organized copies of examination confirmations, applications, licensing correspondence, formation records, EIN documents, insurance information, tax materials, permits, inspections, contracts, and renewal records.
-
 ## Reference Books
 
 - **West Virginia Contractor Licensing Act Study GuideIncluded Rental Book:** The highlighted and tabbed study guide supports preparation for West Virginia contractor licensing and business-related examination subjects.
@@ -161,56 +85,6 @@ Use the books together with the online courses and live classes. When a lesson i
 Do not assume that similar subjects are organized the same way in every book. The code books use sections, definitions, tables, exceptions, and cross-references, while the study guides may organize material through broader topics, explanations, examples, and review content.
 
 The books are rentals and must be protected throughout the 1-year rental period. Keep them away from water, excessive dirt, jobsite damage, torn pages, broken bindings, permanent writing, or unauthorized modifications.
-
-## Test Information and Study Materials
-
-The package includes **1 year of course access** for contractor business and Plumbing Contractor trade preparation. Candidates should use the online instruction, live classes, highlighted books, and practice-oriented review together throughout the preparation period.
-
-Begin with a study calendar based on the date the books are received. Divide preparation time among contractor business, plumbing fixtures, water distribution, drainage, venting, fuel-gas piping, appliance installation, combustion air, testing, inspections, and mixed-topic review.
-
-For business preparation, work through the West Virginia Contractor Licensing Act Study Guide alongside the business course. Review the contractor terminology, responsibilities, and licensing concepts presented through the materials.
-
-For plumbing trade preparation, use Plumbing Basics for Contractors to organize practical subjects and reinforce knowledge related to plumbing systems, materials, methods, fixtures, piping, drainage, venting, and water supply.
-
-For code preparation, practice using the International Plumbing Code table of contents, index, definitions, chapters, sections, tables, exceptions, and cross-references. Learn how related provisions work together.
-
-Use the International Fuel Gas Code to review gas piping, appliance connections, combustion air, venting, materials, testing, and related installation requirements. Practice locating both general rules and supporting details.
-
-Attend the included live classes as part of the study schedule. Live instruction can reinforce online lessons, provide structure, and help candidates revisit areas that require additional review.
-
-After each study topic, answer related practice questions and locate the supporting information in the appropriate book. When an answer is incorrect, identify whether the mistake came from weak subject knowledge, poor reference selection, misunderstanding a provision, or misreading the question.
-
-Pay close attention to words such as “minimum,” “maximum,” “required,” “permitted,” “except,” and “not.” These terms can change the correct response. Read each question and every answer choice carefully.
-
-Practice switching among the business guide, plumbing trade reference, plumbing code, and fuel-gas code. Selecting the correct book quickly is an important part of open-book exam preparation.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam supports West Virginia Plumbing Contractor candidates through organized study guidance, highlighted and tabbed rental books, trade-focused review, live classes, practice-oriented preparation, reference navigation, Application Service, and business setup support.
-
-The business and trade courses help candidates divide complex material into manageable study areas. Candidates can review contractor responsibilities, plumbing systems, fuel-gas topics, code provisions, terminology, and open-book test strategy through a structured learning process.
-
-The highlighted and tabbed rental books support active preparation. Visible tabs and selected highlighting help candidates move among major subjects while building familiarity with indexes, chapters, sections, definitions, tables, and cross-references.
-
-Live classes provide guided preparation and help candidates maintain a consistent study routine. The 1-year access period gives candidates time to review lessons, revisit difficult topics, practice with the books, and prepare around work and family responsibilities.
-
-Application Service supports organization of the licensing process. Business formation helps establish an LLC or corporation, while EIN filing supports banking, tax administration, hiring, and professional business operations.
-
-Contractor Compliance Guidance helps customers better understand the responsibilities associated with operating a plumbing contracting business in West Virginia. This adds practical business support beyond exam preparation alone.
-
-The 1 Package does not guarantee a passing score, licensing approval, business success, or a specific examination result. Outcomes depend on the candidate’s knowledge, experience, preparation, submitted information, effort, and performance.
-
-### What Is Included in The 1 Package?
-
-The package includes four highlighted and tabbed rental books, 1 year of business and Plumbing Contractor trade course access, live classes, Application Service, business formation, EIN filing, and contractor compliance guidance.
-
-### What Is the Total Price?
-
-The package price is $1,595, plus a $400 refundable rental book deposit, for a total of $1,995 due at purchase.
-
-### Is the $400 Deposit Refundable?
-
-Yes. The $400 deposit is refundable when all rental books are returned in similar condition within 1 year from the time they are received.
 
 ## How Long Can I Keep the Rental Books?
 
@@ -255,13 +129,6 @@ Yes. The West Virginia Plumbing Contractor examination is open book. Candidates 
 ### Does This Package Guarantee a Passing Score or License?
 
 No. The package provides exam preparation, application support, and business setup services. It does not guarantee a passing score, licensing approval, or a specific business outcome.
-
-## How does the Plumbing Contractor exam work?
-
-The Plumbing Contractor license comes from the West Virginia State Fire Marshal. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The West Virginia State Fire Marshal licenses plumbers; plumbing contractors also hold a West Virginia contractor license.
-- West Virginia also certifies plumbing inspectors and plans examiners using ICC P1, P2 and P3 exams.
 
 ## Other Plumbing Contractor options
 

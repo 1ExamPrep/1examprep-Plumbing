@@ -57,96 +57,6 @@ The product contains the three listed highlighted and tabbed books. Online cours
 
 **Please allow up to 15 business days for tabbed and highlighted book package orders.**
 
-## Exam Details
-
-The Delaware Master Plumber examination evaluates the knowledge needed to provide plumbing services involving the design, installation, construction, replacement, service, repair, alteration, and modification of piping, fixtures, and related equipment used to bring water into a building and remove liquid and water-carried waste. The authorized plumbing scope also includes the installation and connection of gas piping.
-
-The examination contains 100 questions and allows three hours for completion. The published subject areas include:
-
-- General Knowledge: 16 questions
-- Isometrics and Plan Reading: 8 questions
-- Plumbing Math: 8 questions
-- Drain, Waste, and Vent Systems: 14 questions
-- Water Supply and Distribution: 14 questions
-- Fixtures and Fittings: 8 questions
-- Water Heaters: 10 questions
-- Fuel Gas Systems: 10 questions
-- Storm and Roof Drainage: 6 questions
-- Safety: 6 questions
-
-General knowledge questions may involve plumbing terminology, approved materials, fittings, tools, installation methods, testing procedures, inspections, system components, and standard trade practices. Candidates should understand how individual components contribute to the performance and safety of the complete plumbing system.
-
-Isometric and plan-reading questions may require candidates to interpret symbols, dimensions, elevations, fixture locations, piping routes, branches, stacks, vents, developed lengths, and system layouts. Candidates should practice translating a drawing into the information needed for code application, sizing, or calculation.
-
-Plumbing mathematics may involve measurements, areas, volumes, slopes, offsets, developed lengths, pressure, flow, fixture units, pipe sizing, and other trade calculations. Candidates should practice organizing the information provided, selecting the correct method, tracking units, and confirming that the final result is reasonable.
-
-Drain, waste, and vent preparation should include drainage materials, horizontal and vertical piping, fixture connections, traps, cleanouts, slope, drainage sizing, venting methods, and installation requirements. Candidates should understand how proper drainage and venting support flow while protecting fixture trap seals.
-
-Water-supply and distribution questions may address approved materials, service piping, distribution systems, valves, pressure control, backflow protection, sizing, fixture demand, water hammer, and installation practices. Candidates should become comfortable using code tables and applying the conditions and limitations connected with each table.
-
-## Exam Details (continued)
-
-Fixtures and fittings questions may involve installation, spacing, clearances, connections, materials, traps, faucets, and required components. Water-heater preparation should include equipment installation, temperature and pressure relief, drainage, combustion considerations, safety, and system protection.
-
-Fuel gas questions may involve piping materials, system sizing, valves, regulators, appliance connections, testing, combustion air, venting, and safe installation practices. Storm and roof drainage questions may address roof areas, drains, conductors, leaders, piping sizes, and storm-water disposal.
-
-## Open Book Test
-
-The Delaware Master Plumber examination is an open-book, timed test. Candidates may use authorized references while following the testing provider’s current rules for approved titles, editions, permanent tabs, highlighting, notes, inserts, calculators, and other materials.
-
-An open-book format does not eliminate the need for thorough preparation. Candidates must complete 100 questions within three hours, leaving limited time for long searches. Strong preparation combines plumbing knowledge with the ability to identify the correct reference and locate the applicable section efficiently.
-
-The books in this package are highlighted and tabbed to support that process. Tabs provide convenient starting points for major chapters and common exam subjects, while highlighting identifies useful definitions, tables, technical explanations, code requirements, calculations, and system concepts.
-
-The *International Plumbing Code, 2018* supports questions involving fixtures, water supply, sanitary drainage, traps, vents, water heaters, storm drainage, materials, testing, and plumbing-system installation requirements.
-
-The *International Fuel Gas Code, 2018* supports preparation involving fuel gas piping materials, system sizing, valves, regulators, appliance connections, combustion air, venting, pressure testing, and related installation requirements.
-
-*Plumbing Basics for Contractors, 3rd Edition, 2014* supports review of plumbing mathematics, plan reading, isometric drawings, materials, fixtures, drainage, venting, water distribution, system principles, and general trade knowledge.
-
-Develop a consistent search method during preparation. Begin by identifying the main subject and important terms in the question. Choose the reference most likely to contain the answer, use the index or table of contents, and read the complete applicable section.
-
-When using a table, review its title, headings, notes, and limitations. The correct answer may depend on developed length, pipe material, pressure, slope, fixture load, building conditions, or another factor described in the question.
-
-Do not rely only on one highlighted sentence or table entry. Read nearby definitions, exceptions, notes, diagrams, and related provisions because an additional condition may change which requirement applies.
-
-Candidates should review the current examination instructions before test day and confirm that their books and book preparation comply with the rules for the scheduled examination.
-
-## Licensing Steps
-
-The Delaware Board of Plumbing, Heating, Ventilation, Air Conditioning and Refrigeration Examiners regulates Master Plumber licenses. Applicants must complete the Delaware professional licensing process and receive Board approval before taking the Master Plumber examination.
-
-1. **Create or access a DELPROS account.** Delaware professional license applications are submitted through the state’s online licensing system.
-2. **Complete the Master Plumber application.** Provide the requested personal, apprenticeship, employment, experience, examination, and licensing information.
-3. **Arrange for license verification.** Verification may be required from jurisdictions where the applicant currently holds or previously held a professional license.
-4. **Document plumbing experience.** Submit employment verification and supporting records for the licensing pathway under which the application is filed.
-5. **Provide apprenticeship documentation when applicable.** Applicants using the journeyperson pathway must submit the required apprenticeship completion records.
-6. **Complete the apprenticeship bypass requirement when applicable.** Applicants without a qualifying journeyperson certificate must receive approval and complete the required bypass examination process.
-7. **Receive approval for the Master Plumber examination.** The Board reviews the application and supporting records before authorizing the applicant to test.
-8. **Register with the testing provider.** Follow the examination scheduling instructions provided after approval.
-9. **Take the examination.** Follow the current identification, calculator, reference-book, appointment, and testing-conduct requirements.
-10. **Complete remaining licensing requirements.** The Board must receive the required examination result and all supporting documentation before issuing the license.
-
-Applicants should begin collecting official documentation early. Apprenticeship records, employment verification, and license verification from other jurisdictions may require action by employers, supervisors, training programs, or licensing authorities.
-
-This highlighted and tabbed book package does not include Application Service, examination registration, government fees, testing fees, or professional licensing approval. Each applicant remains responsible for completing the Delaware process and satisfying all applicable requirements.
-
-## State Requirements
-
-Delaware provides different qualification pathways for Master Plumber applicants applying by examination. The required documentation depends in part on whether the applicant holds a journeyperson certificate issued after completion of a qualifying plumbing apprenticeship program.
-
-An applicant with a qualifying journeyperson certificate must provide the applicable apprenticeship completion documentation and proof of the required plumbing experience under the supervision of a master licensee after receiving the certificate.
-
-An applicant without a qualifying journeyperson certificate must document the required period of plumbing work experience under the supervision of a master licensee. This applicant must also complete the applicable apprenticeship bypass process before continuing to the Master Plumber examination.
-
-Employment verification should describe the dates, supervision, and nature of the plumbing work performed. The Delaware Board determines whether submitted experience and supporting records satisfy the licensing requirements.
-
-Applicable experience may involve water-supply piping, sanitary drainage, venting, fixtures, water heaters, gas piping, storm drainage, system testing, installation, service, repair, alteration, and related plumbing work performed under qualified supervision.
-
-A Delaware Master Plumber license authorizes plumbing services within the scope established by the state. Work involving heating, air conditioning, refrigeration, ventilation, or process cooling and heating equipment may require a separate Master HVACR or Master HVACR Restricted license.
-
-A Delaware professional license is separate from a Delaware business license. A plumber planning to operate a contracting company may also need entity registration, tax accounts, insurance, permits, and other state or local business credentials.
-
 ## Reference Books
 
 Please allow up to 15 business days for tabbed and highlighted book package orders.
@@ -161,52 +71,6 @@ This highlighted and tabbed contractor reference supports review of plumbing mat
 Use the three references together throughout preparation. A single problem may require a calculation or general trade concept from *Plumbing Basics for Contractors* and a specific installation requirement from one of the code books.
 
 The highlighting and tabs provide a practical starting point, but candidates should still learn how each book is organized. Repeated use can improve familiarity with chapters, definitions, tables, diagrams, and frequently reviewed subjects.
-
-## Test Information and Study Materials
-
-Create a study schedule based on the examination categories. Divide general knowledge, plan reading, plumbing math, drainage, venting, water distribution, fixtures, water heaters, fuel gas, storm drainage, and safety into manageable review sessions.
-
-Practice code navigation regularly. Select common topics such as cleanouts, vent sizing, fixture connections, water heaters, gas piping, backflow protection, or roof drainage and locate the applicable provisions without immediately consulting an answer key.
-
-Study plumbing mathematics separately from code searches. Write each step clearly, track units of measurement, and confirm that the answer matches the type of value requested. Practice areas, volumes, slopes, offsets, pressure, fixture units, and developed lengths.
-
-For plan reading, review symbols, elevations, dimensions, fixture locations, piping routes, stacks, branches, vents, and developed lengths. Practice translating a drawing into the information needed for sizing or code application.
-
-Complete timed practice sessions as the examination approaches. Answer familiar questions first, mark longer calculations or reference searches, and return to them after completing the remaining questions. Review missed answers by locating the supporting information in the applicable book.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps plumbing professionals organize the materials needed for Delaware Master Plumber examination preparation. This highlighted and tabbed package brings the three exam references together in a format designed to support focused study and more efficient navigation.
-
-The books support trade-focused review of plumbing systems, fuel gas requirements, calculations, isometric drawings, water distribution, drainage, venting, fixtures, water heaters, storm drainage, and safety.
-
-Highlighting directs attention to useful provisions and technical concepts, while permanent tabs help candidates move between major subjects more efficiently. These features can make large reference books easier to manage during independent study.
-
-A structured study method helps candidates make better use of the prepared books. Review one exam category at a time, locate supporting information, work through practice questions, and return to the references to understand incorrect answers.
-
-Reference-navigation practice is especially important for an open-book examination. Candidates who understand the role and organization of each book can spend less time deciding where to search and more time interpreting the question.
-
-This package does not guarantee a passing score, Board approval, authorization to test, or license issuance. Results depend on the candidate’s qualifications, plumbing experience, preparation, calculation skills, reference familiarity, and examination performance.
-
-### Which books are included in this package?
-
-The package includes the *International Fuel Gas Code, 2018*, the *International Plumbing Code, 2018*, and *Plumbing Basics for Contractors, 3rd Edition, 2014*.
-
-### Are all three books highlighted and tabbed?
-
-Yes. All included books are highlighted and tabbed to support organized study and efficient reference navigation.
-
-### Does this package include an online course?
-
-No. Online course access is not identified as included. This product contains the three listed highlighted and tabbed books.
-
-### Is the Delaware Master Plumber examination open book?
-
-Yes. The Delaware Master Plumber examination is an open-book, timed test.
-
-### How many questions are on the examination?
-
-The examination contains 100 questions and allows three hours for completion.
 
 ## Why are the books highlighted and tabbed?
 
@@ -231,13 +95,6 @@ No. The books provide organized resources for independent preparation. Examinati
 ### Does passing the examination automatically issue the license?
 
 No. The examination is one part of the licensing process. The Delaware Board must determine that the applicant has satisfied all applicable apprenticeship, experience, documentation, examination, and professional licensing requirements.
-
-## How does the Master Plumber exam work?
-
-The Master Plumber license comes from the Delaware Board of Plumbing, Heating, Ventilation, Air Conditioning and Refrigeration Examiners. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Delaware licenses master and journeyman plumbers through one board that also covers HVACR.
-- The 2026 Delaware journeyman packages are built on the 2024 International Plumbing Code.
 
 ## Other Master Plumber options
 

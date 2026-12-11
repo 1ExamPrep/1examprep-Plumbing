@@ -57,116 +57,6 @@ Whether you have experience installing commercial plumbing systems, inspecting b
 
 **IMPORTANT NOTE: THIS PACKAGE DOES NOT INCLUDE ANY PHYSICAL BOOKS.** The three technical reference books listed below are separate study materials and **can be purchased separately.**
 
-## Exam Details
-
-The **ICC 2P Commercial Plumbing Inspector examination** focuses on technical knowledge associated with evaluating commercial plumbing installations and applying applicable plumbing, fuel gas, and accessibility requirements.
-
-Commercial plumbing inspection requires candidates to understand the relationship between plumbing system components, installation conditions, safety provisions, and code requirements. A question may involve a fixture, piping material, drainage system, fuel gas installation, or accessible plumbing feature.
-
-**Important examination preparation areas include:**
-
-- **Plumbing Code Organization:** Understanding the International Plumbing Code's chapters, definitions, technical tables, and requirements.
-- **Commercial Plumbing Inspection:** Evaluating plumbing installations and identifying applicable technical provisions.
-- **Plumbing Fixtures:** Reviewing fixture-related requirements, installation conditions, and plumbing system applications.
-- **Water Distribution:** Understanding water supply systems, distribution piping, and related installation concepts.
-- **Sanitary Drainage:** Reviewing drainage systems, piping arrangements, installation requirements, and associated conditions.
-- **Plumbing Venting:** Understanding venting principles and the code requirements affecting plumbing drainage systems.
-- **Plumbing Materials:** Recognizing piping materials, fittings, installation methods, and relevant technical requirements.
-- **Fuel Gas Installations:** Understanding fuel gas systems, equipment, and applicable installation provisions.
-- **Fuel Gas Safety:** Reviewing safety-related requirements and conditions associated with fuel gas installations.
-- **Accessibility:** Understanding accessible plumbing fixtures, usable building facilities, and related design standards.
-- **Code Applicability:** Recognizing definitions, exceptions, conditions, and technical notes that influence inspection decisions.
-- **Reference Navigation:** Locating relevant information efficiently across plumbing, fuel gas, and accessibility publications.
-
-The **International Plumbing Code, 2021** supports preparation involving plumbing systems, fixtures, piping, drainage, venting, materials, and installation requirements.
-
-The **International Fuel Gas Code, 2021** supports fuel gas inspection preparation, including fuel gas systems, appliance-related requirements, and technical safety provisions.
-
-**ICC A117.1-2017 Standard for Accessible and Usable Buildings and Facilities** supports preparation involving accessibility and usability requirements that may apply to commercial plumbing facilities.
-
-Effective preparation combines technical knowledge with a systematic approach to interpreting questions and selecting the appropriate reference.
-
-## Open Book Test
-
-The **Florida Commercial Plumbing Inspector (ICC 2P) examination** is an **open-book test**. Candidates should become familiar with the applicable reference publications and practice locating technical information before examination day.
-
-Open-book testing requires more than having code books available. Candidates must understand the question, identify the subject, choose the appropriate publication, locate the applicable requirement, and interpret the provision correctly.
-
-For example, a question involving plumbing fixtures, water distribution, drainage, or venting may require the International Plumbing Code.
-
-A question concerning fuel gas piping or fuel gas equipment may require the International Fuel Gas Code. A question involving accessible plumbing facilities may require ICC A117.1.
-
-Choosing the wrong reference can consume valuable examination time. Candidates benefit from developing a consistent method for recognizing which subject controls a question before searching.
-
-**Recommended open-book preparation strategies include:**
-
-- **Identify the Scope:** Determine whether the question involves plumbing, fuel gas, or accessibility requirements.
-- **Select the Correct Reference:** Choose the IPC, IFGC, or ICC A117.1 according to the subject being tested.
-- **Locate the Relevant Provision:** Use indexes, chapters, definitions, tables, and technical headings.
-- **Confirm Applicability:** Review conditions, exceptions, notes, and definitions before choosing an answer.
-- **Interpret Inspection Scenarios:** Connect the installation condition described with the controlling requirement.
-- **Develop Efficient Navigation:** Practice locating information without searching unrelated chapters or publications.
-- **Maintain Examination Pace:** Confirm the applicable provision and move forward without unnecessary additional searching.
-
-A useful preparation method is to follow the same sequence for each practice question: identify the subject, choose the appropriate reference, locate the provision, review the conditions, and determine the answer.
-
-Candidates must follow applicable ICC examination requirements concerning authorized publications, reference editions, highlighting, tabs, annotations, and other examination-room materials.
-
-Consistent open-book practice helps candidates strengthen code-navigation skills and develop a more organized approach to commercial plumbing inspection questions.
-
-## Licensing Steps
-
-Candidates pursuing commercial plumbing inspector certification or related professional credentials in Florida must complete the applicable examination and qualification procedures associated with their intended role.
-
-Professional requirements may vary according to the credential, jurisdiction, employment responsibilities, and certification pathway.
-
-**General preparation and credentialing steps include:**
-
-1. **Identify the Appropriate Certification:** Determine whether the ICC 2P Commercial Plumbing Inspector examination corresponds with your professional objective.
-2. **Review Applicable Requirements:** Understand the examination, qualification, application, and documentation requirements associated with the intended credential.
-3. **Evaluate Your Professional Background:** Review education, experience, and training relevant to commercial plumbing inspection work.
-4. **Gather Supporting Information:** Organize professional records and information associated with the applicable credentialing process.
-5. **Confirm the Examination:** Become familiar with the ICC 2P designation and its plumbing, fuel gas, and accessibility subjects.
-6. **Obtain Technical References:** Purchase the appropriate plumbing, fuel gas, and accessibility publications separately.
-7. **Begin Online Exam Preparation:** Study plumbing systems, fuel gas requirements, accessibility standards, and inspection scenarios.
-8. **Practice Reference Navigation:** Develop familiarity with locating IPC, IFGC, and ICC A117.1 provisions, definitions, and tables.
-9. **Review Inspection Questions:** Practice identifying the applicable code and evaluating installation conditions.
-10. **Complete Examination Registration:** Follow the applicable examination registration and scheduling procedures.
-11. **Take the Required Examination:** Complete testing according to the applicable identification and examination requirements.
-12. **Complete Remaining Credential Requirements:** Satisfy any additional qualifications associated with the intended certification or professional role.
-
-Preparing for the ICC 2P examination supports the development of plumbing code knowledge and inspection skills useful for commercial building responsibilities.
-
-## State Requirements
-
-Commercial plumbing inspection in Florida involves evaluating plumbing installations against applicable plumbing, fuel gas, accessibility, and construction requirements.
-
-Individuals pursuing commercial plumbing inspector positions should understand the qualification, certification, and administrative requirements associated with their intended professional role and jurisdiction.
-
-Commercial plumbing inspectors may evaluate plumbing fixtures, water distribution systems, sanitary drainage, venting, piping materials, fuel gas installations, and accessible plumbing facilities.
-
-**Important technical knowledge areas include:**
-
-- International Plumbing Code organization and terminology
-- International Fuel Gas Code organization and terminology
-- Commercial plumbing inspection principles
-- Plumbing fixture requirements
-- Water distribution and drainage systems
-- Venting and piping installation conditions
-- Fuel gas installation and safety provisions
-- Accessibility and usability standards
-- Code definitions, exceptions, and technical tables
-- Inspection scenario interpretation
-- Technical reference navigation
-
-Florida commercial plumbing inspection work is associated with adopted codes and the administrative procedures applicable to the jurisdiction where the inspection occurs.
-
-Inspectors must understand how installation conditions relate to technical code provisions and how those requirements influence inspection decisions.
-
-The online preparation course emphasizes plumbing code interpretation, fuel gas reference familiarity, accessibility standards, and practical inspection reasoning.
-
-Completing examination preparation does not independently issue professional certification or authorize an individual to perform regulated plumbing inspection duties.
-
 ## Reference Books
 
 The **Florida Commercial Plumbing Inspector (ICC 2P) Online Exam Prep** is designed around three technical study references. These publications support preparation involving plumbing installations, fuel gas requirements, accessibility standards, and commercial inspection decision-making.
@@ -236,74 +126,6 @@ Study definitions, qualifying conditions, technical notes, and exceptions that i
 
 Practice determining whether an inspection question belongs to the IPC, IFGC, or ICC A117.1. Develop consistent habits for selecting the correct publication, locating the applicable provision, reviewing relevant conditions, and making a supported inspection decision.
 
-## Test Information and Study Materials
-
-Effective preparation for the Florida Commercial Plumbing Inspector examination requires consistent study, technical reference familiarity, and practice interpreting plumbing, fuel gas, and accessibility scenarios.
-
-**Begin with Code Organization:** Review the International Plumbing Code, International Fuel Gas Code, and ICC A117.1-2017 chapters, definitions, indexes, and technical tables.
-
-**Study by Scope:** Organize preparation into plumbing systems, fuel gas installations, and accessibility requirements rather than reviewing all references without a clear plan.
-
-**Practice Plumbing Inspection Scenarios:** Identify fixtures, piping, drainage, venting, or water distribution conditions and locate the applicable IPC provision.
-
-**Review Fuel Gas Conditions:** Practice recognizing fuel gas installation details and locating supporting IFGC requirements.
-
-**Study Accessibility Requirements:** Review accessible fixtures, clearances, and usability provisions represented by ICC A117.1.
-
-**Understand Code Applicability:** Review definitions, exceptions, notes, and technical conditions that influence how requirements apply.
-
-**Develop Reference Selection Skills:** Determine whether a question should lead to the IPC, IFGC, or accessibility standard before beginning a search.
-
-**Review Tables and Exceptions:** Pay attention to table headings, technical notes, installation conditions, and relevant exceptions.
-
-**Practice Scenario Interpretation:** Identify the specific detail that determines which requirement governs the situation.
-
-**Use Time-Boxed Navigation Exercises:** Practice finding code provisions efficiently without rushing through their meaning.
-
-**Analyze Incorrect Answers:** Determine whether mistakes result from selecting the wrong publication, overlooking a condition, misunderstanding terminology, or misinterpreting a requirement.
-
-**Use Active Recall:** Summarize important concepts after study sessions and practice locating the same provisions again using relevant keywords.
-
-**Maintain a Consistent Study Schedule:** Alternate plumbing code review, fuel gas code review, accessibility study, and mixed inspection scenarios.
-
-A structured preparation routine helps candidates connect plumbing code knowledge, fuel gas requirements, accessibility standards, and practical inspection decision-making.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam supports Florida Commercial Plumbing Inspector candidates through organized online preparation, plumbing code review, fuel gas study, accessibility preparation, and technical reference-navigation guidance.
-
-The ICC 2P examination requires candidates to identify installation conditions, select the appropriate reference, locate applicable requirements, and interpret technical provisions accurately.
-
-**Organized Study Guidance:** Helps candidates divide preparation into manageable plumbing, fuel gas, and accessibility subjects while establishing consistent study habits.
-
-**Code-Focused Preparation:** Emphasizes International Plumbing Code interpretation, International Fuel Gas Code requirements, accessibility standards, and practical inspection concepts.
-
-**Reference Navigation Support:** Encourages familiarity with code chapters, indexes, definitions, technical tables, and applicable installation provisions.
-
-**Scenario-Based Study:** Supports understanding of how plumbing installations, fuel gas systems, and accessibility conditions affect code application.
-
-**Practice-Oriented Preparation:** Helps candidates develop a repeatable approach to recognizing inspection subjects, selecting the appropriate reference, and interpreting technical provisions.
-
-**Business and Trade Course Content:** Provides additional structured preparation alongside technical plumbing inspection study.
-
-**Confidence-Building Study Structure:** Encourages repeated review, stronger reference familiarity, improved technical interpretation, and consistent preparation habits.
-
-The online format offers flexibility for plumbing and inspection professionals balancing examination preparation with employment and other responsibilities.
-
-With organized preparation from Pass Your Plumbing Exam, candidates can strengthen plumbing code knowledge, improve fuel gas and accessibility reference skills, and develop a more confident approach to the Florida Commercial Plumbing Inspector (ICC 2P) examination.
-
-### What examination does this online exam prep course cover?
-
-The course supports preparation for the **Florida Commercial Plumbing Inspector (ICC 2P)** examination, focusing on plumbing code interpretation, fuel gas installations, accessibility requirements, and practical inspection skills.
-
-### Are any physical books included with this online exam prep package?
-
-**No. This package does not include any physical books.** The three technical references listed above are separate study materials that can be purchased separately.
-
-### Is the Florida Commercial Plumbing Inspector ICC 2P examination open book?
-
-Yes. The examination is an **open-book test**. Candidates must follow applicable ICC examination requirements concerning authorized references and permitted materials.
-
 ## What subjects does the online exam prep cover?
 
 Preparation focuses on plumbing code requirements, fixtures, piping, water distribution, drainage, venting, fuel gas systems, accessibility standards, inspection scenarios, and reference navigation.
@@ -343,14 +165,6 @@ No. Completing exam preparation does not issue certification or authorize regula
 ### How does Pass Your Plumbing Exam help candidates prepare?
 
 Pass Your Plumbing Exam provides organized online study guidance, plumbing and fuel gas code review, accessibility preparation, scenario-based learning, and technical reference-navigation strategies designed to support examination readiness.
-
-## How does the Commercial Plumbing Inspector (ICC P2) exam work?
-
-The Commercial Plumbing Inspector (ICC P2) license comes from the Florida Construction Industry Licensing Board (CILB). Pearson VUE gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Florida Construction Industry Licensing Board certifies plumbing contractors statewide; Pearson VUE gives the state trade exam.
-- Florida journeyman and master plumber cards are issued by counties, which use Prov or GITS exams.
-- Florida also certifies plumbing inspectors and plans examiners using ICC exams (1P, 2P and 3P).
 
 ## Other Commercial Plumbing Inspector (ICC P2) options
 

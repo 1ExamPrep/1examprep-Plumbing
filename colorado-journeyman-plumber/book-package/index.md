@@ -85,26 +85,6 @@ These technical subjects represent important areas of professional plumbing know
 
 The Colorado Journeyworker Plumber Book Package allows you to explore these subjects using both the International Plumbing Code and International Residential Code. Studying the two publications together can help you understand the relationship between general plumbing requirements and residential plumbing applications.
 
-## Open Book Test
-
-Open-book plumbing examination preparation requires a combination of technical knowledge, effective reference navigation, and time management. Having access to code information does not eliminate the importance of studying plumbing principles before examination day.
-
-The Colorado Journeyworker Plumber Book Package provides two professional code references that candidates can use to practice locating technical requirements, reviewing definitions, interpreting tables, and understanding installation provisions.
-
-Developing effective code navigation skills involves becoming familiar with the organization of each publication. Candidates should practice identifying relevant chapters, locating information through the index, and understanding how related code sections work together.
-
-Consider incorporating the following techniques into your Colorado Journeyworker Plumber exam preparation:
-
-- Review the table of contents in each reference book.
-- Become familiar with frequently used plumbing terminology.
-- Practice locating specific installation requirements.
-- Learn how to interpret plumbing code tables and their accompanying notes.
-- Review exceptions and conditions associated with code provisions.
-- Practice answering technical questions within a predetermined time.
-- Develop familiarity with residential and general plumbing requirements.
-
-Regular practice with the 2024 IPC and IRC can help reduce the amount of time spent searching for information and improve your confidence when working with technical plumbing references.
-
 ## Colorado Journeyworker Plumber Licensing Steps
 
 Obtaining a Colorado Journeyworker Plumber license involves developing qualifying plumbing experience, demonstrating technical competency, and completing the applicable state licensing requirements.
@@ -155,60 +135,6 @@ Both publications provide valuable opportunities to practice interpreting techni
 
 Using the Colorado Journeyworker Plumber Book Package during regular study sessions can help candidates develop a working understanding of code terminology, chapter organization, technical tables, definitions, and installation provisions.
 
-## Test Information and Study Materials
-
-A structured approach to Colorado Journeyworker Plumber exam preparation can help you organize your study time and identify technical subjects that require additional attention. Use the included reference books to review individual plumbing systems before progressing to more complex installation scenarios.
-
-**Water Supply and Distribution Systems:** Study water distribution principles, pipe sizing, pressure considerations, potable water systems, backflow protection, and cross-connection prevention. Become familiar with the technical requirements associated with supplying water to plumbing fixtures and equipment.
-
-**Sanitary Drainage Systems:** Review drainage pipe sizing, drainage fixture units, pipe slope, cleanouts, fittings, and building drainage systems. Practice identifying the appropriate code provisions for different drainage configurations.
-
-**Plumbing Venting Systems:** Develop familiarity with vent sizing, vent configurations, trap protection, and the relationship between drainage and venting systems. Review the conditions associated with different venting methods and installation arrangements.
-
-**Plumbing Fixtures and Equipment:** Study fixture installation requirements, connections, clearances, and equipment-related plumbing provisions. Practice locating technical requirements for different plumbing fixtures.
-
-**Water Heaters:** Review water heater installation provisions, safety requirements, temperature and pressure relief considerations, and discharge piping concepts.
-
-**Storm Drainage Systems:** Become familiar with roof drainage, stormwater piping, drainage capacity, and related technical requirements.
-
-**Traps, Interceptors, and Separators:** Review the purpose and operation of plumbing traps, interceptors, and separators. Understand how these components contribute to the overall performance of plumbing systems.
-
-**Plumbing Calculations:** Strengthen your understanding of pipe measurements, slope calculations, fixture units, sizing methods, and basic plumbing mathematics. Practice interpreting technical tables and applying their associated requirements.
-
-**Residential Plumbing Systems:** Use the 2024 International Residential Code to review residential plumbing installation requirements. Develop familiarity with the relationship between residential plumbing systems and other building components.
-
-Consistent study with the Colorado Journeyworker Plumber Book Package can help you develop a stronger understanding of these technical subjects while improving your ability to locate relevant information.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-At Pass Your Plumbing Exam, we understand that preparing for a professional licensing examination requires dedication, practical experience, and access to appropriate study materials. Our approach emphasizes organized study guidance, trade-focused review, practice-oriented preparation, and confidence-building study techniques.
-
-The Colorado Journeyworker Plumber Book Package provides two professional plumbing code references that support your technical preparation and help you become more comfortable working with detailed plumbing requirements.
-
-By incorporating these publications into your study routine, you can strengthen your understanding of plumbing systems while developing practical reference navigation skills. Reviewing technical subjects consistently can help you identify areas that require additional attention and establish a more productive preparation schedule.
-
-Pass Your Plumbing Exam encourages aspiring plumbing professionals to combine practical field experience with structured technical study. This approach helps connect the knowledge gained through everyday plumbing work with the information presented in professional code publications.
-
-Whether you are beginning your licensing preparation or reviewing technical subjects before your examination, the Colorado Journeyworker Plumber Book Package provides a valuable foundation for your professional goals.
-
-**Order your Colorado Journeyworker Plumber Book Package from Pass Your Plumbing Exam today and take the next step toward your plumbing licensing goals.**
-
-### What books are included in the Colorado Journeyworker Plumber Book Package?
-
-The package includes the 2024 International Plumbing Code (IPC) and the 2024 International Residential Code (IRC). Both publications provide valuable technical information for plumbing examination preparation and professional reference.
-
-### Who should purchase the Colorado Journeyworker Plumber Book Package?
-
-This package is suitable for plumbing apprentices, experienced plumbing professionals, individuals preparing for the Colorado Journeyworker Plumber examination, and tradespeople seeking to improve their knowledge of plumbing codes.
-
-### What is the difference between the International Plumbing Code and International Residential Code?
-
-The International Plumbing Code focuses on technical plumbing system requirements, while the International Residential Code addresses residential construction requirements, including plumbing provisions for one- and two-family dwellings and qualifying townhouses.
-
-### Does this package include the 2024 code editions?
-
-Yes. The Colorado Journeyworker Plumber Book Package includes both the 2024 International Plumbing Code and the 2024 International Residential Code.
-
 ## How should I study for the Colorado Journeyworker Plumber exam?
 
 Establish a regular study schedule, review individual plumbing systems, practice locating technical code requirements, and strengthen your understanding of plumbing calculations and installation principles. Consistent practice can help improve your reference navigation skills.
@@ -236,13 +162,6 @@ Effective code navigation helps candidates locate technical information, interpr
 ### Why purchase the Colorado Journeyworker Plumber Book Package from Pass Your Plumbing Exam?
 
 The Colorado Journeyworker Plumber Book Package conveniently combines two important plumbing code references in one package. It supports organized technical study, professional development, and licensing examination preparation for individuals pursuing a plumbing career in Colorado.
-
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the Colorado State Plumbing Board (Division of Professions and Occupations). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Colorado State Plumbing Board licenses residential, journeyman and master plumbers statewide.
-- Some cities, such as Commerce City, also license plumbers with ICC exams.
 
 ## Other Journeyman Plumber options
 

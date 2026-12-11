@@ -119,13 +119,6 @@ This Study Guide & Online Course gives you the knowledge, structure, and confide
 
 👉 **Start studying today and take the next step toward earning your Montana Journeyman Plumber License.**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the Montana State Board of Plumbers. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Montana State Board of Plumbers licenses journeyman and master plumbers.
-- The 2026 Montana journeyman packages are built on the 2024 Uniform Plumbing Code.
-
 ## Other Journeyman Plumber options
 
 [**Exam Prep Study Guide** 2026 Montana Journeyman Plumber Exam Prep Study Guide (Based… $59.99](https://passyourplumbingexam.com/montana-journeyman-plumber/study-guide/) · [**Complete Books, Tabs and Course** 2026 Montana Journeyman Plumber Exam Complete Books, Tabs & … $354.99](https://passyourplumbingexam.com/montana-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/montana-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

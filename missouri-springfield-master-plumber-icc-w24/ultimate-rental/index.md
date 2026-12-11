@@ -66,114 +66,11 @@ Ultimate is built for candidates who want the full support system: the correct r
 
 This package is a strong fit if you want to prepare with purpose. Instead of trying to memorize broad plumbing rules, you train the most valuable exam-day skill: knowing where the answer lives and how to confirm it quickly inside the code.
 
-## Exam Details
-
-**Exam Name:** W24 Missouri (Springfield) Master Plumber Contractor
-
-**Exam Provider:** International Code Council (ICC), Contractor/Trades
-
-**Testing & Scheduling:** Pearson VUE
-
-**Format:** Multiple-choice
-
-**Number of Questions:** 100
-
-**Time Limit:** 4 hours
-
-**Primary Reference:International Plumbing Code (IPC), 2018Typical Content Areas (Springfield W24 outline):** The W24 exam emphasizes both technical code knowledge and higher-level judgment areas such as plan reading and general installation requirements. Springfield’s exam outline includes major areas such as administration/general regulations and general installation requirements, definitions and terms, plan reading, testing, materials, plumbing fixtures and water heaters, water supply and distribution, sanitary drainage, vent requirements, traps/interceptors/separators, and storm drainage.
-
-Because the exam is timed, success comes from being comfortable inside the IPC. The faster you can identify the relevant chapter, interpret the question, and verify the correct requirement (including exceptions and table notes), the more confident you’ll feel as you work through the full 100-question set.
-
-## Open Book Test
-
-The Springfield **W24 Master Plumber Contractor** exam is an **open book** test. Open book is a major advantage—if you prepare the right way.
-
-In an open-book IPC exam, you do not have time to “look up everything.” The goal is to answer what you already recognize quickly, and to perform efficient lookups only when needed. That’s why master-level exam prep should include:
-
-- **Code book familiarity:** knowing how the IPC is organized by topic, chapter, and common question areas.
-- **Fast navigation habits:** moving to the correct chapter/section without relying on long searches.
-- **Exception awareness:** confirming whether the code has an exception that changes the rule.
-- **Table confidence:** understanding how table notes and headings impact the correct answer.
-- **Time management:** staying steady under a 4-hour limit and avoiding getting stuck on a single question.
-
-With the included rental IPC 2018, you can practice exactly the way you’ll test: reading a question, locating the governing code section, verifying details, and selecting the best answer without wasting time.
-
-## Licensing Steps
-
-Springfield trade certifications are administered through the City’s Building Development Services. While every applicant’s situation is a little different, the process typically follows a path like this:
-
-1. **Confirm eligibility for Master Plumber certification in Springfield** based on your experience pathway (see the State Requirements section below).
-2. **Prepare your application materials**, including experience documentation required by the City (such as employer verification and supporting records as applicable).
-3. **Submit your application to Building Development Services** and await approval to proceed with testing when required.
-4. **Schedule the ICC W24_MO_S exam** through Pearson VUE once you are eligible to test.
-5. **Take the exam and obtain your score notification**, then submit the required proof of passing to the City as part of certification.
-
-Because certification involves both testing and documentation, it’s easy for candidates to feel pulled in two directions. The included **Application Service** in this Ultimate package is intended to help you stay organized and keep momentum—so your exam preparation doesn’t stall while you handle paperwork.
-
-## State Requirements
-
-Springfield, Missouri lists eligibility pathways for Master-level trade certifications (including Master Plumber). For **Master Plumber** certification, Springfield lists the following experience options:
-
-- **Option 1:** 4 years as a **certified journeyman** in the specified trade, or
-- **Option 2:** 10 years of **satisfactory experience** in the specified trade
-
-Springfield also requires an **exam score notification** meeting a minimum **75% passing score** from accepted exam boards, including **ICC (Pearson VUE)**, and the exam must match the exam required by the City.
-
-In other words: the exam selection matters. This product is specifically aligned to the **W24_MO_S** Springfield Master Plumber Contractor exam and the **2018 International Plumbing Code** reference listed for that exam.
-
 ## Reference Books
 
 - **International Plumbing Code, 2018Included Rental Book:** The Ultimate Rental Package includes the 2018 IPC as a rental so you can study from the correct edition and build speed with real exam-style code navigation.
 
 The IPC is not just something you bring—it’s the foundation of how you answer questions. The exam expects you to understand the structure of the code, how requirements are grouped, where definitions apply, and how exceptions change outcomes. The more comfortable you become with the layout of the 2018 IPC, the more efficiently you’ll work through questions on test day.
-
-## Test Information and Study Materials
-
-Master-level code exams tend to challenge candidates in predictable ways: questions are often built around specific requirements and conditions, wording can be precise, and the “best” answer depends on details you can confirm inside the code. Strong preparation is less about memorizing and more about building repeatable skills:
-**Please allow up to 15 business days for Ultimate book package orders**
-
-- **Locate-before-you-late:** Train yourself to identify the topic first (drainage, vents, water supply, fixtures, materials, testing, etc.), then go directly to the relevant chapter/section.
-- **Plan reading awareness:** Because master-level exams can include plan reading, practice thinking like a supervisor: identify what the drawing is showing, what code section governs that condition, and what requirement would apply.
-- **Definitions and scope:** Build the habit of checking definitions and scope sections when a term is doing “heavy lifting” in a question.
-- **Exception discipline:** Many incorrect answers come from choosing the base rule without checking exceptions or special conditions.
-- **Table accuracy:** Practice using tables carefully—matching headings, units, and notes so you don’t miss a detail that changes the correct answer.
-- **Timed practice:** Train under time pressure so you’re comfortable pacing yourself across 100 questions in a 4-hour window.
-
-When your study time is structured, your confidence grows quickly. You start seeing patterns in question wording, recognizing where common topics live in the IPC, and solving problems with a calm, step-by-step method. That’s the type of readiness this package is designed to support.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-You’ve earned real trade experience. Now you need exam readiness—specifically for an ICC open-book code exam that expects fast, accurate code use and master-level judgment. Pass Your Plumbing Exam supports your goal with a preparation approach that stays practical, organized, and centered on the reference you’ll use during the test.
-
-With this Ultimate Rental Package, you get:
-
-- **Organized study guidance:** A structured path that keeps your attention on high-impact code areas and the skills that matter most on timed, open-book testing.
-- **Trade-focused review:** Preparation that respects what you already know from the field while helping you translate that knowledge into code-based answers.
-- **Practice-oriented preparation:** Repetition that builds confidence—especially in code navigation, exceptions, tables, and the way exam questions are written.
-- **Reference navigation support:** Since the W24 exam uses the IPC 2018, your prep is designed to help you move through that exact code efficiently and accurately.
-- **Confidence-building structure:** With **1 year of course access**, you can prepare consistently, revisit weak areas, and stay ready as your test date approaches.
-
-This is the kind of support that helps you study with momentum. Instead of feeling like you’re “covering everything,” you build real testing skills: quick code location, accurate interpretation, and steady pacing—so you walk into exam day prepared to perform.
-
-### What exam is this package for?
-
-This package is built for the **Missouri (Springfield) Master Plumber Contractor** ICC exam with designation **W24_MO_S**.
-
-### Is the W24_MO_S exam open book?
-
-Yes. Springfield’s W24 Master Plumber Contractor exam is an **open book** exam.
-
-### How many questions are on the W24 exam, and how long do I have?
-
-The W24 exam includes **100 multiple-choice questions** with a **4-hour** time limit.
-
-### Which code book does the W24 exam use?
-
-The listed reference for the Springfield W24 exam is the **International Plumbing Code, 2018**. This package includes that code book as a rental.
-
-### What is included in the $1,019 total?
-
-Your total includes **$919** for the Ultimate Exam Prep Rental Package plus a **$100 refundable deposit** connected to the rental book.
 
 ## How does the refundable deposit work?
 
@@ -198,13 +95,6 @@ Springfield requires an exam score notification with a **minimum 75% passing sco
 ### Will this package guarantee I pass?
 
 No exam prep can guarantee an outcome. This package is designed to support effective preparation through organized study guidance, practice-oriented learning, and strong reference navigation skills for the IPC 2018.
-
-## How does the Springfield Master Plumber (ICC W24) exam work?
-
-The Springfield Master Plumber (ICC W24) license comes from the city or county where you work. ICC gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Missouri has no statewide plumber license; cities such as Springfield and Kansas City license plumbers.
-- Springfield and Kansas City use ICC exams written for their codes.
 
 ## Other Springfield Master Plumber (ICC W24) options
 

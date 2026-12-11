@@ -102,13 +102,6 @@ This study guide gives you the knowledge, structure, and confidence to succeed.
 
 👉 **Start studying today and take the next step toward earning your Idaho Journeyman Plumber License.**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the Idaho Division of Occupational and Professional Licenses (DOPL), Plumbing Board. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Idaho licenses journeyman, contractor and specialty plumbers through the Plumbing Board at DOPL.
-- Specialty licenses cover narrower work, such as appliance or water pump installation, with their own exams.
-
 ## Other Journeyman Plumber options
 
 [**Exam Prep Study Guide** 2026 Idaho Journeyman Plumber Exam Prep Study Guide (Based o… $59.99](https://passyourplumbingexam.com/idaho-journeyman-plumber/study-guide/) · [**Complete Book Package** Idaho Journeyman Plumber Exam Book Package $145](https://passyourplumbingexam.com/idaho-journeyman-plumber/book-package/) · [**Complete Books, Tabs and Course** 2026 Idaho Journeyman Plumber Exam Complete Books, Tabs & Co… $354.99](https://passyourplumbingexam.com/idaho-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/idaho-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)

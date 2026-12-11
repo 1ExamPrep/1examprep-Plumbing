@@ -61,46 +61,6 @@ The package price is **$1,815**. The refundable deposit is **$800**. The **total
 
 This Ultimate package is a strong fit for candidates who want more than a book-only option. The books support open-book exam preparation, the course helps create a structured study plan, and the Application Service supports organization during the licensing process. For a technical exam like Arizona C-77, preparation should include both trade understanding and repeated practice using the approved references.
 
-## Exam Details
-
-The Arizona Plumbing, Including Solar Commercial Contractor (C-77) exam is part of the Arizona contractor licensing examination process. Arizona contractor trade exams are administered through PSI for the Arizona Registrar of Contractors. PSI provides candidate examination information, content outlines, approved reference lists, exam rules, scheduling procedures, and testing requirements for Arizona contractor classifications.
-
-The C-77 Plumbing, Including Solar commercial contractor exam includes **100 questions**, allows **240 minutes** of testing time, and requires a **70% minimum passing score**. Candidates should prepare for commercial plumbing and solar-related topics, including plumbing code, fuel gas, mechanical systems, sprinkler references, wastewater provisions, OSHA safety, and related trade knowledge.
-
-The exam may include questions based on listed reference materials, trade knowledge, and general industry practices. Code-based questions are tied to the specific code editions listed for the examination, which makes it important to study with the correct editions. This package includes the 2018 International Plumbing Code, 2018 International Fuel Gas Code, and 2018 International Mechanical Code, along with OSHA, NFPA sprinkler standards, and Arizona wastewater provisions.
-
-Students should be prepared for questions involving water supply systems, sanitary drainage, storm drainage, vents, fixtures, traps, interceptors, fuel gas piping, appliance venting, combustion air, mechanical equipment, sprinkler systems, on-site wastewater treatment provisions, excavation safety, and solar-related plumbing work. The reference list covers several technical areas, so candidates should study by topic and practice locating information in the correct book.
-
-## Open Book Test
-
-The Arizona C-77 Plumbing, Including Solar commercial contractor exam is an open-book trade exam using approved references. Candidates are responsible for bringing the allowed references to the examination center. Since this exam uses multiple code books, standards, and Arizona-specific provisions, book familiarity is a major part of exam readiness.
-
-Open-book testing still requires serious preparation. Candidates must understand the subject matter, identify which reference applies to the question, locate the correct section, and read carefully. Many plumbing, fuel gas, mechanical, sprinkler, and wastewater questions depend on definitions, tables, exceptions, conditions, and exact code wording.
-
-Students should prepare with the books included in this package and practice using them regularly. A strong routine includes reviewing a topic, answering practice questions, locating the supporting material in the references, and repeating weaker areas until the books become easier to use. The goal is to make the approved references familiar before exam day.
-
-**Reference materials may be highlighted**, underlined, annotated, and indexed before the exam session under PSI rules. Candidates should not write in the references during the exam. Additional papers, whether loose or attached, are not allowed with approved references. Permanent tabs may be used, while temporary removable tabs are not allowed. Downloaded references must be bound before being brought into the testing center.
-
-## Licensing Steps
-
-Arizona contractor licensing is handled through the Arizona Registrar of Contractors. A candidate pursuing the C-77 Plumbing, Including Solar Commercial Contractor classification should begin by confirming that the C-77 classification matches the commercial plumbing and solar plumbing work the business intends to perform.
-
-The qualifying party is the individual responsible for meeting the examination requirements for the license classification. For many applicants, this includes passing the required trade exam and completing Arizona statutes and rules training when applicable. Applicants must also prepare business information, qualifying party information, and other state application documents required by the Arizona Registrar of Contractors.
-
-The general licensing path includes selecting the correct classification, preparing for the required examination, completing the examination process, gathering application materials, and submitting the contractor license application to the Arizona Registrar of Contractors. PSI administers the trade examination program, so candidates should follow PSI procedures for exam registration, scheduling, testing rules, and score reporting.
-
-The Application Service included with this Ultimate package helps students stay organized while working through application-related steps. It can support preparation of application information and help candidates better understand the licensing process. State approval, license issuance, and exam results are determined by the appropriate Arizona licensing and testing authorities.
-
-## State Requirements
-
-The Arizona Registrar of Contractors issues contractor licenses for commercial, residential, and dual classifications. The C-77 Plumbing, Including Solar classification is a commercial classification for plumbing work, including solar, within the limits of the classification.
-
-The C-77 classification covers installation, alteration, and repair of plumbing, including solar, when performed solely within property lines and not on public easements or rights-of-way except as permitted by the classification. It includes installation, alteration, and repair of piping, fixtures, and appliances related to water supply; venting and sanitary drainage systems; septic tanks and leaching lines; roof leaders; lawn sprinkler systems; water conditioning equipment; and piping and equipment for swimming pools.
-
-The classification also allows sewer, gas, and water lines and connections from the structure to the nearest point of public supply or disposal to cross public or private easements or be installed within private easements, subject to the limits of the classification. Candidates should understand the state-defined scope before applying for the license and should make sure the classification fits the work their business intends to perform.
-
-Arizona licensing requirements may include trade exam completion, qualifying party requirements, business entity information, application documents, financial or bonding-related requirements, and Arizona statutes and rules training when applicable. Requirements can vary based on the applicant’s business structure, qualifying party status, prior licensing history, and selected classification.
-
 ## Reference Books
 
 - **Included Book: Code of Federal Regulations - 29 CFR Part 1926 (OSHA)**
@@ -140,34 +100,6 @@ Used for sprinkler systems in one- and two-family dwellings and manufactured hom
 Used for sprinkler systems in residential occupancies up to and including four stories in height.
 - **On-site Wastewater Treatment Facility Provisions in Unified Water Quality Permit Rule, Arizona Administrative Code Title 18, Chapter 9, 2006**
 Used for Arizona on-site wastewater treatment facility provisions.
-
-## Test Information and Study Materials
-
-Effective preparation for the Arizona C-77 Plumbing, Including Solar exam should include code study, safety review, solar system review, and repeated reference practice. The approved book list includes plumbing, fuel gas, mechanical, sprinkler, wastewater, and OSHA references, so students should organize their study by topic rather than moving randomly from book to book.
-
-For plumbing code preparation, the 2018 International Plumbing Code is a major reference. Students should study water supply systems, sanitary drainage, storm drainage, venting, fixtures, traps, interceptors, cleanouts, materials, installation requirements, and inspection provisions. The IPC contains definitions, tables, and exceptions that require careful reading.
-
-For fuel gas preparation, the 2018 International Fuel Gas Code should be reviewed closely. Students should focus on gas piping, sizing, appliance connections, combustion air, venting, shutoff valves, pressure testing, and installation requirements. Fuel gas questions often depend on system type, pressure, appliance condition, location, or table use.
-
-For mechanical and solar-related preparation, students should use the 2018 International Mechanical Code along with plumbing and fuel gas references to understand connected systems, combustion air, venting, mechanical equipment, hydronic system awareness, boiler-related concepts, and solar plumbing integration. Solar-related plumbing work may involve piping, water heating, pool heating, circulation, controls, and system installation concepts.
-
-For fire sprinkler preparation, students should review NFPA 13, NFPA 13D, and NFPA 13R. These standards support study for sprinkler system concepts, occupancy differences, system components, installation rules, water supply considerations, and fire protection requirements. Students should understand which sprinkler reference applies to which type of building or occupancy.
-
-For wastewater and excavation-related preparation, candidates should review the Arizona wastewater provisions and OSHA 29 CFR Part 1926. Plumbing work often involves underground systems, excavation, utility awareness, and site coordination. Understanding safe digging practices, excavation hazards, and jobsite safety responsibilities supports both exam preparation and professional work.
-
-## Test Information and Study Materials (continued)
-
-For OSHA safety, students should study 29 CFR Part 1926 for common construction hazards. Plumbing contractors may encounter excavation hazards, ladders, scaffolds, material handling, personal protective equipment, electrical hazards, and general jobsite safety responsibilities. OSHA questions often describe a work condition and require the candidate to identify the correct safety practice or rule.
-
-The 1 year of course access included with this Ultimate package gives students time to review exam topics, practice reference navigation, and work through the approved books at a steady pace. The course helps turn the reference list into a more manageable study plan by guiding students through the types of material that matter for exam preparation.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps Arizona C-77 candidates prepare with organized study guidance, trade-focused review, practice-oriented preparation, reference navigation support, and confidence-building study structure. The Plumbing, Including Solar commercial contractor exam covers technical material across plumbing, fuel gas, mechanical code, sprinkler systems, wastewater provisions, solar-related work, and construction safety. A structured preparation plan can help students manage the content more effectively.
-
-This Ultimate package gives students access to the listed exam-room-approved books, 1 year of course access, and Application Service. The books support open-book testing, while the course helps students review key topics, practice with contractor-style questions, and become more comfortable using the references. The Application Service helps students stay organized while working through the contractor licensing application process.
-
-Pass Your Plumbing Exam’s approach is practical and realistic. Students are encouraged to study consistently, review plumbing and solar topics, learn code navigation, practice with the approved books, and build confidence before exam day. No exam-preparation provider can guarantee a passing score, licensing approval, earnings, state approval, or exam outcome, but organized preparation can help candidates feel more ready for the Arizona C-77 Plumbing, Including Solar commercial contractor exam.
 
 ## What is included in this Arizona C-77 Ultimate package?
 
@@ -216,14 +148,6 @@ This package includes Application Service to help with application organization.
 ### Does this package guarantee that I will pass the exam?
 
 No. This package supports exam preparation and application organization, but passing depends on the student’s study time, preparation, experience, and performance on exam day.
-
-## How does the Plumbing, Including Solar Commercial Contractor (C-77) exam work?
-
-The Plumbing, Including Solar Commercial Contractor (C-77) license comes from the Arizona Registrar of Contractors (ROC). The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Arizona Registrar of Contractors licenses plumbing contractors in commercial (C-37), dual (CR-37) and residential (R-37R) classes, plus solar plumbing classes.
-- Arizona has no statewide journeyman plumber license; cities that license journeymen set their own exams.
-- Exam-room book packages hold only the references the testing center lets you bring in.
 
 ## Other Plumbing, Including Solar Commercial Contractor (C-77) options
 

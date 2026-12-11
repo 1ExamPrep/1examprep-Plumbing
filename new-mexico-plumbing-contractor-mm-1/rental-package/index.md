@@ -60,46 +60,6 @@ This package is a practical option for candidates who want structured study supp
 - **Total Due Today:** $1,710.
 - **Rental Package Processing:** Please allow up to 15 business days for book and course rental package orders.
 
-## Exam Details
-
-The New Mexico Plumbing Contractor (MM-1) exam is a trade exam for candidates pursuing the MM-1 contractor classification. The exam focuses on plumbing trade knowledge, plumbing code application, mechanical code awareness, pipe trades information, water supply systems, drainage systems, venting systems, liquid waste disposal regulations, fuel-related installation references, system components, installation practices, and New Mexico-specific code provisions.
-
-MM-1 candidates should prepare for both technical trade content and contractor business law content. The trade portion measures knowledge related to plumbing systems, pipe work, code compliance, system installation, mechanical code topics, and New Mexico plumbing requirements. Business law preparation supports the administrative, legal, and project-management side of contractor licensing. This package includes both technical rental references and business law materials so candidates can study both sides of the licensing process with a more complete preparation plan.
-
-Important study areas may include Uniform Plumbing Code organization, New Mexico plumbing code provisions, definitions, fixtures, water supply and distribution, sanitary drainage, venting, traps, cleanouts, pipe materials, pipe joints, pipe supports, testing awareness, fuel gas-related mechanical code concepts, mechanical code organization, liquid waste disposal regulations, pipe trades formulas, fittings, valves, measurements, and safety-related requirements.
-
-Because the MM-1 exam is tied to plumbing contractor work, preparation should focus on both code knowledge and field application. Candidates should understand how plumbing systems are planned, installed, supported, tested, protected, and connected to applicable code requirements. A strong candidate should be able to connect real-world plumbing experience with reference-based exam questions and practical job-site judgment.
-
-## Open Book Test
-
-The New Mexico MM-1 Plumbing Contractor exam is an open book test. Candidates may use approved references during the exam, but the books must comply with examination rules. Open book testing still requires strong preparation because candidates must recognize the topic, select the correct reference, locate the correct information, and apply it within the time allowed.
-
-Reference navigation is one of the most important skills for this exam. Candidates should practice using tables of contents, indexes, chapter headings, code sections, definitions, tables, diagrams, examples, formulas, regulatory sections, and technical reference material. The goal is to become comfortable moving through each book before test day, not learning the layout for the first time during the exam.
-
-Books used in the exam room are typically expected to be bound and free of loose papers or added writing. Highlighting, underlining, and permanent tabs may be allowed when they follow testing rules. Candidates should avoid temporary sticky notes, loose inserts, handwritten notes, copied pages, and any added material that could cause a reference to be rejected at the testing site.
-
-A strong open book study routine includes reading a topic, locating the related reference section, answering practice questions, and repeating the lookup process until it becomes familiar. For the MM-1 exam, candidates should pay close attention to plumbing code sections, New Mexico plumbing provisions, pipe trades reference tables, mechanical code provisions, liquid waste disposal regulations, definitions, plumbing system diagrams, and installation requirements.
-
-## Licensing Steps
-
-New Mexico contractor licensing is handled through the New Mexico Construction Industries Division. PSI is involved in New Mexico contractor licensing paperwork and contractor examination services. Candidates pursuing the MM-1 classification should follow the state licensing process for the applicable contractor license and qualifying party requirements.
-
-A practical preparation path begins with identifying the correct classification for the type of plumbing work being performed. Candidates should review the MM-1 classification, confirm the required experience, complete the appropriate qualifying party application materials, and submit the required documentation for approval. Once approved, candidates can schedule the required examination and begin focused preparation using the course and rental references.
-
-Business law preparation is also important for contractor licensing. Contractors are expected to understand licensing rules, contracts, project management, business operations, safety responsibilities, financial obligations, and compliance requirements. The business book and New Mexico business law references included with this package support that part of the licensing process.
-
-After the required exam steps are completed, candidates continue through the remaining licensing requirements. These may include submitting passing score reports, completing contractor license paperwork, providing business entity information, meeting bonding or workers’ compensation requirements when applicable, and satisfying other state licensing documentation. Candidates should keep all names, addresses, business information, and application details consistent throughout the process.
-
-## State Requirements
-
-The New Mexico MM-1 classification applies to plumbing contractor work. This classification is associated with plumbing systems, water supply, drainage, venting, waste piping, fixtures, piping materials, system installation, code-compliant work, and related plumbing contractor responsibilities performed under New Mexico requirements.
-
-Plumbing contractor work may involve water distribution systems, sanitary drainage systems, vent systems, traps, cleanouts, fixtures, fixture fittings, pipe materials, joints, supports, valves, testing, mechanical code crossover topics, liquid waste disposal awareness, and coordination with applicable state and local requirements. Candidates should understand how each part of the system supports public health, sanitation, safety, and long-term system performance.
-
-The MM-1 classification is a plumbing contractor classification and should not be treated as an unlimited mechanical, electrical, utility, excavation, or general construction classification. Work outside the classification may require a different license classification or additional qualifications. Candidates should study the classification scope carefully so they understand what the license classification allows and where the classification stops.
-
-For licensing preparation, candidates should understand both the technical scope of plumbing contractor work and the contractor responsibilities connected to performing regulated construction work in New Mexico. That includes contractor licensing rules, business obligations, project documentation, code compliance, safety awareness, regulatory awareness, and professional conduct.
-
 ## Reference Books
 
 - **Included Rental Book: Uniform Mechanical Code, 2021**
@@ -125,44 +85,6 @@ The business book supports preparation for contractor business and law topics, i
 This state licensing law reference supports study of New Mexico construction licensing provisions, contractor responsibilities, statutory requirements, and regulated construction work requirements.
 - **New Mexico Contractor's License Requirement (NMAC Title 14, Chapter 6, Part 3), 2006**
 This New Mexico administrative rule reference supports study of contractor license requirements, licensing procedures, classification-related rules, and state-level contractor compliance topics.
-
-## Test Information and Study Materials
-
-The rental package supports both technical exam preparation and business law study. The rental books provide the reference foundation for the MM-1 trade exam, while the business law materials support the contractor licensing side of the process. The online course access helps organize study time and gives candidates a structured way to review plumbing code topics, mechanical code provisions, pipe trade references, liquid waste rules, fuel-related code material, and business law topics.
-
-A strong MM-1 study routine should begin with the major work areas covered by the classification. Candidates should understand how plumbing systems are arranged, how water is supplied to fixtures, how waste leaves a building, how vents protect trap seals, how piping materials and fittings are selected, how liquid waste regulations may apply, and how state code provisions connect to plumbing contractor work. Exam questions may require both direct reference lookup and practical interpretation of job-site conditions.
-
-For Uniform Plumbing Code study, candidates should review chapter organization, definitions, fixtures, water supply and distribution, drainage, venting, traps, cleanouts, indirect waste, materials, joints, testing, supports, and installation requirements. Plumbing code questions often require careful reading because one word or exception can change the correct answer.
-
-For New Mexico Plumbing Code study, candidates should review the state code reference and understand how New Mexico provisions connect to plumbing work performed within the state. State code questions may require candidates to locate New Mexico-specific requirements, amendments, administrative provisions, or adopted code language.
-
-For pipe trades study, candidates should review pipe sizes, fittings, valves, measurements, formulas, threading, layout information, and field reference data. Plumbing contractor work often requires the ability to understand piping components, calculations, measurements, and trade terminology in practical installation conditions.
-
-For mechanical code study, candidates should review combustion air, venting, mechanical equipment, appliance installation, ventilation provisions, clearances, access, safety, and state mechanical code requirements. Mechanical and plumbing work can overlap when fuel-related equipment, venting, combustion air, or appliance installation conditions are involved.
-
-## Test Information and Study Materials (continued)
-
-For liquid waste disposal study, candidates should review state regulation organization, definitions, system requirements, disposal methods, permitting awareness, inspection-related provisions, and regulatory language. Liquid waste disposal requirements can be specific, so candidates should practice locating rules and reading them carefully.
-
-For NFPA 30A study, candidates should review the organization of the reference and focus on code provisions connected to motor fuel dispensing facilities and repair garages. This reference can support preparation for questions involving fuel-related facilities, equipment areas, safety provisions, and covered installation conditions.
-
-For business law study, candidates should review contractor responsibilities, licensing rules, contracts, project management, financial responsibility, safety, risk management, and compliance. The business law portion of licensing is important because licensed contractors are responsible not only for trade work but also for proper business practices and legal compliance.
-
-Practice is an important part of this preparation package. Candidates should use the course to identify weak areas, then use the rental books to reinforce those topics. Timed practice can help improve confidence for open book testing. A helpful study method is to practice finding answers in the books rather than only reading explanations. This builds speed and helps candidates become more comfortable with the references.
-
-## How Pass Your Plumbing Exam Helps You Reach Your Goal
-
-Pass Your Plumbing Exam helps candidates prepare for the New Mexico Plumbing Contractor (MM-1) exam with organized study guidance, trade-focused review, and practical support for open book exam preparation. This rental package gives candidates access to the listed study materials and 6 months of course access, helping them prepare without having to purchase every rental reference outright.
-
-The course portion supports a structured study approach by helping candidates focus on important MM-1 areas, review plumbing code topics, mechanical code provisions, pipe trade references, liquid waste regulations, and practice exam-style thinking. The rental book portion supports reference navigation and technical review, which are essential for open book testing. Together, the books and course help candidates build a more complete preparation routine.
-
-Pass Your Plumbing Exam’s approach is practical and exam-focused. Candidates are encouraged to learn the material, practice with the books, understand the MM-1 classification scope, and prepare for the rules of the testing environment. This can help reduce confusion, improve study organization, and build confidence before exam day.
-
-This package is especially useful for candidates who want a preparation option that includes Uniform Plumbing Code materials, New Mexico plumbing code references, pipe trades support, mechanical code materials, liquid waste disposal regulations, NFPA 30A study material, and business law references. The MM-1 licensing path involves more than one subject area, and having a structured package can make it easier to manage study time, review the correct material, and stay focused on the licensing goal.
-
-### Who is this package for?
-
-This package is for candidates preparing for the New Mexico Plumbing Contractor (MM-1) exam who want rental books, business law materials, and online course access in one preparation package.
 
 ## What rental books are included?
 
@@ -199,13 +121,6 @@ Plumbing contractor work can involve code topics that overlap with mechanical pr
 ### Does this package guarantee passing the exam?
 
 No. This package provides study materials, rental books, and course access to support exam preparation. Exam results depend on the candidate’s experience, study habits, reference knowledge, and test performance.
-
-## How does the Plumbing Contractor MM-1 exam work?
-
-The Plumbing Contractor MM-1 license comes from the New Mexico Construction Industries Division (Regulation and Licensing Department). PSI gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The New Mexico Construction Industries Division licenses MM-1 plumbing contractors and certifies journeyman plumbers.
-- New Mexico also certifies plumbing inspectors, with their own exam.
 
 ## Other Plumbing Contractor MM-1 options
 

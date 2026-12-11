@@ -64,14 +64,6 @@ What our GITS Master Plumber Contractor Online Exam Prep includes:
 - Email and Phone Number to Instructor
 - Unlimited access to Online Exam Prep for 1 year
 
-## How does the Master Plumber (County, GITS PAE1B) exam work?
-
-The Master Plumber (County, GITS PAE1B) license comes from the Florida Construction Industry Licensing Board (CILB). Pearson VUE gives the exam. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- The Florida Construction Industry Licensing Board certifies plumbing contractors statewide; Pearson VUE gives the state trade exam.
-- Florida journeyman and master plumber cards are issued by counties, which use Prov or GITS exams.
-- Florida also certifies plumbing inspectors and plans examiners using ICC exams (1P, 2P and 3P).
-
 ## Other Master Plumber (County, GITS PAE1B) options
 
 [**Pre-Printed Tabs** GITS Master Plumber; Pre-Printed Tabs (Broward County - Flor… $44.99](https://passyourplumbingexam.com/florida-master-plumber-county-gits-pae1b/tabs/) [Compare every Master Plumber (County, GITS PAE1B) package →](https://passyourplumbingexam.com/florida-master-plumber-county-gits-pae1b/) [Choose a different license →](https://passyourplumbingexam.com/)

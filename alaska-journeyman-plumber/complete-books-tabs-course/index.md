@@ -136,13 +136,6 @@ This complete package gives you the knowledge, strategy, and confidence to walk 
 
 👉 **Get started today and take the next step toward earning your Alaska Journeyman Plumber License.**
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber license comes from the Alaska Department of Labor and Workforce Development, Mechanical Inspection. The board approves your application first; then you schedule the exam and bring only the references the candidate bulletin allows.
-
-- Alaska issues plumber certificates of fitness through its Department of Labor and Workforce Development.
-- The 2026 Alaska journeyman packages are built on the 2024 Uniform Plumbing Code.
-
 ## Other Journeyman Plumber options
 
 [**Exam Prep Study Guide** 2026 Alaska Journeyman Plumber Exam Prep Study Guide (Based … $59.99](https://passyourplumbingexam.com/alaska-journeyman-plumber/study-guide/) · [**Study Guide and Online Course** 2026 Alaska Journeyman Plumber Exam Prep Study Guide & Onlin… $119.99](https://passyourplumbingexam.com/alaska-journeyman-plumber/study-guide-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/alaska-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
