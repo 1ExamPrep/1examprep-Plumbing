@@ -1,7 +1,7 @@
 ---
 title: Idaho Plumbing Specialty Contractor Complete Book Package
 url: https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/book-package/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
 description: Complete Book Package for the Idaho Plumbing Specialty Contractor exam: every reference book the exam is written to, new and unmarked. $95. One-click.
 ---
@@ -27,15 +27,18 @@ $95 (was $195) Save 51% [Buy now, go to checkout](https://1examprep.com/cart/458
 - Idaho licenses journeyman, contractor and specialty plumbers through the Plumbing Board at DOPL.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Complete Book Package include?
 
 - Complete Book Package: every reference book the exam is written to, new and unmarked
 - Written for the Plumbing Specialty Contractor exam
 - Books ship from our fulfillment center, 1 Exam Prep
+- Options from $95 to $260, chosen above before checkout
 
-The Complete Book Package costs $95 and is written for the Plumbing Specialty Contractor exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Complete Book Package costs $95 to $260 with the options above and is written for the Plumbing Specialty Contractor exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+
+**Options at checkout:** Book Package; Highlighted & Tabbed Book Package [+$100]; Highlighted & Tabbed Book Package + Flash Cards / Cram Sheet Combo [+$165]. Pick one above and the price updates.
 
 ## About this Plumbing Specialty Contractor package
 
@@ -60,7 +63,7 @@ The approved reference listed by DOPL for the Idaho Plumbing Specialty Contracto
 
 ## Other Plumbing Specialty Contractor options
 
-[**Online Exam Prep Course** Idaho Plumbing Specialty Contractor Exam - Online Exam Prep $295](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/online-course/) · [**Highlighted and Tabbed Books** Idaho Plumbing Specialty Contractor Highlighted & Tabbed Boo… $195](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/highlighted-tabbed/) · [**Books and Courses Rental** Idaho Plumbing Specialty Contractor - Books & Courses Rental… $490](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/rental-package/) · [**Ultimate Exam Prep Package** Idaho Plumbing Specialty Contractor Ultimate Exam Prep Renta… $915](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Idaho Plumbing Specialty Contra… $1,915](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/the-1-package/) [Compare every Plumbing Specialty Contractor package →](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/) [Choose a different license →](https://passyourplumbingexam.com/)
+[**Flash Cards** Idaho Plumbing Specialty Contractor Exam Study Flash Cards +… $65](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/flash-cards/) · [**Online Exam Prep Course** Idaho Plumbing Specialty Contractor Exam - Online Exam Prep $295](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/online-course/) · [**Highlighted and Tabbed Books** Idaho Plumbing Specialty Contractor Highlighted & Tabbed Boo… $195](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/highlighted-tabbed/) · [**Books and Courses Rental** Idaho Plumbing Specialty Contractor - Books & Courses Rental… $490](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/rental-package/) · [**Ultimate Exam Prep Package** Idaho Plumbing Specialty Contractor Ultimate Exam Prep Renta… $915](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Idaho Plumbing Specialty Contra… $1,915](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/the-1-package/) [Compare every Plumbing Specialty Contractor package →](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/) [Choose a different license →](https://passyourplumbingexam.com/)
 
 ### More Idaho licenses
 [All Idaho licenses](https://passyourplumbingexam.com/idaho/) · [Journeyman Plumber](https://passyourplumbingexam.com/idaho-journeyman-plumber/) · [Plumbing Specialty Appliance Journeyman](https://passyourplumbingexam.com/idaho-plumbing-specialty-appliance-journeyman/) · [Plumbing Specialty Water Pump Journeyman](https://passyourplumbingexam.com/idaho-plumbing-specialty-water-pump-journeyman/) · [Plumbing Contractor](https://passyourplumbingexam.com/idaho-plumbing-contractor/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)
@@ -69,7 +72,7 @@ The approved reference listed by DOPL for the Idaho Plumbing Specialty Contracto
 
 ### How much is the Idaho Plumbing Specialty Contractor Exam Book Package?
 
-$95. The price at checkout is the one that applies, and it is shown before you pay.
+$95 to $260 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 
@@ -96,7 +99,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [Idaho DOPL (official site)](https://dopl.idaho.gov/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

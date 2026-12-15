@@ -1,16 +1,16 @@
 ---
 title: Missouri Plumbing License Exam Prep
 url: https://passyourplumbingexam.com/missouri/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
-description: Missouri plumbing license exam prep: 3 licenses and 15 packages from $79.99, with books, highlighted and tabbed sets, online courses and one-click checkout.
+description: Missouri plumbing license exam prep: 3 licenses and 17 packages from $65, with books, highlighted and tabbed sets, online courses and one-click checkout.
 ---
 
 [All states](https://passyourplumbingexam.com/) /Missouri
 
 # Missouri plumbing license exam prep
 
-Missouri plumbing licenses come from the city or county where you work. We carry prep for 3 licenses in Missouri, Springfield Journeyman Plumber (ICC W25), Kansas City Journeyman Plumber with Gas (ICC 675) and more, with 15 packages from $79.99 to $1,019. Pick your license below to compare books, courses and complete packages.
+Missouri plumbing licenses come from the city or county where you work. We carry prep for 3 licenses in Missouri, Springfield Journeyman Plumber (ICC W25), Kansas City Journeyman Plumber with Gas (ICC 675) and more, with 17 packages from $65 to $1,019. Pick your license below to compare books, courses and complete packages.
 See the Missouri licenses
 LicensesCompareHow licensing worksFAQSources
 
@@ -34,35 +34,35 @@ Licenses here
 
 Packages
 
-15, from $79.99
+17, from $65
 See the licenses
 Not sure which license? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
 - Missouri has no statewide plumber license; cities such as Springfield and Kansas City license plumbers.
-- 15 packages covering 3 licenses in Missouri, from $79.99 to $1,019.
+- 17 packages covering 3 licenses in Missouri, from $65 to $1,019.
 - Springfield and Kansas City use ICC exams written for their codes.
 - Buy now goes straight to secure checkout; books ship free from 1 Exam Prep.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 ## Which Missouri plumbing licenses do we cover?
 
-3 licenses and 15 packages. Pick one to compare every package for that exam.
+3 licenses and 17 packages. Pick one to compare every package for that exam.
 
-- [**Springfield Journeyman Plumber (ICC W25)** 7 options from $79.99](https://passyourplumbingexam.com/missouri-springfield-journeyman-plumber-icc-w25/)
+- [**Springfield Journeyman Plumber (ICC W25)** 8 options from $65](https://passyourplumbingexam.com/missouri-springfield-journeyman-plumber-icc-w25/)
 - [**Kansas City Journeyman Plumber with Gas (ICC 675)** 1 option from $395](https://passyourplumbingexam.com/missouri-kansas-city-journeyman-plumber-with-gas-icc-675/)
-- [**Springfield Master Plumber (ICC W24)** 7 options from $79.99](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/)
+- [**Springfield Master Plumber (ICC W24)** 8 options from $65](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/)
 
 ## How do the Missouri licenses compare?
 
 Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
-[Springfield Journeyman Plumber (ICC W25)](https://passyourplumbingexam.com/missouri-springfield-journeyman-plumber-icc-w25/) | 7 | $79.99 | Ultimate Exam Prep Package, $1,019
+[Springfield Journeyman Plumber (ICC W25)](https://passyourplumbingexam.com/missouri-springfield-journeyman-plumber-icc-w25/) | 8 | $65 | Ultimate Exam Prep Package, $1,019
 [Kansas City Journeyman Plumber with Gas (ICC 675)](https://passyourplumbingexam.com/missouri-kansas-city-journeyman-plumber-with-gas-icc-675/) | 1 | $395 | Complete Book Package, $395
-[Springfield Master Plumber (ICC W24)](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/) | 7 | $79.99 | Ultimate Exam Prep Package, $1,019
+[Springfield Master Plumber (ICC W24)](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/) | 8 | $65 | Ultimate Exam Prep Package, $1,019
 
 ## How does plumber licensing work in Missouri?
 
@@ -87,7 +87,7 @@ It depends on the exam. Many plumbing trade exams allow the code book, but some 
 
 ### How much does Missouri plumbing exam prep cost?
 
-Prep for the Missouri licenses here runs from $79.99 to $1,019 across 15 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
+Prep for the Missouri licenses here runs from $65 to $1,019 across 17 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
 
 ### Which Missouri license should I study for?
 
@@ -140,7 +140,7 @@ Books ship free from our fulfillment center, 1 Exam Prep, by USPS Media Mail. On
 - [International Code Council: certification exams](https://www.iccsafe.org/professional-development/certification/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

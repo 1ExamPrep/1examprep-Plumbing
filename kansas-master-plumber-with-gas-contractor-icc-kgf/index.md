@@ -1,16 +1,16 @@
 ---
 title: KS Master Plumber with Gas Contractor (ICC KGF) Exam Prep
 url: https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
-description: Master Plumber with Gas Contractor (ICC KGF) exam prep for Kansas: 8 options from $79.99 to $2,265, including books and courses rental, complete book.
+description: Master Plumber with Gas Contractor (ICC KGF) exam prep for Kansas: 9 options from $79.99 to $2,265, including books and courses rental, complete book.
 ---
 
 [All states](https://passyourplumbingexam.com/) /[Kansas](https://passyourplumbingexam.com/kansas/) /Master Plumber with Gas Contractor (ICC KGF)
 
 # Kansas Master Plumber with Gas Contractor (ICC KGF) exam prep
 
-The Kansas Master Plumber with Gas Contractor (ICC KGF) license comes from the city or county where you work. Here are 8 packages, from $79.99 to $2,265, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
+The Kansas Master Plumber with Gas Contractor (ICC KGF) license comes from the city or county where you work. Here are 9 packages, from $79.99 to $2,265, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
 See the packages
 PackagesCompareHow the exam worksFAQSources
 
@@ -22,7 +22,7 @@ $79.99 to $2,265
 
 Options
 
-8
+9
 
 Licensed by
 
@@ -36,16 +36,24 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 8 options for the Master Plumber with Gas Contractor (ICC KGF) exam, from $79.99 to $2,265.
+- 9 options for the Master Plumber with Gas Contractor (ICC KGF) exam, from $79.99 to $2,265.
 - Kansas has no statewide plumber license; cities and counties license plumbers and many use ICC exams.
 - Kansas prep comes in two exam versions, ICC 557/560 and KGF/KGR, so check which one your city uses before you order.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
-## 8 Master Plumber with Gas Contractor (ICC KGF) packages
+## 9 Master Plumber with Gas Contractor (ICC KGF) packages
 
 Buy now adds the item to your cart and opens secure checkout at 1 Exam Prep. Details shows the full description first.
+
+Flash Cards
+[Kansas Master Plumber with Gas Contractor (ICC - KGF) Exam Study Flash Cards + Cram Sheet Combo](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/flash-cards/)
+
+Study flash cards for quick review.
+
+$85 (was $135) Save 37%
+[Buy now](https://1examprep.com/cart/51442129141817:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/flash-cards/)
 
 Online Practice Questions
 [Kansas Master Plumber with Gas Contractor (ICC - KGF) - Online Practice Questions](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/online-practice-exams/)
@@ -76,7 +84,7 @@ Complete Book Package
 
 Every reference book the exam is written to, new and unmarked.
 
-$345 (was $445) Save 22%
+$345 (was $445) Save 22%  to $630
 [Buy now](https://1examprep.com/cart/45911251779641:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/book-package/)
 
 Highlighted and Tabbed Books
@@ -84,7 +92,7 @@ Highlighted and Tabbed Books
 
 The reference books already highlighted and tabbed.
 
-$545 (was $745) Save 27%
+$545 (was $745) Save 27%  to $925
 [Buy now](https://1examprep.com/cart/45911550197817:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/highlighted-tabbed/)
 
 Books and Courses Rental
@@ -116,6 +124,7 @@ $2,265 (was $2,765) Save 18%
 Prices are the starting price for each option; some offer add-ons at checkout.
 
 Option | What you get | Price
+[Flash Cards](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/flash-cards/) | study flash cards for quick review | $85
 [Online Practice Questions](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/online-practice-exams/) | online practice questions with explanations | $79.99
 [Online Exam Prep Course](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/online-course/) | a self-study online course built around the exam | $295
 [Live Virtual Training](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/live-training/) | live virtual classes with an instructor plus the self-study course | $495
@@ -140,7 +149,7 @@ The Online Practice Questions at $79.99 is the lightest way into the Master Plum
 
 ### How much does Master Plumber with Gas Contractor (ICC KGF) exam prep cost?
 
-Master Plumber with Gas Contractor (ICC KGF) exam prep runs from $79.99 to $2,265 across 8 options: Online Practice Questions $79.99; Online Exam Prep Course $295; Live Virtual Training $495; Complete Book Package $345; Highlighted and Tabbed Books $545; Books and Courses Rental $840; and 2 more.
+Master Plumber with Gas Contractor (ICC KGF) exam prep runs from $79.99 to $2,265 across 9 options: Flash Cards $85; Online Practice Questions $79.99; Online Exam Prep Course $295; Live Virtual Training $495; Complete Book Package $345; Highlighted and Tabbed Books $545; and 3 more.
 
 ### Is the Master Plumber with Gas Contractor (ICC KGF) exam open book?
 
@@ -197,7 +206,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [International Code Council: certification exams](https://www.iccsafe.org/professional-development/certification/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

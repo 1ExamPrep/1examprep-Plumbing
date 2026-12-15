@@ -1,16 +1,16 @@
 ---
 title: ICC Journeyman Plumber (ICC G25-N) Exam Prep
 url: https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
-description: Journeyman Plumber (ICC G25-N) exam prep for ICC national plumbing exams: 7 options from $79.99 to $540, including books and courses rental, complete book.
+description: Journeyman Plumber (ICC G25-N) exam prep for ICC national plumbing exams: 8 options from $79.99 to $540, including books and courses rental, complete book.
 ---
 
 [All states](https://passyourplumbingexam.com/) /[ICC national plumbing exams](https://passyourplumbingexam.com/icc-journeyman-plumber-with-gas-icc-g28-n/) /Journeyman Plumber (ICC G25-N)
 
 # ICC national plumbing exams Journeyman Plumber (ICC G25-N) exam prep
 
-The ICC national plumbing exams Journeyman Plumber (ICC G25-N) license comes from the International Code Council (ICC), for the city or state that accepts the exam. Here are 7 packages, from $79.99 to $540, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
+The ICC national plumbing exams Journeyman Plumber (ICC G25-N) license comes from the International Code Council (ICC), for the city or state that accepts the exam. Here are 8 packages, from $79.99 to $540, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
 See the packages
 PackagesCompareHow the exam worksFAQSources
 
@@ -22,7 +22,7 @@ $79.99 to $540
 
 Options
 
-7
+8
 
 Licensed by
 
@@ -36,16 +36,24 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 7 options for the Journeyman Plumber (ICC G25-N) exam, from $79.99 to $540.
+- 8 options for the Journeyman Plumber (ICC G25-N) exam, from $79.99 to $540.
 - ICC national standard plumber exams (G24, G25, G27, G28 and the F series) are used by many cities and counties that license plumbers.
 - ICC inspector and plans examiner certifications (P1, P2, P3) are open book on the code editions listed in the exam bulletin.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
-## 7 Journeyman Plumber (ICC G25-N) packages
+## 8 Journeyman Plumber (ICC G25-N) packages
 
 Buy now adds the item to your cart and opens secure checkout at 1 Exam Prep. Details shows the full description first.
+
+Flash Cards
+[ICC Journeyman Plumber - G25-N Exam Study Flash Cards + Cram Sheet Combo](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/flash-cards/)
+
+Study flash cards for quick review.
+
+$85 (was $135) Save 37%
+[Buy now](https://1examprep.com/cart/51442127503417:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/flash-cards/)
 
 Online Practice Questions
 [ICC G25 National Standard Journeyman Plumber Exam - Online Practice Questions](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/online-practice-exams/)
@@ -84,7 +92,7 @@ Complete Book Package
 
 Every reference book the exam is written to, new and unmarked.
 
-$129 (was $229) Save 44%
+$129 (was $229) Save 44%  to $330
 [Buy now](https://1examprep.com/cart/46178714386489:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/book-package/)
 
 Highlighted and Tabbed Books
@@ -92,7 +100,7 @@ Highlighted and Tabbed Books
 
 The reference books already highlighted and tabbed.
 
-$245 (was $445) Save 45%
+$245 (was $445) Save 45%  to $625
 [Buy now](https://1examprep.com/cart/46183328743481:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/highlighted-tabbed/)
 
 Books and Courses Rental
@@ -108,6 +116,7 @@ $540 (was $840) Save 36%  to $740
 Prices are the starting price for each option; some offer add-ons at checkout.
 
 Option | What you get | Price
+[Flash Cards](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/flash-cards/) | study flash cards for quick review | $85
 [Online Practice Questions](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/online-practice-exams/) | online practice questions with explanations | $79.99
 [Online Exam Prep Course](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/online-course/) | a self-study online course built around the exam | $290
 [Online Exam Prep Course](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/online-course-2/) | a self-study online course built around the exam | $295
@@ -131,7 +140,7 @@ The Online Practice Questions at $79.99 is the lightest way into the Journeyman 
 
 ### How much does Journeyman Plumber (ICC G25-N) exam prep cost?
 
-Journeyman Plumber (ICC G25-N) exam prep runs from $79.99 to $540 across 7 options: Online Practice Questions $79.99; Online Exam Prep Course $290; Online Exam Prep Course $295; Live Virtual Training $495; Complete Book Package $129; Highlighted and Tabbed Books $245; and 1 more.
+Journeyman Plumber (ICC G25-N) exam prep runs from $79.99 to $540 across 8 options: Flash Cards $85; Online Practice Questions $79.99; Online Exam Prep Course $290; Online Exam Prep Course $295; Live Virtual Training $495; Complete Book Package $129; and 2 more.
 
 ### Is the Journeyman Plumber (ICC G25-N) exam open book?
 
@@ -195,7 +204,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [International Code Council: certification exams](https://www.iccsafe.org/professional-development/certification/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

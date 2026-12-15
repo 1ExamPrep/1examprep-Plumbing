@@ -1,7 +1,7 @@
 ---
 title: ICC Residential Plumbing Inspector Books and Courses Rental
 url: https://passyourplumbingexam.com/icc-residential-plumbing-inspector-icc-p1/rental-package/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
 description: Books and Courses Rental for the plumbing Residential Plumbing Inspector (ICC P1) exam: rental books plus the online course. $640. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $640 (was $940) Save 32% [Buy now, go to checkout](https://1examprep.com/cart/46
 - ICC national standard plumber exams (G24, G25, G27, G28 and the F series) are used by many cities and counties that license plumbers.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Books and Courses Rental include?
 
@@ -96,7 +96,7 @@ No. This package supports exam preparation through a rental book, course access,
 
 ## Other Residential Plumbing Inspector (ICC P1) options
 
-[**Online Practice Questions** ICC Residential Plumbing Inspector - P1 Exam - Online Practi… $79.99](https://passyourplumbingexam.com/icc-residential-plumbing-inspector-icc-p1/online-practice-exams/) · [**Online Exam Prep Course** ICC Residential Plumbing Inspector - P1 - Online Exam Prep $295](https://passyourplumbingexam.com/icc-residential-plumbing-inspector-icc-p1/online-course/) · [**Live Virtual Training** ICC Residential Plumbing Inspector P1 Exam Prep - Live Virtu… $395](https://passyourplumbingexam.com/icc-residential-plumbing-inspector-icc-p1/live-training/) · [**Complete Book Package** ICC Residential Plumbing Inspector - P1 Exam Book Package $199](https://passyourplumbingexam.com/icc-residential-plumbing-inspector-icc-p1/book-package/) · [**Highlighted and Tabbed Books** ICC Residential Plumbing Inspector - P1 Highlighted & Tabbed… $345](https://passyourplumbingexam.com/icc-residential-plumbing-inspector-icc-p1/highlighted-tabbed/) [Compare every Residential Plumbing Inspector (ICC P1) package →](https://passyourplumbingexam.com/icc-residential-plumbing-inspector-icc-p1/) [Choose a different license →](https://passyourplumbingexam.com/)
+[**Flash Cards** ICC Residential Plumbing Inspector - P1 Exam Study Flash Car… $65](https://passyourplumbingexam.com/icc-residential-plumbing-inspector-icc-p1/flash-cards/) · [**Online Practice Questions** ICC Residential Plumbing Inspector - P1 Exam - Online Practi… $79.99](https://passyourplumbingexam.com/icc-residential-plumbing-inspector-icc-p1/online-practice-exams/) · [**Online Exam Prep Course** ICC Residential Plumbing Inspector - P1 - Online Exam Prep $295](https://passyourplumbingexam.com/icc-residential-plumbing-inspector-icc-p1/online-course/) · [**Live Virtual Training** ICC Residential Plumbing Inspector P1 Exam Prep - Live Virtu… $395](https://passyourplumbingexam.com/icc-residential-plumbing-inspector-icc-p1/live-training/) · [**Complete Book Package** ICC Residential Plumbing Inspector - P1 Exam Book Package $199](https://passyourplumbingexam.com/icc-residential-plumbing-inspector-icc-p1/book-package/) · [**Highlighted and Tabbed Books** ICC Residential Plumbing Inspector - P1 Highlighted & Tabbed… $345](https://passyourplumbingexam.com/icc-residential-plumbing-inspector-icc-p1/highlighted-tabbed/) [Compare every Residential Plumbing Inspector (ICC P1) package →](https://passyourplumbingexam.com/icc-residential-plumbing-inspector-icc-p1/) [Choose a different license →](https://passyourplumbingexam.com/)
 
 ### More ICC national plumbing exams licenses
 [All ICC national plumbing exams licenses](https://passyourplumbingexam.com/icc-journeyman-plumber-with-gas-icc-g28-n/) · [Journeyman Plumber with Gas (ICC G28-N)](https://passyourplumbingexam.com/icc-journeyman-plumber-with-gas-icc-g28-n/) · [Journeyman Plumber (ICC G25-N)](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/) · [Journeyman Plumber (any state, 2024 UPC)](https://passyourplumbingexam.com/icc-journeyman-plumber-any-state-2024-upc/) · [National Standard Journeyman Plumber with Gas (ICC F28-N)](https://passyourplumbingexam.com/icc-national-standard-journeyman-plumber-with-gas-icc-f28-n/) · [National Standard Journeyman Plumber (ICC F25-N)](https://passyourplumbingexam.com/icc-national-standard-journeyman-plumber-icc-f25-n/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)
@@ -137,7 +137,7 @@ Yes. Rental books are returned after your exam, using the return instructions th
 - [International Code Council: certification exams](https://www.iccsafe.org/professional-development/certification/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

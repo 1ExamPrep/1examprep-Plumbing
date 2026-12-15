@@ -1,7 +1,7 @@
 ---
 title: Idaho Plumbing Specialty Contractor The 1 Package
 url: https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/the-1-package/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
 description: The 1 Package (all-inclusive) for the Idaho Plumbing Specialty Contractor exam: the Ultimate package plus LLC setup, EIN filing and compliance help. $1,915.
 ---
@@ -27,7 +27,7 @@ $1,915 (was $2,415) Save 21% [Buy now, go to checkout](https://1examprep.com/car
 - Idaho licenses journeyman, contractor and specialty plumbers through the Plumbing Board at DOPL.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the The 1 Package (all-inclusive) include?
 
@@ -84,7 +84,7 @@ Contractor Compliance Guidance is designed to help you understand compliance con
 
 ## Other Plumbing Specialty Contractor options
 
-[**Online Exam Prep Course** Idaho Plumbing Specialty Contractor Exam - Online Exam Prep $295](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/online-course/) · [**Complete Book Package** Idaho Plumbing Specialty Contractor Exam Book Package $95](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/book-package/) · [**Highlighted and Tabbed Books** Idaho Plumbing Specialty Contractor Highlighted & Tabbed Boo… $195](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/highlighted-tabbed/) · [**Books and Courses Rental** Idaho Plumbing Specialty Contractor - Books & Courses Rental… $490](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/rental-package/) · [**Ultimate Exam Prep Package** Idaho Plumbing Specialty Contractor Ultimate Exam Prep Renta… $915](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/ultimate-rental/) [Compare every Plumbing Specialty Contractor package →](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/) [Choose a different license →](https://passyourplumbingexam.com/)
+[**Flash Cards** Idaho Plumbing Specialty Contractor Exam Study Flash Cards +… $65](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/flash-cards/) · [**Online Exam Prep Course** Idaho Plumbing Specialty Contractor Exam - Online Exam Prep $295](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/online-course/) · [**Complete Book Package** Idaho Plumbing Specialty Contractor Exam Book Package $95](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/book-package/) · [**Highlighted and Tabbed Books** Idaho Plumbing Specialty Contractor Highlighted & Tabbed Boo… $195](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/highlighted-tabbed/) · [**Books and Courses Rental** Idaho Plumbing Specialty Contractor - Books & Courses Rental… $490](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/rental-package/) · [**Ultimate Exam Prep Package** Idaho Plumbing Specialty Contractor Ultimate Exam Prep Renta… $915](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/ultimate-rental/) [Compare every Plumbing Specialty Contractor package →](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/) [Choose a different license →](https://passyourplumbingexam.com/)
 
 ### More Idaho licenses
 [All Idaho licenses](https://passyourplumbingexam.com/idaho/) · [Journeyman Plumber](https://passyourplumbingexam.com/idaho-journeyman-plumber/) · [Plumbing Specialty Appliance Journeyman](https://passyourplumbingexam.com/idaho-plumbing-specialty-appliance-journeyman/) · [Plumbing Specialty Water Pump Journeyman](https://passyourplumbingexam.com/idaho-plumbing-specialty-water-pump-journeyman/) · [Plumbing Contractor](https://passyourplumbingexam.com/idaho-plumbing-contractor/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)
@@ -124,7 +124,7 @@ It adds help with the state license application plus LLC or corporation setup, E
 - [Idaho DOPL (official site)](https://dopl.idaho.gov/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

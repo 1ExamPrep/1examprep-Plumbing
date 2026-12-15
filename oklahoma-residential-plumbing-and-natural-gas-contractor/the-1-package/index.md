@@ -1,7 +1,7 @@
 ---
 title: OK The 1 Package Residential Plumbing and Natural Gas
 url: https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/the-1-package/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
 description: The 1 Package (all-inclusive) for the Oklahoma Residential Plumbing and Natural Gas Contractor exam: the Ultimate package plus LLC setup, EIN filing and.
 ---
@@ -27,7 +27,7 @@ $2,895 (was $3,495) Save 17% [Buy now, go to checkout](https://1examprep.com/car
 - The Oklahoma Construction Industries Board licenses plumbing and natural gas contractors and journeymen, including residential classes.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the The 1 Package (all-inclusive) include?
 
@@ -138,10 +138,10 @@ No. The package provides examination preparation, application assistance, and bu
 
 ## Other Residential Plumbing and Natural Gas Contractor options
 
-[**Online Practice Questions** Oklahoma Residential Plumbing and Natural Gas Contractor Exa… $79.99](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/online-practice-exams/) · [**Online Exam Prep Course** Oklahoma Residential Plumbing and Natural Gas Contractor - O… $295](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/online-course/) · [**Live Virtual Training** Oklahoma Residential Plumbing and Natural Gas Contractor Exa… $595](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/live-training/) · [**Complete Book Package** Oklahoma Residential Plumbing and Natural Gas Contractor Exa… $445](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/book-package/) · [**Highlighted and Tabbed Books** Oklahoma Residential Plumbing and Natural Gas Contractor Exa… $645](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/highlighted-tabbed/) · [**Books and Courses Rental** Oklahoma Residential Plumbing and Natural Gas Contractor - B… $1,270](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/rental-package/) · [**Ultimate Exam Prep Package** Oklahoma Residential Plumbing and Natural Gas Contractor Ult… $1,995](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/ultimate-rental/) [Compare every Residential Plumbing and Natural Gas Contractor package →](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/) [Choose a different license →](https://passyourplumbingexam.com/)
+[**Flash Cards** Oklahoma Residential Plumbing and Natural Gas Contractor Exa… $65](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/flash-cards/) · [**Online Practice Questions** Oklahoma Residential Plumbing and Natural Gas Contractor Exa… $79.99](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/online-practice-exams/) · [**Online Exam Prep Course** Oklahoma Residential Plumbing and Natural Gas Contractor - O… $295](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/online-course/) · [**Live Virtual Training** Oklahoma Residential Plumbing and Natural Gas Contractor Exa… $595](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/live-training/) · [**Complete Book Package** Oklahoma Residential Plumbing and Natural Gas Contractor Exa… $445](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/book-package/) · [**Highlighted and Tabbed Books** Oklahoma Residential Plumbing and Natural Gas Contractor Exa… $645](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/highlighted-tabbed/) · [**Books and Courses Rental** Oklahoma Residential Plumbing and Natural Gas Contractor - B… $1,270](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/rental-package/) · [**Ultimate Exam Prep Package** Oklahoma Residential Plumbing and Natural Gas Contractor Ult… $1,995](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/ultimate-rental/) [Compare every Residential Plumbing and Natural Gas Contractor package →](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/) [Choose a different license →](https://passyourplumbingexam.com/)
 
 ### More Oklahoma licenses
-[All Oklahoma licenses](https://passyourplumbingexam.com/oklahoma/) · [Residential Plumbing and Natural Gas Journeyman](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/) · [Journeyman Plumber](https://passyourplumbingexam.com/oklahoma-journeyman-plumber/) · [Plumbing and Natural Gas Journeyman](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-journeyman/) · [Plumbing and Natural Gas Contractor](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-contractor/) · [Plumbing Business and Law](https://passyourplumbingexam.com/oklahoma-plumbing-business-and-law/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)
+[All Oklahoma licenses](https://passyourplumbingexam.com/oklahoma/) · [Residential Plumbing and Natural Gas Journeyman](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/) · [Journeyman Plumber](https://passyourplumbingexam.com/oklahoma-journeyman-plumber/) · [Plumbing and Natural Gas Journeyman Contractor](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-journeyman-contractor/) · [Plumbing and Natural Gas Journeyman](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-journeyman/) · [Plumbing and Natural Gas Contractor](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-contractor/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)
 
 ## Questions before you buy
 
@@ -178,7 +178,7 @@ It adds help with the state license application plus LLC or corporation setup, E
 - [Oklahoma CIB (official site)](https://oklahoma.gov/cib.html)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: AL Journeyman Plumber Ultimate Exam Prep Package (2021 IPC)
 url: https://passyourplumbingexam.com/alabama-journeyman-plumber/ultimate-2021/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
 description: Ultimate Exam Prep Package (2021 IPC) for the Alabama Journeyman Plumber exam: the Ultimate package written to the 2021 IPC. $325. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $325 (was $362) Save 10% [Buy now, go to checkout](https://1examprep.com/cart/40
 - Check the code edition in your candidate bulletin: many exams now use the 2024 editions, which the 2026 packages cover.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Ultimate Exam Prep Package (2021 IPC) include?
 
@@ -95,7 +95,7 @@ Our Alabama Journeyman Plumber Ultimate Exam Prep Package includes:
 
 ## Other Journeyman Plumber options
 
-[**Exam Prep Study Guide** 2026 Alabama Journeyman Plumber Exam Prep Study Guide (Based… $59.99](https://passyourplumbingexam.com/alabama-journeyman-plumber/study-guide/) · [**Study Guide and Online Course** 2026 Alabama Journeyman Plumber Exam Prep Study Guide & Onli… $119.99](https://passyourplumbingexam.com/alabama-journeyman-plumber/study-guide-course/) · [**Complete Book Package** Alabama Prov Journeyman Plumber Book Package $745](https://passyourplumbingexam.com/alabama-journeyman-plumber/book-package/) · [**Reference Book** Alabama Journeyman Plumber Contractor Books & Application Ac… $1,145](https://passyourplumbingexam.com/alabama-journeyman-plumber/reference-book/) · [**Exam Prep Package (2021 IPC)** Alabama Journeyman Plumber Exam Prep Package [2021 IPC] $175](https://passyourplumbingexam.com/alabama-journeyman-plumber/exam-prep-2021/) · [**Complete Books, Tabs and Course** 2026 Alabama Journeyman Plumber Exam Complete Books, Tabs & … $354.99](https://passyourplumbingexam.com/alabama-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/alabama-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
+[**Exam Prep Study Guide** 2026 Alabama Journeyman Plumber Exam Prep Study Guide (Based… $59.99](https://passyourplumbingexam.com/alabama-journeyman-plumber/study-guide/) · [**Online Exam Prep Course** Alabama Journeyman Plumber Contractor Exam Online Course $295](https://passyourplumbingexam.com/alabama-journeyman-plumber/online-course/) · [**Study Guide and Online Course** 2026 Alabama Journeyman Plumber Exam Prep Study Guide & Onli… $119.99](https://passyourplumbingexam.com/alabama-journeyman-plumber/study-guide-course/) · [**Complete Book Package** Alabama Prov Journeyman Plumber Book Package $745](https://passyourplumbingexam.com/alabama-journeyman-plumber/book-package/) · [**Reference Book** Alabama Journeyman Plumber Contractor Books & Application Ac… $1,145](https://passyourplumbingexam.com/alabama-journeyman-plumber/reference-book/) · [**Highlighted and Tabbed Books** Alabama Journeyman Plumber Contractor Exam Highlighted & Tab… $1,095](https://passyourplumbingexam.com/alabama-journeyman-plumber/highlighted-tabbed/) · [**Exam Prep Package (2021 IPC)** Alabama Journeyman Plumber Exam Prep Package [2021 IPC] $175](https://passyourplumbingexam.com/alabama-journeyman-plumber/exam-prep-2021/) · [**Complete Books, Tabs and Course** 2026 Alabama Journeyman Plumber Exam Complete Books, Tabs & … $354.99](https://passyourplumbingexam.com/alabama-journeyman-plumber/complete-books-tabs-course/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/alabama-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
 
 ### More Alabama licenses
 [All Alabama licenses](https://passyourplumbingexam.com/alabama/) · [Master Plumber](https://passyourplumbingexam.com/alabama-master-plumber/) · [Plumbing Business and Law](https://passyourplumbingexam.com/alabama-plumbing-business-and-law/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)
@@ -135,7 +135,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [AL Plumbers and Gas Fitters Board (official site)](https://pgfb.alabama.gov/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

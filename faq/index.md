@@ -1,7 +1,7 @@
 ---
 title: Plumbing License Exam FAQ: 20 Answers
 url: https://passyourplumbingexam.com/faq/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
 description: Here are 20 answers about plumbing license exams: who licenses plumbers, the IPC and the UPC, open-book rules, ICC exams, package types, rentals, shipping.
 ---
@@ -10,16 +10,16 @@ description: Here are 20 answers about plumbing license exams: who licenses plum
 
 # Plumbing license exam FAQ
 
-Here are 20 answers about plumbing license exams: who licenses plumbers, the IPC and the UPC, open-book rules, ICC exams, package types, rentals, shipping and ordering. Each of the 160 license pages and every state page adds questions of its own, so check yours too.
+Here are 20 answers about plumbing license exams: who licenses plumbers, the IPC and the UPC, open-book rules, ICC exams, package types, rentals, shipping and ordering. Each of the 161 license pages and every state page adds questions of its own, so check yours too.
 
 ## Key takeaways
 
-- 20 questions answered here, plus 7 more on each of the 160 license pages.
+- 20 questions answered here, plus 7 more on each of the 161 license pages.
 - Each state, and in some places each city, sets its own plumbing exam; the state page tells you who issues your license.
 - Every package names the plumbing code it is built on, the IPC or the UPC.
 - Rental, Ultimate and 1 Package prices include a refundable book deposit.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 How do you get a plumbing license? 6How does the plumbing exam work? 5How should you study for it? 4How does ordering work? 5Where are the questions for my state? 47
 
@@ -166,7 +166,7 @@ Every state page and license page ends with its own questions: the price range, 
 Ready to study?
 Find your license, then choose a package.
 
-Exam prep for 160 plumbing licenses, from $19.95. Buy buttons go straight to checkout.
+Exam prep for 161 plumbing licenses, from $19.95. Buy buttons go straight to checkout.
 [Find my license](https://passyourplumbingexam.com/#states)
 
 ## Sources
@@ -175,7 +175,7 @@ Exam prep for 160 plumbing licenses, from $19.95. Buy buttons go straight to che
 - [IAPMO: Uniform Plumbing Code](https://www.iapmo.org/)
 - [International Code Council: certification exams](https://www.iccsafe.org/professional-development/certification/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

@@ -1,16 +1,16 @@
 ---
 title: Missouri Springfield Master Plumber (ICC W24) Exam Prep
 url: https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
-description: Springfield Master Plumber (ICC W24) exam prep for Missouri: 7 options from $79.99 to $1,019, including books and courses rental, complete book package.
+description: Springfield Master Plumber (ICC W24) exam prep for Missouri: 8 options from $65 to $1,019, including books and courses rental, complete book package, flash.
 ---
 
 [All states](https://passyourplumbingexam.com/) /[Missouri](https://passyourplumbingexam.com/missouri/) /Springfield Master Plumber (ICC W24)
 
 # Missouri Springfield Master Plumber (ICC W24) exam prep
 
-The Missouri Springfield Master Plumber (ICC W24) license comes from the city or county where you work. Here are 7 packages, from $79.99 to $1,019, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
+The Missouri Springfield Master Plumber (ICC W24) license comes from the city or county where you work. Here are 8 packages, from $65 to $1,019, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
 See the packages
 PackagesCompareHow the exam worksFAQSources
 
@@ -18,11 +18,11 @@ Quick facts
 
 Price range
 
-$79.99 to $1,019
+$65 to $1,019
 
 Options
 
-7
+8
 
 Licensed by
 
@@ -36,16 +36,24 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 7 options for the Springfield Master Plumber (ICC W24) exam, from $79.99 to $1,019.
+- 8 options for the Springfield Master Plumber (ICC W24) exam, from $65 to $1,019.
 - Missouri has no statewide plumber license; cities such as Springfield and Kansas City license plumbers.
 - Springfield and Kansas City use ICC exams written for their codes.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
-## 7 Springfield Master Plumber (ICC W24) packages
+## 8 Springfield Master Plumber (ICC W24) packages
 
 Buy now adds the item to your cart and opens secure checkout at 1 Exam Prep. Details shows the full description first.
+
+Flash Cards
+[Missouri Springfield Master Plumber Contractor (ICC - W24_MO_S) Exam Study Flash Cards + Cram Sheet Combo](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/flash-cards/)
+
+Study flash cards for quick review.
+
+$65 (was $115) Save 43%
+[Buy now](https://1examprep.com/cart/51442130944057:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/flash-cards/)
 
 Online Practice Questions
 [Missouri (Springfield) ICC) Master Plumber - W24-MO-S - Online Practice Questions](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/online-practice-exams/)
@@ -76,7 +84,7 @@ Complete Book Package
 
 Every reference book the exam is written to, new and unmarked.
 
-$145 (was $245) Save 41%
+$145 (was $245) Save 41%  to $364
 [Buy now](https://1examprep.com/cart/45912087855161:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/book-package/)
 
 Highlighted and Tabbed Books
@@ -84,7 +92,7 @@ Highlighted and Tabbed Books
 
 The reference books already highlighted and tabbed.
 
-$299 (was $499) Save 40%
+$299 (was $499) Save 40%  to $659
 [Buy now](https://1examprep.com/cart/45912341315641:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/highlighted-tabbed/)
 
 Books and Courses Rental
@@ -108,6 +116,7 @@ $1,019 (was $1,419) Save 28%
 Prices are the starting price for each option; some offer add-ons at checkout.
 
 Option | What you get | Price
+[Flash Cards](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/flash-cards/) | study flash cards for quick review | $65
 [Online Practice Questions](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/online-practice-exams/) | online practice questions with explanations | $79.99
 [Online Exam Prep Course](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/online-course/) | a self-study online course built around the exam | $295
 [Live Virtual Training](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/live-training/) | live virtual classes with an instructor plus the self-study course | $395
@@ -125,13 +134,13 @@ The Springfield Master Plumber (ICC W24) license comes from the city or county w
 
 ### Which Springfield Master Plumber (ICC W24) option should I choose?
 
-The Online Practice Questions at $79.99 is the lightest way into the Springfield Master Plumber (ICC W24) exam: online practice questions with explanations. Highlighted and Tabbed Books at $299 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $295 adds timed practice you can run on a phone between jobs. Live Virtual Training at $395 suits people who learn better with an instructor and a fixed schedule. The Ultimate Exam Prep Package at $1,019 is the most complete option: tabbed rental books, a year of the course and application help.
+The Flash Cards at $65 is the lightest way into the Springfield Master Plumber (ICC W24) exam: study flash cards for quick review. Highlighted and Tabbed Books at $299 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $295 adds timed practice you can run on a phone between jobs. Live Virtual Training at $395 suits people who learn better with an instructor and a fixed schedule. The Ultimate Exam Prep Package at $1,019 is the most complete option: tabbed rental books, a year of the course and application help.
 
 ## Springfield Master Plumber (ICC W24) exam questions
 
 ### How much does Springfield Master Plumber (ICC W24) exam prep cost?
 
-Springfield Master Plumber (ICC W24) exam prep runs from $79.99 to $1,019 across 7 options: Online Practice Questions $79.99; Online Exam Prep Course $295; Live Virtual Training $395; Complete Book Package $145; Highlighted and Tabbed Books $299; Books and Courses Rental $594; and 1 more.
+Springfield Master Plumber (ICC W24) exam prep runs from $65 to $1,019 across 8 options: Flash Cards $65; Online Practice Questions $79.99; Online Exam Prep Course $295; Live Virtual Training $395; Complete Book Package $145; Highlighted and Tabbed Books $299; and 2 more.
 
 ### Is the Springfield Master Plumber (ICC W24) exam open book?
 
@@ -188,7 +197,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [International Code Council: certification exams](https://www.iccsafe.org/professional-development/certification/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

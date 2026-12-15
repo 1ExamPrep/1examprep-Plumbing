@@ -1,16 +1,16 @@
 ---
 title: Florida Residential Plumbing Inspector (ICC P1) Exam Prep
 url: https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
-description: Residential Plumbing Inspector (ICC P1) exam prep for Florida: 9 options from $79.99 to $2,925, including books and courses rental, complete book package.
+description: Residential Plumbing Inspector (ICC P1) exam prep for Florida: 10 options from $65 to $2,925, including books and courses rental, complete book package.
 ---
 
 [All states](https://passyourplumbingexam.com/) /[Florida](https://passyourplumbingexam.com/florida/) /Residential Plumbing Inspector (ICC P1)
 
 # Florida Residential Plumbing Inspector (ICC P1) exam prep
 
-The Florida Residential Plumbing Inspector (ICC P1) license comes from the Florida Construction Industry Licensing Board (CILB). Here are 9 packages, from $79.99 to $2,925, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
+The Florida Residential Plumbing Inspector (ICC P1) license comes from the Florida Construction Industry Licensing Board (CILB). Here are 10 packages, from $65 to $2,925, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
 See the packages
 PackagesCompareHow the exam worksFAQSources
 
@@ -18,11 +18,11 @@ Quick facts
 
 Price range
 
-$79.99 to $2,925
+$65 to $2,925
 
 Options
 
-9
+10
 
 Licensed by
 
@@ -36,16 +36,24 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 9 options for the Residential Plumbing Inspector (ICC P1) exam, from $79.99 to $2,925.
+- 10 options for the Residential Plumbing Inspector (ICC P1) exam, from $65 to $2,925.
 - The Florida Construction Industry Licensing Board certifies plumbing contractors statewide; Pearson VUE gives the state trade exam.
 - Florida journeyman and master plumber cards are issued by counties, which use Prov or GITS exams.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
-## 9 Residential Plumbing Inspector (ICC P1) packages
+## 10 Residential Plumbing Inspector (ICC P1) packages
 
 Buy now adds the item to your cart and opens secure checkout at 1 Exam Prep. Details shows the full description first.
+
+Flash Cards
+[Florida Residential Plumbing Inspector (ICC 1P) Exam Study Flash Cards + Cram Sheet Combo](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/flash-cards/)
+
+Study flash cards for quick review.
+
+$65 (was $115) Save 43%
+[Buy now](https://1examprep.com/cart/51442127011897:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/flash-cards/)
 
 Online Practice Questions
 [Florida Residential Plumbing Inspector (ICC 1P) Exam - Online Practice Questions](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/online-practice-exams/)
@@ -124,6 +132,7 @@ $2,925 (was $3,425) Save 15%
 Prices are the starting price for each option; some offer add-ons at checkout.
 
 Option | What you get | Price
+[Flash Cards](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/flash-cards/) | study flash cards for quick review | $65
 [Online Practice Questions](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/online-practice-exams/) | online practice questions with explanations | $79.99
 [Online Exam Prep Course](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/online-course-2/) | a self-study online course built around the exam | $295
 [Online Exam Prep Course](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/online-course/) | a self-study online course built around the exam | $325
@@ -144,13 +153,13 @@ The Residential Plumbing Inspector (ICC P1) license comes from the Florida Const
 
 ### Which Residential Plumbing Inspector (ICC P1) option should I choose?
 
-The Online Practice Questions at $79.99 is the lightest way into the Residential Plumbing Inspector (ICC P1) exam: online practice questions with explanations. Highlighted and Tabbed Books at $395 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $325 adds timed practice you can run on a phone between jobs. Live Virtual Training at $395 suits people who learn better with an instructor and a fixed schedule. The The 1 Package (all-inclusive) at $2,925 is the most complete option: the Ultimate package plus LLC setup, EIN filing and compliance help.
+The Flash Cards at $65 is the lightest way into the Residential Plumbing Inspector (ICC P1) exam: study flash cards for quick review. Highlighted and Tabbed Books at $395 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $325 adds timed practice you can run on a phone between jobs. Live Virtual Training at $395 suits people who learn better with an instructor and a fixed schedule. The The 1 Package (all-inclusive) at $2,925 is the most complete option: the Ultimate package plus LLC setup, EIN filing and compliance help.
 
 ## Residential Plumbing Inspector (ICC P1) exam questions
 
 ### How much does Residential Plumbing Inspector (ICC P1) exam prep cost?
 
-Residential Plumbing Inspector (ICC P1) exam prep runs from $79.99 to $2,925 across 9 options: Online Practice Questions $79.99; Online Exam Prep Course $295; Online Exam Prep Course $325; Live Virtual Training $395; Complete Book Package $245; Highlighted and Tabbed Books $395; and 3 more.
+Residential Plumbing Inspector (ICC P1) exam prep runs from $65 to $2,925 across 10 options: Flash Cards $65; Online Practice Questions $79.99; Online Exam Prep Course $295; Online Exam Prep Course $325; Live Virtual Training $395; Complete Book Package $245; and 4 more.
 
 ### Is the Residential Plumbing Inspector (ICC P1) exam open book?
 
@@ -213,7 +222,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [Florida CILB (official site)](https://www2.myfloridalicense.com/construction-industry/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

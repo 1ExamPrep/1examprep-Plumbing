@@ -1,16 +1,16 @@
 ---
 title: Maryland Plumbing License Exam Prep
 url: https://passyourplumbingexam.com/maryland/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
-description: Maryland plumbing license exam prep: 3 licenses and 20 packages from $59.99, with books, highlighted and tabbed sets, online courses and one-click checkout.
+description: Maryland plumbing license exam prep: 3 licenses and 22 packages from $59.99, with books, highlighted and tabbed sets, online courses and one-click checkout.
 ---
 
 [All states](https://passyourplumbingexam.com/) /Maryland
 
 # Maryland plumbing license exam prep
 
-Maryland plumbing licenses come from the Maryland State Board of Plumbing (Maryland Department of Labor). We carry prep for 3 licenses in Maryland, Plumber Gas Fitter Journeyman, Journeyman Plumber and more, with 20 packages from $59.99 to $2,115. Pick your license below to compare books, courses and complete packages.
+Maryland plumbing licenses come from the Maryland State Board of Plumbing (Maryland Department of Labor). We carry prep for 3 licenses in Maryland, Plumber Gas Fitter Journeyman, Journeyman Plumber and more, with 22 packages from $59.99 to $2,115. Pick your license below to compare books, courses and complete packages.
 See the Maryland licenses
 LicensesCompareHow licensing worksFAQSources
 
@@ -34,7 +34,7 @@ Licenses here
 
 Packages
 
-20, from $59.99
+22, from $59.99
 
 [Official site](https://www.labor.maryland.gov/)
 See the licenses
@@ -43,28 +43,28 @@ Not sure which license? Call [(877) 775-9400](tel:+18777759400)
 ## Key takeaways
 
 - The Maryland State Board of Plumbing licenses journeyman and master plumbers and gas fitters.
-- 20 packages covering 3 licenses in Maryland, from $59.99 to $2,115.
+- 22 packages covering 3 licenses in Maryland, from $59.99 to $2,115.
 - PSI gives the Maryland plumbing and gas fitting exams, with content outlines for each.
 - Buy now goes straight to secure checkout; books ship free from 1 Exam Prep.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 ## Which Maryland plumbing licenses do we cover?
 
-3 licenses and 20 packages. Pick one to compare every package for that exam.
+3 licenses and 22 packages. Pick one to compare every package for that exam.
 
-- [**Plumber Gas Fitter Journeyman** 7 options from $79.99](https://passyourplumbingexam.com/maryland-plumber-gas-fitter-journeyman/)
+- [**Plumber Gas Fitter Journeyman** 8 options from $79.99](https://passyourplumbingexam.com/maryland-plumber-gas-fitter-journeyman/)
 - [**Journeyman Plumber** 5 options from $59.99](https://passyourplumbingexam.com/maryland-journeyman-plumber/)
-- [**Master Plumber / Master Gasfitter Contractor** 8 options from $79.99](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/)
+- [**Master Plumber / Master Gasfitter Contractor** 9 options from $79.99](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/)
 
 ## How do the Maryland licenses compare?
 
 Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
-[Plumber Gas Fitter Journeyman](https://passyourplumbingexam.com/maryland-plumber-gas-fitter-journeyman/) | 7 | $79.99 | Ultimate Exam Prep Package, $1,515
+[Plumber Gas Fitter Journeyman](https://passyourplumbingexam.com/maryland-plumber-gas-fitter-journeyman/) | 8 | $79.99 | Ultimate Exam Prep Package, $1,515
 [Journeyman Plumber](https://passyourplumbingexam.com/maryland-journeyman-plumber/) | 5 | $59.99 | Ultimate Exam Prep Package (2021 IPC), $325
-[Master Plumber / Master Gasfitter Contractor](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/) | 8 | $79.99 | The 1 Package, $2,115
+[Master Plumber / Master Gasfitter Contractor](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/) | 9 | $79.99 | The 1 Package, $2,115
 
 ## How does plumber licensing work in Maryland?
 
@@ -89,7 +89,7 @@ It depends on the exam. Many plumbing trade exams allow the code book, but some 
 
 ### How much does Maryland plumbing exam prep cost?
 
-Prep for the Maryland licenses here runs from $59.99 to $2,115 across 20 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
+Prep for the Maryland licenses here runs from $59.99 to $2,115 across 22 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
 
 ### Which Maryland license should I study for?
 
@@ -142,7 +142,7 @@ Books ship free from our fulfillment center, 1 Exam Prep, by USPS Media Mail. On
 - [MD Board of Plumbing (official site)](https://www.labor.maryland.gov/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

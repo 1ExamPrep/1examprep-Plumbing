@@ -1,7 +1,7 @@
 ---
 title: ICC Master Plumber with Gas Highlighted and Tabbed Books
 url: https://passyourplumbingexam.com/icc-master-plumber-with-gas-icc-g27-n/highlighted-tabbed/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
 description: Highlighted and Tabbed Books for the plumbing Master Plumber with Gas (ICC G27-N) exam: the reference books already highlighted and tabbed. $495. One-click.
 ---
@@ -27,15 +27,18 @@ $495 (was $695) Save 29% [Buy now, go to checkout](https://1examprep.com/cart/46
 - ICC national standard plumber exams (G24, G25, G27, G28 and the F series) are used by many cities and counties that license plumbers.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Highlighted and Tabbed Books include?
 
 - Highlighted and Tabbed Books: the reference books already highlighted and tabbed
 - Written for the Master Plumber with Gas (ICC G27-N) exam
 - Books ship from our fulfillment center, 1 Exam Prep
+- Options from $495 to $855, chosen above before checkout
 
-The Highlighted and Tabbed Books costs $495 and is written for the Master Plumber with Gas (ICC G27-N) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Highlighted and Tabbed Books costs $495 to $855 with the options above and is written for the Master Plumber with Gas (ICC G27-N) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+
+**Options at checkout:** Highlighted & Tabbed Book Package; Highlighted & Tabbed Book Package + Online Courses [+$295]; Highlighted & Tabbed Book Package + Online Courses + Flash Cards / Cram Sheet Combo [+$360]. Pick one above and the price updates.
 
 ## About this Master Plumber with Gas (ICC G27-N) package
 
@@ -98,7 +101,7 @@ Study by topic, practice using the tabs and highlighted sections, review plumbin
 
 ## Other Master Plumber with Gas (ICC G27-N) options
 
-[**Online Practice Questions** ICC G27 National Standard Master Plumber with Gas Exam - Onl… $79.99](https://passyourplumbingexam.com/icc-master-plumber-with-gas-icc-g27-n/online-practice-exams/) · [**Online Exam Prep Course** ICC Master Plumber w/Gas - G27-N - Online Exam Prep $295](https://passyourplumbingexam.com/icc-master-plumber-with-gas-icc-g27-n/online-course-2/) · [**Online Exam Prep Course** ICC G27 National Standard Master Plumber with Gas Exam Prep … $409](https://passyourplumbingexam.com/icc-master-plumber-with-gas-icc-g27-n/online-course/) · [**Live Virtual Training** ICC Master Plumber with Gas Contractor G27-N Exam Prep - Liv… $395](https://passyourplumbingexam.com/icc-master-plumber-with-gas-icc-g27-n/live-training/) · [**Complete Book Package** ICC Master Plumber w/Gas - G27-N Exam Book Package $345](https://passyourplumbingexam.com/icc-master-plumber-with-gas-icc-g27-n/book-package/) · [**Books and Courses Rental** ICC Master Plumber w/Gas - G27-N - Books & Courses Rental Pa… $790](https://passyourplumbingexam.com/icc-master-plumber-with-gas-icc-g27-n/rental-package/) [Compare every Master Plumber with Gas (ICC G27-N) package →](https://passyourplumbingexam.com/icc-master-plumber-with-gas-icc-g27-n/) [Choose a different license →](https://passyourplumbingexam.com/)
+[**Flash Cards** ICC Master Plumber w/Gas - G27-N Exam Study Flash Cards + Cr… $65](https://passyourplumbingexam.com/icc-master-plumber-with-gas-icc-g27-n/flash-cards/) · [**Online Practice Questions** ICC G27 National Standard Master Plumber with Gas Exam - Onl… $79.99](https://passyourplumbingexam.com/icc-master-plumber-with-gas-icc-g27-n/online-practice-exams/) · [**Online Exam Prep Course** ICC Master Plumber w/Gas - G27-N - Online Exam Prep $295](https://passyourplumbingexam.com/icc-master-plumber-with-gas-icc-g27-n/online-course-2/) · [**Online Exam Prep Course** ICC G27 National Standard Master Plumber with Gas Exam Prep … $409](https://passyourplumbingexam.com/icc-master-plumber-with-gas-icc-g27-n/online-course/) · [**Live Virtual Training** ICC Master Plumber with Gas Contractor G27-N Exam Prep - Liv… $395](https://passyourplumbingexam.com/icc-master-plumber-with-gas-icc-g27-n/live-training/) · [**Complete Book Package** ICC Master Plumber w/Gas - G27-N Exam Book Package $345](https://passyourplumbingexam.com/icc-master-plumber-with-gas-icc-g27-n/book-package/) · [**Books and Courses Rental** ICC Master Plumber w/Gas - G27-N - Books & Courses Rental Pa… $790](https://passyourplumbingexam.com/icc-master-plumber-with-gas-icc-g27-n/rental-package/) [Compare every Master Plumber with Gas (ICC G27-N) package →](https://passyourplumbingexam.com/icc-master-plumber-with-gas-icc-g27-n/) [Choose a different license →](https://passyourplumbingexam.com/)
 
 ### More ICC national plumbing exams licenses
 [All ICC national plumbing exams licenses](https://passyourplumbingexam.com/icc-journeyman-plumber-with-gas-icc-g28-n/) · [Journeyman Plumber with Gas (ICC G28-N)](https://passyourplumbingexam.com/icc-journeyman-plumber-with-gas-icc-g28-n/) · [Journeyman Plumber (ICC G25-N)](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/) · [Journeyman Plumber (any state, 2024 UPC)](https://passyourplumbingexam.com/icc-journeyman-plumber-any-state-2024-upc/) · [National Standard Journeyman Plumber with Gas (ICC F28-N)](https://passyourplumbingexam.com/icc-national-standard-journeyman-plumber-with-gas-icc-f28-n/) · [National Standard Journeyman Plumber (ICC F25-N)](https://passyourplumbingexam.com/icc-national-standard-journeyman-plumber-icc-f25-n/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)
@@ -107,7 +110,7 @@ Study by topic, practice using the tabs and highlighted sections, review plumbin
 
 ### How much is the ICC Master Plumber w/Gas - G27-N Highlighted & Tabbed Book Package?
 
-$495. The price at checkout is the one that applies, and it is shown before you pay.
+$495 to $855 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 
@@ -135,7 +138,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [International Code Council: certification exams](https://www.iccsafe.org/professional-development/certification/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

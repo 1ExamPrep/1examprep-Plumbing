@@ -1,16 +1,16 @@
 ---
 title: Oklahoma Plumbing License Exam Prep
 url: https://passyourplumbingexam.com/oklahoma/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
-description: Oklahoma plumbing license exam prep: 6 licenses and 34 packages from $59.99, with books, highlighted and tabbed sets, online courses and one-click checkout.
+description: Oklahoma plumbing license exam prep: 7 licenses and 41 packages from $59.99, with books, highlighted and tabbed sets, online courses and one-click checkout.
 ---
 
 [All states](https://passyourplumbingexam.com/) /Oklahoma
 
 # Oklahoma plumbing license exam prep
 
-Oklahoma plumbing licenses come from the Oklahoma Construction Industries Board (CIB). We carry prep for 6 licenses in Oklahoma, Residential Plumbing and Natural Gas Journeyman, Journeyman Plumber and more, with 34 packages from $59.99 to $3,045. Pick your license below to compare books, courses and complete packages.
+Oklahoma plumbing licenses come from the Oklahoma Construction Industries Board (CIB). We carry prep for 7 licenses in Oklahoma, Residential Plumbing and Natural Gas Journeyman, Journeyman Plumber and more, with 41 packages from $59.99 to $3,045. Pick your license below to compare books, courses and complete packages.
 See the Oklahoma licenses
 LicensesCompareHow licensing worksFAQSources
 
@@ -30,11 +30,11 @@ See the candidate bulletin
 
 Licenses here
 
-6
+7
 
 Packages
 
-34, from $59.99
+41, from $59.99
 
 [Official site](https://oklahoma.gov/cib.html)
 See the licenses
@@ -43,21 +43,22 @@ Not sure which license? Call [(877) 775-9400](tel:+18777759400)
 ## Key takeaways
 
 - The Oklahoma Construction Industries Board licenses plumbing and natural gas contractors and journeymen, including residential classes.
-- 34 packages covering 6 licenses in Oklahoma, from $59.99 to $3,045.
+- 41 packages covering 7 licenses in Oklahoma, from $59.99 to $3,045.
 - PSI gives the Oklahoma plumbing exams, and contractors also take a plumbing business and law exam.
 - Buy now goes straight to secure checkout; books ship free from 1 Exam Prep.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 ## Which Oklahoma plumbing licenses do we cover?
 
-6 licenses and 34 packages. Pick one to compare every package for that exam.
+7 licenses and 41 packages. Pick one to compare every package for that exam.
 
-- [**Residential Plumbing and Natural Gas Journeyman** 6 options from $79.99](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/)
+- [**Residential Plumbing and Natural Gas Journeyman** 7 options from $65](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/)
 - [**Journeyman Plumber** 5 options from $59.99](https://passyourplumbingexam.com/oklahoma-journeyman-plumber/)
+- [**Plumbing and Natural Gas Journeyman Contractor** 4 options from $495](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-journeyman-contractor/)
 - [**Plumbing and Natural Gas Journeyman** 1 option from $295](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-journeyman/)
-- [**Plumbing and Natural Gas Contractor** 8 options from $79.99](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-contractor/)
-- [**Residential Plumbing and Natural Gas Contractor** 8 options from $79.99](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/)
+- [**Plumbing and Natural Gas Contractor** 9 options from $79.99](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-contractor/)
+- [**Residential Plumbing and Natural Gas Contractor** 9 options from $65](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/)
 - [**Plumbing Business and Law** 6 options from $79.99](https://passyourplumbingexam.com/oklahoma-plumbing-business-and-law/)
 
 ## How do the Oklahoma licenses compare?
@@ -65,11 +66,12 @@ Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
-[Residential Plumbing and Natural Gas Journeyman](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/) | 6 | $79.99 | Ultimate Exam Prep Package, $1,295
+[Residential Plumbing and Natural Gas Journeyman](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/) | 7 | $65 | Ultimate Exam Prep Package, $1,295
 [Journeyman Plumber](https://passyourplumbingexam.com/oklahoma-journeyman-plumber/) | 5 | $59.99 | Ultimate Exam Prep Package (2021 IPC), $325
+[Plumbing and Natural Gas Journeyman Contractor](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-journeyman-contractor/) | 4 | $495 | Ultimate Exam Prep Package, $1,645
 [Plumbing and Natural Gas Journeyman](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-journeyman/) | 1 | $295 | Online Exam Prep Course, $295
-[Plumbing and Natural Gas Contractor](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-contractor/) | 8 | $79.99 | The 1 Package, $3,045
-[Residential Plumbing and Natural Gas Contractor](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/) | 8 | $79.99 | The 1 Package, $2,895
+[Plumbing and Natural Gas Contractor](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-contractor/) | 9 | $79.99 | The 1 Package, $3,045
+[Residential Plumbing and Natural Gas Contractor](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/) | 9 | $65 | The 1 Package, $2,895
 [Plumbing Business and Law](https://passyourplumbingexam.com/oklahoma-plumbing-business-and-law/) | 6 | $79.99 | Highlighted and Tabbed Books, $495
 
 ## How does plumber licensing work in Oklahoma?
@@ -95,11 +97,11 @@ It depends on the exam. Many plumbing trade exams allow the code book, but some 
 
 ### How much does Oklahoma plumbing exam prep cost?
 
-Prep for the Oklahoma licenses here runs from $59.99 to $3,045 across 34 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
+Prep for the Oklahoma licenses here runs from $59.99 to $3,045 across 41 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
 
 ### Which Oklahoma license should I study for?
 
-The one your approval or application names. 6 licenses are listed here: Residential Plumbing and Natural Gas Journeyman; Journeyman Plumber; Plumbing and Natural Gas Journeyman; Plumbing and Natural Gas Contractor; Residential Plumbing and Natural Gas Contractor; Plumbing Business and Law.
+The one your approval or application names. 7 licenses are listed here: Residential Plumbing and Natural Gas Journeyman; Journeyman Plumber; Plumbing and Natural Gas Journeyman Contractor; Plumbing and Natural Gas Journeyman; Plumbing and Natural Gas Contractor; Residential Plumbing and Natural Gas Contractor; Plumbing Business and Law.
 
 ### Does the Oklahoma exam use the IPC or the UPC?
 
@@ -122,7 +124,7 @@ Books ship free from our fulfillment center, 1 Exam Prep, by USPS Media Mail. On
 - [Residential Plumbing and Natural Gas Journeyman](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/)
 - [Plumbing Business and Law](https://passyourplumbingexam.com/oklahoma-plumbing-business-and-law/)
 - [Journeyman Plumber](https://passyourplumbingexam.com/oklahoma-journeyman-plumber/)
-- [Plumbing and Natural Gas Journeyman](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-journeyman/)
+- [Plumbing and Natural Gas Journeyman Contractor](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-journeyman-contractor/)
 
 ### Other states
 
@@ -151,7 +153,7 @@ Books ship free from our fulfillment center, 1 Exam Prep, by USPS Media Mail. On
 - [Oklahoma CIB (official site)](https://oklahoma.gov/cib.html)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

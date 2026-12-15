@@ -1,16 +1,16 @@
 ---
 title: ICC Master Plumber (ICC G24-N) Exam Prep
 url: https://passyourplumbingexam.com/icc-master-plumber-icc-g24-n/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
-description: Master Plumber (ICC G24-N) exam prep for ICC national plumbing exams: 7 options from $79.99 to $540, including books and courses rental, complete book.
+description: Master Plumber (ICC G24-N) exam prep for ICC national plumbing exams: 8 options from $65 to $540, including books and courses rental, complete book package.
 ---
 
 [All states](https://passyourplumbingexam.com/) /[ICC national plumbing exams](https://passyourplumbingexam.com/icc-journeyman-plumber-with-gas-icc-g28-n/) /Master Plumber (ICC G24-N)
 
 # ICC national plumbing exams Master Plumber (ICC G24-N) exam prep
 
-The ICC national plumbing exams Master Plumber (ICC G24-N) license comes from the International Code Council (ICC), for the city or state that accepts the exam. Here are 7 packages, from $79.99 to $540, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
+The ICC national plumbing exams Master Plumber (ICC G24-N) license comes from the International Code Council (ICC), for the city or state that accepts the exam. Here are 8 packages, from $65 to $540, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
 See the packages
 PackagesCompareHow the exam worksFAQSources
 
@@ -18,11 +18,11 @@ Quick facts
 
 Price range
 
-$79.99 to $540
+$65 to $540
 
 Options
 
-7
+8
 
 Licensed by
 
@@ -36,16 +36,24 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 7 options for the Master Plumber (ICC G24-N) exam, from $79.99 to $540.
+- 8 options for the Master Plumber (ICC G24-N) exam, from $65 to $540.
 - ICC national standard plumber exams (G24, G25, G27, G28 and the F series) are used by many cities and counties that license plumbers.
 - ICC inspector and plans examiner certifications (P1, P2, P3) are open book on the code editions listed in the exam bulletin.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
-## 7 Master Plumber (ICC G24-N) packages
+## 8 Master Plumber (ICC G24-N) packages
 
 Buy now adds the item to your cart and opens secure checkout at 1 Exam Prep. Details shows the full description first.
+
+Flash Cards
+[ICC Master Plumber - G24-N Exam Study Flash Cards + Cram Sheet Combo](https://passyourplumbingexam.com/icc-master-plumber-icc-g24-n/flash-cards/)
+
+Study flash cards for quick review.
+
+$65 (was $115) Save 43%
+[Buy now](https://1examprep.com/cart/51442128093241:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/icc-master-plumber-icc-g24-n/flash-cards/)
 
 Online Practice Questions
 [ICC G24 National Standard Master Plumber Exam - Online Practice Questions](https://passyourplumbingexam.com/icc-master-plumber-icc-g24-n/online-practice-exams/)
@@ -84,7 +92,7 @@ Complete Book Package
 
 Every reference book the exam is written to, new and unmarked.
 
-$129 (was $229) Save 44%
+$129 (was $229) Save 44%  to $310
 [Buy now](https://1examprep.com/cart/46178728902713:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/icc-master-plumber-icc-g24-n/book-package/)
 
 Highlighted and Tabbed Books
@@ -92,7 +100,7 @@ Highlighted and Tabbed Books
 
 The reference books already highlighted and tabbed.
 
-$245 (was $445) Save 45%
+$245 (was $445) Save 45%  to $605
 [Buy now](https://1examprep.com/cart/46183345553465:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/icc-master-plumber-icc-g24-n/highlighted-tabbed/)
 
 Books and Courses Rental
@@ -108,6 +116,7 @@ $540 (was $840) Save 36%  to $640
 Prices are the starting price for each option; some offer add-ons at checkout.
 
 Option | What you get | Price
+[Flash Cards](https://passyourplumbingexam.com/icc-master-plumber-icc-g24-n/flash-cards/) | study flash cards for quick review | $65
 [Online Practice Questions](https://passyourplumbingexam.com/icc-master-plumber-icc-g24-n/online-practice-exams/) | online practice questions with explanations | $79.99
 [Online Exam Prep Course](https://passyourplumbingexam.com/icc-master-plumber-icc-g24-n/online-course/) | a self-study online course built around the exam | $290
 [Online Exam Prep Course](https://passyourplumbingexam.com/icc-master-plumber-icc-g24-n/online-course-2/) | a self-study online course built around the exam | $295
@@ -125,13 +134,13 @@ The Master Plumber (ICC G24-N) license comes from the International Code Council
 
 ### Which Master Plumber (ICC G24-N) option should I choose?
 
-The Online Practice Questions at $79.99 is the lightest way into the Master Plumber (ICC G24-N) exam: online practice questions with explanations. Highlighted and Tabbed Books at $245 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $295 adds timed practice you can run on a phone between jobs. Live Virtual Training at $395 suits people who learn better with an instructor and a fixed schedule. The Books and Courses Rental at $540 is the most complete option: rental books plus the online course.
+The Flash Cards at $65 is the lightest way into the Master Plumber (ICC G24-N) exam: study flash cards for quick review. Highlighted and Tabbed Books at $245 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $295 adds timed practice you can run on a phone between jobs. Live Virtual Training at $395 suits people who learn better with an instructor and a fixed schedule. The Books and Courses Rental at $540 is the most complete option: rental books plus the online course.
 
 ## Master Plumber (ICC G24-N) exam questions
 
 ### How much does Master Plumber (ICC G24-N) exam prep cost?
 
-Master Plumber (ICC G24-N) exam prep runs from $79.99 to $540 across 7 options: Online Practice Questions $79.99; Online Exam Prep Course $290; Online Exam Prep Course $295; Live Virtual Training $395; Complete Book Package $129; Highlighted and Tabbed Books $245; and 1 more.
+Master Plumber (ICC G24-N) exam prep runs from $65 to $540 across 8 options: Flash Cards $65; Online Practice Questions $79.99; Online Exam Prep Course $290; Online Exam Prep Course $295; Live Virtual Training $395; Complete Book Package $129; and 2 more.
 
 ### Is the Master Plumber (ICC G24-N) exam open book?
 
@@ -195,7 +204,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [International Code Council: certification exams](https://www.iccsafe.org/professional-development/certification/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

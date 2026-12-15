@@ -1,16 +1,16 @@
 ---
 title: ICC Residential Plumbing Inspector (ICC P1) Exam Prep
 url: https://passyourplumbingexam.com/icc-residential-plumbing-inspector-icc-p1/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
-description: Residential Plumbing Inspector (ICC P1) exam prep for ICC national plumbing exams: 6 options from $79.99 to $640, including books and courses rental.
+description: Residential Plumbing Inspector (ICC P1) exam prep for ICC national plumbing exams: 7 options from $65 to $640, including books and courses rental, complete.
 ---
 
 [All states](https://passyourplumbingexam.com/) /[ICC national plumbing exams](https://passyourplumbingexam.com/icc-journeyman-plumber-with-gas-icc-g28-n/) /Residential Plumbing Inspector (ICC P1)
 
 # ICC national plumbing exams Residential Plumbing Inspector (ICC P1) exam prep
 
-The ICC national plumbing exams Residential Plumbing Inspector (ICC P1) license comes from the International Code Council (ICC), for the city or state that accepts the exam. Here are 6 packages, from $79.99 to $640, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
+The ICC national plumbing exams Residential Plumbing Inspector (ICC P1) license comes from the International Code Council (ICC), for the city or state that accepts the exam. Here are 7 packages, from $65 to $640, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
 See the packages
 PackagesCompareHow the exam worksFAQSources
 
@@ -18,11 +18,11 @@ Quick facts
 
 Price range
 
-$79.99 to $640
+$65 to $640
 
 Options
 
-6
+7
 
 Licensed by
 
@@ -36,16 +36,24 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 6 options for the Residential Plumbing Inspector (ICC P1) exam, from $79.99 to $640.
+- 7 options for the Residential Plumbing Inspector (ICC P1) exam, from $65 to $640.
 - ICC national standard plumber exams (G24, G25, G27, G28 and the F series) are used by many cities and counties that license plumbers.
 - ICC inspector and plans examiner certifications (P1, P2, P3) are open book on the code editions listed in the exam bulletin.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
-## 6 Residential Plumbing Inspector (ICC P1) packages
+## 7 Residential Plumbing Inspector (ICC P1) packages
 
 Buy now adds the item to your cart and opens secure checkout at 1 Exam Prep. Details shows the full description first.
+
+Flash Cards
+[ICC Residential Plumbing Inspector - P1 Exam Study Flash Cards + Cram Sheet Combo](https://passyourplumbingexam.com/icc-residential-plumbing-inspector-icc-p1/flash-cards/)
+
+Study flash cards for quick review.
+
+$65 (was $115) Save 43%
+[Buy now](https://1examprep.com/cart/51442128584761:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/icc-residential-plumbing-inspector-icc-p1/flash-cards/)
 
 Online Practice Questions
 [ICC Residential Plumbing Inspector - P1 Exam - Online Practice Questions](https://passyourplumbingexam.com/icc-residential-plumbing-inspector-icc-p1/online-practice-exams/)
@@ -76,7 +84,7 @@ Complete Book Package
 
 Every reference book the exam is written to, new and unmarked.
 
-$199 (was $299) Save 33%
+$199 (was $299) Save 33%  to $410
 [Buy now](https://1examprep.com/cart/46178829369401:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/icc-residential-plumbing-inspector-icc-p1/book-package/)
 
 Highlighted and Tabbed Books
@@ -84,7 +92,7 @@ Highlighted and Tabbed Books
 
 The reference books already highlighted and tabbed.
 
-$345 (was $545) Save 37%
+$345 (was $545) Save 37%  to $705
 [Buy now](https://1examprep.com/cart/46179556294713:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/icc-residential-plumbing-inspector-icc-p1/highlighted-tabbed/)
 
 Books and Courses Rental
@@ -100,6 +108,7 @@ $640 (was $940) Save 32%  to $740
 Prices are the starting price for each option; some offer add-ons at checkout.
 
 Option | What you get | Price
+[Flash Cards](https://passyourplumbingexam.com/icc-residential-plumbing-inspector-icc-p1/flash-cards/) | study flash cards for quick review | $65
 [Online Practice Questions](https://passyourplumbingexam.com/icc-residential-plumbing-inspector-icc-p1/online-practice-exams/) | online practice questions with explanations | $79.99
 [Online Exam Prep Course](https://passyourplumbingexam.com/icc-residential-plumbing-inspector-icc-p1/online-course/) | a self-study online course built around the exam | $295
 [Live Virtual Training](https://passyourplumbingexam.com/icc-residential-plumbing-inspector-icc-p1/live-training/) | live virtual classes with an instructor plus the self-study course | $395
@@ -116,13 +125,13 @@ The Residential Plumbing Inspector (ICC P1) license comes from the International
 
 ### Which Residential Plumbing Inspector (ICC P1) option should I choose?
 
-The Online Practice Questions at $79.99 is the lightest way into the Residential Plumbing Inspector (ICC P1) exam: online practice questions with explanations. Highlighted and Tabbed Books at $345 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $295 adds timed practice you can run on a phone between jobs. Live Virtual Training at $395 suits people who learn better with an instructor and a fixed schedule. The Books and Courses Rental at $640 is the most complete option: rental books plus the online course.
+The Flash Cards at $65 is the lightest way into the Residential Plumbing Inspector (ICC P1) exam: study flash cards for quick review. Highlighted and Tabbed Books at $345 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $295 adds timed practice you can run on a phone between jobs. Live Virtual Training at $395 suits people who learn better with an instructor and a fixed schedule. The Books and Courses Rental at $640 is the most complete option: rental books plus the online course.
 
 ## Residential Plumbing Inspector (ICC P1) exam questions
 
 ### How much does Residential Plumbing Inspector (ICC P1) exam prep cost?
 
-Residential Plumbing Inspector (ICC P1) exam prep runs from $79.99 to $640 across 6 options: Online Practice Questions $79.99; Online Exam Prep Course $295; Live Virtual Training $395; Complete Book Package $199; Highlighted and Tabbed Books $345; Books and Courses Rental $640.
+Residential Plumbing Inspector (ICC P1) exam prep runs from $65 to $640 across 7 options: Flash Cards $65; Online Practice Questions $79.99; Online Exam Prep Course $295; Live Virtual Training $395; Complete Book Package $199; Highlighted and Tabbed Books $345; and 1 more.
 
 ### Is the Residential Plumbing Inspector (ICC P1) exam open book?
 
@@ -186,7 +195,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [International Code Council: certification exams](https://www.iccsafe.org/professional-development/certification/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

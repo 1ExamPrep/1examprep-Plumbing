@@ -1,7 +1,7 @@
 ---
 title: Oklahoma Journeyman Plumber Complete Books, Tabs and Course
 url: https://passyourplumbingexam.com/oklahoma-journeyman-plumber/complete-books-tabs-course/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
 description: Complete Books, Tabs and Course for the Oklahoma Journeyman Plumber exam: code books with tabs placed, study guide and course. $354.99. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $354.99 (was $450) Save 21% [Buy now, go to checkout](https://1examprep.com/cart
 - Check the code edition in your candidate bulletin: many exams now use the 2024 editions, which the 2026 packages cover.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Complete Books, Tabs and Course include?
 
@@ -135,7 +135,7 @@ This complete package gives you the **knowledge, strategy, and confidence** to w
 [**Exam Prep Study Guide** 2026 Oklahoma Journeyman Plumber Exam Prep Study Guide (Base… $59.99](https://passyourplumbingexam.com/oklahoma-journeyman-plumber/study-guide/) · [**Study Guide and Online Course** 2026 Oklahoma Journeyman Plumber Exam Prep Study Guide & Onl… $119.99](https://passyourplumbingexam.com/oklahoma-journeyman-plumber/study-guide-course/) · [**Exam Prep Package (2021 IPC)** Oklahoma Journeyman Plumber Exam Prep Package [2021 IPC] $175](https://passyourplumbingexam.com/oklahoma-journeyman-plumber/exam-prep-2021/) · [**Ultimate Exam Prep Package (2021 IPC)** Oklahoma Journeyman Plumber Ultimate Exam Prep Package [2021… $325](https://passyourplumbingexam.com/oklahoma-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/oklahoma-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
 
 ### More Oklahoma licenses
-[All Oklahoma licenses](https://passyourplumbingexam.com/oklahoma/) · [Residential Plumbing and Natural Gas Journeyman](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/) · [Plumbing and Natural Gas Journeyman](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-journeyman/) · [Plumbing and Natural Gas Contractor](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-contractor/) · [Residential Plumbing and Natural Gas Contractor](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/) · [Plumbing Business and Law](https://passyourplumbingexam.com/oklahoma-plumbing-business-and-law/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)
+[All Oklahoma licenses](https://passyourplumbingexam.com/oklahoma/) · [Residential Plumbing and Natural Gas Journeyman](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/) · [Plumbing and Natural Gas Journeyman Contractor](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-journeyman-contractor/) · [Plumbing and Natural Gas Journeyman](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-journeyman/) · [Plumbing and Natural Gas Contractor](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-contractor/) · [Residential Plumbing and Natural Gas Contractor](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)
 
 ## Questions before you buy
 
@@ -164,7 +164,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 
     - [Oklahoma CIB (official site)](https://oklahoma.gov/cib.html)
     - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

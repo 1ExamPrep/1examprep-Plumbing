@@ -1,16 +1,16 @@
 ---
 title: MD Master Plumber / Master Gasfitter Contractor Exam Prep
 url: https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
-description: Master Plumber / Master Gasfitter Contractor exam prep for Maryland: 8 options from $79.99 to $2,115, including books and courses rental, complete book.
+description: Master Plumber / Master Gasfitter Contractor exam prep for Maryland: 9 options from $79.99 to $2,115, including books and courses rental, complete book.
 ---
 
 [All states](https://passyourplumbingexam.com/) /[Maryland](https://passyourplumbingexam.com/maryland/) /Master Plumber / Master Gasfitter Contractor
 
 # Maryland Master Plumber / Master Gasfitter Contractor exam prep
 
-The Maryland Master Plumber / Master Gasfitter Contractor license comes from the Maryland State Board of Plumbing (Maryland Department of Labor). Here are 8 packages, from $79.99 to $2,115, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
+The Maryland Master Plumber / Master Gasfitter Contractor license comes from the Maryland State Board of Plumbing (Maryland Department of Labor). Here are 9 packages, from $79.99 to $2,115, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
 See the packages
 PackagesCompareHow the exam worksFAQSources
 
@@ -22,7 +22,7 @@ $79.99 to $2,115
 
 Options
 
-8
+9
 
 Licensed by
 
@@ -36,16 +36,24 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 8 options for the Master Plumber / Master Gasfitter Contractor exam, from $79.99 to $2,115.
+- 9 options for the Master Plumber / Master Gasfitter Contractor exam, from $79.99 to $2,115.
 - The Maryland State Board of Plumbing licenses journeyman and master plumbers and gas fitters.
 - PSI gives the Maryland plumbing and gas fitting exams, with content outlines for each.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
-## 8 Master Plumber / Master Gasfitter Contractor packages
+## 9 Master Plumber / Master Gasfitter Contractor packages
 
 Buy now adds the item to your cart and opens secure checkout at 1 Exam Prep. Details shows the full description first.
+
+Flash Cards
+[Maryland Master Plumber / Master Gasfitter Contractor Exam Study Flash Cards + Cram Sheet Combo](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/flash-cards/)
+
+Study flash cards for quick review.
+
+$85 (was $135) Save 37%
+[Buy now](https://1examprep.com/cart/51442129600569:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/flash-cards/)
 
 Online Practice Questions
 [Maryland Master Plumber-Gas Fitter Content Outline Contractor (PSI) - Online Practice Questions](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/online-practice-exams/)
@@ -76,7 +84,7 @@ Complete Book Package
 
 Every reference book the exam is written to, new and unmarked.
 
-$495 (was $595) Save 17%  to $795
+$495 (was $595) Save 17%  to $880
 [Buy now](https://1examprep.com/cart/50604562022457:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/book-package/)
 
 Highlighted and Tabbed Books
@@ -84,7 +92,7 @@ Highlighted and Tabbed Books
 
 The reference books already highlighted and tabbed.
 
-$795 (was $995) Save 20%  to $1,090
+$795 (was $995) Save 20%  to $1,175
 [Buy now](https://1examprep.com/cart/50604565135417:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/highlighted-tabbed/)
 
 Books and Courses Rental
@@ -116,6 +124,7 @@ $2,115 (was $2,615) Save 19%
 Prices are the starting price for each option; some offer add-ons at checkout.
 
 Option | What you get | Price
+[Flash Cards](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/flash-cards/) | study flash cards for quick review | $85
 [Online Practice Questions](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/online-practice-exams/) | online practice questions with explanations | $79.99
 [Online Exam Prep Course](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/online-course/) | a self-study online course built around the exam | $295
 [Live Virtual Training](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/live-training/) | live virtual classes with an instructor plus the self-study course | $595
@@ -140,7 +149,7 @@ The Online Practice Questions at $79.99 is the lightest way into the Master Plum
 
 ### How much does Master Plumber / Master Gasfitter Contractor exam prep cost?
 
-Master Plumber / Master Gasfitter Contractor exam prep runs from $79.99 to $2,115 across 8 options: Online Practice Questions $79.99; Online Exam Prep Course $295; Live Virtual Training $595; Complete Book Package $495; Highlighted and Tabbed Books $795; Books and Courses Rental $1,090; and 2 more.
+Master Plumber / Master Gasfitter Contractor exam prep runs from $79.99 to $2,115 across 9 options: Flash Cards $85; Online Practice Questions $79.99; Online Exam Prep Course $295; Live Virtual Training $595; Complete Book Package $495; Highlighted and Tabbed Books $795; and 3 more.
 
 ### Is the Master Plumber / Master Gasfitter Contractor exam open book?
 
@@ -197,7 +206,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [MD Board of Plumbing (official site)](https://www.labor.maryland.gov/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

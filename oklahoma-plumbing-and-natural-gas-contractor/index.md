@@ -1,16 +1,16 @@
 ---
 title: Oklahoma Plumbing and Natural Gas Contractor Exam Prep
 url: https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-contractor/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
-description: Plumbing and Natural Gas Contractor exam prep for Oklahoma: 8 options from $79.99 to $3,045, including books and courses rental, complete book package.
+description: Plumbing and Natural Gas Contractor exam prep for Oklahoma: 9 options from $79.99 to $3,045, including books and courses rental, complete book package, flash.
 ---
 
 [All states](https://passyourplumbingexam.com/) /[Oklahoma](https://passyourplumbingexam.com/oklahoma/) /Plumbing and Natural Gas Contractor
 
 # Oklahoma Plumbing and Natural Gas Contractor exam prep
 
-The Oklahoma Plumbing and Natural Gas Contractor license comes from the Oklahoma Construction Industries Board (CIB). Here are 8 packages, from $79.99 to $3,045, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
+The Oklahoma Plumbing and Natural Gas Contractor license comes from the Oklahoma Construction Industries Board (CIB). Here are 9 packages, from $79.99 to $3,045, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
 See the packages
 PackagesCompareHow the exam worksFAQSources
 
@@ -22,7 +22,7 @@ $79.99 to $3,045
 
 Options
 
-8
+9
 
 Licensed by
 
@@ -36,16 +36,24 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 8 options for the Plumbing and Natural Gas Contractor exam, from $79.99 to $3,045.
+- 9 options for the Plumbing and Natural Gas Contractor exam, from $79.99 to $3,045.
 - The Oklahoma Construction Industries Board licenses plumbing and natural gas contractors and journeymen, including residential classes.
 - PSI gives the Oklahoma plumbing exams, and contractors also take a plumbing business and law exam.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
-## 8 Plumbing and Natural Gas Contractor packages
+## 9 Plumbing and Natural Gas Contractor packages
 
 Buy now adds the item to your cart and opens secure checkout at 1 Exam Prep. Details shows the full description first.
+
+Flash Cards
+[Oklahoma Plumbing and Natural Gas Contractor Exam Study Flash Cards + Cram Sheet Combo](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-contractor/flash-cards/)
+
+Study flash cards for quick review.
+
+$85 (was $135) Save 37%
+[Buy now](https://1examprep.com/cart/51442134777913:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-contractor/flash-cards/)
 
 Online Practice Questions
 [Oklahoma Plumbing and Natural Gas Contractor Exam - Online Practice Questions](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-contractor/online-practice-exams/)
@@ -116,6 +124,7 @@ $3,045 (was $3,545) Save 14%
 Prices are the starting price for each option; some offer add-ons at checkout.
 
 Option | What you get | Price
+[Flash Cards](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-contractor/flash-cards/) | study flash cards for quick review | $85
 [Online Practice Questions](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-contractor/online-practice-exams/) | online practice questions with explanations | $79.99
 [Online Exam Prep Course](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-contractor/online-course/) | a self-study online course built around the exam | $295
 [Live Virtual Training](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-contractor/live-training/) | live virtual classes with an instructor plus the self-study course | $595
@@ -140,7 +149,7 @@ The Online Practice Questions at $79.99 is the lightest way into the Plumbing an
 
 ### How much does Plumbing and Natural Gas Contractor exam prep cost?
 
-Plumbing and Natural Gas Contractor exam prep runs from $79.99 to $3,045 across 8 options: Online Practice Questions $79.99; Online Exam Prep Course $295; Live Virtual Training $595; Complete Book Package $495; Highlighted and Tabbed Books $795; Books and Courses Rental $1,420; and 2 more.
+Plumbing and Natural Gas Contractor exam prep runs from $79.99 to $3,045 across 9 options: Flash Cards $85; Online Practice Questions $79.99; Online Exam Prep Course $295; Live Virtual Training $595; Complete Book Package $495; Highlighted and Tabbed Books $795; and 3 more.
 
 ### Is the Plumbing and Natural Gas Contractor exam open book?
 
@@ -172,6 +181,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 
 - [Residential Plumbing and Natural Gas Journeyman](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/)
 - [Journeyman Plumber](https://passyourplumbingexam.com/oklahoma-journeyman-plumber/)
+- [Plumbing and Natural Gas Journeyman Contractor](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-journeyman-contractor/)
 - [Plumbing and Natural Gas Journeyman](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-journeyman/)
 - [Residential Plumbing and Natural Gas Contractor](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/)
 - [Plumbing Business and Law](https://passyourplumbingexam.com/oklahoma-plumbing-business-and-law/)
@@ -200,7 +210,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [Oklahoma CIB (official site)](https://oklahoma.gov/cib.html)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

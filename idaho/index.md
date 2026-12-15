@@ -1,16 +1,16 @@
 ---
 title: Idaho Plumbing License Exam Prep
 url: https://passyourplumbingexam.com/idaho/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
-description: Idaho plumbing license exam prep: 5 licenses and 13 packages from $59.99, with books, highlighted and tabbed sets, online courses and one-click checkout.
+description: Idaho plumbing license exam prep: 5 licenses and 14 packages from $59.99, with books, highlighted and tabbed sets, online courses and one-click checkout.
 ---
 
 [All states](https://passyourplumbingexam.com/) /Idaho
 
 # Idaho plumbing license exam prep
 
-Idaho plumbing licenses come from the Idaho Division of Occupational and Professional Licenses (DOPL), Plumbing Board. We carry prep for 5 licenses in Idaho, Journeyman Plumber, Plumbing Specialty Appliance Journeyman and more, with 13 packages from $59.99 to $1,915. Pick your license below to compare books, courses and complete packages.
+Idaho plumbing licenses come from the Idaho Division of Occupational and Professional Licenses (DOPL), Plumbing Board. We carry prep for 5 licenses in Idaho, Journeyman Plumber, Plumbing Specialty Appliance Journeyman and more, with 14 packages from $59.99 to $1,915. Pick your license below to compare books, courses and complete packages.
 See the Idaho licenses
 LicensesCompareHow licensing worksFAQSources
 
@@ -34,7 +34,7 @@ Licenses here
 
 Packages
 
-13, from $59.99
+14, from $59.99
 
 [Official site](https://dopl.idaho.gov/)
 See the licenses
@@ -43,20 +43,20 @@ Not sure which license? Call [(877) 775-9400](tel:+18777759400)
 ## Key takeaways
 
 - Idaho licenses journeyman, contractor and specialty plumbers through the Plumbing Board at DOPL.
-- 13 packages covering 5 licenses in Idaho, from $59.99 to $1,915.
+- 14 packages covering 5 licenses in Idaho, from $59.99 to $1,915.
 - Specialty licenses cover narrower work, such as appliance or water pump installation, with their own exams.
 - Buy now goes straight to secure checkout; books ship free from 1 Exam Prep.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 ## Which Idaho plumbing licenses do we cover?
 
-5 licenses and 13 packages. Pick one to compare every package for that exam.
+5 licenses and 14 packages. Pick one to compare every package for that exam.
 
 - [**Journeyman Plumber** 4 options from $59.99](https://passyourplumbingexam.com/idaho-journeyman-plumber/)
 - [**Plumbing Specialty Appliance Journeyman** 1 option from $145](https://passyourplumbingexam.com/idaho-plumbing-specialty-appliance-journeyman/)
 - [**Plumbing Specialty Water Pump Journeyman** 1 option from $145](https://passyourplumbingexam.com/idaho-plumbing-specialty-water-pump-journeyman/)
-- [**Plumbing Specialty Contractor** 6 options from $95](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/)
+- [**Plumbing Specialty Contractor** 7 options from $65](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/)
 - [**Plumbing Contractor** 1 option from $195](https://passyourplumbingexam.com/idaho-plumbing-contractor/)
 
 ## How do the Idaho licenses compare?
@@ -67,7 +67,7 @@ License | Options | From | Most complete
 [Journeyman Plumber](https://passyourplumbingexam.com/idaho-journeyman-plumber/) | 4 | $59.99 | Complete Books, Tabs and Course, $354.99
 [Plumbing Specialty Appliance Journeyman](https://passyourplumbingexam.com/idaho-plumbing-specialty-appliance-journeyman/) | 1 | $145 | Complete Book Package, $145
 [Plumbing Specialty Water Pump Journeyman](https://passyourplumbingexam.com/idaho-plumbing-specialty-water-pump-journeyman/) | 1 | $145 | Complete Book Package, $145
-[Plumbing Specialty Contractor](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/) | 6 | $95 | The 1 Package, $1,915
+[Plumbing Specialty Contractor](https://passyourplumbingexam.com/idaho-plumbing-specialty-contractor/) | 7 | $65 | The 1 Package, $1,915
 [Plumbing Contractor](https://passyourplumbingexam.com/idaho-plumbing-contractor/) | 1 | $195 | Complete Book Package, $195
 
 ## How does plumber licensing work in Idaho?
@@ -93,7 +93,7 @@ It depends on the exam. Many plumbing trade exams allow the code book, but some 
 
 ### How much does Idaho plumbing exam prep cost?
 
-Prep for the Idaho licenses here runs from $59.99 to $1,915 across 13 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
+Prep for the Idaho licenses here runs from $59.99 to $1,915 across 14 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
 
 ### Which Idaho license should I study for?
 
@@ -148,7 +148,7 @@ Books ship free from our fulfillment center, 1 Exam Prep, by USPS Media Mail. On
 - [Idaho DOPL (official site)](https://dopl.idaho.gov/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

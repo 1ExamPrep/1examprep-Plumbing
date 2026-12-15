@@ -1,7 +1,7 @@
 ---
 title: Kansas Journeyman Plumber with Gas Complete Book Package
 url: https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/book-package/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
 description: Complete Book Package for the Kansas Journeyman Plumber with Gas (ICC KGR) exam: every reference book the exam is written to, new and unmarked. $345.
 ---
@@ -27,15 +27,18 @@ $345 (was $445) Save 22% [Buy now, go to checkout](https://1examprep.com/cart/45
 - Kansas has no statewide plumber license; cities and counties license plumbers and many use ICC exams.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Complete Book Package include?
 
 - Complete Book Package: every reference book the exam is written to, new and unmarked
 - Written for the Journeyman Plumber with Gas (ICC KGR) exam
 - Books ship from our fulfillment center, 1 Exam Prep
+- Options from $345 to $630, chosen above before checkout
 
-The Complete Book Package costs $345 and is written for the Journeyman Plumber with Gas (ICC KGR) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Complete Book Package costs $345 to $630 with the options above and is written for the Journeyman Plumber with Gas (ICC KGR) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+
+**Options at checkout:** Book Package; Highlighted & Tabbed Book Package [+$200]; Highlighted & Tabbed Book Package + Flash Cards / Cram Sheet Combo [+$285]. Pick one above and the price updates.
 
 ## About this Journeyman Plumber with Gas (ICC KGR) package
 
@@ -56,7 +59,7 @@ Your primary fuel gas reference for confirming code requirements related to fuel
 
 ## Other Journeyman Plumber with Gas (ICC KGR) options
 
-[**Online Practice Questions** Kansas Journeyman Plumber with Gas (ICC - KGR) - Online Prac… $79.99](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/online-practice-exams/) · [**Online Exam Prep Course** Kansas Journeyman Plumber with Gas (ICC - KGR) Exam - Online… $295](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/online-course/) · [**Live Virtual Training** Kansas Journeyman Plumber with Gas (ICC - KGR) Exam Prep - L… $495](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/live-training/) · [**Highlighted and Tabbed Books** Kansas Journeyman Plumber with Gas (ICC - KGR) Highlighted &… $545](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/highlighted-tabbed/) · [**Books and Courses Rental** Kansas Journeyman Plumber with Gas (ICC - KGR) - Books & Cou… $840](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/rental-package/) · [**Ultimate Exam Prep Package** Kansas Journeyman Plumber with Gas (ICC - KGR) Ultimate Exam… $1,265](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/ultimate-rental/) [Compare every Journeyman Plumber with Gas (ICC KGR) package →](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/) [Choose a different license →](https://passyourplumbingexam.com/)
+[**Flash Cards** Kansas Journeyman Plumber with Gas (ICC - KGR) Exam Study Fl… $85](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/flash-cards/) · [**Online Practice Questions** Kansas Journeyman Plumber with Gas (ICC - KGR) - Online Prac… $79.99](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/online-practice-exams/) · [**Online Exam Prep Course** Kansas Journeyman Plumber with Gas (ICC - KGR) Exam - Online… $295](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/online-course/) · [**Live Virtual Training** Kansas Journeyman Plumber with Gas (ICC - KGR) Exam Prep - L… $495](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/live-training/) · [**Highlighted and Tabbed Books** Kansas Journeyman Plumber with Gas (ICC - KGR) Highlighted &… $545](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/highlighted-tabbed/) · [**Books and Courses Rental** Kansas Journeyman Plumber with Gas (ICC - KGR) - Books & Cou… $840](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/rental-package/) · [**Ultimate Exam Prep Package** Kansas Journeyman Plumber with Gas (ICC - KGR) Ultimate Exam… $1,265](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/ultimate-rental/) [Compare every Journeyman Plumber with Gas (ICC KGR) package →](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/) [Choose a different license →](https://passyourplumbingexam.com/)
 
 ### More Kansas licenses
 [All Kansas licenses](https://passyourplumbingexam.com/kansas/) · [Journeyman Plumber](https://passyourplumbingexam.com/kansas-journeyman-plumber/) · [Master Plumber with Gas Contractor (ICC KGF)](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)
@@ -65,7 +68,7 @@ Your primary fuel gas reference for confirming code requirements related to fuel
 
 ### How much is the Kansas Journeyman Plumber with Gas (ICC - KGR) Exam Book Package?
 
-$345. The price at checkout is the one that applies, and it is shown before you pay.
+$345 to $630 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 
@@ -92,7 +95,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [International Code Council: certification exams](https://www.iccsafe.org/professional-development/certification/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

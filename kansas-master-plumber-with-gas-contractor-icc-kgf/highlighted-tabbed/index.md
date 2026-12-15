@@ -1,7 +1,7 @@
 ---
 title: Kansas ICC KGF Highlighted and Tabbed Books
 url: https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/highlighted-tabbed/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
 description: Highlighted and Tabbed Books for the Kansas Master Plumber with Gas Contractor (ICC KGF) exam: the reference books already highlighted and tabbed. $545.
 ---
@@ -27,15 +27,18 @@ $545 (was $745) Save 27% [Buy now, go to checkout](https://1examprep.com/cart/45
 - Kansas has no statewide plumber license; cities and counties license plumbers and many use ICC exams.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Highlighted and Tabbed Books include?
 
 - Highlighted and Tabbed Books: the reference books already highlighted and tabbed
 - Written for the Master Plumber with Gas Contractor (ICC KGF) exam
 - Books ship from our fulfillment center, 1 Exam Prep
+- Options from $545 to $925, chosen above before checkout
 
-The Highlighted and Tabbed Books costs $545 and is written for the Master Plumber with Gas Contractor (ICC KGF) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Highlighted and Tabbed Books costs $545 to $925 with the options above and is written for the Master Plumber with Gas Contractor (ICC KGF) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+
+**Options at checkout:** Highlighted & Tabbed Book Package; Highlighted & Tabbed Book Package + Online Courses [+$295]; Highlighted & Tabbed Book Package + Online Courses + Flash Cards / Cram Sheet Combo [+$380]. Pick one above and the price updates.
 
 ## About this Master Plumber with Gas Contractor (ICC KGF) package
 
@@ -54,7 +57,7 @@ If you’re balancing jobsite oversight, service work, and business responsibili
 
 ## Other Master Plumber with Gas Contractor (ICC KGF) options
 
-[**Online Practice Questions** Kansas Master Plumber with Gas Contractor (ICC - KGF) - Onli… $79.99](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/online-practice-exams/) · [**Online Exam Prep Course** Kansas Master Plumber with Gas Contractor (ICC - KGF) Exam -… $295](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/online-course/) · [**Live Virtual Training** Kansas Master Plumber with Gas (ICC - KGF) Exam Prep - Live … $495](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/live-training/) · [**Complete Book Package** Kansas Master Plumber with Gas Contractor (ICC - KGF) Exam B… $345](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/book-package/) · [**Books and Courses Rental** Kansas Master Plumber with Gas Contractor (ICC - KGF) - Book… $840](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/rental-package/) · [**Ultimate Exam Prep Package** Kansas Master Plumber with Gas Contractor (ICC - KGF) Ultima… $1,265](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Kansas Master Plumber with Gas … $2,265](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/the-1-package/) [Compare every Master Plumber with Gas Contractor (ICC KGF) package →](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/) [Choose a different license →](https://passyourplumbingexam.com/)
+[**Flash Cards** Kansas Master Plumber with Gas Contractor (ICC - KGF) Exam S… $85](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/flash-cards/) · [**Online Practice Questions** Kansas Master Plumber with Gas Contractor (ICC - KGF) - Onli… $79.99](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/online-practice-exams/) · [**Online Exam Prep Course** Kansas Master Plumber with Gas Contractor (ICC - KGF) Exam -… $295](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/online-course/) · [**Live Virtual Training** Kansas Master Plumber with Gas (ICC - KGF) Exam Prep - Live … $495](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/live-training/) · [**Complete Book Package** Kansas Master Plumber with Gas Contractor (ICC - KGF) Exam B… $345](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/book-package/) · [**Books and Courses Rental** Kansas Master Plumber with Gas Contractor (ICC - KGF) - Book… $840](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/rental-package/) · [**Ultimate Exam Prep Package** Kansas Master Plumber with Gas Contractor (ICC - KGF) Ultima… $1,265](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Kansas Master Plumber with Gas … $2,265](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/the-1-package/) [Compare every Master Plumber with Gas Contractor (ICC KGF) package →](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/) [Choose a different license →](https://passyourplumbingexam.com/)
 
 ### More Kansas licenses
 [All Kansas licenses](https://passyourplumbingexam.com/kansas/) · [Journeyman Plumber with Gas (ICC KGR)](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/) · [Journeyman Plumber](https://passyourplumbingexam.com/kansas-journeyman-plumber/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)
@@ -63,7 +66,7 @@ If you’re balancing jobsite oversight, service work, and business responsibili
 
 ### How much is the Kansas Master Plumber with Gas Contractor (ICC - KGF) Highlighted & Tabbed Book ?
 
-$545. The price at checkout is the one that applies, and it is shown before you pay.
+$545 to $925 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 
@@ -90,7 +93,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [International Code Council: certification exams](https://www.iccsafe.org/professional-development/certification/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

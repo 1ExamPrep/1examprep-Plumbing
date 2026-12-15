@@ -1,7 +1,7 @@
 ---
 title: MD Books and Courses Rental Master Plumber / Master
 url: https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/rental-package/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
 description: Books and Courses Rental for the Maryland Master Plumber / Master Gasfitter Contractor exam: rental books plus the online course. $1,090. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $1,090 (was $1,390) Save 22% [Buy now, go to checkout](https://1examprep.com/car
 - The Maryland State Board of Plumbing licenses journeyman and master plumbers and gas fitters.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Books and Courses Rental include?
 
@@ -89,7 +89,7 @@ No. Study materials and course support can help you prepare more effectively, bu
 
 ## Other Master Plumber / Master Gasfitter Contractor options
 
-[**Online Practice Questions** Maryland Master Plumber-Gas Fitter Content Outline Contracto… $79.99](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/online-practice-exams/) · [**Online Exam Prep Course** Maryland Master Plumber / Master Gasfitter Contractor Exam -… $295](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/online-course/) · [**Live Virtual Training** Maryland Master Plumber / Master Gasfitter Contractor Exam P… $595](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/live-training/) · [**Complete Book Package** Maryland Master Plumber / Master Gasfitter Contractor Exam B… $495](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/book-package/) · [**Highlighted and Tabbed Books** Maryland Master Plumber / Master Gasfitter Contractor Highli… $795](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/highlighted-tabbed/) · [**Ultimate Exam Prep Package** Maryland Master Plumber / Master Gasfitter Contractor Ultima… $1,515](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Maryland Master Plumber / Maste… $2,115](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/the-1-package/) [Compare every Master Plumber / Master Gasfitter Contractor package →](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/) [Choose a different license →](https://passyourplumbingexam.com/)
+[**Flash Cards** Maryland Master Plumber / Master Gasfitter Contractor Exam S… $85](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/flash-cards/) · [**Online Practice Questions** Maryland Master Plumber-Gas Fitter Content Outline Contracto… $79.99](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/online-practice-exams/) · [**Online Exam Prep Course** Maryland Master Plumber / Master Gasfitter Contractor Exam -… $295](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/online-course/) · [**Live Virtual Training** Maryland Master Plumber / Master Gasfitter Contractor Exam P… $595](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/live-training/) · [**Complete Book Package** Maryland Master Plumber / Master Gasfitter Contractor Exam B… $495](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/book-package/) · [**Highlighted and Tabbed Books** Maryland Master Plumber / Master Gasfitter Contractor Highli… $795](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/highlighted-tabbed/) · [**Ultimate Exam Prep Package** Maryland Master Plumber / Master Gasfitter Contractor Ultima… $1,515](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Maryland Master Plumber / Maste… $2,115](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/the-1-package/) [Compare every Master Plumber / Master Gasfitter Contractor package →](https://passyourplumbingexam.com/maryland-master-plumber-master-gasfitter-contractor/) [Choose a different license →](https://passyourplumbingexam.com/)
 
 ### More Maryland licenses
 [All Maryland licenses](https://passyourplumbingexam.com/maryland/) · [Plumber Gas Fitter Journeyman](https://passyourplumbingexam.com/maryland-plumber-gas-fitter-journeyman/) · [Journeyman Plumber](https://passyourplumbingexam.com/maryland-journeyman-plumber/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)
@@ -129,7 +129,7 @@ Yes. Rental books are returned after your exam, using the return instructions th
 - [MD Board of Plumbing (official site)](https://www.labor.maryland.gov/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

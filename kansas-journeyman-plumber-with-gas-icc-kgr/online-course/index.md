@@ -1,7 +1,7 @@
 ---
 title: Kansas Journeyman Plumber with Gas Online Exam Prep Course
 url: https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/online-course/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
 description: Online Exam Prep Course for the Kansas Journeyman Plumber with Gas (ICC KGR) exam: a self-study online course built around the exam. $295. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $295 (was $395) Save 25% [Buy now, go to checkout](https://1examprep.com/cart/46
 - Kansas has no statewide plumber license; cities and counties license plumbers and many use ICC exams.
 - Online access arrives by email after purchase. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Online Exam Prep Course include?
 
@@ -59,7 +59,7 @@ Your primary fuel gas reference for confirming gas-related installation requirem
 
 ## Other Journeyman Plumber with Gas (ICC KGR) options
 
-[**Online Practice Questions** Kansas Journeyman Plumber with Gas (ICC - KGR) - Online Prac… $79.99](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/online-practice-exams/) · [**Live Virtual Training** Kansas Journeyman Plumber with Gas (ICC - KGR) Exam Prep - L… $495](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/live-training/) · [**Complete Book Package** Kansas Journeyman Plumber with Gas (ICC - KGR) Exam Book Pac… $345](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/book-package/) · [**Highlighted and Tabbed Books** Kansas Journeyman Plumber with Gas (ICC - KGR) Highlighted &… $545](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/highlighted-tabbed/) · [**Books and Courses Rental** Kansas Journeyman Plumber with Gas (ICC - KGR) - Books & Cou… $840](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/rental-package/) · [**Ultimate Exam Prep Package** Kansas Journeyman Plumber with Gas (ICC - KGR) Ultimate Exam… $1,265](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/ultimate-rental/) [Compare every Journeyman Plumber with Gas (ICC KGR) package →](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/) [Choose a different license →](https://passyourplumbingexam.com/)
+[**Flash Cards** Kansas Journeyman Plumber with Gas (ICC - KGR) Exam Study Fl… $85](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/flash-cards/) · [**Online Practice Questions** Kansas Journeyman Plumber with Gas (ICC - KGR) - Online Prac… $79.99](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/online-practice-exams/) · [**Live Virtual Training** Kansas Journeyman Plumber with Gas (ICC - KGR) Exam Prep - L… $495](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/live-training/) · [**Complete Book Package** Kansas Journeyman Plumber with Gas (ICC - KGR) Exam Book Pac… $345](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/book-package/) · [**Highlighted and Tabbed Books** Kansas Journeyman Plumber with Gas (ICC - KGR) Highlighted &… $545](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/highlighted-tabbed/) · [**Books and Courses Rental** Kansas Journeyman Plumber with Gas (ICC - KGR) - Books & Cou… $840](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/rental-package/) · [**Ultimate Exam Prep Package** Kansas Journeyman Plumber with Gas (ICC - KGR) Ultimate Exam… $1,265](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/ultimate-rental/) [Compare every Journeyman Plumber with Gas (ICC KGR) package →](https://passyourplumbingexam.com/kansas-journeyman-plumber-with-gas-icc-kgr/) [Choose a different license →](https://passyourplumbingexam.com/)
 
 ### More Kansas licenses
 [All Kansas licenses](https://passyourplumbingexam.com/kansas/) · [Journeyman Plumber](https://passyourplumbingexam.com/kansas-journeyman-plumber/) · [Master Plumber with Gas Contractor (ICC KGF)](https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)
@@ -95,7 +95,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [International Code Council: certification exams](https://www.iccsafe.org/professional-development/certification/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

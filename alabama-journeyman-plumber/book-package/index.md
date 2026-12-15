@@ -1,7 +1,7 @@
 ---
 title: Alabama Journeyman Plumber Complete Book Package
 url: https://passyourplumbingexam.com/alabama-journeyman-plumber/book-package/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
 description: Complete Book Package for the Alabama Journeyman Plumber exam: every reference book the exam is written to, new and unmarked. $745. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $745 (was $845) Save 12% [Buy now, go to checkout](https://1examprep.com/cart/19
 - The Alabama Plumbers and Gas Fitters Examining Board certifies journeyman and master plumbers statewide.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Complete Book Package include?
 
@@ -39,6 +39,7 @@ The Complete Book Package costs $745 and is written for the Journeyman Plumber e
 
 ## About this Journeyman Plumber package
 
+Alabama Prov Journeyman Plumber Book Package
 Prepare for the Alabama Journeyman Plumber examination with a focused collection of code books, trade references, mathematics resources, and Alabama regulatory materials designed to support open-book exam preparation. The Alabama Prov Journeyman Plumber Book Package brings together references covering plumbing systems, drainage and venting, fixtures and fittings, water heaters, system sizing, trade mathematics, plan reading, tools, safety, fuel-gas requirements, and Alabama plumbing regulations.
 
 Journeyman plumbing requires both practical field knowledge and the ability to apply technical requirements correctly. Candidates preparing for the Alabama examination need familiarity with plumbing materials, system design, drainage and vent systems, water distribution, fixtures, roof drainage, water heaters, installation procedures, calculations, and construction safety. They also benefit from understanding how the International Plumbing Code and supporting trade references are organized so information can be located efficiently during an open-book examination.
@@ -52,17 +53,17 @@ For an open-book exam, owning the correct references is only the beginning. Cand
 ## Reference Books
 
 - **2022 Code of Alabama, Title 34, Chapter 37, Plumbers and Gas Fitters**
- The Alabama-specific legal reference addresses the statutory framework governing plumbers and gas fitters. It covers Board authority, certification, registration, examinations, classifications, enforcement, and other state requirements affecting the trade. It is useful for understanding the legal structure under which Alabama plumbers operate.
+The Alabama-specific legal reference addresses the statutory framework governing plumbers and gas fitters. It covers Board authority, certification, registration, examinations, classifications, enforcement, and other state requirements affecting the trade. It is useful for understanding the legal structure under which Alabama plumbers operate.
 - **Administrative Code Chapter 720, 2018**
- This Alabama regulatory reference contains administrative rules associated with the Plumbers and Gas Fitters Examining Board. It complements the statutory provisions found in Title 34, Chapter 37 and provides additional information concerning certification and Board procedures.
+This Alabama regulatory reference contains administrative rules associated with the Plumbers and Gas Fitters Examining Board. It complements the statutory provisions found in Title 34, Chapter 37 and provides additional information concerning certification and Board procedures.
 - **International Fuel Gas Code, 2021**
- The 2021 International Fuel Gas Code addresses fuel-gas piping, appliances, combustion air, venting, materials, installation, and related requirements. It provides supporting code knowledge for plumbers who encounter fuel-gas systems and appliances as part of plumbing work.
+The 2021 International Fuel Gas Code addresses fuel-gas piping, appliances, combustion air, venting, materials, installation, and related requirements. It provides supporting code knowledge for plumbers who encounter fuel-gas systems and appliances as part of plumbing work.
 - **International Plumbing Code, 2021**
- The 2021 International Plumbing Code is a primary technical reference for Alabama plumbing examinations. It addresses fixtures, water supply and distribution, sanitary drainage, vents, traps, interceptors, water heaters, storm drainage, materials, system design, installation requirements, definitions, and other plumbing provisions. Candidates should become comfortable navigating its chapters, tables, and index.
+The 2021 International Plumbing Code is a primary technical reference for Alabama plumbing examinations. It addresses fixtures, water supply and distribution, sanitary drainage, vents, traps, interceptors, water heaters, storm drainage, materials, system design, installation requirements, definitions, and other plumbing provisions. Candidates should become comfortable navigating its chapters, tables, and index.
 - **Mathematics for Plumbers and Pipefitters, 8th Edition**
- This trade mathematics reference is designed around calculations used in plumbing and pipefitting. It supports preparation for measurement, geometry, pipe calculations, conversions, offsets, and other mathematical skills relevant to the Trade Math and Sizing and Design portions of the examination.
+This trade mathematics reference is designed around calculations used in plumbing and pipefitting. It supports preparation for measurement, geometry, pipe calculations, conversions, offsets, and other mathematical skills relevant to the Trade Math and Sizing and Design portions of the examination.
 - **Modern Plumbing, 8th Edition**
- This practical plumbing reference covers plumbing systems, materials, tools, fixtures, piping, installation techniques, drainage, water systems, and related trade knowledge. It complements the code books by providing broader explanations of field practices and plumbing principles.
+This practical plumbing reference covers plumbing systems, materials, tools, fixtures, piping, installation techniques, drainage, water systems, and related trade knowledge. It complements the code books by providing broader explanations of field practices and plumbing principles.
 
 ## What books are included in the Alabama Prov Journeyman Plumber Book Package?
 
@@ -102,7 +103,7 @@ No. Passing the examination satisfies an important part of the process, but the 
 
 ## Other Journeyman Plumber options
 
-[**Exam Prep Study Guide** 2026 Alabama Journeyman Plumber Exam Prep Study Guide (Based… $59.99](https://passyourplumbingexam.com/alabama-journeyman-plumber/study-guide/) · [**Study Guide and Online Course** 2026 Alabama Journeyman Plumber Exam Prep Study Guide & Onli… $119.99](https://passyourplumbingexam.com/alabama-journeyman-plumber/study-guide-course/) · [**Reference Book** Alabama Journeyman Plumber Contractor Books & Application Ac… $1,145](https://passyourplumbingexam.com/alabama-journeyman-plumber/reference-book/) · [**Exam Prep Package (2021 IPC)** Alabama Journeyman Plumber Exam Prep Package [2021 IPC] $175](https://passyourplumbingexam.com/alabama-journeyman-plumber/exam-prep-2021/) · [**Complete Books, Tabs and Course** 2026 Alabama Journeyman Plumber Exam Complete Books, Tabs & … $354.99](https://passyourplumbingexam.com/alabama-journeyman-plumber/complete-books-tabs-course/) · [**Ultimate Exam Prep Package (2021 IPC)** Alabama Journeyman Plumber Ultimate Exam Prep Package [2021 … $325](https://passyourplumbingexam.com/alabama-journeyman-plumber/ultimate-2021/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/alabama-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
+[**Exam Prep Study Guide** 2026 Alabama Journeyman Plumber Exam Prep Study Guide (Based… $59.99](https://passyourplumbingexam.com/alabama-journeyman-plumber/study-guide/) · [**Online Exam Prep Course** Alabama Journeyman Plumber Contractor Exam Online Course $295](https://passyourplumbingexam.com/alabama-journeyman-plumber/online-course/) · [**Study Guide and Online Course** 2026 Alabama Journeyman Plumber Exam Prep Study Guide & Onli… $119.99](https://passyourplumbingexam.com/alabama-journeyman-plumber/study-guide-course/) · [**Reference Book** Alabama Journeyman Plumber Contractor Books & Application Ac… $1,145](https://passyourplumbingexam.com/alabama-journeyman-plumber/reference-book/) · [**Highlighted and Tabbed Books** Alabama Journeyman Plumber Contractor Exam Highlighted & Tab… $1,095](https://passyourplumbingexam.com/alabama-journeyman-plumber/highlighted-tabbed/) · [**Exam Prep Package (2021 IPC)** Alabama Journeyman Plumber Exam Prep Package [2021 IPC] $175](https://passyourplumbingexam.com/alabama-journeyman-plumber/exam-prep-2021/) · [**Complete Books, Tabs and Course** 2026 Alabama Journeyman Plumber Exam Complete Books, Tabs & … $354.99](https://passyourplumbingexam.com/alabama-journeyman-plumber/complete-books-tabs-course/) · [**Books and Courses Rental** Alabama Journeyman Plumber Contractor Exam Books & Course Re… $1,390](https://passyourplumbingexam.com/alabama-journeyman-plumber/rental-package/) [Compare every Journeyman Plumber package →](https://passyourplumbingexam.com/alabama-journeyman-plumber/) [Choose a different license →](https://passyourplumbingexam.com/)
 
 ### More Alabama licenses
 [All Alabama licenses](https://passyourplumbingexam.com/alabama/) · [Master Plumber](https://passyourplumbingexam.com/alabama-master-plumber/) · [Plumbing Business and Law](https://passyourplumbingexam.com/alabama-plumbing-business-and-law/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)
@@ -138,7 +139,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [AL Plumbers and Gas Fitters Board (official site)](https://pgfb.alabama.gov/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

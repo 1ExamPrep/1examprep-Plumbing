@@ -1,7 +1,7 @@
 ---
 title: ICC Journeyman Plumber (ICC G25-N) Online Practice Questions
 url: https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/online-practice-exams/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
 description: Online Practice Questions for the plumbing Journeyman Plumber (ICC G25-N) exam: online practice questions with explanations. $79.99. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $79.99 (was $120) Save 33% [Buy now, go to checkout](https://1examprep.com/cart/
 - ICC national standard plumber exams (G24, G25, G27, G28 and the F series) are used by many cities and counties that license plumbers.
 - Online access arrives by email after purchase. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Online Practice Questions include?
 
@@ -121,7 +121,7 @@ Online practice questions help reinforce plumbing-code knowledge, identify weake
 
 ## Other Journeyman Plumber (ICC G25-N) options
 
-[**Online Exam Prep Course** ICC G25 National Standard Journeyman Plumber Exam Prep Packa… $290](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/online-course/) · [**Online Exam Prep Course** ICC Journeyman Plumber - G25-N - Online Exam Prep $295](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/online-course-2/) · [**Live Virtual Training** ICC Journeyman Plumber G25-N Exam Prep - Live Virtual + Self… $495](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/live-training/) · [**Complete Book Package** ICC Journeyman Plumber - G25-N Exam Book Package $129](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/book-package/) · [**Highlighted and Tabbed Books** ICC Journeyman Plumber - G25-N Highlighted & Tabbed Book Pac… $245](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/highlighted-tabbed/) · [**Books and Courses Rental** ICC Journeyman Plumber - G25-N - Books & Courses Rental Pack… $540](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/rental-package/) [Compare every Journeyman Plumber (ICC G25-N) package →](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/) [Choose a different license →](https://passyourplumbingexam.com/)
+[**Flash Cards** ICC Journeyman Plumber - G25-N Exam Study Flash Cards + Cram… $85](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/flash-cards/) · [**Online Exam Prep Course** ICC G25 National Standard Journeyman Plumber Exam Prep Packa… $290](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/online-course/) · [**Online Exam Prep Course** ICC Journeyman Plumber - G25-N - Online Exam Prep $295](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/online-course-2/) · [**Live Virtual Training** ICC Journeyman Plumber G25-N Exam Prep - Live Virtual + Self… $495](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/live-training/) · [**Complete Book Package** ICC Journeyman Plumber - G25-N Exam Book Package $129](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/book-package/) · [**Highlighted and Tabbed Books** ICC Journeyman Plumber - G25-N Highlighted & Tabbed Book Pac… $245](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/highlighted-tabbed/) · [**Books and Courses Rental** ICC Journeyman Plumber - G25-N - Books & Courses Rental Pack… $540](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/rental-package/) [Compare every Journeyman Plumber (ICC G25-N) package →](https://passyourplumbingexam.com/icc-journeyman-plumber-icc-g25-n/) [Choose a different license →](https://passyourplumbingexam.com/)
 
 ### More ICC national plumbing exams licenses
 [All ICC national plumbing exams licenses](https://passyourplumbingexam.com/icc-journeyman-plumber-with-gas-icc-g28-n/) · [Journeyman Plumber with Gas (ICC G28-N)](https://passyourplumbingexam.com/icc-journeyman-plumber-with-gas-icc-g28-n/) · [Journeyman Plumber (any state, 2024 UPC)](https://passyourplumbingexam.com/icc-journeyman-plumber-any-state-2024-upc/) · [National Standard Journeyman Plumber with Gas (ICC F28-N)](https://passyourplumbingexam.com/icc-national-standard-journeyman-plumber-with-gas-icc-f28-n/) · [National Standard Journeyman Plumber (ICC F25-N)](https://passyourplumbingexam.com/icc-national-standard-journeyman-plumber-icc-f25-n/) · [Master Plumber (ICC G24-N)](https://passyourplumbingexam.com/icc-master-plumber-icc-g24-n/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)
@@ -158,7 +158,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [International Code Council: certification exams](https://www.iccsafe.org/professional-development/certification/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

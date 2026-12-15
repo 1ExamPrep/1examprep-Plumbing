@@ -1,7 +1,7 @@
 ---
 title: Missouri Springfield Master Plumber Books and Courses Rental
 url: https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/rental-package/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
 description: Books and Courses Rental for the Missouri Springfield Master Plumber (ICC W24) exam: rental books plus the online course. $594. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $594 (was $894) Save 34% [Buy now, go to checkout](https://1examprep.com/cart/45
 - Missouri has no statewide plumber license; cities such as Springfield and Kansas City license plumbers.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Books and Courses Rental include?
 
@@ -76,7 +76,7 @@ Common mistakes include missing an exception, misreading a table, skipping a foo
 
 ## Other Springfield Master Plumber (ICC W24) options
 
-[**Online Practice Questions** Missouri (Springfield) ICC) Master Plumber - W24-MO-S - Onli… $79.99](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/online-practice-exams/) · [**Online Exam Prep Course** Missouri Springfield Master Plumber Contractor (ICC - W24_MO… $295](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/online-course/) · [**Live Virtual Training** Springfield Missouri Master Plumber Contractor (ICC - W24_MO… $395](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/live-training/) · [**Complete Book Package** Missouri Springfield Master Plumber Contractor (ICC - W24_MO… $145](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/book-package/) · [**Highlighted and Tabbed Books** Missouri Springfield Master Plumber Contractor (ICC - W24_MO… $299](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/highlighted-tabbed/) · [**Ultimate Exam Prep Package** Missouri Springfield Master Plumber Contractor (ICC - W24_MO… $1,019](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/ultimate-rental/) [Compare every Springfield Master Plumber (ICC W24) package →](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/) [Choose a different license →](https://passyourplumbingexam.com/)
+[**Flash Cards** Missouri Springfield Master Plumber Contractor (ICC - W24_MO… $65](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/flash-cards/) · [**Online Practice Questions** Missouri (Springfield) ICC) Master Plumber - W24-MO-S - Onli… $79.99](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/online-practice-exams/) · [**Online Exam Prep Course** Missouri Springfield Master Plumber Contractor (ICC - W24_MO… $295](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/online-course/) · [**Live Virtual Training** Springfield Missouri Master Plumber Contractor (ICC - W24_MO… $395](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/live-training/) · [**Complete Book Package** Missouri Springfield Master Plumber Contractor (ICC - W24_MO… $145](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/book-package/) · [**Highlighted and Tabbed Books** Missouri Springfield Master Plumber Contractor (ICC - W24_MO… $299](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/highlighted-tabbed/) · [**Ultimate Exam Prep Package** Missouri Springfield Master Plumber Contractor (ICC - W24_MO… $1,019](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/ultimate-rental/) [Compare every Springfield Master Plumber (ICC W24) package →](https://passyourplumbingexam.com/missouri-springfield-master-plumber-icc-w24/) [Choose a different license →](https://passyourplumbingexam.com/)
 
 ### More Missouri licenses
 [All Missouri licenses](https://passyourplumbingexam.com/missouri/) · [Springfield Journeyman Plumber (ICC W25)](https://passyourplumbingexam.com/missouri-springfield-journeyman-plumber-icc-w25/) · [Kansas City Journeyman Plumber with Gas (ICC 675)](https://passyourplumbingexam.com/missouri-kansas-city-journeyman-plumber-with-gas-icc-675/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)
@@ -116,7 +116,7 @@ Yes. Rental books are returned after your exam, using the return instructions th
 - [International Code Council: certification exams](https://www.iccsafe.org/professional-development/certification/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

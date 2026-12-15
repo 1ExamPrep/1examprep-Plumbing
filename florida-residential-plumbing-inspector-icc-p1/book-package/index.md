@@ -1,7 +1,7 @@
 ---
 title: Florida Residential Plumbing Inspector Complete Book Package
 url: https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/book-package/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
 description: Complete Book Package for the Florida Residential Plumbing Inspector (ICC P1) exam: every reference book the exam is written to, new and unmarked. $245.
 ---
@@ -27,7 +27,7 @@ $245 (was $345) Save 29% [Buy now, go to checkout](https://1examprep.com/cart/45
 - The Florida Construction Industry Licensing Board certifies plumbing contractors statewide; Pearson VUE gives the state trade exam.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Complete Book Package include?
 
@@ -78,7 +78,7 @@ No. This product provides the exam book package. Licensing or certification appr
 
 ## Other Residential Plumbing Inspector (ICC P1) options
 
-[**Online Practice Questions** Florida Residential Plumbing Inspector (ICC 1P) Exam - Onlin… $79.99](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/online-practice-exams/) · [**Online Exam Prep Course** Florida Residential Plumbing Inspector (ICC 1P) Exam - Onlin… $295](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/online-course-2/) · [**Online Exam Prep Course** Florida 1P Residential Plumbing Inspector - Online Exam Prep… $325](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/online-course/) · [**Live Virtual Training** Florida Residential Plumbing Inspector (ICC - 1P) Exam Prep … $395](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/live-training/) · [**Highlighted and Tabbed Books** Florida Residential Plumbing Inspector (ICC 1P) Highlighted … $395](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/highlighted-tabbed/) · [**Books and Courses Rental** Florida Residential Plumbing Inspector (ICC 1P) - Books & Co… $1,175](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/rental-package/) · [**Ultimate Exam Prep Package** Florida Residential Plumbing Inspector (ICC 1P) Ultimate Exa… $1,925](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Florida Residential Plumbing In… $2,925](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/the-1-package/) [Compare every Residential Plumbing Inspector (ICC P1) package →](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/) [Choose a different license →](https://passyourplumbingexam.com/)
+[**Flash Cards** Florida Residential Plumbing Inspector (ICC 1P) Exam Study F… $65](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/flash-cards/) · [**Online Practice Questions** Florida Residential Plumbing Inspector (ICC 1P) Exam - Onlin… $79.99](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/online-practice-exams/) · [**Online Exam Prep Course** Florida Residential Plumbing Inspector (ICC 1P) Exam - Onlin… $295](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/online-course-2/) · [**Online Exam Prep Course** Florida 1P Residential Plumbing Inspector - Online Exam Prep… $325](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/online-course/) · [**Live Virtual Training** Florida Residential Plumbing Inspector (ICC - 1P) Exam Prep … $395](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/live-training/) · [**Highlighted and Tabbed Books** Florida Residential Plumbing Inspector (ICC 1P) Highlighted … $395](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/highlighted-tabbed/) · [**Books and Courses Rental** Florida Residential Plumbing Inspector (ICC 1P) - Books & Co… $1,175](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/rental-package/) · [**Ultimate Exam Prep Package** Florida Residential Plumbing Inspector (ICC 1P) Ultimate Exa… $1,925](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/ultimate-rental/) [Compare every Residential Plumbing Inspector (ICC P1) package →](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/) [Choose a different license →](https://passyourplumbingexam.com/)
 
 ### More Florida licenses
 [All Florida licenses](https://passyourplumbingexam.com/florida/) · [Journeyman Plumber](https://passyourplumbingexam.com/florida-journeyman-plumber/) · [Journeyman Plumber (County, GITS PBE1B)](https://passyourplumbingexam.com/florida-journeyman-plumber-county-gits-pbe1b/) · [Journeyman Plumber (County, Prov)](https://passyourplumbingexam.com/florida-journeyman-plumber-county-prov/) · [Master Plumber (County, GITS PAE1B)](https://passyourplumbingexam.com/florida-master-plumber-county-gits-pae1b/) · [Master Plumber (County, Prov)](https://passyourplumbingexam.com/florida-master-plumber-county-prov/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)
@@ -114,7 +114,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [Florida CILB (official site)](https://www2.myfloridalicense.com/construction-industry/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

@@ -1,16 +1,16 @@
 ---
 title: OK Residential Plumbing and Natural Gas Journeyman Exam Prep
 url: https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
-description: Residential Plumbing and Natural Gas Journeyman exam prep for Oklahoma: 6 options from $79.99 to $1,295, including books and courses rental, complete book.
+description: Residential Plumbing and Natural Gas Journeyman exam prep for Oklahoma: 7 options from $65 to $1,295, including books and courses rental, complete book.
 ---
 
 [All states](https://passyourplumbingexam.com/) /[Oklahoma](https://passyourplumbingexam.com/oklahoma/) /Residential Plumbing and Natural Gas Journeyman
 
 # Oklahoma Residential Plumbing and Natural Gas Journeyman exam prep
 
-The Oklahoma Residential Plumbing and Natural Gas Journeyman license comes from the Oklahoma Construction Industries Board (CIB). Here are 6 packages, from $79.99 to $1,295, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
+The Oklahoma Residential Plumbing and Natural Gas Journeyman license comes from the Oklahoma Construction Industries Board (CIB). Here are 7 packages, from $65 to $1,295, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
 See the packages
 PackagesCompareHow the exam worksFAQSources
 
@@ -18,11 +18,11 @@ Quick facts
 
 Price range
 
-$79.99 to $1,295
+$65 to $1,295
 
 Options
 
-6
+7
 
 Licensed by
 
@@ -36,16 +36,24 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 6 options for the Residential Plumbing and Natural Gas Journeyman exam, from $79.99 to $1,295.
+- 7 options for the Residential Plumbing and Natural Gas Journeyman exam, from $65 to $1,295.
 - The Oklahoma Construction Industries Board licenses plumbing and natural gas contractors and journeymen, including residential classes.
 - PSI gives the Oklahoma plumbing exams, and contractors also take a plumbing business and law exam.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
-## 6 Residential Plumbing and Natural Gas Journeyman packages
+## 7 Residential Plumbing and Natural Gas Journeyman packages
 
 Buy now adds the item to your cart and opens secure checkout at 1 Exam Prep. Details shows the full description first.
+
+Flash Cards
+[Oklahoma Residential Plumbing and Natural Gas Journeyman Exam Study Flash Cards + Cram Sheet Combo](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/flash-cards/)
+
+Study flash cards for quick review.
+
+$65 (was $115) Save 43%
+[Buy now](https://1examprep.com/cart/51442138153017:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/flash-cards/)
 
 Online Practice Questions
 [Oklahoma Residential Plumbing and Natural Gas Journeyman Exam - Online Practice Questions](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/online-practice-exams/)
@@ -68,7 +76,7 @@ Complete Book Package
 
 Every reference book the exam is written to, new and unmarked.
 
-$445 (was $545) Save 18%  to $645
+$445 (was $545) Save 18%  to $710
 [Buy now](https://1examprep.com/cart/46313645604921:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/book-package/)
 
 Highlighted and Tabbed Books
@@ -76,7 +84,7 @@ Highlighted and Tabbed Books
 
 The reference books already highlighted and tabbed.
 
-$645 (was $845) Save 24%  to $940
+$645 (was $845) Save 24%  to $1,005
 [Buy now](https://1examprep.com/cart/46313362587705:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/highlighted-tabbed/)
 
 Books and Courses Rental
@@ -100,6 +108,7 @@ $1,295 (was $1,695) Save 24%
 Prices are the starting price for each option; some offer add-ons at checkout.
 
 Option | What you get | Price
+[Flash Cards](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/flash-cards/) | study flash cards for quick review | $65
 [Online Practice Questions](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/online-practice-exams/) | online practice questions with explanations | $79.99
 [Online Exam Prep Course](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/online-course/) | a self-study online course built around the exam | $295
 [Complete Book Package](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/book-package/) | every reference book the exam is written to, new and unmarked | $445
@@ -116,13 +125,13 @@ The Residential Plumbing and Natural Gas Journeyman license comes from the Oklah
 
 ### Which Residential Plumbing and Natural Gas Journeyman option should I choose?
 
-The Online Practice Questions at $79.99 is the lightest way into the Residential Plumbing and Natural Gas Journeyman exam: online practice questions with explanations. Highlighted and Tabbed Books at $645 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $295 adds timed practice you can run on a phone between jobs. The Ultimate Exam Prep Package at $1,295 is the most complete option: tabbed rental books, a year of the course and application help.
+The Flash Cards at $65 is the lightest way into the Residential Plumbing and Natural Gas Journeyman exam: study flash cards for quick review. Highlighted and Tabbed Books at $645 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $295 adds timed practice you can run on a phone between jobs. The Ultimate Exam Prep Package at $1,295 is the most complete option: tabbed rental books, a year of the course and application help.
 
 ## Residential Plumbing and Natural Gas Journeyman exam questions
 
 ### How much does Residential Plumbing and Natural Gas Journeyman exam prep cost?
 
-Residential Plumbing and Natural Gas Journeyman exam prep runs from $79.99 to $1,295 across 6 options: Online Practice Questions $79.99; Online Exam Prep Course $295; Complete Book Package $445; Highlighted and Tabbed Books $645; Books and Courses Rental $870; Ultimate Exam Prep Package $1,295.
+Residential Plumbing and Natural Gas Journeyman exam prep runs from $65 to $1,295 across 7 options: Flash Cards $65; Online Practice Questions $79.99; Online Exam Prep Course $295; Complete Book Package $445; Highlighted and Tabbed Books $645; Books and Courses Rental $870; and 1 more.
 
 ### Is the Residential Plumbing and Natural Gas Journeyman exam open book?
 
@@ -153,6 +162,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 ### More in Oklahoma
 
 - [Journeyman Plumber](https://passyourplumbingexam.com/oklahoma-journeyman-plumber/)
+- [Plumbing and Natural Gas Journeyman Contractor](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-journeyman-contractor/)
 - [Plumbing and Natural Gas Journeyman](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-journeyman/)
 - [Plumbing and Natural Gas Contractor](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-contractor/)
 - [Residential Plumbing and Natural Gas Contractor](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/)
@@ -182,7 +192,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [Oklahoma CIB (official site)](https://oklahoma.gov/cib.html)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

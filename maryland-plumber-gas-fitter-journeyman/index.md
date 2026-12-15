@@ -1,16 +1,16 @@
 ---
 title: Maryland Plumber Gas Fitter Journeyman Exam Prep
 url: https://passyourplumbingexam.com/maryland-plumber-gas-fitter-journeyman/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
-description: Plumber Gas Fitter Journeyman exam prep for Maryland: 7 options from $79.99 to $1,515, including books and courses rental, complete book package, highlighted.
+description: Plumber Gas Fitter Journeyman exam prep for Maryland: 8 options from $79.99 to $1,515, including books and courses rental, complete book package, flash.
 ---
 
 [All states](https://passyourplumbingexam.com/) /[Maryland](https://passyourplumbingexam.com/maryland/) /Plumber Gas Fitter Journeyman
 
 # Maryland Plumber Gas Fitter Journeyman exam prep
 
-The Maryland Plumber Gas Fitter Journeyman license comes from the Maryland State Board of Plumbing (Maryland Department of Labor). Here are 7 packages, from $79.99 to $1,515, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
+The Maryland Plumber Gas Fitter Journeyman license comes from the Maryland State Board of Plumbing (Maryland Department of Labor). Here are 8 packages, from $79.99 to $1,515, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
 See the packages
 PackagesCompareHow the exam worksFAQSources
 
@@ -22,7 +22,7 @@ $79.99 to $1,515
 
 Options
 
-7
+8
 
 Licensed by
 
@@ -36,16 +36,24 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 7 options for the Plumber Gas Fitter Journeyman exam, from $79.99 to $1,515.
+- 8 options for the Plumber Gas Fitter Journeyman exam, from $79.99 to $1,515.
 - The Maryland State Board of Plumbing licenses journeyman and master plumbers and gas fitters.
 - PSI gives the Maryland plumbing and gas fitting exams, with content outlines for each.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
-## 7 Plumber Gas Fitter Journeyman packages
+## 8 Plumber Gas Fitter Journeyman packages
 
 Buy now adds the item to your cart and opens secure checkout at 1 Exam Prep. Details shows the full description first.
+
+Flash Cards
+[Maryland Plumber Gas Fitter Journeyman Exam Study Flash Cards + Cram Sheet Combo](https://passyourplumbingexam.com/maryland-plumber-gas-fitter-journeyman/flash-cards/)
+
+Study flash cards for quick review.
+
+$85 (was $135) Save 37%
+[Buy now](https://1examprep.com/cart/51442129993785:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/maryland-plumber-gas-fitter-journeyman/flash-cards/)
 
 Online Practice Questions
 [Maryland Journey Plumber-Gas Fitter Content Outline (PSI) - Online Practice Questions](https://passyourplumbingexam.com/maryland-plumber-gas-fitter-journeyman/online-practice-exams/)
@@ -76,7 +84,7 @@ Complete Book Package
 
 Every reference book the exam is written to, new and unmarked.
 
-$495 (was $595) Save 17%  to $795
+$495 (was $595) Save 17%  to $880
 [Buy now](https://1examprep.com/cart/50605867335737:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/maryland-plumber-gas-fitter-journeyman/book-package/)
 
 Highlighted and Tabbed Books
@@ -84,7 +92,7 @@ Highlighted and Tabbed Books
 
 The reference books already highlighted and tabbed.
 
-$795 (was $995) Save 20%  to $1,090
+$795 (was $995) Save 20%  to $1,175
 [Buy now](https://1examprep.com/cart/50605867728953:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/maryland-plumber-gas-fitter-journeyman/highlighted-tabbed/)
 
 Books and Courses Rental
@@ -108,6 +116,7 @@ $1,515 (was $1,915) Save 21%
 Prices are the starting price for each option; some offer add-ons at checkout.
 
 Option | What you get | Price
+[Flash Cards](https://passyourplumbingexam.com/maryland-plumber-gas-fitter-journeyman/flash-cards/) | study flash cards for quick review | $85
 [Online Practice Questions](https://passyourplumbingexam.com/maryland-plumber-gas-fitter-journeyman/online-practice-exams/) | online practice questions with explanations | $79.99
 [Online Exam Prep Course](https://passyourplumbingexam.com/maryland-plumber-gas-fitter-journeyman/online-course/) | a self-study online course built around the exam | $295
 [Live Virtual Training](https://passyourplumbingexam.com/maryland-plumber-gas-fitter-journeyman/live-training/) | live virtual classes with an instructor plus the self-study course | $595
@@ -131,7 +140,7 @@ The Online Practice Questions at $79.99 is the lightest way into the Plumber Gas
 
 ### How much does Plumber Gas Fitter Journeyman exam prep cost?
 
-Plumber Gas Fitter Journeyman exam prep runs from $79.99 to $1,515 across 7 options: Online Practice Questions $79.99; Online Exam Prep Course $295; Live Virtual Training $595; Complete Book Package $495; Highlighted and Tabbed Books $795; Books and Courses Rental $1,090; and 1 more.
+Plumber Gas Fitter Journeyman exam prep runs from $79.99 to $1,515 across 8 options: Flash Cards $85; Online Practice Questions $79.99; Online Exam Prep Course $295; Live Virtual Training $595; Complete Book Package $495; Highlighted and Tabbed Books $795; and 2 more.
 
 ### Is the Plumber Gas Fitter Journeyman exam open book?
 
@@ -188,7 +197,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [MD Board of Plumbing (official site)](https://www.labor.maryland.gov/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

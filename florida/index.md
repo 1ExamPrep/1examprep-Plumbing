@@ -1,16 +1,16 @@
 ---
 title: Florida Plumbing License Exam Prep
 url: https://passyourplumbingexam.com/florida/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
-description: Florida plumbing license exam prep: 11 licenses and 50 packages from $44.99, with books, highlighted and tabbed sets, online courses and one-click checkout.
+description: Florida plumbing license exam prep: 11 licenses and 51 packages from $44.99, with books, highlighted and tabbed sets, online courses and one-click checkout.
 ---
 
 [All states](https://passyourplumbingexam.com/) /Florida
 
 # Florida plumbing license exam prep
 
-Florida plumbing licenses come from the Florida Construction Industry Licensing Board (CILB). We carry prep for 11 licenses in Florida, Journeyman Plumber, Journeyman Plumber (County, GITS PBE1B) and more, with 50 packages from $44.99 to $3,999. Pick your license below to compare books, courses and complete packages.
+Florida plumbing licenses come from the Florida Construction Industry Licensing Board (CILB). We carry prep for 11 licenses in Florida, Journeyman Plumber, Journeyman Plumber (County, GITS PBE1B) and more, with 51 packages from $44.99 to $3,999. Pick your license below to compare books, courses and complete packages.
 See the Florida licenses
 LicensesCompareHow licensing worksFAQSources
 
@@ -34,7 +34,7 @@ Licenses here
 
 Packages
 
-50, from $44.99
+51, from $44.99
 
 [Official site](https://www2.myfloridalicense.com/construction-industry/)
 See the licenses
@@ -43,15 +43,15 @@ Not sure which license? Call [(877) 775-9400](tel:+18777759400)
 ## Key takeaways
 
 - The Florida Construction Industry Licensing Board certifies plumbing contractors statewide; Pearson VUE gives the state trade exam.
-- 50 packages covering 11 licenses in Florida, from $44.99 to $3,999.
+- 51 packages covering 11 licenses in Florida, from $44.99 to $3,999.
 - Florida journeyman and master plumber cards are issued by counties, which use Prov or GITS exams.
 - Buy now goes straight to secure checkout; books ship free from 1 Exam Prep.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 ## Which Florida plumbing licenses do we cover?
 
-11 licenses and 50 packages. Pick one to compare every package for that exam.
+11 licenses and 51 packages. Pick one to compare every package for that exam.
 
 - [**Journeyman Plumber** 3 options from $59.99](https://passyourplumbingexam.com/florida-journeyman-plumber/)
 - [**Journeyman Plumber (County, GITS PBE1B)** 1 option from $295](https://passyourplumbingexam.com/florida-journeyman-plumber-county-gits-pbe1b/)
@@ -61,8 +61,8 @@ Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 - [**Master Plumber with Gas (County, Prov)** 1 option from $295](https://passyourplumbingexam.com/florida-master-plumber-with-gas-county-prov/)
 - [**Plumbing Contractor** 14 options from $69.99](https://passyourplumbingexam.com/florida-plumbing-contractor/)
 - [**Plumbing Maintenance (County, Prov)** 1 option from $295](https://passyourplumbingexam.com/florida-plumbing-maintenance-county-prov/)
+- [**Residential Plumbing Inspector (ICC P1)** 10 options from $65](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/)
 - [**Commercial Plumbing Inspector (ICC P2)** 9 options from $79.99](https://passyourplumbingexam.com/florida-commercial-plumbing-inspector-icc-p2/)
-- [**Residential Plumbing Inspector (ICC P1)** 9 options from $79.99](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/)
 - [**Plumbing Plans Examiner (ICC P3)** 8 options from $79.99](https://passyourplumbingexam.com/florida-plumbing-plans-examiner-icc-p3/)
 
 ## How do the Florida licenses compare?
@@ -78,8 +78,8 @@ License | Options | From | Most complete
 [Master Plumber with Gas (County, Prov)](https://passyourplumbingexam.com/florida-master-plumber-with-gas-county-prov/) | 1 | $295 | Online Exam Prep Course, $295
 [Plumbing Contractor](https://passyourplumbingexam.com/florida-plumbing-contractor/) | 14 | $69.99 | The 1 Package, $3,999
 [Plumbing Maintenance (County, Prov)](https://passyourplumbingexam.com/florida-plumbing-maintenance-county-prov/) | 1 | $295 | Reference Book, $295
+[Residential Plumbing Inspector (ICC P1)](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/) | 10 | $65 | The 1 Package, $2,925
 [Commercial Plumbing Inspector (ICC P2)](https://passyourplumbingexam.com/florida-commercial-plumbing-inspector-icc-p2/) | 9 | $79.99 | The 1 Package, $3,025
-[Residential Plumbing Inspector (ICC P1)](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/) | 9 | $79.99 | The 1 Package, $2,925
 [Plumbing Plans Examiner (ICC P3)](https://passyourplumbingexam.com/florida-plumbing-plans-examiner-icc-p3/) | 8 | $79.99 | The 1 Package, $3,325
 
 ## How does plumber licensing work in Florida?
@@ -106,7 +106,7 @@ Yes, for most exams here. The trade exam allows the references listed in the can
 
 ### How much does Florida plumbing exam prep cost?
 
-Prep for the Florida licenses here runs from $44.99 to $3,999 across 50 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
+Prep for the Florida licenses here runs from $44.99 to $3,999 across 51 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
 
 ### Which Florida license should I study for?
 
@@ -129,8 +129,8 @@ Books ship free from our fulfillment center, 1 Exam Prep, by USPS Media Mail. On
 ### Popular Florida licenses
 
 - [Plumbing Contractor](https://passyourplumbingexam.com/florida-plumbing-contractor/)
-- [Commercial Plumbing Inspector (ICC P2)](https://passyourplumbingexam.com/florida-commercial-plumbing-inspector-icc-p2/)
 - [Residential Plumbing Inspector (ICC P1)](https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/)
+- [Commercial Plumbing Inspector (ICC P2)](https://passyourplumbingexam.com/florida-commercial-plumbing-inspector-icc-p2/)
 - [Plumbing Plans Examiner (ICC P3)](https://passyourplumbingexam.com/florida-plumbing-plans-examiner-icc-p3/)
 - [Journeyman Plumber](https://passyourplumbingexam.com/florida-journeyman-plumber/)
 - [Master Plumber (County, GITS PAE1B)](https://passyourplumbingexam.com/florida-master-plumber-county-gits-pae1b/)
@@ -162,7 +162,7 @@ Books ship free from our fulfillment center, 1 Exam Prep, by USPS Media Mail. On
 - [Florida CILB (official site)](https://www2.myfloridalicense.com/construction-industry/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

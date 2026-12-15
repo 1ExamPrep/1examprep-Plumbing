@@ -1,7 +1,7 @@
 ---
 title: OK Books and Courses Rental Residential Plumbing and
 url: https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/rental-package/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
 description: Books and Courses Rental for the Oklahoma Residential Plumbing and Natural Gas Journeyman exam: rental books plus the online course. $870. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $870 (was $1,070) Save 19% [Buy now, go to checkout](https://1examprep.com/cart/
 - The Oklahoma Construction Industries Board licenses plumbing and natural gas contractors and journeymen, including residential classes.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Books and Courses Rental include?
 
@@ -134,10 +134,10 @@ No. The package provides examination preparation references. Candidates must sat
 
 ## Other Residential Plumbing and Natural Gas Journeyman options
 
-[**Online Practice Questions** Oklahoma Residential Plumbing and Natural Gas Journeyman Exa… $79.99](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/online-practice-exams/) · [**Online Exam Prep Course** Oklahoma Residential Plumbing and Natural Gas Journeyman - O… $295](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/online-course/) · [**Complete Book Package** Oklahoma Residential Plumbing and Natural Gas Journeyman Con… $445](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/book-package/) · [**Highlighted and Tabbed Books** Oklahoma Residential Plumbing and Natural Gas Journeyman Hig… $645](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/highlighted-tabbed/) · [**Ultimate Exam Prep Package** Oklahoma Residential Plumbing and Natural Gas Journeyman Ult… $1,295](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/ultimate-rental/) [Compare every Residential Plumbing and Natural Gas Journeyman package →](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/) [Choose a different license →](https://passyourplumbingexam.com/)
+[**Flash Cards** Oklahoma Residential Plumbing and Natural Gas Journeyman Exa… $65](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/flash-cards/) · [**Online Practice Questions** Oklahoma Residential Plumbing and Natural Gas Journeyman Exa… $79.99](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/online-practice-exams/) · [**Online Exam Prep Course** Oklahoma Residential Plumbing and Natural Gas Journeyman - O… $295](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/online-course/) · [**Complete Book Package** Oklahoma Residential Plumbing and Natural Gas Journeyman Con… $445](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/book-package/) · [**Highlighted and Tabbed Books** Oklahoma Residential Plumbing and Natural Gas Journeyman Hig… $645](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/highlighted-tabbed/) · [**Ultimate Exam Prep Package** Oklahoma Residential Plumbing and Natural Gas Journeyman Ult… $1,295](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/ultimate-rental/) [Compare every Residential Plumbing and Natural Gas Journeyman package →](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-journeyman/) [Choose a different license →](https://passyourplumbingexam.com/)
 
 ### More Oklahoma licenses
-[All Oklahoma licenses](https://passyourplumbingexam.com/oklahoma/) · [Journeyman Plumber](https://passyourplumbingexam.com/oklahoma-journeyman-plumber/) · [Plumbing and Natural Gas Journeyman](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-journeyman/) · [Plumbing and Natural Gas Contractor](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-contractor/) · [Residential Plumbing and Natural Gas Contractor](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/) · [Plumbing Business and Law](https://passyourplumbingexam.com/oklahoma-plumbing-business-and-law/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)
+[All Oklahoma licenses](https://passyourplumbingexam.com/oklahoma/) · [Journeyman Plumber](https://passyourplumbingexam.com/oklahoma-journeyman-plumber/) · [Plumbing and Natural Gas Journeyman Contractor](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-journeyman-contractor/) · [Plumbing and Natural Gas Journeyman](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-journeyman/) · [Plumbing and Natural Gas Contractor](https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-contractor/) · [Residential Plumbing and Natural Gas Contractor](https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/) · [Plumbing exam FAQ](https://passyourplumbingexam.com/faq/) · [Study tips](https://passyourplumbingexam.com/blog/)
 
 ## Questions before you buy
 
@@ -174,7 +174,7 @@ Yes. Rental books are returned after your exam, using the return instructions th
 - [Oklahoma CIB (official site)](https://oklahoma.gov/cib.html)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

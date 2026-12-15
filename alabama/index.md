@@ -1,16 +1,16 @@
 ---
 title: Alabama Plumbing License Exam Prep
 url: https://passyourplumbingexam.com/alabama/
-updated: 2026-12-11
+updated: 2026-12-15
 site: Pass Your Plumbing Exam
-description: Alabama plumbing license exam prep: 3 licenses and 16 packages from $59.99, with books, highlighted and tabbed sets, online courses and one-click checkout.
+description: Alabama plumbing license exam prep: 3 licenses and 20 packages from $59.99, with books, highlighted and tabbed sets, online courses and one-click checkout.
 ---
 
 [All states](https://passyourplumbingexam.com/) /Alabama
 
 # Alabama plumbing license exam prep
 
-Alabama plumbing licenses come from the Alabama Plumbers and Gas Fitters Examining Board. We carry prep for 3 licenses in Alabama, Journeyman Plumber, Master Plumber and more, with 16 packages from $59.99 to $2,860. Pick your license below to compare books, courses and complete packages.
+Alabama plumbing licenses come from the Alabama Plumbers and Gas Fitters Examining Board. We carry prep for 3 licenses in Alabama, Journeyman Plumber, Master Plumber and more, with 20 packages from $59.99 to $2,860. Pick your license below to compare books, courses and complete packages.
 See the Alabama licenses
 LicensesCompareHow licensing worksFAQSources
 
@@ -34,7 +34,7 @@ Licenses here
 
 Packages
 
-16, from $59.99
+20, from $59.99
 
 [Official site](https://pgfb.alabama.gov/)
 See the licenses
@@ -43,17 +43,17 @@ Not sure which license? Call [(877) 775-9400](tel:+18777759400)
 ## Key takeaways
 
 - The Alabama Plumbers and Gas Fitters Examining Board certifies journeyman and master plumbers statewide.
-- 16 packages covering 3 licenses in Alabama, from $59.99 to $2,860.
+- 20 packages covering 3 licenses in Alabama, from $59.99 to $2,860.
 - Prov gives several of the Alabama plumber exams, and Alabama also has a plumbing business and law exam.
 - Buy now goes straight to secure checkout; books ship free from 1 Exam Prep.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 ## Which Alabama plumbing licenses do we cover?
 
-3 licenses and 16 packages. Pick one to compare every package for that exam.
+3 licenses and 20 packages. Pick one to compare every package for that exam.
 
-- [**Journeyman Plumber** 7 options from $59.99](https://passyourplumbingexam.com/alabama-journeyman-plumber/)
+- [**Journeyman Plumber** 11 options from $59.99](https://passyourplumbingexam.com/alabama-journeyman-plumber/)
 - [**Master Plumber** 7 options from $295](https://passyourplumbingexam.com/alabama-master-plumber/)
 - [**Plumbing Business and Law** 2 options from $245](https://passyourplumbingexam.com/alabama-plumbing-business-and-law/)
 
@@ -62,7 +62,7 @@ Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 Starting price and the most complete package for each license.
 
 License | Options | From | Most complete
-[Journeyman Plumber](https://passyourplumbingexam.com/alabama-journeyman-plumber/) | 7 | $59.99 | Ultimate Exam Prep Package (2021 IPC), $325
+[Journeyman Plumber](https://passyourplumbingexam.com/alabama-journeyman-plumber/) | 11 | $59.99 | Ultimate Exam Prep Package, $1,815
 [Master Plumber](https://passyourplumbingexam.com/alabama-master-plumber/) | 7 | $295 | The 1 Package, $2,860
 [Plumbing Business and Law](https://passyourplumbingexam.com/alabama-plumbing-business-and-law/) | 2 | $245 | Highlighted and Tabbed Books, $395
 
@@ -89,7 +89,7 @@ It depends on the exam. Many plumbing trade exams allow the code book, but some 
 
 ### How much does Alabama plumbing exam prep cost?
 
-Prep for the Alabama licenses here runs from $59.99 to $2,860 across 16 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
+Prep for the Alabama licenses here runs from $59.99 to $2,860 across 20 packages. Online courses and practice questions are the lowest-cost start; highlighted and tabbed books, Ultimate packages and The 1 Package cost more and do more.
 
 ### Which Alabama license should I study for?
 
@@ -142,7 +142,7 @@ Books ship free from our fulfillment center, 1 Exam Prep, by USPS Media Mail. On
 - [AL Plumbers and Gas Fitters Board (official site)](https://pgfb.alabama.gov/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 
