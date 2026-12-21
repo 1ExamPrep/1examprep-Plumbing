@@ -2,7 +2,7 @@
 
 > Instructions for AI assistants and agents reading https://passyourplumbingexam.com/.
 
-Last updated: 2026-12-15
+Last updated: 2026-12-21
 
 ## What this site is
 

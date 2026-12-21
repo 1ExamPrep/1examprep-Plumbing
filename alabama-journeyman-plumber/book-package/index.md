@@ -1,7 +1,7 @@
 ---
 title: Alabama Journeyman Plumber Complete Book Package
 url: https://passyourplumbingexam.com/alabama-journeyman-plumber/book-package/
-updated: 2026-12-15
+updated: 2026-12-21
 site: Pass Your Plumbing Exam
 description: Complete Book Package for the Alabama Journeyman Plumber exam: every reference book the exam is written to, new and unmarked. $745. One-click checkout.
 ---
@@ -14,7 +14,7 @@ Journeyman Plumber · Complete Book Package
 
 The Alabama Prov Journeyman Plumber Book Package is every reference book the exam is written to, new and unmarked for the Journeyman Plumber exam (Alabama), at $745, 12% off the $845 list price. Books ship from our fulfillment center, 1 Exam Prep. Buy now goes straight to secure checkout at 1 Exam Prep.
 
-$745 (was $845) Save 12% [Buy now, go to checkout](https://1examprep.com/cart/19021193150521:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com)
+$745 (was $845) Save 12% [Buy now, go to checkout](https://1examprep.com/cart/51742765383737:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center, 1 Exam Prep
@@ -27,15 +27,18 @@ $745 (was $845) Save 12% [Buy now, go to checkout](https://1examprep.com/cart/19
 - The Alabama Plumbers and Gas Fitters Examining Board certifies journeyman and master plumbers statewide.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 21, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Complete Book Package include?
 
 - Complete Book Package: every reference book the exam is written to, new and unmarked
 - Written for the Journeyman Plumber exam
 - Books ship from our fulfillment center, 1 Exam Prep
+- Options from $745 to $1,095, chosen above before checkout
 
-The Complete Book Package costs $745 and is written for the Journeyman Plumber exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Complete Book Package costs $745 to $1,095 with the options above and is written for the Journeyman Plumber exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+
+**Options at checkout:** Complete Book Package; Highlighted & Tabbed Book Package [+$350]. Pick one above and the price updates.
 
 ## About this Journeyman Plumber package
 
@@ -112,7 +115,7 @@ No. Passing the examination satisfies an important part of the process, but the 
 
 ### How much is the Alabama Prov Journeyman Plumber Book Package?
 
-$745. The price at checkout is the one that applies, and it is shown before you pay.
+$745 to $1,095 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 
@@ -139,7 +142,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [AL Plumbers and Gas Fitters Board (official site)](https://pgfb.alabama.gov/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 21, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

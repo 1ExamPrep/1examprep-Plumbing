@@ -1,7 +1,7 @@
 ---
 title: Maryland Plumber Gas Fitter Journeyman Flash Cards
 url: https://passyourplumbingexam.com/maryland-plumber-gas-fitter-journeyman/flash-cards/
-updated: 2026-12-15
+updated: 2026-12-21
 site: Pass Your Plumbing Exam
 description: Flash Cards for the Maryland Plumber Gas Fitter Journeyman exam: study flash cards for quick review. $85. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $85 (was $135) Save 37% [Buy now, go to checkout](https://1examprep.com/cart/514
 - The Maryland State Board of Plumbing licenses journeyman and master plumbers and gas fitters.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 21, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Flash Cards include?
 
@@ -200,7 +200,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [MD Board of Plumbing (official site)](https://www.labor.maryland.gov/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 21, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

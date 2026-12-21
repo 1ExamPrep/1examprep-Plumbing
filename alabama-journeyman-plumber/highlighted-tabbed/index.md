@@ -1,7 +1,7 @@
 ---
 title: Alabama Journeyman Plumber Highlighted and Tabbed Books
 url: https://passyourplumbingexam.com/alabama-journeyman-plumber/highlighted-tabbed/
-updated: 2026-12-15
+updated: 2026-12-21
 site: Pass Your Plumbing Exam
 description: Highlighted and Tabbed Books for the Alabama Journeyman Plumber exam: the reference books already highlighted and tabbed. $1,095. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $1,095 (was $1,295) Save 15% [Buy now, go to checkout](https://1examprep.com/car
 - The Alabama Plumbers and Gas Fitters Examining Board certifies journeyman and master plumbers statewide.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 21, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Highlighted and Tabbed Books include?
 
@@ -38,7 +38,7 @@ Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 The Highlighted and Tabbed Books costs $1,095 to $1,390 with the options above and is written for the Journeyman Plumber exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
-**Options at checkout:** Highlighted & Tabbed Book Package; Highlighted & Tabbed Books + Online Self Study Course {+$295]. Pick one above and the price updates.
+**Options at checkout:** Highlighted & Tabbed Book Package; Highlighted & Tabbed Books + Online Self Study Course [+$295]. Pick one above and the price updates.
 
 ## About this Journeyman Plumber package
 
@@ -195,7 +195,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [AL Plumbers and Gas Fitters Board (official site)](https://pgfb.alabama.gov/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 21, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

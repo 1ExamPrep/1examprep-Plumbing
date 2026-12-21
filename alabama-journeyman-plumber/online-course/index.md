@@ -1,7 +1,7 @@
 ---
 title: Alabama Journeyman Plumber Online Exam Prep Course
 url: https://passyourplumbingexam.com/alabama-journeyman-plumber/online-course/
-updated: 2026-12-15
+updated: 2026-12-21
 site: Pass Your Plumbing Exam
 description: Online Exam Prep Course for the Alabama Journeyman Plumber exam: a self-study online course built around the exam. $295. One-click checkout.
 ---
@@ -27,15 +27,18 @@ $295 (was $395) Save 25% [Buy now, go to checkout](https://1examprep.com/cart/50
 - The Alabama Plumbers and Gas Fitters Examining Board certifies journeyman and master plumbers statewide.
 - Online access arrives by email after purchase. Buying does not grant exam eligibility.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 21, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Online Exam Prep Course include?
 
 - Online Exam Prep Course: a self-study online course built around the exam
 - Written for the Journeyman Plumber exam
 - Online access arrives by email after purchase
+- Options from $295 to $595, chosen above before checkout
 
-The Online Exam Prep Course costs $295 and is written for the Journeyman Plumber exam. Online access arrives by email after purchase, and Buy now takes you straight to checkout.
+The Online Exam Prep Course costs $295 to $595 with the options above and is written for the Journeyman Plumber exam. Online access arrives by email after purchase, and Buy now takes you straight to checkout.
+
+**Options at checkout:** Online Self Study Course; Online Self Study + Live & Recorded Classes [+$300]. Pick one above and the price updates.
 
 ## About this Journeyman Plumber package
 
@@ -198,7 +201,7 @@ The course is intended for plumbing apprentices, experienced trade workers, and 
 
 ### How much is the Alabama Journeyman Plumber Contractor Exam Online Course?
 
-$295. The price at checkout is the one that applies, and it is shown before you pay.
+$295 to $595 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 
@@ -225,7 +228,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [AL Plumbers and Gas Fitters Board (official site)](https://pgfb.alabama.gov/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 21, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

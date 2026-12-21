@@ -1,7 +1,7 @@
 ---
 title: Alabama Master Plumber Online Exam Prep Course
 url: https://passyourplumbingexam.com/alabama-master-plumber/online-course/
-updated: 2026-12-15
+updated: 2026-12-21
 site: Pass Your Plumbing Exam
 description: Online Exam Prep Course for the Alabama Master Plumber exam: a self-study online course built around the exam. $295. One-click checkout.
 ---
@@ -14,7 +14,7 @@ Master Plumber · Online Exam Prep Course
 
 The Alabama Master Plumber Contractor - Online Exam Prep is a self-study online course built around the exam for the Master Plumber exam (Alabama), at $295, 25% off the $395 list price. Online access arrives by email after purchase. Buy now goes straight to secure checkout at 1 Exam Prep. Call (877) 775-9400 with questions first.
 
-$295 (was $395) Save 25% [Buy now, go to checkout](https://1examprep.com/cart/50787189588025:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com)
+$295 (was $395) Save 25% [Buy now, go to checkout](https://1examprep.com/cart/51743261163577:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Online access arrives by email after purchase
@@ -27,15 +27,18 @@ $295 (was $395) Save 25% [Buy now, go to checkout](https://1examprep.com/cart/50
 - The Alabama Plumbers and Gas Fitters Examining Board certifies journeyman and master plumbers statewide.
 - Online access arrives by email after purchase. Buying does not grant exam eligibility.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 21, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Online Exam Prep Course include?
 
 - Online Exam Prep Course: a self-study online course built around the exam
 - Written for the Master Plumber exam
 - Online access arrives by email after purchase
+- Options from $295 to $595, chosen above before checkout
 
-The Online Exam Prep Course costs $295 and is written for the Master Plumber exam. Online access arrives by email after purchase, and Buy now takes you straight to checkout.
+The Online Exam Prep Course costs $295 to $595 with the options above and is written for the Master Plumber exam. Online access arrives by email after purchase, and Buy now takes you straight to checkout.
+
+**Options at checkout:** Online Self-Study Course; Books & Courses Self Study + Live & Recorded Classes [+$300]. Pick one above and the price updates.
 
 ## About this Master Plumber package
 
@@ -140,7 +143,7 @@ Pass Your Plumbing Exam supports plumbing professionals through organized educat
 
 ### How much is the Alabama Master Plumber Contractor - Online Exam Prep?
 
-$295. The price at checkout is the one that applies, and it is shown before you pay.
+$295 to $595 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 
@@ -167,7 +170,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [AL Plumbers and Gas Fitters Board (official site)](https://pgfb.alabama.gov/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 21, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

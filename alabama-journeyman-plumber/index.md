@@ -1,7 +1,7 @@
 ---
 title: Alabama Journeyman Plumber Exam Prep
 url: https://passyourplumbingexam.com/alabama-journeyman-plumber/
-updated: 2026-12-15
+updated: 2026-12-21
 site: Pass Your Plumbing Exam
 description: Journeyman Plumber exam prep for Alabama: 11 options from $59.99 to $1,815, including books and courses rental, complete book package, complete books, tabs.
 ---
@@ -41,7 +41,7 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 - Prov gives several of the Alabama plumber exams, and Alabama also has a plumbing business and law exam.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 21, 2026 · prices checked against the 1 Exam Prep store
 
 ## Journeyman Plumber options: study guides, books and tabs
 
@@ -60,8 +60,8 @@ Complete Book Package
 
 Every reference book the exam is written to, new and unmarked.
 
-$745 (was $845) Save 12%
-[Buy now](https://1examprep.com/cart/19021193150521:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/alabama-journeyman-plumber/book-package/)
+$745 (was $845) Save 12%  to $1,095
+[Buy now](https://1examprep.com/cart/51742765383737:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/alabama-journeyman-plumber/book-package/)
 
 Highlighted and Tabbed Books
 [Alabama Journeyman Plumber Contractor Exam Highlighted & Tabbed Book Package](https://passyourplumbingexam.com/alabama-journeyman-plumber/highlighted-tabbed/)
@@ -80,7 +80,7 @@ Online Exam Prep Course
 
 A self-study online course built around the exam.
 
-$295 (was $395) Save 25%
+$295 (was $395) Save 25%  to $595
 [Buy now](https://1examprep.com/cart/50770281627705:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/alabama-journeyman-plumber/online-course/)
 
 ## Journeyman Plumber options: other options
@@ -136,7 +136,7 @@ Books and Courses Rental
 
 Rental books plus the online course.
 
-$1,390 (was $1,690) Save 18%  to $1,840
+$1,390 (was $1,690) Save 18%  to $2,140
 [Buy now](https://1examprep.com/cart/50770275598393:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/alabama-journeyman-plumber/rental-package/)
 
 Ultimate Exam Prep Package
@@ -236,7 +236,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [AL Plumbers and Gas Fitters Board (official site)](https://pgfb.alabama.gov/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 21, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

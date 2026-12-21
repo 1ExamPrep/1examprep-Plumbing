@@ -1,7 +1,7 @@
 ---
 title: Florida Plumbing Contractor Books Refresher Class
 url: https://passyourplumbingexam.com/florida-plumbing-contractor/refresher-class/
-updated: 2026-12-15
+updated: 2026-12-21
 site: Pass Your Plumbing Exam
 description: Books Refresher Class for the Florida Plumbing Contractor exam: a two-day class on using the books in the exam. $395. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $395 (was $495) Save 20% [Buy now, go to checkout](https://1examprep.com/cart/45
 - The Florida Construction Industry Licensing Board certifies plumbing contractors statewide; Pearson VUE gives the state trade exam.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 21, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Books Refresher Class include?
 
@@ -37,7 +37,7 @@ Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 The Books Refresher Class costs $395 and is written for the Plumbing Contractor exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
-**Options at checkout:** Sat. Aug 8th & Sun. Aug 9th 2026; Sat. Oct 10th & Sun. Oct 11th 2026; Sat. Dec 5th & Sun. Dec 6th 2026. Pick one above and the price updates.
+**Options at checkout:** Sat. Jan 30th & Sun. Jan 31st 2027; Sat. Apr 10th & Sun. Apr 11th 2027; Sat. May 29th & Sun. May 30th 2027. Pick one above and the price updates.
 
 ## About this Plumbing Contractor package
 
@@ -96,10 +96,19 @@ Please note: Class is nonrefundable.
 ### ***Please note the two different locations depending on the dates***
 br>
 
+### 📍 Class Location: (January 2027)
+**[Courtyard by Marriott **
+Room - Magnolia
+7155 N Frontage Rd
+Orlando, FL 32812
+
+Hotel Phone Number: (877) 775-9400
+<
+
 ###
 br>
 
-### 📍 Class Location: (October &amp; December 2026)
+### 📍 Class Location: (April &amp; May 2027)
 **[Residence Inn by Marriott Orlando Airport**
 Room - Augusta
 7024 Augusta National Drive
@@ -206,7 +215,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 
                           - [Florida CILB (official site)](https://www2.myfloridalicense.com/construction-industry/)
                           - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
-Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 21, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

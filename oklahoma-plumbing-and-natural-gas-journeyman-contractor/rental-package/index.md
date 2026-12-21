@@ -1,7 +1,7 @@
 ---
 title: OK Books and Courses Rental Plumbing and Natural Gas
 url: https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-journeyman-contractor/rental-package/
-updated: 2026-12-15
+updated: 2026-12-21
 site: Pass Your Plumbing Exam
 description: Books and Courses Rental for the Oklahoma Plumbing and Natural Gas Journeyman Contractor exam: rental books plus the online course. $1,020. One-click.
 ---
@@ -27,7 +27,7 @@ $1,020 (was $2,120) Save 52% [Buy now, go to checkout](https://1examprep.com/car
 - The Oklahoma Construction Industries Board licenses plumbing and natural gas contractors and journeymen, including residential classes.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 21, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Books and Courses Rental include?
 
@@ -176,7 +176,7 @@ Yes. Rental books are returned after your exam, using the return instructions th
 - [Oklahoma CIB (official site)](https://oklahoma.gov/cib.html)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 21, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

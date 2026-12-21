@@ -1,7 +1,7 @@
 ---
 title: Missouri Springfield Journeyman Plumber (ICC W25) Exam Prep
 url: https://passyourplumbingexam.com/missouri-springfield-journeyman-plumber-icc-w25/
-updated: 2026-12-15
+updated: 2026-12-21
 site: Pass Your Plumbing Exam
 description: Springfield Journeyman Plumber (ICC W25) exam prep for Missouri: 8 options from $65 to $1,019, including books and courses rental, complete book package.
 ---
@@ -41,7 +41,7 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 - Springfield and Kansas City use ICC exams written for their codes.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 21, 2026 · prices checked against the 1 Exam Prep store
 
 ## 8 Springfield Journeyman Plumber (ICC W25) packages
 
@@ -197,7 +197,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [International Code Council: certification exams](https://www.iccsafe.org/professional-development/certification/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 21, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

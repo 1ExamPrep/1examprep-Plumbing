@@ -1,7 +1,7 @@
 ---
 title: ICC Master Plumber (ICC G24-N) Flash Cards
 url: https://passyourplumbingexam.com/icc-master-plumber-icc-g24-n/flash-cards/
-updated: 2026-12-15
+updated: 2026-12-21
 site: Pass Your Plumbing Exam
 description: Flash Cards for the plumbing Master Plumber (ICC G24-N) exam: study flash cards for quick review. $65. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $65 (was $115) Save 43% [Buy now, go to checkout](https://1examprep.com/cart/514
 - ICC national standard plumber exams (G24, G25, G27, G28 and the F series) are used by many cities and counties that license plumbers.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 21, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Flash Cards include?
 
@@ -197,7 +197,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [International Code Council: certification exams](https://www.iccsafe.org/professional-development/certification/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 21, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

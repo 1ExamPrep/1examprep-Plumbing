@@ -1,7 +1,7 @@
 ---
 title: Free Plumbing Practice Test (14 Questions)
 url: https://passyourplumbingexam.com/free-practice-test/
-updated: 2026-12-15
+updated: 2026-12-21
 site: Pass Your Plumbing Exam
 description: Free 14-question plumbing practice test with answers: water pressure, drainage slope, trap seals, pipe volume, offsets, backflow and water heater rules.
 ---

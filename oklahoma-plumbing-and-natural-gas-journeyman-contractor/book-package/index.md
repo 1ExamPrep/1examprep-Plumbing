@@ -1,7 +1,7 @@
 ---
 title: OK Complete Book Package Plumbing and Natural Gas
 url: https://passyourplumbingexam.com/oklahoma-plumbing-and-natural-gas-journeyman-contractor/book-package/
-updated: 2026-12-15
+updated: 2026-12-21
 site: Pass Your Plumbing Exam
 description: Complete Book Package for the Oklahoma Plumbing and Natural Gas Journeyman Contractor exam: every reference book the exam is written to, new and unmarked.
 ---
@@ -27,7 +27,7 @@ $495 (was $595) Save 17% [Buy now, go to checkout](https://1examprep.com/cart/50
 - The Oklahoma Construction Industries Board licenses plumbing and natural gas contractors and journeymen, including residential classes.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 21, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Complete Book Package include?
 
@@ -161,7 +161,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [Oklahoma CIB (official site)](https://oklahoma.gov/cib.html)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 21, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

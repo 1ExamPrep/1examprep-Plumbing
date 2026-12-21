@@ -1,7 +1,7 @@
 ---
 title: Alabama Master Plumber Exam Prep
 url: https://passyourplumbingexam.com/alabama-master-plumber/
-updated: 2026-12-15
+updated: 2026-12-21
 site: Pass Your Plumbing Exam
 description: Master Plumber exam prep for Alabama: 7 options from $295 to $2,860, including books and courses rental, complete book package, highlighted and tabbed books.
 ---
@@ -41,7 +41,7 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 - Prov gives several of the Alabama plumber exams, and Alabama also has a plumbing business and law exam.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 21, 2026 · prices checked against the 1 Exam Prep store
 
 ## 7 Master Plumber packages
 
@@ -52,16 +52,16 @@ Online Exam Prep Course
 
 A self-study online course built around the exam.
 
-$295 (was $395) Save 25%
-[Buy now](https://1examprep.com/cart/50787189588025:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/alabama-master-plumber/online-course/)
+$295 (was $395) Save 25%  to $595
+[Buy now](https://1examprep.com/cart/51743261163577:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/alabama-master-plumber/online-course/)
 
 Complete Book Package
 [Alabama Prov Master Plumber Book Package](https://passyourplumbingexam.com/alabama-master-plumber/book-package/)
 
 Every reference book the exam is written to, new and unmarked.
 
-$745 (was $845) Save 12%
-[Buy now](https://1examprep.com/cart/19021193019449:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/alabama-master-plumber/book-package/)
+$745 (was $845) Save 12%  to $1,095
+[Buy now](https://1examprep.com/cart/51743500828729:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/alabama-master-plumber/book-package/)
 
 Reference Book
 [Alabama Master Plumber Contractor Books & Application Accelerator](https://passyourplumbingexam.com/alabama-master-plumber/reference-book/)
@@ -84,7 +84,7 @@ Books and Courses Rental
 
 Rental books plus the online course.
 
-$1,735 (was $2,035) Save 15%  to $2,185
+$1,735 (was $2,035) Save 15%  to $2,485
 [Buy now](https://1examprep.com/cart/50787181527097:1?attributes%5BSite%5D=passyourplumbingexam.com&ref=passyourplumbingexam.com) · [Details](https://passyourplumbingexam.com/alabama-master-plumber/rental-package/)
 
 Ultimate Exam Prep Package
@@ -188,7 +188,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [AL Plumbers and Gas Fitters Board (official site)](https://pgfb.alabama.gov/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 21, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

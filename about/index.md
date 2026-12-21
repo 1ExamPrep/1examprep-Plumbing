@@ -1,7 +1,7 @@
 ---
 title: About Pass Your Plumbing Exam | 1 Exam Prep
 url: https://passyourplumbingexam.com/about/
-updated: 2026-12-15
+updated: 2026-12-21
 site: Pass Your Plumbing Exam
 description: Who runs Pass Your Plumbing Exam, how the license facts are checked, who ships the orders and how to reach the team. A 1 Exam Prep website.
 ---

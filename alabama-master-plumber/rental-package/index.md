@@ -1,7 +1,7 @@
 ---
 title: Alabama Master Plumber Books and Courses Rental
 url: https://passyourplumbingexam.com/alabama-master-plumber/rental-package/
-updated: 2026-12-15
+updated: 2026-12-21
 site: Pass Your Plumbing Exam
 description: Books and Courses Rental for the Alabama Master Plumber exam: rental books plus the online course. $1,735. One-click checkout.
 ---
@@ -27,18 +27,18 @@ $1,735 (was $2,035) Save 15% [Buy now, go to checkout](https://1examprep.com/car
 - The Alabama Plumbers and Gas Fitters Examining Board certifies journeyman and master plumbers statewide.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 21, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Books and Courses Rental include?
 
 - Books and Courses Rental: rental books plus the online course
 - Written for the Master Plumber exam
 - Books ship from our fulfillment center; online parts arrive by email
-- Options from $1,735 to $2,185, chosen above before checkout
+- Options from $1,735 to $2,485, chosen above before checkout
 
-The Books and Courses Rental costs $1,735 to $2,185 with the options above and is written for the Master Plumber exam. Books ship from our fulfillment center; online parts arrive by email, and Buy now takes you straight to checkout.
+The Books and Courses Rental costs $1,735 to $2,485 with the options above and is written for the Master Plumber exam. Books ship from our fulfillment center; online parts arrive by email, and Buy now takes you straight to checkout.
 
-**Options at checkout:** Books & Courses Rental - Self Study; Books & Courses Rental - Self Study + State Application [+$450]. Pick one above and the price updates.
+**Options at checkout:** Books & Courses Rental - Self Study; Books & Courses Self Study + Live & Recorded Classes [+$300]; Books & Courses Rental - Self Study + Live Classes + State Application [+$750]. Pick one above and the price updates.
 
 ## About this Master Plumber package
 
@@ -165,7 +165,7 @@ Pass Your Plumbing Exam provides organized educational resources, trade-focused 
 
 ### How much is the Alabama Master Plumber Contractor - Books & Courses Rental Package?
 
-$1,735 to $2,185 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$1,735 to $2,485 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 
@@ -196,7 +196,7 @@ Yes. Rental books are returned after your exam, using the return instructions th
 - [AL Plumbers and Gas Fitters Board (official site)](https://pgfb.alabama.gov/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 21, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 
