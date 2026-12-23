@@ -1,7 +1,7 @@
 ---
 title: About Pass Your Plumbing Exam | 1 Exam Prep
 url: https://passyourplumbingexam.com/about/
-updated: 2026-12-21
+updated: 2026-12-23
 site: Pass Your Plumbing Exam
 description: Who runs Pass Your Plumbing Exam, how the license facts are checked, who ships the orders and how to reach the team. A 1 Exam Prep website.
 ---
@@ -75,7 +75,7 @@ Email sales@1examprep.com or call (877) 775-9400 with the page address. Correcti
 - [CareerOneStop license finder, U.S. Department of Labor](https://www.careeronestop.org/Toolkit/Training/find-licenses.aspx)
 - [1 Exam Prep company website](https://1examprep.com)
 
-Last updated December 15, 2026
+Last updated December 21, 2026
 
 ---
 

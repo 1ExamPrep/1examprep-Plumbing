@@ -1,7 +1,7 @@
 ---
 title: Plumbing License Exam: 15 Common Questions Answered
 url: https://passyourplumbingexam.com/blog/plumbing-license-exam-questions-answered/
-updated: 2026-12-21
+updated: 2026-12-23
 site: Pass Your Plumbing Exam
 description: Plumbing license answers: how hard the journeyman and master exams are, costs, hours, requirements, online options, the IPC and UPC, and how to pass.
 ---
@@ -22,7 +22,7 @@ How hard is the plumbing license exam, what does a plumbing license cost and how
 - Expect about four to five years of supervised work for a journeyman license and more for a master.
 - Some plumbing exams are open book and some are closed book, so check your bulletin before you study.
 
-Updated December 21, 2026 · prices checked against the 1 Exam Prep store
+Updated December 23, 2026 · prices checked against the 1 Exam Prep store
 
 A plumbing license takes years of supervised work and a written exam, usually on the International Plumbing Code (IPC) or the Uniform Plumbing Code (UPC). Most states license journeyman and master plumbers through a state board, while a few leave it to cities. Here are straight answers to the 15 questions plumbers search most.
 
@@ -159,6 +159,14 @@ Exam prep for 161 plumbing licenses in 46 states and DC.
 ## Keep reading
 
 [
+Understanding Plumbing Licensing Exams: Costs an
+
+December 23, 2026 10 min read
+
+## Understanding Plumbing Licensing Exams: Costs and What to Expect
+
+Plumbing licensing exams require candidates to pay fees that vary depending on the type of license and the state where the exam is taken. Typically, these exam fees fall between $100 and $400, with journeyman licenses usually on the lower side and contractor or inspector licenses on the higher side.
+](https://passyourplumbingexam.com/blog/understanding-plumbing-licensing-exams-costs-what-to-expect/) · [
 How Much Does Plumbing Exam Prep Cost? Exam Form
 
 December 15, 2026 10 min read
@@ -174,15 +182,7 @@ December 10, 2026 10 min read
 ## How Much Do Plumbing Exam Study Guides and Code Books Cost?
 
 If you're getting ready to tackle your plumbing licensing exam, knowing how much study guides and code books cost, and what exactly you’re getting for your money, can save you time, money, and stress. Prices usually range from less than fifty dollars for simple PDFs or older code editions, up to aro
-](https://passyourplumbingexam.com/blog/plumbing-exam-study-guides-code-books-cost/) · [
-Starting Your Plumbing Exam Preparation: Costs a
-
-December 9, 2026 10 min read
-
-## Starting Your Plumbing Exam Preparation: Costs and Tips
-
-Getting started with plumbing exam prep is both exciting and essential for those looking to earn their plumbing license. Preparation costs vary widely due to the different kinds of study materials and licenses available. Basic study guides may only cost around $100, while full prep packages includin
-](https://passyourplumbingexam.com/blog/starting-your-plumbing-exam-preparation/)
+](https://passyourplumbingexam.com/blog/plumbing-exam-study-guides-code-books-cost/)
 
 ---
 

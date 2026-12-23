@@ -1,7 +1,7 @@
 ---
 title: OK Flash Cards Residential Plumbing and Natural Gas
 url: https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/flash-cards/
-updated: 2026-12-21
+updated: 2026-12-23
 site: Pass Your Plumbing Exam
 description: Flash Cards for the Oklahoma Residential Plumbing and Natural Gas Contractor exam: study flash cards for quick review. $65. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $65 (was $115) Save 43% [Buy now, go to checkout](https://1examprep.com/cart/514
 - The Oklahoma Construction Industries Board licenses plumbing and natural gas contractors and journeymen, including residential classes.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 21, 2026 · prices checked against the 1 Exam Prep store
+Updated December 23, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Flash Cards include?
 
@@ -198,7 +198,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [Oklahoma CIB (official site)](https://oklahoma.gov/cib.html)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 21, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 23, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

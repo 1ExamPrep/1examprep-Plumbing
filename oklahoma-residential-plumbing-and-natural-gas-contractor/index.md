@@ -1,7 +1,7 @@
 ---
 title: OK Residential Plumbing and Natural Gas Contractor Exam Prep
 url: https://passyourplumbingexam.com/oklahoma-residential-plumbing-and-natural-gas-contractor/
-updated: 2026-12-21
+updated: 2026-12-23
 site: Pass Your Plumbing Exam
 description: Residential Plumbing and Natural Gas Contractor exam prep for Oklahoma: 9 options from $65 to $2,895, including books and courses rental, complete book.
 ---
@@ -41,7 +41,7 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 - PSI gives the Oklahoma plumbing exams, and contractors also take a plumbing business and law exam.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 21, 2026 · prices checked against the 1 Exam Prep store
+Updated December 23, 2026 · prices checked against the 1 Exam Prep store
 
 ## 9 Residential Plumbing and Natural Gas Contractor packages
 
@@ -210,7 +210,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [Oklahoma CIB (official site)](https://oklahoma.gov/cib.html)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 21, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 23, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 
