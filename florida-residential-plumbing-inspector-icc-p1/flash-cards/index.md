@@ -1,7 +1,7 @@
 ---
 title: Florida Residential Plumbing Inspector (ICC P1) Flash Cards
 url: https://passyourplumbingexam.com/florida-residential-plumbing-inspector-icc-p1/flash-cards/
-updated: 2026-12-23
+updated: 2026-12-25
 site: Pass Your Plumbing Exam
 description: Flash Cards for the Florida Residential Plumbing Inspector (ICC P1) exam: study flash cards for quick review. $65. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $65 (was $115) Save 43% [Buy now, go to checkout](https://1examprep.com/cart/514
 - The Florida Construction Industry Licensing Board certifies plumbing contractors statewide; Pearson VUE gives the state trade exam.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 23, 2026 · prices checked against the 1 Exam Prep store
+Updated December 25, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Flash Cards include?
 
@@ -196,7 +196,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [Florida CILB (official site)](https://www2.myfloridalicense.com/construction-industry/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 23, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 25, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

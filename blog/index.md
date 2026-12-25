@@ -1,7 +1,7 @@
 ---
 title: Plumbing License Exam Blog: Study Tips and State Rules
 url: https://passyourplumbingexam.com/blog/
-updated: 2026-12-23
+updated: 2026-12-25
 site: Pass Your Plumbing Exam
 description: Study plans, state plumbing licensing rules and exam strategy for plumber and plumbing contractor exams, from Pass Your Plumbing Exam.
 ---
@@ -15,24 +15,32 @@ This blog has study plans, state licensing rules and exam strategy for plumbing 
 
 ## Key takeaways
 
-- 12 posts so far, written for plumber, plumbing contractor and inspector candidates.
+- 13 posts so far, written for plumber, plumbing contractor and inspector candidates.
 - Topics: alabama plumbing exam, ipc, ipc and upc, journeyman plumber, licensing exam prep, master plumber, plumbing candidates, plumbing codes.
 - Exam prep for 161 plumbing licenses in 46 states and DC, with every rule linked to the board that sets it.
 - New posts appear in the RSS feed at /blog/feed.xml the moment they are published.
 
-Updated December 23, 2026 · prices checked against the 1 Exam Prep store
+Updated December 25, 2026 · prices checked against the 1 Exam Prep store
 
 Most people who fail a licensing exam do not fail on knowledge. They run out of time in the references, misread an exception, or bring the wrong edition. New posts land here first and in the [RSS feed](https://passyourplumbingexam.com/blog/feed.xml). When a post is about one license, it links straight to that license page so you can act on it.
 [
 Latest
 
+## Types of Alabama Plumbing Licenses and Their Costs
+
+If you want to get your plumbing license in Alabama, it’s important to know there are several types: Journeyman Plumber, Master Plumber, and Plumbing Contractor. The Journeyman license is the most affordable and is a great starting point, with fees generally between $150 and $250. The Master Plumber
+
+December 25, 2026 9 min read
+](https://passyourplumbingexam.com/blog/types-alabama-plumbing-licenses/)
+[
+Understanding Plumbing Licensing Exams: Costs an
+
+December 23, 2026 10 min read
+
 ## Understanding Plumbing Licensing Exams: Costs and What to Expect
 
 Plumbing licensing exams require candidates to pay fees that vary depending on the type of license and the state where the exam is taken. Typically, these exam fees fall between $100 and $400, with journeyman licenses usually on the lower side and contractor or inspector licenses on the higher side.
-
-December 23, 2026 10 min read
-](https://passyourplumbingexam.com/blog/understanding-plumbing-licensing-exams-costs-what-to-expect/)
-[
+](https://passyourplumbingexam.com/blog/understanding-plumbing-licensing-exams-costs-what-to-expect/) · [
 How Much Does Plumbing Exam Prep Cost? Exam Form
 
 December 15, 2026 10 min read
@@ -187,7 +195,7 @@ Exam prep for plumber, plumbing contractor and inspector licenses across the US.
 - [IAPMO: Uniform Plumbing Code](https://www.iapmo.org/)
 - [International Code Council: certification exams](https://www.iccsafe.org/professional-development/certification/)
 
-Licensing facts checked against these pages; last updated December 23, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 25, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

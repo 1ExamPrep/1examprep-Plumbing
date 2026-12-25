@@ -1,7 +1,7 @@
 ---
 title: Plumbing Exam Prep by State | Pass Your Plumbing Exam
 url: https://passyourplumbingexam.com/
-updated: 2026-12-23
+updated: 2026-12-25
 site: Pass Your Plumbing Exam
 description: Plumbing exam prep for 161 licenses in 46 states and DC: 2026 study guides on the 2024 IPC or UPC, tabbed code books, courses and ICC exam prep.
 ---
@@ -31,7 +31,7 @@ Tap your state. Each state page names the board that licenses plumbers, explains
 - Some states, such as Kansas, Missouri, Pennsylvania and Wyoming, leave plumber licensing to cities, which often use ICC exams.
 - Every Buy now button goes straight to secure checkout at our fulfillment center, 1 Exam Prep.
 
-Updated December 23, 2026 · prices checked against the 1 Exam Prep store
+Updated December 25, 2026 · prices checked against the 1 Exam Prep store
 
 ## What do plumbers buy most?
 
@@ -280,7 +280,7 @@ Buy now opens secure checkout at 1 Exam Prep. Books ship free and online courses
 
 Study plans and plumbing licensing news, each post checked against the board that sets the rule.
 
-[December 23, 2026**Understanding Plumbing Licensing Exams: Costs and What to Expect** Plumbing licensing exams require candidates to pay fees that vary depending on the type of license and the state where the exam is taken. Typically.](https://passyourplumbingexam.com/blog/understanding-plumbing-licensing-exams-costs-what-to-expect/) · [December 15, 2026**How Much Does Plumbing Exam Prep Cost? Exam Formats and Components Pricing Guide** Getting ready for plumbing licensing exams means understanding both the exam formats and the costs involved in studying effectively. Exam prep prices.](https://passyourplumbingexam.com/blog/plumbing-exam-prep-costs-formats-components/) · [December 10, 2026**How Much Do Plumbing Exam Study Guides and Code Books Cost?** If you're getting ready to tackle your plumbing licensing exam, knowing how much study guides and code books cost, and what exactly you’re getting.](https://passyourplumbingexam.com/blog/plumbing-exam-study-guides-code-books-cost/)
+[December 25, 2026**Types of Alabama Plumbing Licenses and Their Costs** If you want to get your plumbing license in Alabama, it’s important to know there are several types: Journeyman Plumber, Master Plumber, and Plumbing.](https://passyourplumbingexam.com/blog/types-alabama-plumbing-licenses/) · [December 23, 2026**Understanding Plumbing Licensing Exams: Costs and What to Expect** Plumbing licensing exams require candidates to pay fees that vary depending on the type of license and the state where the exam is taken. Typically.](https://passyourplumbingexam.com/blog/understanding-plumbing-licensing-exams-costs-what-to-expect/) · [December 15, 2026**How Much Does Plumbing Exam Prep Cost? Exam Formats and Components Pricing Guide** Getting ready for plumbing licensing exams means understanding both the exam formats and the costs involved in studying effectively. Exam prep prices.](https://passyourplumbingexam.com/blog/plumbing-exam-prep-costs-formats-components/)
 [See every post](https://passyourplumbingexam.com/blog/)
 
 ## What do people ask before buying?
@@ -323,7 +323,7 @@ Books ship free from our fulfillment center, 1 Exam Prep, by USPS Media Mail. On
 - [IAPMO: Uniform Plumbing Code](https://www.iapmo.org/)
 - [International Code Council: certification exams](https://www.iccsafe.org/professional-development/certification/)
 
-Licensing facts checked against these pages; last updated December 23, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 25, 2026. Rules change, so confirm with the board before you apply.
 
 ## Your exam date is not moving. *Start today.*
 

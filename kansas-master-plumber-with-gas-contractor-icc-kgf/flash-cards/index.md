@@ -1,7 +1,7 @@
 ---
 title: KS Master Plumber with Gas Contractor (ICC KGF) Flash Cards
 url: https://passyourplumbingexam.com/kansas-master-plumber-with-gas-contractor-icc-kgf/flash-cards/
-updated: 2026-12-23
+updated: 2026-12-25
 site: Pass Your Plumbing Exam
 description: Flash Cards for the Kansas Master Plumber with Gas Contractor (ICC KGF) exam: study flash cards for quick review. $85. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $85 (was $135) Save 37% [Buy now, go to checkout](https://1examprep.com/cart/514
 - Kansas has no statewide plumber license; cities and counties license plumbers and many use ICC exams.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 23, 2026 · prices checked against the 1 Exam Prep store
+Updated December 25, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Flash Cards include?
 
@@ -198,7 +198,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [International Code Council: certification exams](https://www.iccsafe.org/professional-development/certification/)
 - [International Code Council: International Plumbing Code](https://codes.iccsafe.org/)
 
-Licensing facts checked against these pages; last updated December 23, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 25, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 
